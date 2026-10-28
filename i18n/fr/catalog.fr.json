@@ -6,6 +6,37 @@
     "review": "Machine-translated (DeepL) from en — needs native review."
   },
   "atoms": {
+    "abuse-in-lgbtq-relationships": {
+      "title": "Violences dans les relations LGBTQ+",
+      "aliases": [
+        "violences dans un couple de même sexe",
+        "violences conjugales LGBTQ+",
+        "menacée d'outing",
+        "petite amie violente",
+        "partenaire queer violent",
+        "violences dans un couple gay"
+      ],
+      "glance": "Les violences peuvent exister dans toute relation, y compris entre personnes de même sexe et dans les couples queer. Ce n'est jamais votre faute, et le soutien est pour tout le monde.",
+      "overview": "Les violences peuvent exister dans toute relation, quels que soient le genre ou la sexualité des personnes. Elles peuvent être physiques, sexuelles, psychologiques ou de contrôle, et c'est une question de pouvoir, pas de ce qu'est une personne.\n\nDans les relations entre personnes de même sexe et les relations queer, il peut y avoir des pressions supplémentaires qui rendent plus difficile de les voir ou d'en parler. Vous craignez peut-être de ne pas être crue, ou que l'on pense que les violences « ne peuvent pas exister » entre deux femmes, ou entre personnes du même sexe. Vous craignez peut-être que parler nuise à l'image de votre communauté. Rien de tout cela ne les rend moins réelles.\n\nCertaines tactiques sont spécifiques. Un partenaire peut menacer de révéler votre orientation sexuelle ou votre identité de genre (outing) à votre famille, votre travail ou vos amis sans votre consentement. Il peut dire que personne ne vous aidera à cause de ce que vous êtes. Il peut vous couper de votre communauté, ou utiliser votre identité de genre ou votre sexualité pour vous rabaisser. Il peut contrôler les soins médicaux ou les hormones. Ce sont des formes de violence et de contrôle.",
+      "deep": "Vous méritez respect et sécurité, quelle que soit la personne que vous aimez. Certaines lignes d'écoute et certains services sont gérés par et pour des personnes LGBTQ+, et de nombreux services généralistes accueillent tout le monde. Vous pouvez demander si un service est accueillant pour les personnes LGBTQ+ avant de donner des détails.\n\n- **Vous n'avez pas besoin d'être out** pour demander de l'aide. Un bon service respectera votre vie privée.\n- **Un téléphone ou un compte peut être surveillé.** Utilisez un appareil sûr quand vous le pouvez.\n- **Votre histoire compte,** même si vous ne savez pas si c'est « assez grave ».",
+      "when_to_see_doctor": "- Un médecin ou une infirmière peut vous écouter en toute confidentialité, soigner vos blessures et soutenir votre santé et votre bien-être. Vous n'avez pas à en dire plus que vous ne le souhaitez.\n- Une ligne d'écoute pour les violences conjugales ou un service de soutien LGBTQ+ peut discuter de votre situation sans pression.\n- Un conseiller peut vous aider si vous vous sentez isolée, anxieuse ou déprimée.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- Menaces de vous tuer, strangulation ou étranglement, armes, ou violences qui s'aggravent.\n- Menaces de révéler votre orientation ou identité (outing) qui mettent en danger votre sécurité, votre logement ou vos enfants.\n- Être coupée de vos amis et de votre communauté, ou empêchée d'accéder aux soins médicaux.\n- Rapports sexuels forcés ou actes sexuels auxquels vous n'avez pas consenti."
+    },
+    "abuse-in-pregnancy": {
+      "title": "Violences pendant la grossesse",
+      "aliases": [
+        "violences pendant la grossesse",
+        "violences conjugales enceinte",
+        "mon partenaire me frappe enceinte",
+        "peur de mon partenaire enceinte",
+        "la sage-femme me pose des questions sur les violences"
+      ],
+      "glance": "Les violences commencent souvent ou s'aggravent pendant la grossesse, ce n'est jamais votre faute, et les sages-femmes peuvent vous aider en toute confidentialité.",
+      "overview": "Les violences conjugales commencent souvent pendant la grossesse, et quand elles existent déjà, elles peuvent s'aggraver. Elles peuvent être physiques, sexuelles, psychologiques ou liées au contrôle, par exemple surveiller votre téléphone, contrôler l'argent ou vous empêcher d'aller à vos rendez-vous.\n\nLa grossesse peut apporter un stress et une dépendance nouveaux, qui peuvent être utilisés pour contrôler quelqu'un. Quoi qu'il se passe, vous n'avez rien fait pour le provoquer, et ce n'est pas votre faute.\n\nLes violences peuvent affecter votre santé et celle de votre bébé. Elles sont associées à des blessures, des fausses couches, des morts fœtales, des naissances prématurées et un bébé plus petit, ainsi qu'à de l'anxiété et un moral bas. La peur rend aussi plus difficile de prendre soin de soi. Un soutien peut réduire ces risques.",
+      "deep": "- **Les sages-femmes posent la question systématiquement.** De nombreux services de suivi prénatal interrogent chaque femme sur sa sécurité, généralement seule. Vous pouvez répondre autant ou aussi peu que vous le souhaitez. Ce que vous dites reste en général confidentiel, avec des exceptions si vous ou un enfant êtes en danger grave, et la sage-femme peut vous l'expliquer.\n- **Une aide en privé.** Si un partenaire est toujours avec vous, une sage-femme peut essayer de vous voir seule. Un professionnel de santé peut aussi vous mettre en relation avec des services spécialisés et vous aider à établir un plan de sécurité.\n- **Après la naissance.** Les violences peuvent continuer ou s'aggraver après l'arrivée du bébé : il est donc utile de conserver un soutien.\n- **Sécurité de la lecture.** Si votre téléphone ou votre compte peut être surveillé, utilisez un appareil sûr.",
+      "when_to_see_doctor": "- Dites-le à votre sage-femme, votre médecin ou votre infirmière si vous avez peur d'un partenaire, avez été blessée ou vous sentez contrôlée. Vous n'avez pas besoin de preuves, et vous pouvez parler à votre rythme.\n- Consultez pour toute blessure, même si elle semble mineure, ainsi que pour une douleur, un saignement ou une diminution des mouvements du bébé.\n- Une ligne d'écoute pour les violences conjugales peut vous écouter et vous aider à réfléchir aux prochaines étapes.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- Coups au ventre, strangulation ou menaces de mort.\n- Saignement, perte de liquide, douleur constante ou bébé qui bouge beaucoup moins après avoir été frappée.\n- Les violences s'aggravent ou une arme a été utilisée.\n- Vous avez peur de rentrer chez vous, ou vous pensez à vous faire du mal."
+    },
     "adenomyosis": {
       "title": "Adénomyose",
       "aliases": [
@@ -21,6 +52,22 @@
       "deep": "Un médecin généraliste vous posera généralement des questions sur vos règles et pourra palper doucement votre\nventre ; un examen gynécologique (interne) peut vous être proposé, et vous pouvez demander à être examinée par une\nfemme médecin ou à ce qu'une personne reste avec vous. Une échographie ou une IRM peut aider à repérer une\nadénomyose ou à écarter d'autres causes.\n\nDes traitements peuvent soulager les symptômes. Parmi les options qu'un professionnel de santé peut aborder avec\nvous : le stérilet hormonal (SIU), qui amincit la muqueuse utérine et peut rendre les règles moins abondantes et\nmoins douloureuses ; d'autres contraceptifs hormonaux, comme la pilule combinée, la pilule progestative ou le patch ;\ndes médicaments non hormonaux contre les saignements abondants ou la douleur ; et, si cela ne suffit pas, la\nchirurgie. Comme les méthodes hormonales peuvent rendre les règles plus légères ou les arrêter, certaines personnes\nprennent la pilule avec moins de pauses, voire sans pause — voir « Prendre la pilule sans pause ».\n\nLa chaleur sur le ventre, un appareil TENS et les antidouleurs courants peuvent atténuer la douleur. Noter\nsimplement vos douleurs, vos saignements et vos autres symptômes au fil du temps vous aide, vous et votre médecin, à\nvoir comment les choses évoluent et si un traitement fonctionne.",
       "when_to_see_doctor": "Il est conseillé de consulter un médecin généraliste si :\n\n- vos règles deviennent plus douloureuses, plus abondantes ou irrégulières\n- des règles abondantes perturbent votre vie, ou vous en avez depuis un certain temps\n- vous avez des douleurs pendant les rapports sexuels\n- vous vous sentez ballonnée depuis environ 3 semaines\n- vous saignez entre deux règles ou après un rapport sexuel\n\nDemandez un rendez-vous en urgence, ou contactez un médecin de garde, si vos douleurs pelviennes ou menstruelles\nsont intenses ou plus fortes que d'habitude et que les antidouleurs n'ont pas aidé.",
       "red_flags": "- Demandez **d’urgence** une aide médicale — contactez un médecin ou un **service médical de garde**, ou appelez le **{{emergency}}** / rendez-vous aux urgences si votre état est grave — si vous\n  **saignez si abondamment que vous imbibez une serviette hygiénique, voire plusieurs, toutes les heures pendant plusieurs heures d'affilée**, ou si vous\n  vous sentez **sur le point de vous évanouir, prise de vertiges ou à bout de souffle**. Ces symptômes peuvent indiquer une perte de sang importante."
+    },
+    "after-sexual-assault": {
+      "title": "Après une agression sexuelle",
+      "aliases": [
+        "après une agression sexuelle",
+        "j'ai été violée",
+        "que faire après un viol",
+        "aide après agression sexuelle",
+        "centre d'aide aux victimes de viol",
+        "examen médico-légal"
+      ],
+      "glance": "Si vous avez subi une agression sexuelle, ce n'est pas votre faute, et vous pouvez recevoir des soins et un soutien dès maintenant ou plus tard, avec ou sans dépôt de plainte.",
+      "overview": "Ce qui vous est arrivé n'est pas votre faute. Quelle qu'ait été votre réaction, et quel que soit l'auteur, vous n'avez rien fait pour le mériter. Beaucoup de personnes se figent, se taisent ou ne peuvent plus bouger pendant une agression. C'est une réaction normale et automatique du corps, pas un consentement.\n\nDans les premières heures et les premiers jours, la première étape est de vous rendre dans un endroit sûr et, si vous le pouvez, auprès d'une personne en qui vous avez confiance. Il n'existe pas de bonne façon de ressentir ou de réagir. Vous pouvez avancer à votre rythme, et c'est vous qui décidez de la suite.\n\nCertaines démarches de santé sont limitées dans le temps : il vaut donc mieux consulter rapidement, si vous le pouvez. Un médecin, une infirmière, un centre de santé sexuelle, un service d'urgences ou un service spécialisé dans les violences sexuelles peut examiner et soigner d'éventuelles blessures, proposer une contraception d'urgence, ainsi que des tests et un traitement préventif contre les infections. Le médicament qui réduit le risque de VIH après une exposition n'agit que s'il est débuté rapidement : demandez-le donc dès que possible. Si ce délai est dépassé, cela vaut quand même la peine de chercher des soins et un soutien.",
+      "deep": "- **Des preuves sans décision à prendre.** Un service spécialisé dans les violences sexuelles peut souvent effectuer des prélèvements médico-légaux et les conserver pendant que vous décidez de porter plainte ou non. Si possible, essayez de ne pas vous laver ni changer de vêtements avant, mais vous pouvez quand même être aidée si c'est déjà fait.\n- **Un soutien.** Les services d'aide aux victimes de viol et d'agression sexuelle offrent un soutien gratuit et confidentiel, et peuvent vous accompagner à vos rendez-vous. Vous n'avez pas à raconter tous les détails.\n- **Plus tard.** Troubles du sommeil, flashbacks, anxiété ou engourdissement émotionnel sont fréquents. Une aide existe des semaines, des mois ou des années après.\n- **Sécurité de la lecture.** Si quelqu'un peut surveiller votre téléphone ou votre compte, utilisez un appareil ou un endroit sûr.",
+      "when_to_see_doctor": "- Consultez dès que possible, idéalement dans les premières heures ou les premiers jours, pour une contraception d'urgence, une prévention du VIH, des tests d'infections et le traitement d'éventuelles blessures.\n- Un service spécialisé dans les violences sexuelles peut organiser tout cela au même endroit et conserver des preuves si vous le souhaitez, sans obligation de porter plainte.\n- Contactez aussi un médecin ou une infirmière plus tard si vous avez des douleurs, des saignements ou des craintes concernant une infection ou une grossesse, ou si votre humeur ou votre sommeil en souffrent.\n- Un service d'aide local ou une ligne d'écoute peut vous écouter à toute heure, sans aucune pression.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- Un saignement abondant, une douleur intense ou des blessures à la tête, au cou ou au ventre nécessitent des soins urgents.\n- Vous avez été étranglée, droguée ou avez perdu connaissance.\n- Vous ne vous sentez pas capable d'assurer votre sécurité ou vous pensez à vous faire du mal.\n- La personne qui vous a agressée vit avec vous ou sait où vous êtes."
     },
     "alcohol-in-pregnancy": {
       "title": "L'alcool pendant la grossesse",
@@ -287,6 +334,21 @@
       "when_to_see_doctor": "- Si vous vous inquiétez pour un enfant, vous pouvez contacter **les services de protection de l'enfance / les services sociaux**, une **ligne d'assistance dédiée à la protection de l'enfance**, ou **un médecin généraliste, une infirmière visiteuse ou l'école de l'enfant** pour obtenir des conseils — en toute confidentialité.\n- Vous ne « réagissez pas de manière excessive » en posant cette question. Mieux vaut vérifier que d’attendre.",
       "red_flags": "- Si un enfant est en **danger immédiat** ou gravement blessé, contactez immédiatement les services d'urgence : **112** dans l'UE (y compris en Italie), **999** au Royaume-Uni, **911** aux États-Unis et au Canada."
     },
+    "children-and-domestic-abuse": {
+      "title": "Enfants et violences conjugales",
+      "aliases": [
+        "enfants et violences conjugales",
+        "enfants témoins de violence à la maison",
+        "mon enfant a vu des violences",
+        "protéger mes enfants des violences",
+        "aider mon enfant après des violences"
+      ],
+      "glance": "Les enfants sont touchés par les violences à la maison même quand ils ne sont pas directement blessés. Ce n'est pas votre faute, et un soutien existe pour vous et pour eux.",
+      "overview": "Les enfants remarquent souvent plus de choses que les adultes ne le pensent. Vivre au milieu des cris, de la peur ou de la violence peut affecter ce qu'un enfant ressent et son comportement, même s'il n'est jamais frappé et même s'il dort ou n'est pas dans la pièce. Certains deviennent silencieux ou anxieux. D'autres dorment mal, sont en colère ou ont des difficultés à l'école. D'autres semblent aller bien. Chaque enfant réagit différemment.\n\nSi vous êtes un parent qui vit avec des violences, vous ressentez peut-être de la culpabilité ou la peur d'être jugée. Soyez douce avec vous-même. La personne qui fait du mal est responsable, pas vous. Demander de l'aide est une façon de protéger vos enfants, et de nombreux services cherchent à soutenir les familles, pas à blâmer les mères.\n\nLes enfants et les jeunes peuvent aussi être victimes eux-mêmes, et certains sont entraînés par l'adulte violent ou menacés par lui. Si vous craignez qu'un enfant soit directement maltraité, consultez l'article sur la maltraitance des enfants.",
+      "deep": "Certaines choses aident les enfants à se remettre.\n\n- **Un adulte sûr et stable :** une personne bienveillante qui les écoute et les croit change beaucoup de choses.\n- **Des mots simples et honnêtes :** dites-leur que ce qui se passe n'est pas leur faute et que ce sont les adultes qui doivent assurer leur sécurité.\n- **Routine et calme :** des habitudes familières, même petites, apportent de la sécurité.\n- **Un soutien pour eux :** dans de nombreuses régions, des services et des conseillers existent pour les enfants touchés par les violences conjugales, et l'école peut aussi aider. Des lignes d'écoute pour enfants leur permettent de parler en toute confidentialité.\n\nSoyez prudente sur ce que l'on dit aux enfants à propos d'un plan de sécurité, car les jeunes enfants peuvent le répéter. Un service d'aide peut vous conseiller pour les y associer en sécurité.",
+      "when_to_see_doctor": "- Consultez un médecin, une infirmière ou un professionnel de la protection maternelle et infantile si votre enfant présente des changements de sommeil, d'humeur, de comportement ou de santé qui vous inquiètent. Ils peuvent aider et vous orienter.\n- Une ligne d'écoute pour les violences conjugales peut vous expliquer, en toute confidentialité, comment vous protéger, vous et vos enfants.\n- Une infirmière scolaire, un enseignant ou une ligne d'écoute pour enfants peut soutenir directement un enfant.",
+      "red_flags": "- Si vous ou vos enfants êtes en danger immédiat, contactez {{emergency}}.\n- Menaces de blesser ou de prendre vos enfants, ou de vous tuer.\n- Un enfant a été blessé, ou a peur de rentrer à la maison.\n- Un enfant montre des signes de détresse grave ou d'automutilation, ou dit vouloir disparaître.\n- Des enfants utilisés pour transmettre des messages, pour vous espionner, ou tenus éloignés de vous."
+    },
     "coercive-control": {
       "title": "Contrôle coercitif",
       "aliases": [
@@ -472,6 +534,39 @@
       "when_to_see_doctor": "Contactez rapidement votre médecin généraliste ou un médecin, ou un pharmacien lorsque ce service existe là où vous vivez, si :\n\n- vous pensez avoir une cystite et vous êtes enceinte\n- vous êtes un homme, un enfant ou une personne âgée\n- vous avez un diabète, un système immunitaire affaibli, ou une sonde urinaire\n- vous voyez du sang dans vos urines\n- vous avez des douleurs dans le bas du ventre ou dans le dos\n- vos symptômes s'aggravent rapidement ou ne s'améliorent pas après quelques jours\n- vous faites des infections à répétition, par exemple deux en six mois\n\nDans certains pays, un pharmacien peut évaluer et aider pour une infection simple chez les femmes adultes non enceintes. Renseignez-vous sur ce qui est disponible là où vous vivez.",
       "red_flags": "- Obtenez une aide médicale urgente, auprès d'un médecin de garde ou aux urgences, si vous avez **de la fièvre, des frissons ou une douleur dans le dos ou sur le côté** avec des symptômes urinaires. Ils peuvent être le signe d'une infection rénale.\n- Appelez le **{{emergency}}** ou rendez-vous aux urgences si vous-même ou une personne qui est avec vous est **confuse, très somnolente ou a du mal à parler**."
     },
+    "digital-abuse": {
+      "title": "Violences numériques et surveillance du téléphone",
+      "aliases": [
+        "quelqu'un surveille mon téléphone",
+        "mon partenaire lit mes messages",
+        "logiciel espion",
+        "traceur caché",
+        "géolocalisation",
+        "espiogiciel sur le téléphone",
+        "mon partenaire vérifie mon téléphone"
+      ],
+      "glance": "Les violences numériques consistent à utiliser téléphones, comptes et traceurs pour vous surveiller, vous contrôler ou vous faire peur ; ce n'est jamais votre faute.",
+      "overview": "Les violences numériques désignent le fait que quelqu'un utilise la technologie pour vous surveiller ou vous contrôler. Cela peut être lire vos messages, connaître vos mots de passe, suivre votre position ou exiger de voir votre téléphone. Il peut aussi s'agir d'un logiciel espion installé sur un appareil, ou d'un petit traceur caché dans un sac ou une voiture.\n\nCela arrive souvent dans une relation, ou après sa fin. La surveillance est une forme de comportement de contrôle et peut faire partie du harcèlement obsessionnel. Vous n'en êtes pas responsable, et vous n'avez pas besoin de prouver que c'est « assez grave » pour le prendre au sérieux.\n\nParmi les signes : un agresseur qui sait des choses que vous ne lui avez jamais dites, un téléphone qui chauffe ou dont la batterie se vide vite, ou des comptes partagés et un partage de position que vous n'avez pas choisis. Aucun de ces signes ne prouve rien à lui seul, mais ensemble ils méritent attention.",
+      "deep": "- **Pensez à votre sécurité avant d'agir.** Si quelqu'un surveille votre téléphone, il peut voir une recherche ou une nouvelle application. Pour vous informer, utilisez un appareil qu'il ne peut pas atteindre, comme le téléphone d'une amie ou un ordinateur public.\n- **Supprimer un logiciel espion peut alerter la personne.** Si vous supprimez une application de surveillance ou changez un mot de passe, elle peut s'en apercevoir, et certaines personnes réagissent par plus de colère ou de contrôle. Une ligne d'écoute pour les violences conjugales peut vous aider à décider quand et comment le faire.\n- **De petits pas peuvent aider.** Désactivez le partage de position que vous n'avez pas choisi d'accorder, vérifiez quels appareils sont connectés à vos comptes et utilisez une nouvelle adresse e-mail qu'elle ne connaît pas. Ne le faites que si vous vous sentez en sécurité.\n- **Traceurs cachés.** Si vous pensez que quelque chose est caché dans vos affaires ou votre véhicule, un service d'aide local ou la police peut vous aider à vérifier.\n- **Gardez une trace.** Des dates et des captures d'écran peuvent aider plus tard. Conservez-les dans un endroit que l'autre personne ne peut pas voir.",
+      "when_to_see_doctor": "- Une ligne d'écoute pour les violences conjugales ou un service d'aide local peut vous aider à vérifier vos appareils et à prévoir des étapes sûres, sans pression. Consultez l'article « Où trouver de l'aide ».\n- Un médecin généraliste ou un conseiller peut vous soutenir si cette surveillance constante vous a rendue anxieuse, insomniaque ou sur les nerfs.\n- Vous pouvez avoir envie d'en informer la police, à votre rythme. Vous n'avez pas à décider aujourd'hui.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- Menaces de vous blesser ou de blesser d'autres personnes, ou de diffuser des images privées.\n- Quelqu'un apparaît là où vous êtes alors que vous n'en avez parlé à personne.\n- Colère ou violence après avoir découvert que vous avez changé un mot de passe ou supprimé une application.\n- Une surveillance qui s'aggrave quand vous essayez de partir.\n- Armes, strangulation ou violences qui s'intensifient, ou violences pendant la grossesse."
+    },
+    "drink-spiking": {
+      "title": "Soumission chimique par la boisson",
+      "aliases": [
+        "boisson droguée",
+        "mon verre a été drogué",
+        "soumission chimique",
+        "piqûre sauvage",
+        "drogue du violeur",
+        "quelqu'un a mis quelque chose dans mon verre"
+      ],
+      "glance": "La soumission chimique par la boisson consiste à ajouter de l'alcool ou une drogue dans votre verre, ou à vous injecter un produit, à votre insu ; ce n'est jamais votre faute, et un test est urgent.",
+      "overview": "Il y a soumission chimique quand une drogue ou de l'alcool en plus est mis dans votre verre, ou que vous recevez une injection, sans que vous le sachiez. C'est un délit, et la responsabilité incombe à l'auteur, jamais à la personne qui le subit.\n\nOn ne peut pas le voir ni le sentir dans un verre. Les signes peuvent ressembler à une forte ivresse : somnolence ou vertiges soudains, difficulté à marcher ou à parler, nausées, vision floue, confusion, hallucinations ou trous de mémoire. Si vous vous sentez bien plus atteinte que ce que l'alcool consommé ne l'expliquerait, prenez-le au sérieux. Une petite marque ou un bleu peut évoquer une piqûre.\n\nSi cela vous arrive, à vous ou à une amie, arrêtez de boire, prévenez une personne de confiance ou un membre du personnel, et rendez-vous dans un endroit sûr avec une personne de confiance. Ne partez pas seule ni avec quelqu'un que vous connaissez mal. Restez auprès d'une amie qui semble mal et ne la laissez pas seule.",
+      "deep": "- **Obtenez de l'aide médicale.** Si vous ou une amie êtes très somnolente, impossible à réveiller, vomissez, avez du mal à respirer ou avez des hallucinations, demandez une aide urgente.\n- **Les tests sont urgents.** De nombreuses drogues quittent le corps en quelques heures à quelques jours : un prélèvement d'urine ou de sang doit donc être fait le plus vite possible. Les services d'urgences ne le font pas toujours systématiquement : demandez qui peut l'organiser, par exemple la police ou un service spécialisé dans les violences sexuelles.\n- **Si vous pensez avoir été agressée,** consultez l'article sur les soins après une agression sexuelle. Vous pouvez recevoir des soins et conserver des preuves sans porter plainte.\n- **Piqûre.** Lavez la zone à l'eau et au savon, couvrez-la et demandez rapidement un avis médical, car un traitement préventif peut être proposé.",
+      "when_to_see_doctor": "- Demandez rapidement un avis médical si vous pensez avoir été droguée, même si vous allez mieux.\n- Demandez un test d'urine ou de sang le plus tôt possible, ainsi que des soins si vous avez pu être agressée sexuellement.\n- Consultez un médecin ou une infirmière si vous avez des trous de mémoire et que vous vous inquiétez de ce qui s'est passé, ou si vous craignez des blessures, une infection ou une grossesse.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- Une forte somnolence, l'impossibilité d'être réveillée ou une respiration lente ou difficile nécessitent une aide d'urgence.\n- Convulsions, douleur à la poitrine ou battements de cœur très rapides.\n- Une amie qui s'évanouit ou ne peut plus marcher ne doit jamais être laissée seule.\n- Vous pensez avoir pu être agressée alors que vous étiez droguée."
+    },
     "economic-abuse": {
       "title": "Violence économique",
       "aliases": [
@@ -516,6 +611,22 @@
       "deep": null,
       "when_to_see_doctor": "- Comme le temps est un facteur crucial, n’attendez pas : un pharmacien peut vous remettre rapidement la pilule du lendemain, et\n  un centre de santé sexuelle ou un médecin généraliste peut vous poser un stérilet au cuivre.\n- La contraception d’urgence vise à prévenir une grossesse, pas une infection. S’il existe un risque d’\n  infection sexuellement transmissible, un centre de santé sexuelle pourra vous conseiller sur les tests à effectuer.\n- Si vos règles ont ensuite plus de quelques jours de retard, ou si elles sont très différentes de d’habitude, il est recommandé de faire\n  un test de grossesse et d’en parler à un professionnel de santé.",
       "red_flags": null
+    },
+    "emotional-abuse": {
+      "title": "Violences psychologiques",
+      "aliases": [
+        "mon partenaire me rabaisse constamment",
+        "gaslighting",
+        "silence punitif",
+        "humiliée par mon partenaire",
+        "je me sens nulle dans ma relation",
+        "violence psychologique"
+      ],
+      "glance": "Les violences psychologiques sont un schéma d'insultes, d'humiliations et de manipulation qui mine votre confiance, et ce sont de vraies violences.",
+      "overview": "Les violences psychologiques sont un schéma de comportements qui atteint vos sentiments, votre valeur personnelle et votre perception de la réalité. Cela peut prendre la forme d'insultes constantes, de moqueries devant d'autres personnes ou de reproches pour tout. D'autres formes sont le silence punitif, les menaces de partir ou le gaslighting, qui consiste à vous dire que ce dont vous vous souvenez ou ce que vous ressentez est faux.\n\nCela peut aussi vous isoler, en faisant passer vos amis et votre famille pour des ennemis, ou en vous faisant croire que personne d'autre ne voudrait de vous. Il peut n'y avoir aucune marque, et il est facile de douter de soi. Cela compte quand même.\n\nLe contrôle coercitif est une notion proche mais différente. C'est un schéma plus large de contrôle sur votre vie quotidienne, comme l'argent, les déplacements et les contacts. Les violences psychologiques peuvent en faire partie, mais elles peuvent aussi exister seules.",
+      "deep": "Avec le temps, les violences psychologiques peuvent vous laisser anxieuse, épuisée, honteuse ou peu sûre de votre propre jugement. Vous pouvez vous excuser sans cesse, marcher sur des œufs ou perdre le contact avec des personnes que vous aimez. Ce sont des réactions normales face à une situation difficile. Ce ne sont pas des signes de faiblesse.\n\nCela fonctionne souvent par cycles. La cruauté peut être suivie de tendresse, d'excuses ou de promesses, ce qui rend le schéma plus difficile à voir. Espérer que les choses changent est humain.\n\nVous n'avez rien à décider aujourd'hui. Parler à une personne formée à cela peut vous aider à voir clairement le schéma et à réfléchir à ce que vous voulez, à votre rythme. Si votre téléphone peut être surveillé, utilisez un appareil auquel cette personne n'a pas accès.",
+      "when_to_see_doctor": "- Une ligne d'écoute pour les violences conjugales ou un service d'aide local peut vous écouter sans jugement et vous expliquer vos options. Consultez « Où trouver de l'aide ».\n- Un médecin généraliste ou un conseiller peut vous soutenir en cas de moral bas, d'anxiété, de mauvais sommeil ou d'épuisement, et vous offrir un espace privé pour parler.\n- Une amie de confiance peut aussi aider. Vous n'avez pas à tout expliquer d'un coup.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- Menaces de vous tuer, de vous blesser ou de vous prendre vos enfants.\n- Toute violence physique, strangulation, ou un partenaire qui possède des armes.\n- Des violences qui s'aggravent ou deviennent plus fréquentes, ou qui ont commencé ou augmenté pendant la grossesse.\n- Être empêchée de partir, de voir d'autres personnes ou d'obtenir de l'aide.\n- Pensées de vous faire du mal. Contactez {{emergency}} ou une personne de confiance maintenant."
     },
     "endometriosis": {
       "title": "Endométriose",
@@ -568,6 +679,23 @@
       "deep": null,
       "when_to_see_doctor": "- Consultez votre **sage-femme** avant de commencer un nouveau programme d'exercices d'aérobie, ou si vous souffrez d'un\n  problème de santé ou si vous avez des inquiétudes concernant votre grossesse.\n- **Arrêtez-vous et demandez conseil** si vous ne vous sentez pas bien, si vous avez des vertiges ou si vous êtes très essoufflée, ou si vous ressentez des douleurs,\n  des saignements ou des contractions pendant l'exercice.",
       "red_flags": null
+    },
+    "female-genital-mutilation": {
+      "title": "Mutilations génitales féminines (MGF)",
+      "aliases": [
+        "MGF",
+        "excision",
+        "mutilation génitale féminine",
+        "excisée dans l'enfance",
+        "infibulation",
+        "désinfibulation",
+        "protéger ma fille des MGF"
+      ],
+      "glance": "Les MGF sont l'ablation ou la modification des organes génitaux féminins pour des raisons non médicales. Elles n'ont aucun bénéfice pour la santé, et un soutien bienveillant et confidentiel existe.",
+      "overview": "Les mutilations génitales féminines, aussi appelées excision, désignent le fait de couper, de blesser ou de modifier volontairement les organes génitaux féminins pour des raisons non médicales. L'Organisation mondiale de la santé les répartit en quatre types, de l'ablation d'une partie des tissus génitaux externes au rétrécissement de l'ouverture du vagin, en passant par d'autres pratiques nocives comme la piqûre ou la brûlure.\n\nBeaucoup de femmes qui ont subi des MGF ont été excisées enfants, souvent par leur famille selon une tradition. Ce n'est pas un choix que vous avez fait, et vous n'y êtes pour rien. Vous pouvez ressentir beaucoup de choses à ce sujet, et toutes sont légitimes.\n\nLes MGF n'ont aucun bénéfice pour la santé. Certaines femmes ont peu de problèmes, d'autres vivent avec des douleurs, du tissu cicatriciel, des infections urinaires ou vaginales, des rapports sexuels douloureux ou des règles difficiles. Elles peuvent aussi affecter la santé mentale, avec de l'anxiété, un moral bas ou une détresse.",
+      "deep": "Si vous êtes enceinte ou si vous prévoyez de l'être, dites-le à votre sage-femme ou à votre médecin. De nombreux services posent la question des MGF avec bienveillance et sans jugement, afin de prévoir des soins sûrs pour vous et votre bébé. Les MGF peuvent augmenter le risque de difficultés pendant le travail et l'accouchement, et une bonne préparation aide.\n\nUne petite intervention appelée désinfibulation peut ouvrir le tissu cicatriciel qui rétrécit l'ouverture du vagin. Elle ne restaure pas ce qui a été retiré, mais elle peut soulager la douleur, faciliter la miction et rendre les examens et l'accouchement plus sûrs. Elle se fait généralement en consultation, idéalement avant une grossesse, mais elle peut aussi être réalisée pendant la grossesse.\n\nSi vous vous inquiétez pour votre fille ou pour une autre petite fille, vous pouvez la protéger. Parlez-en en toute confidentialité à un médecin, une infirmière ou un service de protection de l'enfance. Dans de nombreux endroits, les MGF sont considérées comme une forme de maltraitance d'enfant et comme un délit. Les personnes à qui vous parlez sont là pour protéger les filles et soutenir les familles.",
+      "when_to_see_doctor": "- Consultez un médecin, une infirmière ou une sage-femme si vous avez des douleurs, des infections répétées, des difficultés à uriner, des rapports sexuels douloureux ou une détresse liée aux MGF. Des consultations spécialisées existent dans de nombreux endroits.\n- Dites-le à votre sage-femme ou à votre médecin dès le début de la grossesse afin qu'ils puissent organiser votre suivi.\n- Si vous craignez qu'une petite fille soit en danger, un service de protection de l'enfance ou une ligne d'écoute peut vous conseiller en toute confidentialité.",
+      "red_flags": "- Si vous êtes en danger immédiat, ou si une petite fille est sur le point d'être excisée, contactez {{emergency}}.\n- Une petite fille est emmenée à l'étranger pour une cérémonie « spéciale » ou un événement familial.\n- Saignement abondant, fièvre, douleur intense ou impossibilité d'uriner après toute excision.\n- Vous êtes enceinte, avez subi des MGF et n'en avez pas informé votre équipe de soins.\n- Peur soudaine, repli sur soi ou difficulté à marcher ou à s'asseoir chez une petite fille qui vient de rentrer d'un voyage."
     },
     "fertile-window": {
       "title": "La période de fertilité",
@@ -668,6 +796,22 @@
       "deep": null,
       "when_to_see_doctor": "- Il s'agit de conseils généraux, et non d'un régime alimentaire strict. Si vous avez des questions sur ce qui est sans danger pour vous ou\n  si vous avez des besoins alimentaires spécifiques, votre **sage-femme** pourra en discuter avec vous.\n- Si vous avez mangé un aliment figurant sur la liste des « aliments à éviter », ne paniquez pas ; parlez-en à votre sage-femme si\n  vous êtes inquiète ou si vous ne vous sentez pas bien.",
       "red_flags": null
+    },
+    "forced-marriage": {
+      "title": "Mariage forcé",
+      "aliases": [
+        "mariage forcé",
+        "obligée de me marier",
+        "violences au nom de l'honneur",
+        "mariage arrangé ou forcé",
+        "emmenée à l'étranger pour me marier",
+        "ma famille m'oblige à me marier"
+      ],
+      "glance": "Un mariage forcé est un mariage auquel l'une des personnes, ou les deux, ne consent pas librement. C'est une violence, et une aide confidentielle existe.",
+      "overview": "Dans un mariage arrangé, les familles peuvent aider à présenter deux personnes, mais chacune reste libre de dire oui ou non. Dans un mariage forcé, l'une des personnes, ou les deux, ne sont pas d'accord, ou subissent des pressions, des menaces, ou sont amenées à croire qu'elles n'ont pas le choix. La pression peut venir de la famille ou de la communauté, et passer par le chantage affectif, les menaces, la violence ou l'isolement par rapport à ses amis.\n\nLe mariage forcé est souvent lié aux violences au nom de l'« honneur », où l'on fait du mal pour contrôler quelqu'un au nom de la protection de la réputation de la famille. Cela peut inclure d'être surveillée, d'être empêchée d'aller à l'école ou au travail, ou d'être menacée à cause des personnes que l'on fréquente ou que l'on aime.\n\nCertaines personnes sont emmenées à l'étranger pour des « vacances » ou un événement familial, puis forcées de se marier. Vous avez peut-être peur de ce qui arrivera à votre famille si vous refusez. Cette peur est réelle, et ce n'est pas votre faute. Vouloir choisir sa vie n'est pas une trahison.",
+      "deep": "Vous n'avez rien à décider aujourd'hui. Les lignes d'écoute spécialisées dans le mariage forcé et les violences au nom de l'« honneur » sont confidentielles, et elles comprennent combien c'est difficile quand ceux qui vous mettent la pression sont ceux que vous aimez.\n\n- **Si vous risquez d'être emmenée à l'étranger :** parlez-en à une personne de confiance, comme un enseignant, un médecin, une infirmière ou une amie, avant de partir. Demandez-lui de noter la date et votre destination.\n- **Gardez vos documents en lieu sûr :** passeport, pièce d'identité et acte de naissance sont importants. Si vous le pouvez, gardez des copies ou des photos chez une personne de confiance en dehors du domicile.\n- **Gardez un moyen de joindre de l'aide :** enregistrez le numéro d'un service d'aide dans un endroit privé, et rappelez-vous qu'un téléphone ou un compte peut être surveillé.",
+      "when_to_see_doctor": "- Un médecin, une infirmière ou une sage-femme peut vous écouter en toute confidentialité et vous mettre en relation avec des services spécialisés. Elle ne vous jugera pas.\n- Une ligne d'écoute sur le mariage forcé ou les violences conjugales peut discuter de vos options, à votre rythme, et vous aider à préparer votre sécurité.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- On vous menace de violence ou de mort, ou de vous emmener à l'étranger, si vous refusez.\n- Votre passeport ou vos documents vous ont été pris, ou vous êtes empêchée de quitter la maison.\n- Un voyage à l'étranger est prévu et vous pensez qu'on vous y mariera de force.\n- Vous avez moins de 18 ans et subissez des pressions pour vous marier."
     },
     "fsh": {
       "title": "Hormone folliculo-stimulante (FSH)",
@@ -788,6 +932,22 @@
       "when_to_see_doctor": "- Répondez aux invitations au dépistage du col de l'utérus, et interrogez votre médecin si vous n'êtes pas sûre d'être concernée.\n- Demandez à votre médecin ou au service de médecine scolaire si vous n'avez pas été vaccinée contre le VPH et ne savez pas si vous êtes éligible.\n- Consultez une clinique de santé sexuelle ou votre médecin si vous remarquez des grosseurs ou des excroissances autour des organes génitaux ou de l'anus.\n- Consultez un médecin pour des saignements entre les règles, après un rapport ou après la ménopause, ou pour des pertes inhabituelles.",
       "red_flags": null
     },
+    "image-based-abuse": {
+      "title": "Violences par l'image et sextorsion",
+      "aliases": [
+        "quelqu'un a diffusé mes photos nues",
+        "menacée de divulguer mes photos",
+        "revenge porn",
+        "deepfake de moi",
+        "chantage sextorsion",
+        "photos intimes sans consentement"
+      ],
+      "glance": "Diffuser ou menacer de diffuser des images intimes sans consentement est une violence, et la faute n'incombe qu'à la personne qui le fait.",
+      "overview": "Les violences par l'image signifient que des photos ou des vidéos intimes sont diffusées, ou que l'on menace de les diffuser, sans votre consentement. Ces images ont pu être envoyées en confiance, prises à votre insu ou truquées. Les images modifiées ou créées par IA, les « deepfakes », peuvent paraître réelles alors que vous n'y avez jamais participé.\n\nLa sextorsion, c'est quand quelqu'un menace de diffuser des images à moins que vous n'en envoyiez d'autres, de l'argent ou autre chose. Cela peut venir d'un partenaire, d'un ex ou d'un inconnu rencontré en ligne.\n\nEnvoyer une photo privée n'a jamais été une faute. La diffuser, si. Vous n'êtes pas responsable et vous méritez du soutien. Beaucoup de personnes ressentent de la honte, de la panique ou de la peur. Ces émotions sont courantes, et de l'aide existe.",
+      "deep": "- **Ne payez pas et n'envoyez rien de plus.** Payer met rarement fin aux menaces et entraîne souvent de nouvelles exigences.\n- **Conservez des preuves.** Faites des captures d'écran des messages, des noms d'utilisateur, des liens et des dates avant que quoi que ce soit soit supprimé. Enregistrez-les dans un endroit privé.\n- **Coupez le contact si vous le pouvez.** Vous pouvez bloquer la personne après avoir enregistré les preuves. Ne le faites que si vous vous sentez en sécurité.\n- **Signalez à la plateforme.** La plupart des services permettent de signaler des images intimes diffusées sans consentement et de demander leur suppression. Des services d'aide peuvent vous accompagner.\n- **Vous pouvez en parler.** Une amie de confiance, une ligne d'écoute ou la police peuvent vous aider. Vous choisissez le rythme.\n- **Attention à qui peut voir votre téléphone.** Si la personne contrôle ou surveille vos appareils, informez-vous dans un endroit sûr.",
+      "when_to_see_doctor": "- Un service d'aide aux victimes de violences conjugales ou sexuelles peut vous guider sur la suppression, les preuves et le signalement, gratuitement et en toute confidentialité.\n- Un médecin généraliste ou un conseiller peut vous aider si cela a affecté votre sommeil, votre humeur ou votre sentiment de sécurité.\n- Vous pouvez porter plainte auprès de la police. C'est votre choix, et vous pouvez d'abord demander du soutien.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- Menaces de vous blesser, ou de diffuser des images à votre famille, votre travail ou votre école.\n- Exigences d'argent ou d'autres images qui ne cessent de croître.\n- Pensées de vous faire du mal. Contactez {{emergency}} ou une personne de confiance dès maintenant.\n- La personne est un partenaire actuel ou ancien qui est aussi violent, vous harcèle ou vous contrôle.\n- Vous êtes enceinte, ou les images concernent une personne de moins de 18 ans."
+    },
     "iron-deficiency-anaemia": {
       "title": "Anémie par carence en fer",
       "aliases": [
@@ -803,6 +963,22 @@
       "deep": "Votre médecin vous posera généralement des questions sur vos règles, votre alimentation et vos antécédents de santé, et prescrira une prise de sang appelée numération formule sanguine, qui mesure vos globules rouges. Si la cause n'est pas claire, il peut rechercher du sang caché dans un échantillon de selles ou vous adresser à un spécialiste. Si ce sont les règles abondantes qui en sont à l'origine, les traiter peut aider ; signalez donc à quel point elles sont abondantes.\n\nNon traitée, l'anémie peut fatiguer le cœur, et pendant la grossesse elle peut augmenter les risques autour de l'accouchement ; il vaut donc la peine de la faire vérifier.",
       "when_to_see_doctor": "Prenez un rendez-vous non urgent avec votre médecin généraliste si vous vous sentez souvent fatiguée, essoufflée ou pâle, en particulier si vos règles sont abondantes ou si vous êtes enceinte ou envisagez une grossesse. Ne commencez pas de compléments de fer de vous-même avant un test : un médecin peut vérifier ce qui se cache réellement derrière vos symptômes.",
       "red_flags": "- Consultez en urgence, auprès d'un médecin de garde ou aux urgences, si vous avez **des douleurs thoraciques, un malaise ou un essoufflement sévère**. Appelez le **{{emergency}}** si c'est grave."
+    },
+    "leaving-an-abusive-relationship": {
+      "title": "Quitter une relation violente",
+      "aliases": [
+        "quitter une relation violente",
+        "comment quitter mon partenaire",
+        "partir en sécurité",
+        "préparer mon départ",
+        "après avoir quitté un conjoint violent",
+        "je ne suis pas prête à partir"
+      ],
+      "glance": "Partir est une étape importante et c'est votre choix. Préparer avec un service spécialisé peut le rendre plus sûr, et il est normal de ne pas être prête.",
+      "overview": "Beaucoup de personnes restent, ou retournent, pour des raisons compréhensibles : l'amour, la peur, l'argent, les enfants, le logement, ou l'espoir que les choses changent. Avoir besoin de temps n'est pas une faiblesse, et ce n'est jamais votre faute. C'est vous qui décidez si et quand, et personne ne devrait vous pousser.\n\nIl est utile de savoir que la période autour du départ, et juste après, peut être la plus dangereuse. Un partenaire violent peut avoir l'impression de perdre le contrôle et devenir plus menaçant. Ce n'est pas une raison de vous sentir piégée. C'est une raison de préparer les choses, avec des personnes dont c'est le quotidien.\n\nDes services comme les lignes d'écoute pour les violences conjugales peuvent discuter de votre situation en toute confidentialité, sans pression pour agir. Faites attention à qui vous en parlez, pour que la personne n'apprenne pas où vous allez.",
+      "deep": "Si vous décidez de partir, de petits pas peuvent aider. Consultez aussi l'article « Élaborer un plan de sécurité ».\n\n- **Documents :** passeports, pièces d'identité, actes de naissance, informations bancaires et sur les aides sociales. Gardez des copies ou des photos chez une personne de confiance.\n- **Argent :** si vous le pouvez, mettez un peu d'argent de côté ou ouvrez un compte que la personne ne peut pas voir.\n- **Un sac :** gardez l'essentiel prêt dans un endroit sûr : médicaments, clés, chargeur, vêtements et affaires pour les enfants.\n- **Enfants :** réfléchissez à l'endroit où ils iront et à ce que vous direz. Un service d'aide peut vous conseiller pour les garder en sécurité.\n- **Téléphones et comptes :** les deux peuvent être surveillés. Utilisez un appareil sûr quand vous le pouvez, et pensez à vos partages de position et à vos comptes communs.\n\nSi vous n'êtes pas prête, vous pouvez quand même préparer discrètement un plan, ou simplement garder un numéro à portée de main pour le moment venu.",
+      "when_to_see_doctor": "- Un médecin ou une infirmière peut consigner vos blessures, soigner votre santé et vous mettre en relation avec des services spécialisés.\n- Une ligne d'écoute pour les violences conjugales peut vous aider à préparer votre départ, à trouver un hébergement sûr et à comprendre vos options à votre rythme.\n- Consultez un médecin ou un conseiller si vous vous sentez déprimée, anxieuse ou avez du mal à dormir, pendant ou après le départ.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- Menaces de vous tuer, de tuer vos enfants ou de se tuer si vous partez.\n- Strangulation ou étranglement, armes, ou violences qui s'aggravent.\n- Être suivie, surveillée ou contactée sans cesse après votre départ.\n- Vous êtes enceinte, ou venez d'avoir un bébé, et les violences augmentent."
     },
     "lh": {
       "title": "Hormone lutéinisante (LH)",
@@ -961,6 +1137,39 @@
       "deep": null,
       "when_to_see_doctor": "Contactez votre sage-femme, votre médecin généraliste ou un médecin de garde si vous :\n\n- ne parvenez à garder aucun aliment ni aucune boisson pendant 24 heures\n- avez des urines très foncées ou n'urinez pas depuis plus de 8 heures\n- vous sentez très faible, étourdie ou sur le point de vous évanouir lorsque vous vous levez\n- avez des douleurs abdominales, de la fièvre, ou vomissez du sang\n- perdez du poids",
       "red_flags": "- Si vous ne parvenez pas à garder les liquides que vous buvez et que votre urine est très foncée ou absente, cela peut indiquer une déshydratation\n  (nausées et vomissements sévères liés à la grossesse) — **contactez votre sage-femme, votre médecin généraliste ou un médecin de garde le jour même**, car vous pourriez\n  avoir besoin d'un traitement pour éviter que la situation ne s'aggrave."
+    },
+    "online-dating-safety": {
+      "title": "Sécurité des rencontres en ligne",
+      "aliases": [
+        "mon rendez-vous est-il sûr",
+        "arnaque sentimentale",
+        "catfishing",
+        "rencontrer quelqu'un d'une appli de rencontre",
+        "signaux d'alerte rencontres en ligne",
+        "quelqu'un me demande de l'argent en ligne"
+      ],
+      "glance": "Rencontrer des gens en ligne peut être agréable, et quelques habitudes simples aident à rester en sécurité et maître de la situation.",
+      "overview": "Beaucoup de belles relations commencent en ligne. Quelques habitudes les rendent plus sûres, et rien ici ne signifie que vous devez vous méfier de tout le monde. Vous avez le droit d'avancer lentement, de changer d'avis et de partir à tout moment.\n\nParmi les signaux d'alerte dans les conversations : quelqu'un qui va très vite, qui dit « je t'aime » en quelques jours ou qui évite les appels vidéo. D'autres sont des histoires incohérentes, la pression pour passer sur une autre application et des histoires tristes qui se terminent par une demande d'argent. Une arnaque sentimentale commence par bâtir la confiance, puis demande de l'aide financière. De vrais sentiments ne sont pas une raison d'en envoyer.\n\nLa pression, la culpabilisation ou la colère quand vous dites non sont aussi des signes. Vos limites sont une raison suffisante.",
+      "deep": "- **Prenez votre temps en ligne.** Un appel vidéo avant de se rencontrer peut aider à voir si la personne est bien celle qu'elle prétend être.\n- **Gardez vos informations privées privées.** Attendez avant de partager votre adresse, votre lieu de travail ou vos habitudes quotidiennes. Soyez prudente avec les photos intimes, qui peuvent être détournées.\n- **Rencontrez-vous dans un lieu public.** Choisissez un endroit fréquenté et organisez vous-même votre trajet aller et retour.\n- **Prévenez une amie.** Dites qui vous rencontrez, où et quand, et convenez d'une heure pour donner des nouvelles. Partagez votre position en direct avec elle si vous le souhaitez.\n- **Faites confiance à votre instinct.** Si quelque chose vous semble étrange, vous pouvez partir. Vous ne devez aucune explication.\n- **Surveillez votre verre et vos affaires.** Restez attentive, et si vous vous sentez mal ou étrangement somnolente, demandez de l'aide.\n- **N'envoyez jamais d'argent** à quelqu'un que vous n'avez pas rencontré en personne.",
+      "when_to_see_doctor": "- Une ligne d'écoute ou un service d'aide local peut vous écouter si un rendez-vous ou un contact en ligne vous a fait vous sentir en insécurité, sous pression ou contrôlée.\n- Un médecin généraliste ou un centre de santé sexuelle peut vous soutenir après une expérience non désirée, quand vous vous sentez prête.\n- Si vous avez été victime d'une arnaque, une banque et la police peuvent vous conseiller. Ce n'est pas votre faute.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- Quelqu'un qui vous menace, vous suit ou se présente sans y avoir été invité.\n- Menaces de diffuser vos photos, ou exigences d'en envoyer d'autres.\n- Demandes d'argent, ou pression pour garder la relation secrète vis-à-vis de vos proches.\n- Colère, jalousie ou comportement de contrôle qui s'installent rapidement.\n- Contact sexuel auquel vous n'avez pas consenti. Consultez les articles sur le consentement et les violences sexuelles."
+    },
+    "online-harassment": {
+      "title": "Cyberharcèlement et trolling",
+      "aliases": [
+        "on m'attaque en ligne",
+        "victime de trolls",
+        "doxxing",
+        "menaces en ligne",
+        "harcèlement en meute sur les réseaux sociaux",
+        "harcelée sur les réseaux sociaux",
+        "quelqu'un a publié mon adresse"
+      ],
+      "glance": "Le cyberharcèlement est un contact répété, non désiré ou menaçant que vous n'avez pas à supporter.",
+      "overview": "Le cyberharcèlement comprend les insultes, les menaces, le trolling et les messages qui continuent d'arriver alors que vous avez demandé d'arrêter. Il peut aussi inclure le doxxing, c'est-à-dire la diffusion de votre adresse, de votre lieu de travail ou d'autres informations privées. Le harcèlement en meute, c'est quand de nombreuses personnes s'en prennent à une seule en même temps.\n\nCela peut sembler irréel parce que cela se passe sur un écran, mais les effets sont réels. Vous pouvez vous sentir anxieuse, honteuse, en colère ou en insécurité, et avoir du mal à dormir ou à décrocher. Ce n'est pas votre faute, et vous n'avez rien fait pour le mériter.\n\nVous avez le droit de protéger votre tranquillité. Vous n'avez pas à répondre, à vous justifier ni à rester en ligne.",
+      "deep": "- **Ne répondez pas.** Répondre alimente souvent le phénomène. Mettre en sourdine, bloquer et restreindre sont des moyens de reprendre le contrôle.\n- **Gardez d'abord une trace.** Faites des captures d'écran avec les dates et les noms d'utilisateur avant de bloquer ou de supprimer.\n- **Signalez.** La plupart des plateformes permettent de signaler les menaces et le harcèlement. Le doxxing et les menaces peuvent aussi être signalés à la police.\n- **Renforcez votre confidentialité.** Passez vos comptes en privé, retirez les informations personnelles, désactivez les marquages de position et vérifiez quelles applications ont accès à vos informations. Utilisez un nouveau mot de passe solide et la connexion en deux étapes.\n- **Prenez soin de vous.** Faites des pauses, demandez à une personne de confiance de regarder les messages à votre place et parlez-en. Votre bien-être compte plus que n'importe quel compte.\n- **Demandez-vous qui c'est.** Si cela pourrait être un partenaire ou un ex, consultez les articles sur le harcèlement obsessionnel (stalking) et les violences numériques.",
+      "when_to_see_doctor": "- Un médecin généraliste ou un conseiller peut vous aider si le harcèlement affecte votre sommeil, votre humeur, votre appétit ou votre sentiment de sécurité.\n- Une ligne d'écoute ou un service d'aide local peut discuter de vos options, à votre rythme.\n- La police peut vous conseiller si vous avez été menacée ou si votre adresse a été diffusée.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- Menaces de mort, de vous faire du mal ou d'en faire à votre famille, ou de venir chez vous.\n- Votre adresse, votre lieu de travail ou l'école de vos enfants a été diffusé.\n- Un schéma qui laisse penser à une personne connue, comme un partenaire ou un ex.\n- Un sentiment de désespoir, ou des pensées de vous faire du mal.\n- Des images intimes diffusées ou dont la diffusion est menacée, ou des violences pendant la grossesse."
     },
     "ovarian-cysts": {
       "title": "Kystes ovariens",
@@ -1299,6 +1508,22 @@
       "when_to_see_doctor": "- Votre médecin généraliste, votre sage-femme ou votre puéricultrice peut vous aider pour toute inquiétude physique ou émotionnelle après l'accouchement. Vous n'avez pas à attendre votre bilan.\n- Dites-leur si vous avez de la fièvre, des saignements qui s'alourdissent ou ont une odeur inhabituelle, des douleurs au ventre qui s'aggravent, ou une douleur croissante entre le vagin et l'anus. Cela peut être des signes d'infection.\n- Dites-leur si vous vous sentez déprimée, anxieuse ou incapable de faire face, ou si les sentiments ne s'allègent pas après environ deux semaines.\n- Si l'écart de vos muscles abdominaux reste nettement visible vers huit semaines, demandez à votre médecin généraliste, qui peut vous orienter vers un kinésithérapeute.",
       "red_flags": "- Saignements soudains et très abondants, ou sensation de malaise, d'étourdissement ou cœur qui bat fort : appelez le {{emergency}} ou rendez-vous aux urgences.\n- Si vous avez des pensées de vous faire du mal ou de faire du mal à votre bébé, demandez de l'aide immédiatement : appelez le {{emergency}} ou rendez-vous aux urgences."
     },
+    "reproductive-coercion": {
+      "title": "Contrainte reproductive",
+      "aliases": [
+        "contrainte reproductive",
+        "mon partenaire sabote ma contraception",
+        "pression pour tomber enceinte",
+        "forcée d'avoir un bébé",
+        "avortement forcé",
+        "il cache mes pilules"
+      ],
+      "glance": "La contrainte reproductive consiste à contrôler vos choix de contraception ou de grossesse par la pression ou la ruse ; c'est une violence et ce n'est jamais votre faute.",
+      "overview": "La contrainte reproductive signifie que quelqu'un interfère avec vos choix concernant la grossesse et la contraception. Elle peut exister avec ou sans autres violences. Les décisions concernant votre corps, votre sexualité et le fait d'avoir ou non un enfant, et quand, vous appartiennent.\n\nCela peut prendre la forme de pilules cachées ou jetées, de préservatifs percés, d'un patch, d'un anneau ou d'un stérilet retiré, ou d'un refus d'utiliser une protection. Cela peut aussi être une pression constante pour tomber enceinte, des menaces ou des promesses si vous refusez, ou une pression ou une force pour mettre fin à une grossesse ou la poursuivre. Certaines personnes sont empêchées de voir un professionnel de santé ou d'obtenir une contraception.\n\nVous pouvez vous sentir piégée, anxieuse ou ne pas savoir si cela « compte ». C'est le cas. C'est une forme reconnue de contrôle coercitif, qui peut entraîner une grossesse non désirée, des infections et des atteintes à votre santé et à votre bien-être.",
+      "deep": "- **Parlez à un professionnel de santé en privé.** Demandez à être reçue seule. Vous pouvez dire que vous souhaitez discuter de méthodes de contraception difficiles à remarquer ou à altérer par d'autres.\n- **Options qu'un professionnel peut évoquer.** Des méthodes qui ne dépendent pas d'un geste quotidien ou que d'autres ne peuvent pas facilement voir ou retirer, comme un implant, une injection ou un stérilet (dispositif intra-utérin), ainsi qu'une contraception d'urgence si besoin. Le choix dépend de votre santé.\n- **Pensez à votre sécurité.** Un partenaire qui l'apprend peut mal réagir. Un service d'aide peut vous aider à préparer la suite.\n- **Sécurité de la lecture.** Un téléphone, une application ou un compte peut être surveillé : utilisez un appareil sûr si vous le pouvez.",
+      "when_to_see_doctor": "- Voyez un médecin ou une infirmière, seule si possible, pour parler d'une contraception discrète et difficile à altérer.\n- Consultez rapidement si vous avez eu un rapport non protégé et craignez une grossesse ou une infection, ou si vous êtes enceinte et subissez une pression dans un sens ou dans l'autre.\n- Un service d'aide local ou une ligne d'écoute pour les violences conjugales peut en parler avec vous sans pression.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- Menaces, violences ou punitions liées à la grossesse ou à la contraception.\n- Être empêchée d'accéder aux soins ou enfermée.\n- Des violences qui s'aggravent, ou un partenaire qui menace de vous blesser ou de vous tuer.\n- Vous êtes enceinte et vous avez peur de la réaction de votre partenaire."
+    },
     "respect-not-control": {
       "title": "Respecter, pas contrôler",
       "aliases": [
@@ -1411,6 +1636,22 @@
       "deep": null,
       "when_to_see_doctor": "- Consultez votre médecin généraliste ou un médecin si un changement de désir vous gêne, ou s'il s'accompagne de douleur, de sécheresse ou d'une humeur basse.\n- Signalez-le si vous pensez qu'un médicament ou votre contraception peut être en cause. N'arrêtez pas un médicament de vous-même ; un médecin peut passer les options en revue avec vous.\n- Demandez conseil si le désir n'est pas revenu à votre niveau habituel longtemps après la naissance d'un bébé.\n- Un médecin peut examiner les causes possibles et suggérer une thérapie par la parole avec une personne formée aux difficultés sexuelles (parfois appelée thérapie psychosexuelle). Les délais d'attente dans les services spécialisés peuvent être longs : il vaut donc la peine de demander tôt.",
       "red_flags": null
+    },
+    "sexual-harassment": {
+      "title": "Harcèlement sexuel",
+      "aliases": [
+        "harcèlement sexuel",
+        "remarques sexuelles non désirées",
+        "harcelée au travail",
+        "harcèlement de rue",
+        "harcèlement sexuel en ligne",
+        "attouchements"
+      ],
+      "glance": "Le harcèlement sexuel est une attention ou un comportement sexuel non désiré qui vous met mal à l'aise ou en insécurité ; ce n'est jamais votre faute et vous pouvez chercher du soutien.",
+      "overview": "Le harcèlement sexuel est un comportement sexuel non désiré. Il peut s'agir de commentaires sur votre corps, de blagues, d'invitations répétées, de messages ou d'images non désirés, de regards insistants, de filature, d'attouchements ou de pressions pour obtenir des faveurs sexuelles. L'intention ne décide pas : si c'est non désiré et que cela vous affecte, cela compte.\n\nCela peut arriver au travail, dans la rue ou dans les transports, à l'école ou à l'université, dans le domaine de la santé ou du sport, et en ligne. La personne peut être un collègue, un supérieur, un enseignant, un inconnu ou quelqu'un que vous connaissez. C'est le comportement de l'autre personne, jamais quelque chose que vous avez provoqué par vos vêtements, votre ton ou votre gentillesse.\n\nLe harcèlement peut user. Vous pouvez vous sentir anxieuse, honteuse, en colère ou sur les nerfs, ou vouloir éviter certains lieux ou certaines personnes. Ces réactions sont normales. Les attouchements sexuels non désirés sont une forme de violence sexuelle : consultez l'article correspondant si c'est votre cas.",
+      "deep": "- **Gardez une trace.** Notez la date, l'heure, le lieu, ce qui a été dit ou fait, et qui l'a vu. Enregistrez les messages et les captures d'écran dans un endroit sûr, à l'écart d'un téléphone ou d'un compte que d'autres peuvent voir.\n- **À qui s'adresser.** Au travail, à l'école ou à l'université, vous pouvez souvent vous adresser à un supérieur, aux ressources humaines, à un syndicat ou à un service étudiant, ou à une personne de confiance. En dehors, un service d'aide local, un centre de conseil juridique ou la police peuvent vous aider.\n- **À votre rythme.** Vous pouvez dire non, vous éloigner, demander que cela cesse ou en parler à quelqu'un. Vous n'avez pas à confronter qui que ce soit, et vous n'avez pas besoin de preuves pour demander du soutien.",
+      "when_to_see_doctor": "- Parlez à un médecin, une infirmière ou un conseiller si le harcèlement affecte votre sommeil, votre humeur ou votre santé, ou si vous vous sentez anxieuse ou déprimée.\n- Un médecin peut soigner d'éventuelles blessures et vous orienter vers un soutien spécialisé.\n- Une ligne d'écoute ou un service d'aide local peut discuter des options en toute confidentialité.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- Attouchements non désirés, être coincée ou suivie, ou menaces.\n- Le comportement s'aggrave ou la personne sait où vous habitez.\n- Vous ne vous sentez pas en sécurité au travail ou à l'école, ou vous pensez à vous faire du mal.\n- Pression pour avoir des rapports sexuels en échange d'un emploi, d'une note ou d'une faveur."
     },
     "sexual-violence": {
       "title": "Violences sexuelles et consentement",
@@ -1556,6 +1797,22 @@
       "when_to_see_doctor": "- Contactez **immédiatement votre sage-femme ou votre service de maternité** — à toute heure du jour ou de la nuit — si votre **bébé\n  bouge moins que d’habitude ou si ses mouvements vous semblent différents.** N’attendez jamais de voir si cela passe ; se faire\n  examiner est exactement ce qu’il faut faire, et cela ne dérange jamais.\n- Après une perte, des sages-femmes spécialisées et des équipes d’accompagnement du deuil sont là pour vous — pour vous aider à prendre des décisions,\n  à régler les aspects pratiques et à faire face au deuil. Vous n’avez pas à affronter tout cela seule, et des groupes de soutien\n  pour les parents ayant perdu un bébé sont à votre disposition aussi longtemps que vous en aurez besoin.",
       "red_flags": null
     },
+    "strangulation": {
+      "title": "Strangulation et étranglement par un partenaire",
+      "aliases": [
+        "strangulation",
+        "étranglement par un partenaire",
+        "mon partenaire a mis les mains sur mon cou",
+        "strangulation non mortelle",
+        "mains autour de la gorge",
+        "étranglée"
+      ],
+      "glance": "Être étranglée par un partenaire est un signal d'alerte grave de danger et nécessite des soins médicaux urgents, même si vous vous sentez bien.",
+      "overview": "La strangulation désigne une pression sur le cou qui bloque la respiration ou la circulation du sang. Les partenaires parlent parfois d'étranglement, et cela peut arriver lors d'une dispute ou pendant un rapport sexuel. Si cela vous a été fait sans votre accord libre, c'est de la violence et ce n'est jamais votre faute.\n\nC'est l'un des signes d'alerte les plus forts d'un danger grave à venir. Des recherches ont montré que les femmes qui ont été étranglées par un partenaire risquent beaucoup plus d'être tuées plus tard par ce même partenaire. Cela ne veut pas dire que cela vous arrivera. Cela veut dire qu'il faut prendre ce moment au sérieux, en parler à quelqu'un et chercher du soutien.\n\nBeaucoup de personnes n'ont que peu de marques, voire aucune, ensuite : cela peut donc paraître sans gravité. Vous pouvez vous sentir bien au début, puis aller moins bien quelques heures ou quelques jours plus tard, car un gonflement ou une lésion à l'intérieur du cou peut se développer lentement.",
+      "deep": "- **Symptômes à surveiller.** Une voix rauque ou modifiée, une douleur ou une difficulté à avaler, une difficulté à respirer, une toux, des vertiges, une confusion, des maux de tête, des troubles de la vision, des trous de mémoire, l'impression de « voir des étoiles » ou une perte de contrôle de la vessie. Des marques, des bleus ou des petits points rouges peuvent apparaître sur le visage ou le cou.\n- **Pourquoi des soins sont nécessaires.** La lésion peut toucher les vaisseaux sanguins, les voies respiratoires et le cerveau, même sans signes visibles. Un professionnel de santé peut vous examiner : dites-lui clairement que vous avez été étranglée.\n- **Sécurité.** Un service d'aide peut vous aider à réfléchir à la façon d'être plus en sécurité, à votre rythme, y compris avec un plan de sécurité. Si votre téléphone ou votre compte peut être surveillé, utilisez un appareil sûr.",
+      "when_to_see_doctor": "- Consultez en urgence après toute strangulation, même si vous vous sentez bien, même si elle a été brève, et même si vous vous êtes évanouie.\n- Dites au médecin exactement ce qui s'est passé. Vous pouvez demander des soins sans rien signaler.\n- Retournez consulter immédiatement si des symptômes apparaissent ou s'aggravent plus tard.\n- Une ligne d'écoute pour les violences conjugales peut vous écouter et vous aider à préparer les prochaines étapes.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- Difficulté à respirer ou à avaler, respiration bruyante, voix très rauque ou disparue, ou gonflement du cou.\n- Confusion, mal de tête intense, évanouissement, convulsions, faiblesse ou troubles de la vision.\n- Vous êtes enceinte, ou vous vous êtes évanouie.\n- C'est arrivé plus d'une fois, ou la personne a menacé de vous tuer."
+    },
     "stress-and-your-periods": {
       "title": "Le stress, la vie et vos règles",
       "aliases": [
@@ -1680,6 +1937,23 @@
       "deep": "Les signes d'une hypothyroïdie s'installent souvent lentement : grande fatigue, sensation de froid, prise de poids, constipation, humeur basse, peau et cheveux secs, cheveux qui s'éclaircissent, difficultés de concentration et voix rauque.\n\nLes signes d'une hyperthyroïdie incluent une sensation de nervosité, d'anxiété ou d'irritabilité, des troubles du sommeil, une sensation de chaleur, des sueurs, des tremblements des mains, un rythme cardiaque rapide ou irrégulier, et une perte de poids sans effort.\n\nBeaucoup de ces symptômes ont d'autres causes : ils ne permettent donc pas, à eux seuls, de savoir ce qui se passe. Un médecin peut vous interroger sur vos symptômes et vérifier votre thyroïde par une prise de sang. Si une affection thyroïdienne est détectée, il peut discuter des options de traitement avec vous. Si vous êtes enceinte ou envisagez une grossesse, il est particulièrement important de le lui dire, car le taux d'hormones thyroïdiennes compte pour la grossesse et peut nécessiter un suivi plus rapproché.\n\nCertaines affections thyroïdiennes sont auto-immunes, ce qui signifie que les défenses de l'organisme s'attaquent par erreur à la glande. Chez certaines personnes, les ovaires peuvent être touchés de façon similaire, ce qui est l'une des raisons pour lesquelles les médecins considèrent l'ensemble du tableau.",
       "when_to_see_doctor": "Il vaut la peine de consulter un médecin généraliste si :\n\n- vos règles sont devenues nettement plus abondantes, plus légères ou irrégulières, ou se sont arrêtées, et vous ne savez pas pourquoi\n- vous avez du mal à tomber enceinte\n- vous présentez plusieurs symptômes évocateurs d'un problème de thyroïde à la fois, comme une fatigue inhabituelle, une sensation de froid ou de chaleur, des variations de poids, une humeur basse ou de l'anxiété, ou un cœur qui s'emballe\n- vous remarquez un gonflement à l'avant du cou\n- vous avez une affection thyroïdienne connue et êtes enceinte ou envisagez de l'être",
       "red_flags": "- Obtenez une aide médicale **urgente** — appelez le **{{emergency}}** ou rendez-vous aux urgences — si vous avez **un rythme cardiaque très rapide ou irrégulier avec des douleurs thoraciques ou une difficulté à respirer**, ou si vous vous sentez **extrêmement mal, confuse ou somnolente** avec une affection thyroïdienne."
+    },
+    "trafficking-and-exploitation": {
+      "title": "Traite et exploitation",
+      "aliases": [
+        "traite des êtres humains",
+        "victime de traite",
+        "travail forcé",
+        "exploitation sexuelle",
+        "servitude pour dettes",
+        "passeport confisqué par l'employeur",
+        "esclavage moderne"
+      ],
+      "glance": "La traite, c'est quand quelqu'un est contrôlé et utilisé à des fins lucratives par la force, la menace ou la tromperie. Une aide existe, et ce n'est jamais votre faute.",
+      "overview": "La traite et l'exploitation signifient qu'une personne est déplacée, retenue ou contrôlée par une autre pour son propre profit. Des femmes, des enfants et des hommes peuvent être victimes de traite à des fins d'exploitation sexuelle, de travail forcé ou de servitude domestique. Cela peut commencer par la promesse d'un emploi, d'une relation ou d'une vie meilleure, puis tourner mal.\n\nParmi les signes : se faire confisquer son passeport ou ses documents, s'entendre dire qu'on a une dette qu'on ne pourra jamais rembourser, être menacée ou surveillée, ne pas être libre de partir ou de contacter sa famille, ou être forcée de travailler ou d'avoir des rapports sexuels contre sa volonté. On peut vous dire que vous serez arrêtée ou renvoyée si vous demandez de l'aide. Ce sont des tactiques de contrôle.\n\nVous n'êtes pas responsable, même si vous avez suivi au début ou n'avez pas été physiquement enfermée. Quel que soit votre statut migratoire, des services d'aide peuvent vous conseiller sur vos options et vos droits, et vous n'avez rien à décider tout de suite.",
+      "deep": "Certaines personnes ne se considèrent pas comme victimes de traite parce qu'elles n'ont pas été enlevées. Ce qui compte, c'est si vous êtes forcée, trompée ou contrôlée.\n\n- **Si vous le pouvez, contactez de l'aide en toute sécurité.** Une ligne d'écoute ou un service d'aide peut vous parler en toute confidentialité et dans de nombreuses langues.\n- **Faites attention à votre téléphone.** Il peut être surveillé.\n- **Les soins sont pour vous.** Un médecin, une infirmière ou un centre de santé peut vous soigner en toute confidentialité et vous mettre en relation avec un soutien.\n\nSi vous vous inquiétez pour quelqu'un d'autre, vous pouvez dire ce que vous avez remarqué à une ligne d'écoute ou à un professionnel de santé.",
+      "when_to_see_doctor": "- Consultez un médecin ou une infirmière en toute confidentialité en cas de blessures, de grossesse, d'infections, ou si vous vous sentez mal ou très effrayée. Ils peuvent vous mettre en relation avec des services spécialisés.\n- Une ligne d'écoute ou un service d'aide peut vous expliquer vos droits et vos options. Les services d'aide peuvent vous conseiller sur votre statut et votre sécurité.\n- Un accompagnement psychologique peut aider face aux effets de l'exploitation sur la santé mentale.",
+      "red_flags": "- Si vous êtes en danger immédiat, contactez {{emergency}}.\n- Vos documents vous ont été pris, ou vous ne pouvez pas quitter l'endroit où vous vivez ou travaillez.\n- On vous force à travailler ou à avoir des rapports sexuels contre votre volonté, ou à rembourser une dette qui ne cesse de croître.\n- Vous êtes menacée, ou votre famille est menacée.\n- Violence, portes verrouillées, ou quelqu'un qui contrôle tous vos contacts avec les autres."
     },
     "twin-pregnancy": {
       "title": "Grossesses gémellaires et multiples",

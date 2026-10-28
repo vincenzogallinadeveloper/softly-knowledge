@@ -6,6 +6,37 @@
     "review": "Machine-translated (DeepL) from en — needs native review."
   },
   "atoms": {
+    "abuse-in-lgbtq-relationships": {
+      "title": "Abuso em relações LGBTQ+",
+      "aliases": [
+        "abuso em relações entre pessoas do mesmo sexo",
+        "violência doméstica lgbtq",
+        "ameaçada de ser exposta",
+        "namorada abusiva",
+        "parceiro queer abusivo",
+        "abuso numa relação gay"
+      ],
+      "glance": "O abuso pode acontecer em qualquer relação, incluindo as relações entre pessoas do mesmo sexo e queer. Nunca é culpa tua, e o apoio é para todas as pessoas.",
+      "overview": "O abuso pode acontecer em qualquer relação, seja qual for o género ou a sexualidade das pessoas envolvidas. Pode ser físico, sexual, emocional ou de controlo, e tem a ver com poder, não com quem a pessoa é.\n\nNas relações entre pessoas do mesmo sexo e queer, pode haver pressões adicionais que tornam mais difícil vê-lo ou falar sobre ele. Podes temer não ser acreditada, ou que as pessoas pensem que o abuso «não pode acontecer» entre duas mulheres, ou entre pessoas do mesmo sexo. Podes recear que falar prejudique a imagem da tua comunidade. Nada disto o torna menos real.\n\nAlgumas táticas são específicas. Um parceiro pode ameaçar revelar a tua orientação sexual ou a tua identidade de género à família, ao trabalho ou aos amigos sem o teu consentimento. Pode dizer que ninguém te vai ajudar por causa de quem és. Pode afastar-te da tua comunidade, ou usar a tua identidade de género ou a tua sexualidade para te rebaixar. Pode controlar os cuidados médicos ou as hormonas. São formas de abuso e de controlo.",
+      "deep": "Mereces respeito e segurança, seja quem for que ames. Algumas linhas de apoio e serviços são geridos por pessoas LGBTQ+ e para pessoas LGBTQ+, e muitos serviços gerais acolhem toda a gente. Podes perguntar se um serviço é amigo das pessoas LGBTQ+ antes de partilhares pormenores.\n\n- **Não tens de ter assumido a tua orientação** para pedir ajuda. Um bom serviço respeitará a tua privacidade.\n- **Um telemóvel ou uma conta podem estar a ser vigiados.** Usa um dispositivo seguro sempre que possível.\n- **A tua história conta,** mesmo que não tenhas a certeza de que seja «suficientemente grave».",
+      "when_to_see_doctor": "- Um médico ou enfermeiro pode ouvir-te em confidencialidade, tratar lesões e apoiar a tua saúde e o teu bem-estar. Não precisas de contar mais do que queres.\n- Uma linha de apoio para a violência doméstica ou um serviço de apoio LGBTQ+ pode conversar sobre a tua situação sem pressões.\n- Um psicólogo pode ajudar-te se te sentires isolada, ansiosa ou em baixo.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Ameaças de te matar, estrangulamento ou sufocação, armas, ou violência em escalada.\n- Ameaças de revelar a tua orientação ou identidade de género sem o teu consentimento que põem em risco a tua segurança, a tua casa ou os teus filhos.\n- Ser afastada dos amigos e da comunidade, ou impedida de ter cuidados médicos.\n- Sexo forçado ou atos sexuais a que não deste consentimento."
+    },
+    "abuse-in-pregnancy": {
+      "title": "Abuso na gravidez",
+      "aliases": [
+        "abuso na gravidez",
+        "violência doméstica na gravidez",
+        "o parceiro bate-me estando grávida",
+        "medo do parceiro na gravidez",
+        "a enfermeira parteira pergunta sobre abuso"
+      ],
+      "glance": "O abuso muitas vezes começa ou piora durante a gravidez, nunca é culpa tua, e as enfermeiras parteiras podem ajudar-te em privado.",
+      "overview": "A violência doméstica começa muitas vezes durante a gravidez e, quando já existe, pode agravar-se. Pode ser física, sexual, emocional ou de controlo, como vigiar o teu telemóvel, controlar o dinheiro ou impedir-te de ir às consultas.\n\nA gravidez pode trazer novo stress e nova dependência, e isso pode ser usado para controlar alguém. Seja o que for que esteja a acontecer, não fizeste nada para o causar e não é culpa tua.\n\nO abuso pode afetar a tua saúde e a do teu bebé. Está associado a lesões, aborto espontâneo, morte do bebé antes do nascimento, parto prematuro e bebé mais pequeno, bem como a ansiedade e humor em baixo. Ter medo também torna mais difícil cuidar de ti. O apoio pode reduzir estes riscos.",
+      "deep": "- **As enfermeiras parteiras perguntam por rotina.** Muitos serviços de acompanhamento da gravidez perguntam a todas as mulheres sobre a sua segurança, normalmente a sós. Podes responder tanto ou tão pouco quanto quiseres. O que disseres é, em geral, confidencial, com exceções se tu ou uma criança estiverem em risco grave, e a enfermeira pode explicar-te isso.\n- **Ajuda em privado.** Se um parceiro está sempre contigo, uma enfermeira pode tentar ver-te a sós. Um profissional de saúde também pode pôr-te em contacto com serviços especializados e ajudar-te a fazer um plano de segurança.\n- **Depois do parto.** O abuso pode continuar ou piorar depois de o bebé nascer, por isso vale a pena manter o apoio.\n- **Segurança ao ler.** Se o teu telemóvel ou a tua conta puderem estar a ser vigiados, usa um dispositivo seguro.",
+      "when_to_see_doctor": "- Diz à tua enfermeira parteira, médico ou enfermeiro se tens medo de um parceiro, se foste magoada ou se te sentes controlada. Não precisas de provas, e podes falar ao teu ritmo.\n- Procura cuidados para qualquer lesão, mesmo que pareça ligeira, e para dor, hemorragia ou movimentos do bebé diminuídos.\n- Uma linha de apoio para a violência doméstica pode ouvir-te e ajudar-te a pensar nos passos seguintes.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Pancadas na barriga, estrangulamento ou ameaças de morte.\n- Hemorragia, perda de líquido, dor constante, ou o bebé a mexer-se muito menos depois de teres sido agredida.\n- A violência está a piorar ou foi usada uma arma.\n- Tens medo de voltar para casa, ou pensas em magoar-te."
+    },
     "adenomyosis": {
       "title": "Adenomiose",
       "aliases": [
@@ -20,6 +51,22 @@
       "deep": "Normalmente, o médico de família vai perguntar-lhe pelas suas menstruações e pode palpar-lhe a barriga com cuidado;\npode ser-lhe proposto um exame ginecológico (interno), e pode pedir para ser observada por uma médica ou que alguém\nfique consigo. Uma ecografia ou uma ressonância magnética podem ajudar a detetar a adenomiose ou a excluir outras\ncausas.\n\nHá tratamentos que podem ajudar com os sintomas. Entre as opções que um profissional de saúde pode discutir consigo\nestão o DIU hormonal (SIU), que torna o revestimento do útero mais fino e pode deixar as menstruações mais leves e\nmenos dolorosas; outros contraceptivos hormonais, como a pílula combinada, a pílula apenas com progestogénio ou o\nadesivo; medicamentos não hormonais para o sangramento intenso ou para a dor; e, se isto não ajudar, a cirurgia.\nComo os métodos hormonais podem tornar as menstruações mais leves ou pará-las, algumas pessoas tomam a pílula com\nmenos pausas ou sem pausas — veja «Tomar a pílula sem pausas».\n\nCalor na barriga, um aparelho TENS e os analgésicos habituais podem aliviar a dor. Manter um registo simples da dor,\ndo sangramento e de outros sintomas ao longo do tempo ajuda-a a si e ao seu médico a perceber como as coisas estão a\ncorrer e se um tratamento está a resultar.",
       "when_to_see_doctor": "Vale a pena consultar um médico de família se:\n\n- as suas menstruações ficarem mais dolorosas, mais intensas ou irregulares\n- as menstruações intensas estiverem a afetar a sua vida, ou se já as tiver há algum tempo\n- tiver dor durante as relações sexuais\n- se sentir inchada há cerca de 3 semanas\n- tiver sangramento entre menstruações ou após as relações sexuais\n\nPeça uma consulta urgente, ou contacte o atendimento médico fora de horas, se a dor pélvica ou menstrual for intensa\nou pior do que o habitual e os analgésicos não tiverem ajudado.",
       "red_flags": "- Procure ajuda médica **urgente** — contacte um médico ou o **atendimento médico fora de horas**, ou ligue para o **{{emergency}}** / dirija-se ao serviço de urgências se for grave — se estiver\n  **a sangrar tanto que encharca um penso ou mais a cada hora, durante algumas horas seguidas**, ou se\n  se sentir **fraca, tonta ou com falta de ar**. Estes podem ser sinais de perda excessiva de sangue."
+    },
+    "after-sexual-assault": {
+      "title": "Depois de uma agressão sexual",
+      "aliases": [
+        "depois de uma agressão sexual",
+        "fui violada",
+        "o que fazer depois de uma violação",
+        "ajuda agressão sexual",
+        "apoio a vítimas de violação",
+        "exame forense"
+      ],
+      "glance": "Se sofreste uma agressão sexual, a culpa não foi tua, e podes receber cuidados e apoio agora ou mais tarde, com ou sem denúncia.",
+      "overview": "O que te aconteceu não foi culpa tua. Qualquer que tenha sido a tua reação, e seja quem for o agressor, não fizeste nada para o merecer. Muitas pessoas ficam paralisadas, em silêncio ou sem conseguir mexer-se durante uma agressão. É uma resposta normal e automática do corpo, não é consentimento.\n\nNas primeiras horas e dias, o primeiro passo é chegar a um local seguro e, se conseguires, a alguém em quem confias. Não existe uma forma certa de sentir ou de agir. Podes ir ao teu ritmo, e és tu quem decide o que acontece a seguir.\n\nAlguns cuidados de saúde têm tempo limitado, por isso, se puderes, convém procurar ajuda cedo. Um médico, um enfermeiro, uma consulta de saúde sexual, o serviço de urgência ou um serviço especializado em agressão sexual podem verificar e tratar eventuais lesões, oferecer contraceção de emergência e propor testes e tratamento preventivo para infeções. O medicamento que reduz o risco de VIH após a exposição só funciona se for iniciado depressa, por isso pergunta por ele logo no início. Se já passou esse período, continua a valer a pena procurar cuidados e apoio.",
+      "deep": "- **Provas sem decisão imediata.** Um serviço especializado em agressão sexual pode muitas vezes colher amostras forenses e guardá-las enquanto decides se queres apresentar queixa. Se puderes, tenta não te lavar nem mudar de roupa antes, mas podes procurar ajuda mesmo que já o tenhas feito.\n- **Apoio.** Os serviços de apoio a vítimas de violação e de agressão sexual oferecem apoio gratuito e confidencial e podem acompanhar-te às consultas. Não tens de contar todos os pormenores.\n- **Mais tarde.** Problemas de sono, flashbacks, ansiedade ou sensação de entorpecimento são comuns. Há ajuda disponível semanas, meses ou anos depois.\n- **Segurança ao ler.** Se alguém puder estar a vigiar o teu telemóvel ou a tua conta, usa um dispositivo ou um local seguro.",
+      "when_to_see_doctor": "- Procura cuidados o mais depressa possível, idealmente nas primeiras horas ou dias, para contraceção de emergência, prevenção do VIH, testes de infeções e quaisquer lesões.\n- Um serviço especializado em agressão sexual pode tratar de tudo isto num só local e guardar as provas, se quiseres, sem necessidade de apresentar queixa.\n- Contacta também mais tarde um médico ou enfermeiro se tiveres dor, hemorragia, receios de infeção ou de gravidez, ou se o teu humor ou o teu sono estiverem a ser afetados.\n- Um serviço de apoio local ou uma linha de apoio pode ouvir-te a qualquer hora, sem pressões.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Hemorragia abundante, dor intensa ou lesões na cabeça, no pescoço ou na barriga precisam de cuidados urgentes.\n- Foste estrangulada, drogada ou perdeste os sentidos.\n- Sentes que não consegues manter-te em segurança ou estás a pensar em magoar-te.\n- A pessoa que te agrediu vive contigo ou sabe onde estás."
     },
     "alcohol-in-pregnancy": {
       "title": "Álcool durante a gravidez",
@@ -289,6 +336,21 @@
       "when_to_see_doctor": "- Se estiver preocupada com uma criança, pode contactar **os serviços de proteção à infância / serviços sociais**, uma **linha de apoio dedicada à proteção à infância** ou um **médico de família, um profissional de saúde comunitário ou a escola da criança** para obter aconselhamento — de forma confidencial.\n- Não estás a «exagerar» ao perguntar. É melhor verificar do que esperar.",
       "red_flags": "- Se uma criança estiver em **perigo imediato** ou gravemente ferida, contacte imediatamente os serviços de emergência: **112** na UE (incluindo Itália), **999** no Reino Unido, **911** nos EUA e no Canadá."
     },
+    "children-and-domestic-abuse": {
+      "title": "Crianças e violência doméstica",
+      "aliases": [
+        "crianças e violência doméstica",
+        "filhos que veem violência em casa",
+        "o meu filho presenciou violência",
+        "proteger os meus filhos da violência",
+        "ajudar o meu filho depois da violência"
+      ],
+      "glance": "As crianças são afetadas pela violência em casa mesmo quando não são magoadas diretamente. Não é culpa tua, e existe apoio para ti e para elas.",
+      "overview": "As crianças muitas vezes reparam em mais do que os adultos imaginam. Viver com gritos, medo ou violência pode afetar o modo como uma criança se sente e se comporta, mesmo que nunca seja agredida e mesmo que esteja a dormir ou fora da sala. Algumas ficam caladas ou ansiosas. Algumas dormem mal, estão zangadas ou têm dificuldades na escola. Outras parecem estar bem. Cada criança reage de forma diferente.\n\nSe és mãe e vives com violência, podes sentir culpa ou medo de ser julgada. Por favor, sê gentil contigo própria. A responsabilidade é de quem faz mal, não tua. Pedir ajuda é uma forma de proteger os teus filhos, e muitos serviços destinam-se a apoiar as famílias, não a culpabilizar as mães.\n\nAs crianças e os jovens também podem ser vítimas diretas de violência, e alguns são envolvidos ou ameaçados pelo adulto abusivo. Se estás preocupada com uma criança que esteja a ser magoada diretamente, vê o artigo sobre maus-tratos a crianças.",
+      "deep": "Algumas coisas ajudam as crianças a recuperar.\n\n- **Um adulto seguro e constante:** uma pessoa atenciosa que as ouve e acredita nelas faz uma grande diferença.\n- **Palavras honestas e simples:** diz-lhes que o que está a acontecer não é culpa delas e que são os adultos os responsáveis por as manter em segurança.\n- **Rotina e calma:** rotinas familiares, mesmo pequenas, dão segurança.\n- **Apoio para elas:** em muitas zonas existem serviços e psicólogos para crianças afetadas pela violência doméstica, e a escola também pode ajudar. As linhas de apoio para crianças permitem-lhes falar em confidencialidade.\n\nTem cuidado com o que dizes às crianças sobre um plano de segurança, pois as mais pequenas podem repeti-lo. Um serviço de apoio pode aconselhar-te sobre como envolvê-las em segurança.",
+      "when_to_see_doctor": "- Consulta um médico, enfermeiro ou o pediatra se o teu filho tiver alterações no sono, no humor, no comportamento ou na saúde que te preocupem. Podem ajudar e encaminhar-te.\n- Uma linha de apoio para a violência doméstica pode conversar contigo, em confidencialidade, sobre como manter-te a ti e aos teus filhos em segurança.\n- Um enfermeiro escolar, um professor ou uma linha de apoio para crianças podem apoiar diretamente uma criança.",
+      "red_flags": "- Se tu ou os teus filhos estão em perigo imediato, contacta {{emergency}}.\n- Ameaças de magoar os teus filhos ou de os levar, ou de te matar.\n- Uma criança foi magoada, ou tem medo de voltar para casa.\n- Uma criança mostra sinais de sofrimento grave, de automutilação, ou diz que quer desaparecer.\n- As crianças são usadas para passar mensagens, para te espiar, ou são afastadas de ti."
+    },
     "coercive-control": {
       "title": "Controlo coercivo",
       "aliases": [
@@ -476,6 +538,39 @@
       "when_to_see_doctor": "Contacta o teu médico de família ou um médico sem demora, ou um farmacêutico, onde esse serviço existir, se:\n\n- achares que tens cistite e estás grávida\n- és homem, criança ou pessoa idosa\n- tens diabetes, o sistema imunitário debilitado ou um cateter urinário\n- vês sangue na urina\n- tens dor no ventre inferior ou nas costas\n- os sintomas estão a piorar depressa ou não melhoraram ao fim de um par de dias\n- tens infeções com frequência, por exemplo duas em seis meses\n\nEm alguns países, um farmacêutico pode avaliar e ajudar com uma infeção simples em mulheres adultas que não estão grávidas. Pergunta o que está disponível onde vives.",
       "red_flags": "- Procura ajuda médica urgente, junto de um médico de serviço fora de horas ou no serviço de urgências, se tiveres **febre alta, arrepios ou dor nas costas ou no flanco** juntamente com sintomas urinários. Podem ser sinais de uma infeção renal.\n- Liga para o **{{emergency}}** ou dirige-te ao serviço de urgências se tu ou alguém que esteja contigo estiver **confusa, muito sonolenta ou com dificuldade em falar**."
     },
+    "digital-abuse": {
+      "title": "Abuso digital e vigilância do telemóvel",
+      "aliases": [
+        "alguém está a vigiar o meu telemóvel",
+        "o parceiro lê as minhas mensagens",
+        "stalkerware",
+        "localizador escondido",
+        "rastreio de localização",
+        "spyware no telemóvel",
+        "o parceiro verifica o meu telemóvel"
+      ],
+      "glance": "O abuso digital é usar telemóveis, contas e localizadores para te vigiar, controlar ou assustar, e nunca é culpa tua.",
+      "overview": "O abuso digital significa que alguém usa a tecnologia para te vigiar ou controlar. Pode ser ler as tuas mensagens, saber as tuas palavras-passe, seguir a tua localização ou exigir ver o teu telemóvel. Pode ser também um programa espião num dispositivo, ou um pequeno localizador escondido numa mala ou no carro.\n\nAcontece muitas vezes numa relação, ou depois de ela terminar. A vigilância é uma forma de comportamento de controlo e pode fazer parte da perseguição. Não foste tu que o provocaste, e não precisas de provar que é «suficientemente grave» para o levares a sério.\n\nOs sinais podem incluir um agressor que sabe coisas que nunca lhe contaste, um telemóvel que aquece ou perde bateria depressa, ou contas partilhadas e partilha de localização que não escolheste. Nenhum destes sinais, sozinho, prova alguma coisa, mas em conjunto vale a pena reparar neles.",
+      "deep": "- **Pensa na segurança antes de agir.** Se alguém está a vigiar o teu telemóvel, pode ver uma pesquisa ou uma aplicação nova. Para ler sobre isto, usa um dispositivo a que essa pessoa não tenha acesso, como o telemóvel de uma amiga ou um computador público.\n- **Remover um programa espião pode alertar a pessoa.** Se apagares uma aplicação de vigilância ou mudares uma palavra-passe, ela pode reparar, e algumas pessoas reagem com mais raiva ou mais controlo. Uma linha de apoio para a violência doméstica pode ajudar-te a decidir quando e como o fazer.\n- **Pequenos passos podem ajudar.** Desativa a partilha de localização que não escolheste dar, vê que dispositivos têm sessão iniciada nas tuas contas e usa um novo endereço de email que ela não conheça. Faz isto apenas quando te parecer seguro.\n- **Localizadores escondidos.** Se achas que há algo escondido nos teus pertences ou no teu veículo, um serviço de apoio local ou a polícia podem ajudar-te a verificar.\n- **Mantém um registo.** Datas e capturas de ecrã podem ser úteis mais tarde. Guarda-as num sítio onde a outra pessoa não as possa ver.",
+      "when_to_see_doctor": "- Uma linha de apoio para a violência doméstica ou um serviço de apoio local pode ajudar-te a verificar os dispositivos e a planear passos seguros, sem pressões. Vê o artigo «Onde obter ajuda».\n- Um médico ou psicólogo pode apoiar-te se a vigilância constante te deixou ansiosa, sem dormir ou em alerta.\n- Podes querer falar com a polícia, ao teu ritmo. Não tens de decidir hoje.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Ameaças de te magoar a ti ou a outras pessoas, ou de partilhar imagens privadas.\n- Alguém aparece onde estás, quando não o disseste a ninguém.\n- Raiva ou violência depois de descobrir que mudaste uma palavra-passe ou apagaste uma aplicação.\n- Uma vigilância que piora depois de tentares sair.\n- Armas, estrangulamento, violência em escalada, ou abuso durante a gravidez."
+    },
+    "drink-spiking": {
+      "title": "Bebida adulterada",
+      "aliases": [
+        "bebida adulterada",
+        "puseram algo na minha bebida",
+        "bebida drogada",
+        "drogada com agulha",
+        "droga da violação",
+        "alguém pôs qualquer coisa na minha bebida"
+      ],
+      "glance": "Adulterar uma bebida significa que alguém junta álcool ou uma droga à tua bebida, ou te injeta algo, sem o saberes; nunca é culpa tua, e o teste tem prazo.",
+      "overview": "Adulterar uma bebida é quando se põe uma droga ou álcool a mais na tua bebida, ou quando és injetada, sem o saberes. É um crime, e o responsável é quem o faz, nunca quem o sofre.\n\nNão se consegue perceber olhando ou cheirando uma bebida. Os sinais podem parecer os de uma grande embriaguez: sonolência ou tonturas súbitas, dificuldade em andar ou em falar, enjoo, visão turva, confusão, alucinações ou falhas de memória. Se te sentires muito mais afetada do que o álcool que bebeste explicaria, leva isso a sério. Uma pequena marca ou nódoa negra pode indicar que foste picada com uma agulha.\n\nSe te acontecer a ti ou a uma amiga, pára de beber, conta a alguém em quem confias ou a um funcionário do local, e vai para um sítio seguro com alguém de confiança. Não saias sozinha nem com alguém que não conheces bem. Fica com uma amiga que pareça estar mal e não a deixes sozinha.",
+      "deep": "- **Procura ajuda médica.** Se tu ou uma amiga estiverem muito sonolentas, não acordarem, vomitarem, tiverem dificuldade em respirar ou tiverem alucinações, procura ajuda urgente.\n- **Os testes têm prazo.** Muitas drogas saem do corpo em poucas horas ou alguns dias, por isso uma amostra de urina ou de sangue deve ser colhida o mais depressa possível. Os serviços de urgência podem não a fazer por rotina, por isso pergunta quem a pode organizar, como a polícia ou um serviço de agressão sexual.\n- **Se achas que foste agredida,** vê o artigo sobre cuidados após uma agressão sexual. Podes receber cuidados e guardar provas sem apresentar queixa.\n- **Picada com agulha.** Lava a zona com água e sabão, cobre-a e pede aconselhamento médico rapidamente, porque pode ser proposto um tratamento preventivo.",
+      "when_to_see_doctor": "- Procura aconselhamento médico cedo se achas que a tua bebida foi adulterada, mesmo que te sintas melhor.\n- Pergunta pelo teste de urina ou de sangue o mais cedo possível, e pelos cuidados a ter se podes ter sido vítima de agressão sexual.\n- Consulta um médico ou enfermeiro se tiveres falhas de memória e te preocupares com o que aconteceu, ou com lesões, infeções ou gravidez.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Estar muito sonolenta, impossível de acordar, ou ter uma respiração lenta ou difícil precisa de ajuda de emergência.\n- Convulsões, dor no peito ou batimento do coração muito rápido.\n- Uma amiga que esteja a desmaiar ou não consiga andar nunca deve ser deixada sozinha.\n- Achas que podes ter sido agredida enquanto estavas drogada."
+    },
     "economic-abuse": {
       "title": "Abuso económico",
       "aliases": [
@@ -520,6 +615,22 @@
       "deep": null,
       "when_to_see_doctor": "- Como se trata de uma situação urgente, não espere — um farmacêutico pode fornecer a pílula de emergência rapidamente e\n  uma clínica de saúde sexual ou um médico de família pode colocar o DIU de cobre.\n- A contraceção de emergência destina-se a prevenir a gravidez, não a infeções. Se houver alguma possibilidade de uma\n  infeção sexualmente transmissível, uma clínica de saúde sexual pode aconselhá-la sobre a realização de exames.\n- Se a sua menstruação se atrasar mais do que alguns dias, ou se for muito diferente do habitual, vale a pena fazer\n  um teste de gravidez e falar com um profissional de saúde.",
       "red_flags": null
+    },
+    "emotional-abuse": {
+      "title": "Abuso emocional",
+      "aliases": [
+        "o parceiro humilha-me constantemente",
+        "gaslighting",
+        "tratamento de silêncio",
+        "humilhada pelo meu parceiro",
+        "sinto-me um nada na minha relação",
+        "abuso psicológico"
+      ],
+      "glance": "O abuso emocional é um padrão de insultos, humilhação e manipulação que corrói a tua confiança, e é abuso a sério.",
+      "overview": "O abuso emocional é um padrão de comportamento que prejudica os teus sentimentos, o teu valor e a tua noção da realidade. Pode ser feito de insultos constantes, de troça à frente de outras pessoas, ou de culpa que te é atribuída por tudo. Outras formas são o tratamento de silêncio, as ameaças de te deixar, ou o gaslighting, que é ouvir dizer que aquilo que recordas ou sentes está errado.\n\nPode também isolar-te, fazendo com que amigos e família pareçam inimigos, ou fazendo-te sentir que mais ninguém te iria querer. Pode não haver marcas, por isso é fácil duvidar de ti. Mesmo assim, conta.\n\nO controlo coercivo é uma ideia relacionada, mas diferente. É um padrão mais amplo de controlo sobre o teu dia a dia, como o dinheiro, os movimentos e os contactos. O abuso emocional pode fazer parte dele, mas também pode existir sozinho.",
+      "deep": "Com o tempo, o abuso emocional pode deixar-te ansiosa, exausta, envergonhada ou insegura do teu próprio juízo. Podes pedir desculpa constantemente, andar em bicos de pés ou perder o contacto com pessoas de quem gostas. São reações normais a uma situação difícil. Não são sinais de fraqueza.\n\nMuitas vezes acontece em ciclos. À crueldade podem seguir-se carinho, pedidos de desculpa ou promessas, o que torna mais difícil ver o padrão. Ter esperança de que as coisas mudem é humano.\n\nNão tens de decidir nada hoje. Falar com alguém preparado para isto pode ajudar-te a ver o padrão com clareza e a pensar no que queres, ao teu ritmo. Se o teu telemóvel puder estar a ser vigiado, usa um dispositivo a que a outra pessoa não tenha acesso.",
+      "when_to_see_doctor": "- Uma linha de apoio para a violência doméstica ou um serviço de apoio local pode ouvir-te sem julgamentos e explicar-te as tuas opções. Vê «Onde obter ajuda».\n- Um médico ou psicólogo pode apoiar-te em caso de humor em baixo, ansiedade, sono fraco ou exaustão, e oferecer-te um espaço privado para falar.\n- Uma amiga de confiança também pode ajudar. Não tens de explicar tudo de uma vez.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Ameaças de te matar, de te magoar ou de te tirar os filhos.\n- Qualquer violência física, estrangulamento, ou um parceiro que tem armas.\n- Um abuso que está a piorar ou a tornar-se mais frequente, ou que começou ou aumentou durante a gravidez.\n- Ser impedida de sair, de ver outras pessoas ou de pedir ajuda.\n- Pensamentos de te magoares. Por favor, procura já {{emergency}} ou alguém em quem confies."
     },
     "endometriosis": {
       "title": "Endometriose",
@@ -572,6 +683,24 @@
       "deep": null,
       "when_to_see_doctor": "- Consulte a sua **parteira** antes de iniciar um novo programa de exercício aeróbico, ou se tiver algum\n  problema de saúde ou alguma preocupação relacionada com a gravidez.\n- **Pare e procure aconselhamento** se se sentir mal, com tonturas ou com muita falta de ar, ou se sentir alguma dor,\n  sangramento ou contrações durante o exercício.",
       "red_flags": null
+    },
+    "female-genital-mutilation": {
+      "title": "Mutilação genital feminina (MGF)",
+      "aliases": [
+        "MGF",
+        "mutilação genital feminina",
+        "corte genital feminino",
+        "circuncisão feminina",
+        "cortada em criança",
+        "infibulação",
+        "desinfibulação",
+        "proteger a minha filha da MGF"
+      ],
+      "glance": "A MGF é o corte ou a alteração dos órgãos genitais femininos por razões não médicas. Não tem qualquer benefício para a saúde, e existe apoio atencioso e confidencial.",
+      "overview": "A mutilação genital feminina, também chamada corte genital feminino, consiste em cortar, ferir ou alterar deliberadamente os órgãos genitais femininos por razões que não são médicas. A Organização Mundial da Saúde agrupa-a em quatro tipos, desde a remoção de parte do tecido genital externo, ao estreitamento da abertura vaginal, até outras práticas prejudiciais, como picar ou queimar.\n\nMuitas mulheres que sofreram MGF foram cortadas em crianças, muitas vezes pela família, seguindo uma tradição. Não foi algo que escolheste e não tens culpa. Podes sentir muitas coisas a este respeito, e todas elas são legítimas.\n\nA MGF não tem qualquer benefício para a saúde. Algumas mulheres têm poucos problemas, enquanto outras vivem com dor, tecido cicatricial, infeções urinárias ou vaginais, relações sexuais dolorosas ou menstruações difíceis. Pode também afetar a saúde mental, com ansiedade, humor em baixo ou sofrimento.",
+      "deep": "Se estás grávida ou a planear engravidar, diz à tua enfermeira parteira ou ao teu médico. Muitos serviços perguntam sobre a MGF com delicadeza e sem julgamentos, para poderem planear cuidados seguros para ti e para o teu bebé. A MGF pode aumentar a probabilidade de dificuldades no trabalho de parto e no parto, e um bom planeamento ajuda.\n\nUm pequeno procedimento chamado desinfibulação pode abrir o tecido cicatricial que estreita a abertura vaginal. Não repõe o que foi removido, mas pode aliviar a dor, facilitar o ato de urinar e tornar os exames e o parto mais seguros. Costuma ser feito numa clínica, idealmente antes da gravidez, embora também possa ser feito durante a gravidez.\n\nSe estás preocupada com uma filha ou outra menina, podes protegê-la. Fala em confidencialidade com um médico, um enfermeiro ou um serviço de proteção de crianças. Em muitos lugares, a MGF é considerada uma forma de maus-tratos a crianças e um crime. As pessoas com quem falas estão lá para proteger as meninas e apoiar as famílias.",
+      "when_to_see_doctor": "- Consulta um médico, enfermeiro ou enfermeira parteira se tiveres dor, infeções repetidas, dificuldade em urinar, relações sexuais dolorosas ou sofrimento ligado à MGF. Existem clínicas especializadas em muitos lugares.\n- Diz cedo à tua enfermeira parteira ou ao teu médico, no início da gravidez, para poderem planear os teus cuidados.\n- Se estás preocupada com uma menina em risco, um serviço de proteção de crianças ou uma linha de apoio pode aconselhar-te em confidencialidade.",
+      "red_flags": "- Se estás em perigo imediato, ou se uma menina está prestes a ser cortada, contacta {{emergency}}.\n- Uma menina está a ser levada para o estrangeiro para uma cerimónia «especial» ou um evento familiar.\n- Hemorragia abundante, febre, dor intensa ou impossibilidade de urinar depois de qualquer corte.\n- Estás grávida, sofreste MGF e não o disseste à tua equipa de cuidados.\n- Medo súbito, retraimento, ou dificuldade em andar ou em sentar-se numa menina que acabou de regressar de uma viagem."
     },
     "fertile-window": {
       "title": "A janela fértil",
@@ -672,6 +801,22 @@
       "deep": null,
       "when_to_see_doctor": "- Estas são orientações gerais, não uma dieta rigorosa — se tiver dúvidas sobre o que é seguro para si ou\n  uma necessidade alimentar específica, a sua **parteira** pode esclarecer-lhe essas questões.\n- Se tiver comido algo que consta da lista de «alimentos a evitar», tente não entrar em pânico; fale com a sua parteira se\n  estiver preocupada ou se não se sentir bem.",
       "red_flags": null
+    },
+    "forced-marriage": {
+      "title": "Casamento forçado",
+      "aliases": [
+        "casamento forçado",
+        "obrigada a casar",
+        "violência em nome da honra",
+        "casamento combinado ou forçado",
+        "levada para o estrangeiro para casar",
+        "a família obriga-me a casar"
+      ],
+      "glance": "Um casamento forçado é um casamento com o qual uma ou ambas as pessoas não concordam livremente. É abuso, e existe ajuda confidencial.",
+      "overview": "Num casamento combinado, as famílias podem ajudar duas pessoas a conhecerem-se, mas ambas são livres de dizer sim ou não. Num casamento forçado, uma ou ambas as pessoas não concordam, ou são pressionadas, ameaçadas ou levadas a sentir que não têm escolha. A pressão pode vir da família ou da comunidade e pode incluir chantagem emocional, ameaças, violência ou o afastamento dos amigos.\n\nO casamento forçado está muitas vezes ligado à violência em nome da «honra», em que o mal é usado para controlar alguém a pretexto de proteger a reputação da família. Pode incluir ser vigiada, ser impedida de ir à escola ou ao trabalho, ou ser ameaçada pelas pessoas com quem falas ou que amas.\n\nAlgumas pessoas são levadas para o estrangeiro para umas «férias» ou para um evento familiar e depois obrigadas a casar. Podes ter medo do que vai acontecer à tua família se disseres que não. Esse medo é real e não é culpa tua. Querer escolher a tua própria vida não é uma traição.",
+      "deep": "Não tens de decidir nada hoje. As linhas de apoio especializadas em casamento forçado e violência em nome da honra são confidenciais, e compreendem como é difícil quando as pessoas que te pressionam são as que amas.\n\n- **Se puderes ser levada para o estrangeiro:** conta a alguém em quem confias, como uma professora, um médico, uma enfermeira ou uma amiga, antes de viajares. Pede que anotem a data e para onde vais.\n- **Guarda os documentos em segurança:** o passaporte, o documento de identificação e a certidão de nascimento são importantes. Se puderes, deixa cópias ou fotografias com uma pessoa de confiança fora de casa.\n- **Mantém uma forma de pedir ajuda:** guarda o número de um serviço de apoio num local privado e lembra-te de que um telemóvel ou uma conta podem estar a ser vigiados.",
+      "when_to_see_doctor": "- Um médico, enfermeiro ou enfermeira parteira pode ouvir-te em confidencialidade e pôr-te em contacto com serviços especializados. Não te vai julgar.\n- Uma linha de apoio para casamento forçado ou violência doméstica pode conversar contigo sobre as opções, ao teu ritmo, e ajudar-te a planear a tua segurança.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Estão a ameaçar-te com violência ou morte, ou com levar-te para o estrangeiro, se recusares.\n- Tiraram-te o passaporte ou os documentos, ou estás impedida de sair de casa.\n- Está planeada uma viagem ao estrangeiro e achas que vais ser obrigada a casar.\n- Tens menos de 18 anos e estão a pressionar-te para um casamento."
     },
     "fsh": {
       "title": "Hormona folículo-estimulante (FSH)",
@@ -791,6 +936,22 @@
       "when_to_see_doctor": "- Aceita os convites para o rastreio do cancro do colo do útero, e pergunta ao teu médico se não tiveres a certeza de que já é altura.\n- Pergunta ao teu médico ou ao serviço de saúde escolar sobre a vacina contra o VPH se ainda não a tiveres feito e não tiveres a certeza de que és elegível.\n- Vai a uma clínica de saúde sexual ou ao teu médico se notares protuberâncias ou nódulos à volta dos órgãos genitais ou do ânus.\n- Consulta um médico se tiveres perdas de sangue entre os períodos, depois do sexo ou depois da menopausa, ou corrimento invulgar.",
       "red_flags": null
     },
+    "image-based-abuse": {
+      "title": "Abuso com imagens e sextorsão",
+      "aliases": [
+        "alguém partilhou as minhas fotos íntimas",
+        "ameaçada de divulgar as minhas fotos",
+        "pornografia de vingança",
+        "deepfake meu",
+        "chantagem sextorsão",
+        "fotos íntimas sem consentimento"
+      ],
+      "glance": "Partilhar ou ameaçar partilhar imagens íntimas sem consentimento é abuso, e a culpa é só de quem o faz.",
+      "overview": "O abuso com imagens significa que fotografias ou vídeos íntimos são partilhados, ou que se ameaça partilhá-los, sem o teu consentimento. As imagens podem ter sido enviadas com confiança, tiradas sem o teu conhecimento ou falsificadas. Imagens editadas ou criadas com IA, os «deepfakes», podem parecer reais mesmo que nunca tenhas participado.\n\nA sextorsão é quando alguém ameaça partilhar imagens a menos que envies mais imagens, dinheiro ou outra coisa. Pode vir de um parceiro, de um ex ou de um desconhecido que conheceste online.\n\nEnviar uma fotografia privada nunca foi errado. Partilhá-la é que é. Não tens culpa e mereces apoio. Muitas pessoas sentem vergonha, pânico ou medo. São sentimentos comuns, e existe ajuda.",
+      "deep": "- **Não pagues nem envies mais.** Pagar raramente põe fim às ameaças e leva muitas vezes a novas exigências.\n- **Guarda as provas.** Faz capturas de ecrã de mensagens, nomes de utilizador, ligações e datas antes de algo ser apagado. Guarda-as num local privado.\n- **Corta o contacto, se puderes.** Podes bloquear a pessoa depois de guardares as provas. Faz isto apenas quando te parecer seguro.\n- **Denuncia à plataforma.** A maioria dos serviços tem uma forma de denunciar imagens íntimas partilhadas sem consentimento e de pedir a sua remoção. Os serviços de apoio podem ajudar-te a fazê-lo.\n- **Podes contar a alguém.** Uma amiga de confiança, uma linha de apoio ou a polícia podem ajudar. Tu escolhes o ritmo.\n- **Atenção a quem pode ver o teu telemóvel.** Se a pessoa controla ou vigia os teus dispositivos, lê sobre isto num local seguro.",
+      "when_to_see_doctor": "- Um serviço de apoio à violência doméstica ou sexual pode orientar-te sobre remoção, provas e denúncia, de forma gratuita e confidencial.\n- Um médico ou psicólogo pode ajudar-te se isto afetou o teu sono, o teu humor ou a tua sensação de segurança.\n- Podes apresentar queixa à polícia. A escolha é tua, e podes pedir apoio primeiro.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Ameaças de te magoar, ou de enviar as imagens à família, ao trabalho ou à escola.\n- Exigências de dinheiro ou de mais imagens que não param de crescer.\n- Pensamentos de te magoares. Por favor, procura já {{emergency}} ou alguém em quem confies.\n- A pessoa é um parceiro atual ou antigo que também é violento, te persegue ou te controla.\n- Estás grávida, ou as imagens envolvem alguém com menos de 18 anos."
+    },
     "iron-deficiency-anaemia": {
       "title": "Anemia por falta de ferro",
       "aliases": [
@@ -806,6 +967,22 @@
       "deep": "O médico costuma perguntar pelos períodos, pela alimentação e pelo historial de saúde, e pede uma análise ao sangue chamada hemograma completo, que avalia os glóbulos vermelhos. Se a causa não for clara, pode procurar sangue oculto numa amostra de fezes ou encaminhar-te para um especialista. Se os períodos intensos forem a causa, tratá-los pode ajudar, por isso menciona o quanto são intensos.\n\nSe não for tratada, a anemia pode sobrecarregar o coração e, na gravidez, pode aumentar os riscos à volta do parto, por isso vale a pena fazer a avaliação.",
       "when_to_see_doctor": "Marca uma consulta não urgente com o teu médico de família se te sentires muitas vezes cansada, sem fôlego ou pálida, sobretudo se os períodos forem intensos ou se estiveres grávida ou a planear uma gravidez. Por favor, não comeces a tomar suplementos de ferro por conta própria antes de fazer análises, porque um médico pode verificar o que está realmente por trás dos teus sintomas.",
       "red_flags": "- Procura ajuda médica urgente, junto de um médico de serviço fora de horas ou no serviço de urgências, se tiveres **dor no peito, desmaios ou falta de ar grave**. Liga para o **{{emergency}}** se for grave."
+    },
+    "leaving-an-abusive-relationship": {
+      "title": "Sair de uma relação abusiva",
+      "aliases": [
+        "sair de uma relação abusiva",
+        "como deixar o meu parceiro",
+        "sair em segurança",
+        "planear sair",
+        "depois de deixar um parceiro abusivo",
+        "não estou pronta para sair"
+      ],
+      "glance": "Sair é um passo grande e a escolha é tua. Planear com um serviço especializado pode torná-lo mais seguro, e não faz mal não estares pronta.",
+      "overview": "Muitas pessoas ficam, ou voltam, por razões compreensíveis: amor, medo, dinheiro, filhos, casa, ou a esperança de que as coisas mudem. Precisar de tempo não é fraqueza e nunca é culpa tua. És tu quem decide se e quando, e ninguém deve pressionar-te.\n\nÉ útil saber que o período em que se sai, e logo a seguir, pode ser o mais perigoso. Um parceiro abusivo pode sentir que está a perder o controlo e tornar-se mais ameaçador. Isso não é razão para te sentires presa. É razão para planear, com pessoas que fazem isto todos os dias.\n\nServiços como as linhas de apoio para a violência doméstica podem falar da tua situação em confidencialidade, sem pressão para agires. Tem cuidado com a quem contas, para que a pessoa não saiba para onde vais.",
+      "deep": "Se decidires sair, pequenos passos podem ajudar. Vê também o artigo sobre como fazer um plano de segurança.\n\n- **Documentos:** passaportes, documentos de identificação, certidões de nascimento, dados do banco e de apoios sociais. Deixa cópias ou fotografias com alguém em quem confias.\n- **Dinheiro:** se puderes, põe de parte algum dinheiro vivo ou abre uma conta que a pessoa não consiga ver.\n- **Uma mala:** mantém o essencial pronto num local seguro: medicamentos, chaves, carregador, roupa e coisas para as crianças.\n- **Filhos:** pensa para onde vão e o que vais dizer. Um serviço de apoio pode aconselhar-te sobre como os manter em segurança.\n- **Telemóveis e contas:** ambos podem estar a ser vigiados. Usa um dispositivo seguro sempre que possível e pensa nas localizações e contas partilhadas.\n\nSe não estás pronta, podes mesmo assim fazer um plano em silêncio, ou simplesmente ter um número à mão para quando estiveres.",
+      "when_to_see_doctor": "- Um médico ou enfermeiro pode registar as lesões, tratar a tua saúde e pôr-te em contacto com serviços especializados.\n- Uma linha de apoio para a violência doméstica pode ajudar-te a planear, a encontrar alojamento seguro e a perceber as tuas opções, ao teu ritmo.\n- Consulta um médico ou psicólogo se te sentires em baixo, ansiosa ou com dificuldade em dormir, durante ou depois de saíres.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Ameaças de te matar, de matar os teus filhos ou de se matar a si próprio, se saíres.\n- Estrangulamento ou sufocação, armas, ou violência que está a piorar.\n- Ser seguida, vigiada ou contactada repetidamente depois de saíres.\n- Estás grávida, ou acabaste de ter um bebé, e o abuso está a aumentar."
     },
     "lh": {
       "title": "Hormona luteinizante (LH)",
@@ -960,6 +1137,39 @@
       "deep": null,
       "when_to_see_doctor": "Contacte a sua parteira, o seu médico de família ou o atendimento médico fora de horas se:\n\n- não conseguir reter alimentos ou bebidas durante 24 horas\n- tiver urina muito escura ou não urinar durante mais de 8 horas\n- se sentir muito fraca, tonta ou prestes a desmaiar ao levantar-se\n- tiver dores de barriga, febre alta ou estiver a vomitar sangue\n- estiver a perder peso",
       "red_flags": "- A incapacidade de reter líquidos, acompanhada de urina muito escura ou ausência de urina, pode indicar que está a ficar desidratada\n  (enjoos graves da gravidez) — **contacte a sua parteira, o seu médico de família ou o atendimento médico fora de horas ainda nesse mesmo dia**, pois poderá\n  necessitar de tratamento para evitar que a situação piore."
+    },
+    "online-dating-safety": {
+      "title": "Segurança nos encontros online",
+      "aliases": [
+        "o meu encontro é seguro",
+        "burla romântica",
+        "catfishing",
+        "encontrar alguém de uma aplicação de encontros",
+        "sinais de alerta nos encontros online",
+        "alguém me pede dinheiro online"
+      ],
+      "glance": "Conhecer pessoas online pode ser ótimo, e alguns hábitos simples ajudam-te a ficar segura e a decidir tu.",
+      "overview": "Muitas boas relações começam online. Alguns hábitos tornam tudo mais seguro, e nada do que se segue quer dizer que tens de desconfiar de toda a gente. Podes ir devagar, mudar de ideias e sair a qualquer momento.\n\nOs sinais de alerta nas conversas podem incluir alguém que anda muito depressa, que diz «amo-te» ao fim de poucos dias ou que evita videochamadas. Outros são histórias incoerentes, pressão para passar para outra aplicação e histórias tristes que acabam com um pedido de dinheiro. Uma burla romântica começa por criar confiança e depois pede ajuda em dinheiro. Sentimentos verdadeiros não são razão para o enviares.\n\nPressão, culpa ou raiva quando dizes que não também são sinais. Os teus limites são razão suficiente.",
+      "deep": "- **Dá tempo ao tempo online.** Uma videochamada antes de se encontrarem pode ajudar a perceber se a pessoa é quem diz ser.\n- **Mantém privado o que é privado.** Espera antes de partilhar a tua morada, o teu local de trabalho ou a tua rotina diária. Tem cuidado com fotografias íntimas, que podem ser usadas indevidamente.\n- **Encontra-te num local público.** Escolhe um sítio movimentado e organiza tu o caminho de ida e de volta.\n- **Conta a uma amiga.** Diz com quem vais encontrar-te, onde e quando, e combina uma hora para dares notícias. Se quiseres, partilha com ela a tua localização em tempo real.\n- **Confia no teu instinto.** Se algo te parecer estranho, podes ir-te embora. Não deves explicações.\n- **Cuida da tua bebida e das tuas coisas.** Mantém-nas debaixo de olho e, se te sentires mal ou estranhamente sonolenta, pede ajuda.\n- **Nunca envies dinheiro** a alguém que não conheceste pessoalmente.",
+      "when_to_see_doctor": "- Uma linha de apoio ou um serviço de apoio local pode ouvir-te se um encontro ou um contacto online te fez sentir insegura, pressionada ou controlada.\n- Um médico ou uma consulta de saúde sexual pode apoiar-te depois de uma experiência indesejada, quando te sentires pronta.\n- Se foste vítima de burla, o banco e a polícia podem aconselhar-te. A culpa não é tua.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Alguém que te ameaça, te segue ou aparece sem ser convidado.\n- Ameaças de partilhar as tuas fotografias, ou exigências de mais.\n- Pedidos de dinheiro, ou pressão para manteres a relação em segredo dos amigos e da família.\n- Raiva, ciúmes ou comportamento controlador que crescem depressa.\n- Contacto sexual a que não deste consentimento. Vê os artigos sobre consentimento e violência sexual."
+    },
+    "online-harassment": {
+      "title": "Assédio online e trolling",
+      "aliases": [
+        "estão a atacar-me online",
+        "vítima de trolls",
+        "doxxing",
+        "ameaças online",
+        "ataque em massa nas redes sociais",
+        "assediada nas redes sociais",
+        "alguém publicou a minha morada"
+      ],
+      "glance": "O assédio online é contacto repetido, indesejado ou ameaçador que não tens de aturar.",
+      "overview": "O assédio online inclui insultos, ameaças, trolling e mensagens que continuam a chegar depois de pedires que parem. Pode incluir também o doxxing, que é divulgar a tua morada, o teu local de trabalho ou outros dados privados. Um ataque em massa é quando muitas pessoas atacam uma só pessoa ao mesmo tempo.\n\nPode parecer irreal porque acontece num ecrã, mas os efeitos são reais. Podes sentir-te ansiosa, envergonhada, zangada ou insegura, e ter dificuldade em dormir ou em desligar. A culpa não é tua e não fizeste nada para o merecer.\n\nTens o direito de proteger a tua tranquilidade. Não és obrigada a responder, a justificar-te ou a ficar online.",
+      "deep": "- **Não respondas.** Responder muitas vezes alimenta o assédio. Silenciar, bloquear e restringir são formas de recuperar o controlo.\n- **Primeiro, guarda um registo.** Faz capturas de ecrã com datas e nomes de utilizador antes de bloquear ou apagar.\n- **Denuncia.** A maioria das plataformas permite denunciar ameaças e assédio. O doxxing e as ameaças também podem ser denunciados à polícia.\n- **Reforça a privacidade.** Torna as contas privadas, retira dados pessoais, desativa as etiquetas de localização e verifica que aplicações podem ver as tuas informações. Usa uma palavra-passe nova e forte e a verificação em dois passos.\n- **Cuida de ti.** Faz pausas, pede a alguém de confiança que veja as mensagens por ti e fala sobre o assunto. O teu bem-estar vale mais do que qualquer conta.\n- **Pensa em quem pode ser.** Se puder ser um parceiro ou um ex, vê os artigos sobre perseguição e abuso digital.",
+      "when_to_see_doctor": "- Um médico ou psicólogo pode ajudar-te se o assédio estiver a afetar o teu sono, o teu humor, o teu apetite ou a tua sensação de segurança.\n- Uma linha de apoio ou um serviço de apoio local pode conversar contigo sobre as opções, ao teu ritmo.\n- A polícia pode aconselhar-te se foste ameaçada ou se a tua morada foi divulgada.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Ameaças de te matar, de fazer mal a ti ou à tua família, ou de aparecer em tua casa.\n- A tua morada, o teu local de trabalho ou a escola dos teus filhos foram divulgados.\n- Um padrão que sugere uma pessoa conhecida, como um parceiro ou um ex.\n- Sensação de desesperança, ou pensamentos de te magoares.\n- Imagens íntimas partilhadas ou ameaçadas, ou abuso durante a gravidez."
     },
     "ovarian-cysts": {
       "title": "Quistos do ovário",
@@ -1299,6 +1509,22 @@
       "when_to_see_doctor": "- O teu médico de família, a parteira ou a enfermeira de saúde infantil podem ajudar com qualquer preocupação física ou emocional depois do parto. Não precisas de esperar pela consulta.\n- Diz-lhes se tiveres febre, perdas de sangue que aumentam ou têm um cheiro invulgar, dor no ventre que piora, ou dor cada vez maior entre a vagina e o rabo. Podem ser sinais de infeção.\n- Diz-lhes se te sentires em baixo, ansiosa ou incapaz de lidar com a situação, ou se os sentimentos não melhorarem ao fim de cerca de duas semanas.\n- Se a separação dos músculos da barriga ainda se notar por volta das oito semanas, pergunta ao teu médico de família, que te pode encaminhar para um fisioterapeuta.",
       "red_flags": "- Perdas de sangue súbitas e muito intensas, ou sentir-te tonta, com vertigens ou com o coração a bater forte: liga para o {{emergency}} ou dirige-te ao serviço de urgências.\n- Se tiveres pensamentos de te magoar a ti ou ao bebé, procura ajuda de imediato: liga para o {{emergency}} ou dirige-te ao serviço de urgências."
     },
+    "reproductive-coercion": {
+      "title": "Coerção reprodutiva",
+      "aliases": [
+        "coerção reprodutiva",
+        "o parceiro sabota a minha contraceção",
+        "pressão para engravidar",
+        "obrigada a ter um bebé",
+        "aborto forçado",
+        "esconde-me a pílula"
+      ],
+      "glance": "A coerção reprodutiva é controlar as tuas escolhas sobre contraceção ou gravidez com pressão ou engano; é abuso e nunca é culpa tua.",
+      "overview": "A coerção reprodutiva significa que alguém interfere nas tuas escolhas sobre gravidez e contraceção. Pode acontecer com ou sem outra violência. As decisões sobre o teu corpo, o sexo e se e quando ter um filho pertencem-te.\n\nPode ser esconder ou deitar fora a tua pílula, danificar os preservativos, tirar um adesivo, um anel ou um dispositivo intrauterino, ou recusar usar proteção. Pode ser também uma pressão constante para engravidares, com ameaças ou promessas se não o fizeres, ou pressão ou força para interromperes uma gravidez ou para a levares até ao fim. A algumas pessoas é impedido o acesso a um profissional de saúde ou à contraceção.\n\nPodes sentir-te presa, ansiosa, ou sem saber se isto «conta». Conta. É uma forma reconhecida de controlo coercivo e pode levar a gravidez não planeada, infeções e danos para a tua saúde e o teu bem-estar.",
+      "deep": "- **Fala em privado com um profissional de saúde.** Pede para ser atendida sozinha. Podes dizer que queres falar de métodos contracetivos difíceis de os outros notarem ou de adulterarem.\n- **Opções de que o profissional pode falar.** Métodos que não dependem de uma ação diária ou que os outros não conseguem ver ou retirar facilmente, como um implante, uma injeção ou um dispositivo intrauterino (de cobre ou hormonal), além da contraceção de emergência, se precisares. Qual serve para ti depende da tua saúde.\n- **Pensa na segurança.** Um parceiro que descubra pode reagir mal. Um serviço de apoio pode ajudar-te a planear.\n- **Segurança ao ler.** Um telemóvel, uma aplicação ou uma conta podem estar a ser vigiados, por isso usa um dispositivo seguro, se puderes.",
+      "when_to_see_doctor": "- Consulta um médico ou enfermeiro, sozinha se possível, para falar de contraceção discreta e difícil de adulterar.\n- Procura cuidados cedo se tiveste relações sexuais sem proteção e receias uma gravidez ou uma infeção, ou se estás grávida e te sentes pressionada num sentido ou noutro.\n- Um serviço de apoio local ou uma linha de apoio para a violência doméstica pode conversar contigo sobre isto sem pressões.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Ameaças, violência ou castigos ligados à gravidez ou à contraceção.\n- Ser impedida de ter acesso a cuidados de saúde ou estar trancada.\n- A violência está a piorar, ou o parceiro ameaça magoar-te ou matar-te.\n- Estás grávida e tens medo do que o parceiro possa fazer."
+    },
     "respect-not-control": {
       "title": "Respeito, não controle",
       "aliases": [
@@ -1411,6 +1637,22 @@
       "deep": null,
       "when_to_see_doctor": "- Vai ao teu médico de família se uma alteração do desejo te incomodar, ou se tiver vindo acompanhada de dor, secura ou baixo humor.\n- Menciona se achares que um medicamento ou o teu contracetivo pode estar envolvido. Não suspendas um medicamento por conta própria; um médico pode explicar as opções.\n- Pede aconselhamento se o desejo não tiver voltado ao nível habitual muito tempo depois de teres tido um bebé.\n- Um médico pode analisar possíveis causas e sugerir uma terapia da fala com alguém preparado para dificuldades sexuais (por vezes chamada terapia psicossexual). Os tempos de espera nos serviços especializados podem ser longos, por isso vale a pena pedir cedo.",
       "red_flags": null
+    },
+    "sexual-harassment": {
+      "title": "Assédio sexual",
+      "aliases": [
+        "assédio sexual",
+        "comentários sexuais indesejados",
+        "assediada no trabalho",
+        "assédio na rua",
+        "assédio sexual online",
+        "apalpões"
+      ],
+      "glance": "O assédio sexual é atenção ou comportamento sexual indesejado que te faz sentir desconfortável ou insegura; nunca é culpa tua e podes procurar apoio.",
+      "overview": "O assédio sexual é um comportamento sexual indesejado. Podem ser comentários sobre o teu corpo, piadas, convites repetidos, mensagens ou imagens indesejadas, olhares insistentes, perseguição, toques ou pressão para obter favores sexuais. A intenção não é o que decide: se é indesejado e te afeta, conta como assédio.\n\nPode acontecer no trabalho, na rua ou nos transportes, na escola ou na universidade, na saúde ou no desporto, e online. A pessoa pode ser um colega, um chefe, um professor, um desconhecido ou alguém que conheces. É um comportamento da outra pessoa, nunca algo que provocaste com a tua roupa, o teu tom ou a tua simpatia.\n\nO assédio pode desgastar. Podes sentir-te ansiosa, envergonhada, zangada ou em alerta, ou querer evitar certos lugares ou pessoas. São reações normais. Os toques sexuais indesejados são uma forma de violência sexual, por isso vê o artigo relacionado, se for o teu caso.",
+      "deep": "- **Mantém um registo.** Anota a data, a hora, o local, o que foi dito ou feito e quem viu. Guarda mensagens e capturas de ecrã num local seguro, longe de um telemóvel ou de uma conta que outras pessoas possam ver.\n- **A quem recorrer.** No trabalho, na escola ou na universidade, podes muitas vezes recorrer a um responsável, aos recursos humanos, a um sindicato ou serviço de estudantes, ou a uma pessoa de confiança. Fora disso, um serviço de apoio local, um centro de aconselhamento jurídico ou a polícia podem ajudar.\n- **Ao teu ritmo.** Podes dizer não, afastar-te, pedir que pare ou contar a alguém. Não tens de enfrentar ninguém, e não precisas de provas para pedir apoio.",
+      "when_to_see_doctor": "- Fala com um médico, enfermeiro ou psicólogo se o assédio estiver a afetar o teu sono, o teu humor ou a tua saúde, ou se te sentires ansiosa ou em baixo.\n- Um médico pode tratar eventuais lesões e encaminhar-te para apoio especializado.\n- Uma linha de apoio ou um serviço de apoio local pode conversar contigo sobre as opções, em confidencialidade.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Toques indesejados, ser encurralada ou seguida, ou ameaças.\n- O comportamento está a agravar-se ou a pessoa sabe onde moras.\n- Sentes-te insegura no trabalho ou na escola, ou estás a pensar em magoar-te.\n- Pressão para ter relações sexuais em troca de um emprego, uma nota ou um favor."
     },
     "sexual-violence": {
       "title": "Violência sexual e consentimento",
@@ -1559,6 +1801,22 @@
       "when_to_see_doctor": "- Contacte a sua **parteira ou a unidade de maternidade imediatamente** — a qualquer hora, de dia ou de noite — se o seu **bebé estiver\n  a mexer-se menos do que o habitual ou se os seus movimentos parecerem diferentes.** Nunca espere para ver se isso passa; fazer\n  uma consulta é exatamente o que deve fazer, e nunca é um incómodo.\n- Após uma perda, parteiras especializadas e equipas de apoio ao luto estão ao seu dispor — para as decisões,\n  as medidas práticas e o luto. Não tem de enfrentar nada disto sozinha, e existem grupos de apoio\n  para a perda de um bebé disponíveis durante o tempo que precisar.",
       "red_flags": null
     },
+    "strangulation": {
+      "title": "Estrangulamento e sufocação pelo parceiro",
+      "aliases": [
+        "estrangulamento",
+        "sufocação pelo parceiro",
+        "o parceiro pôs-me as mãos ao pescoço",
+        "estrangulamento não fatal",
+        "mãos à volta da garganta",
+        "estrangulada"
+      ],
+      "glance": "Ser estrangulada ou sufocada por um parceiro é um sinal grave de perigo e precisa de cuidados médicos urgentes, mesmo que te sintas bem.",
+      "overview": "Estrangulamento significa pressão no pescoço que bloqueia a respiração ou a circulação do sangue. Por vezes os parceiros chamam-lhe sufocar, e pode acontecer numa discussão ou durante o sexo. Se foi feito sem o teu consentimento livre, é violência e nunca é culpa tua.\n\nÉ um dos sinais mais fortes de danos graves no futuro. A investigação mostra que as mulheres estranguladas por um parceiro têm um risco muito maior de, mais tarde, serem mortas por esse parceiro. Isto não quer dizer que te vá acontecer a ti. Quer dizer que é um momento a levar a sério, para falares com alguém e procurares apoio.\n\nMuitas pessoas ficam com poucas marcas ou nenhuma, por isso pode parecer pouco grave. Podes sentir-te bem no início e piorar horas ou dias depois, porque o inchaço ou a lesão no interior do pescoço podem desenvolver-se lentamente.",
+      "deep": "- **Sintomas a vigiar.** Voz rouca ou alterada, dor ou dificuldade em engolir, dificuldade em respirar, tosse, tonturas, confusão, dor de cabeça, alterações da visão, falhas de memória, a sensação de «ver estrelas» ou perda de controlo da bexiga. Podem aparecer marcas, nódoas negras ou pontos vermelhos no rosto ou no pescoço.\n- **Porque precisa de cuidados.** A lesão pode afetar os vasos sanguíneos, as vias respiratórias e o cérebro, mesmo sem sinais visíveis. Um profissional de saúde pode examinar-te: diz-lhe claramente que foste estrangulada.\n- **Segurança.** Um serviço de apoio pode ajudar-te a pensar em como ficar mais segura, ao teu ritmo, incluindo um plano de segurança. Se o teu telemóvel ou a tua conta puderem estar a ser vigiados, usa um dispositivo seguro.",
+      "when_to_see_doctor": "- Procura cuidados médicos urgentes após qualquer estrangulamento, mesmo que te sintas bem ou tenha sido breve, e mesmo que tenhas desmaiado.\n- Conta ao médico exatamente o que aconteceu. Podes pedir cuidados sem denunciar nada.\n- Volta de imediato se surgirem ou piorarem sintomas mais tarde.\n- Uma linha de apoio para a violência doméstica pode ouvir-te e ajudar-te a planear os passos seguintes.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Dificuldade em respirar ou em engolir, respiração ruidosa, voz muito rouca ou perdida, ou inchaço do pescoço.\n- Confusão, dor de cabeça intensa, desmaio, convulsões, fraqueza ou alterações da visão.\n- Estás grávida, ou desmaiaste.\n- Já aconteceu mais do que uma vez, ou a pessoa ameaçou matar-te."
+    },
     "stress-and-your-periods": {
       "title": "O stress, a vida e a menstruação",
       "aliases": [
@@ -1684,6 +1942,23 @@
       "deep": "Os sinais que apontam para uma tiroide hipoativa tendem a surgir devagar: cansaço muito intenso, sensação de frio, aumento de peso, prisão de ventre, baixo humor, pele e cabelo secos, queda de cabelo, dificuldade de concentração e voz rouca.\n\nOs sinais que apontam para uma tiroide hiperativa incluem nervosismo, ansiedade ou irritabilidade, dificuldade em dormir, sensação de calor, suores, tremores nas mãos, batimento cardíaco acelerado ou irregular, e perda de peso sem a procurar.\n\nMuitos destes sintomas têm outras causas, por isso não permitem saber sozinhos o que se passa. Um médico pode perguntar pelos sintomas e verificar a tiroide com uma análise ao sangue. Se for encontrada uma alteração da tiroide, o médico pode discutir contigo as opções de tratamento. Se estiveres grávida ou a planear uma gravidez, é especialmente importante dizê-lo, porque os níveis da tiroide são importantes para a gravidez e podem precisar de um controlo mais apertado.\n\nAlgumas doenças da tiroide são autoimunes, o que significa que as defesas do corpo atacam por engano a glândula. Em algumas pessoas, os ovários podem ser afetados de forma semelhante, e é por isso que os médicos olham para o quadro completo.",
       "when_to_see_doctor": "Vale a pena consultares o teu médico de família se:\n\n- os teus períodos tiverem ficado visivelmente mais intensos, mais leves, irregulares ou tiverem parado, e não souberes porquê\n- estiveres a ter dificuldade em engravidar\n- tiveres vários sintomas do tipo da tiroide ao mesmo tempo, como um cansaço invulgar, sensação de frio ou de calor, alterações de peso, baixo humor ou ansiedade, ou coração acelerado\n- notares um inchaço na parte da frente do pescoço\n- tiveres uma condição da tiroide conhecida e estiveres grávida ou a planear engravidar",
       "red_flags": "- Procura ajuda médica **urgente** (liga para o **{{emergency}}** ou dirige-te ao serviço de urgências) se tiveres um **batimento cardíaco muito rápido ou irregular com dor no peito ou dificuldade em respirar**, ou te sentires **muito mal, confusa ou sonolenta** tendo uma condição da tiroide."
+    },
+    "trafficking-and-exploitation": {
+      "title": "Tráfico e exploração",
+      "aliases": [
+        "tráfico de seres humanos",
+        "vítima de tráfico",
+        "trabalho forçado",
+        "exploração sexual",
+        "servidão por dívidas",
+        "passaporte retido pelo empregador",
+        "escravatura moderna"
+      ],
+      "glance": "O tráfico é quando alguém é controlado e explorado para obter lucro através da força, de ameaças ou de engano. Existe ajuda, e nunca é culpa tua.",
+      "overview": "Tráfico e exploração significam que alguém é deslocado, retido ou controlado por outra pessoa em benefício próprio. Mulheres, crianças e homens podem ser vítimas de tráfico para exploração sexual, trabalho forçado ou servidão doméstica. Pode começar com a promessa de um emprego, de uma relação ou de uma vida melhor, e depois mudar.\n\nOs sinais podem incluir terem-te retirado o passaporte ou os documentos, dizerem-te que tens uma dívida que nunca conseguirás pagar, seres ameaçada ou vigiada, não seres livre de sair ou de contactar a família, ou seres obrigada a trabalhar ou a ter relações sexuais contra a tua vontade. Podem dizer-te que serás presa ou mandada embora se pedires ajuda. São táticas de controlo.\n\nNão tens culpa, mesmo que tenhas aceitado no início ou que não estivesses fisicamente trancada. Seja qual for a tua situação de imigração, os serviços de apoio podem aconselhar-te sobre as tuas opções e os teus direitos, e não tens de decidir nada de imediato.",
+      "deep": "Algumas pessoas não se veem como vítimas de tráfico, porque não foram raptadas. O que conta é se estás a ser forçada, enganada ou controlada.\n\n- **Se puderes, pede ajuda em segurança.** Uma linha de apoio ou um serviço de apoio pode conversar contigo em confidencialidade e em muitas línguas.\n- **Tem cuidado com o telemóvel.** Pode estar a ser vigiado.\n- **Os cuidados de saúde também são para ti.** Um médico, enfermeiro ou clínica pode tratar-te em confidencialidade e pôr-te em contacto com apoio.\n\nSe estás preocupada com outra pessoa, podes contar a uma linha de apoio ou a um profissional de saúde o que notaste.",
+      "when_to_see_doctor": "- Consulta em confidencialidade um médico ou enfermeiro por lesões, gravidez, infeções, ou se te sentires mal ou com muito medo. Podem pôr-te em contacto com serviços especializados.\n- Uma linha de apoio ou um serviço de apoio pode explicar-te os teus direitos e opções. Os serviços de apoio podem aconselhar-te sobre a tua situação legal e a tua segurança.\n- O acompanhamento psicológico pode ajudar com os efeitos da exploração na saúde mental.",
+      "red_flags": "- Se estás em perigo imediato, contacta {{emergency}}.\n- Os teus documentos foram retirados, ou não podes sair do sítio onde vives ou trabalhas.\n- És obrigada a trabalhar ou a ter relações sexuais contra a tua vontade, ou a pagar uma dívida que não para de crescer.\n- És ameaçada, ou a tua família é ameaçada.\n- Violência, portas trancadas, ou alguém que controla todos os teus contactos com os outros."
     },
     "twin-pregnancy": {
       "title": "Gravidez gemelar e múltipla",

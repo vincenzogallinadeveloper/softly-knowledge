@@ -6,6 +6,37 @@
     "review": "Translated by Claude from en (no MT service); red flags back-checked — needs native review."
   },
   "atoms": {
+    "abuse-in-lgbtq-relationships": {
+      "title": "Tratu txarrak LGTBQ+ harremanetan",
+      "aliases": [
+        "tratu txarrak sexu bereko harremanetan",
+        "LGTBQ etxeko tratu txarrak",
+        "outing-aren mehatxua",
+        "neska-lagun tratu txarrak egiten dituena",
+        "bikotekide queer tratu txarrak egiten dituena",
+        "tratu txarrak gay harreman batean"
+      ],
+      "glance": "Tratu txarrak edozein harremanetan gerta daitezke, sexu bereko eta queer harremanetan barne. Ez dira inoiz zure errua, eta laguntza guztientzat da.",
+      "overview": "Tratu txarrak edozein harremanetan gerta daitezke, bertan dauden pertsonen generoa edo sexualitatea edozein dela ere. Fisikoak, sexualak, emozionalak edo kontrolatzaileak izan daitezke, eta boterearekin dute zerikusia, norbait nor den horrekin ez.\n\nSexu bereko eta queer harremanetan, ikusteko edo hitz egiteko zailago egiten duten presio gehigarriak egon daitezke. Kezka izan dezakezu ez zaituztela sinetsiko, edo jendeak pentsatuko duela tratu txarrak \"ezin direla\" bi emakumeren artean edo sexu bereko pertsonen artean gertatu. Beldur izan dezakezu hitz egiteak zure komunitateari argazki txarra emango diola. Horrek ez du inola ere errealitatea gutxitzen.\n\nTaktika batzuk berariazkoak dira. Bikotekideak mehatxatu dezake zure generoa edo sexualitatea familiari, lanari edo lagunei zure baimenik gabe agertzea (\"outing\"). Esan dezake inork ez zaituela lagunduko zer zaren dela eta. Komunitatetik bereizi zaitzake, edo zure genero-identitatea edo sexualitatea erabili zu gutxiesteko. Arreta medikoa edo hormonak kontrola ditzake. Tratu txar eta kontrol moduak dira.",
+      "deep": "Errespetua eta segurtasuna merezi dituzu nor maite duzun ere. Laguntza-telefono eta zerbitzu batzuk LGTBQ+ pertsonek eta haientzat kudeatzen dituzte, eta zerbitzu orokor askok guztiak ongi hartzen dituzte. Galdetu dezakezu zerbitzu bat LGTBQ+ lagunkoia den xehetasunak partekatu aurretik.\n\n- **Ez duzu irten beharrik** laguntza eskatzeko. Zerbitzu on batek zure pribatutasuna errespetatuko du.\n- **Telefono edo kontu bat zelatatua izan daiteke.** Erabili gailu segurua ahal duzunean.\n- **Zure istorioak balio du,** \"nahiko larria\" den zalantza baduzu ere.",
+      "when_to_see_doctor": "- Mediku edo erizain batek konfidentzialki entzun, lesioak tratatu eta zure osasuna eta ongizatea lagun ditzake. Ez duzu nahi baino gehiago partekatu beharrik.\n- Etxeko tratu txarren aurkako laguntza-telefono batek edo LGTBQ+ laguntza-zerbitzu batek zure egoera presiorik gabe aztertu dezake.\n- Aholkulari batek lagun zaitzake bakartuta, antsiosa edo apal sentitzen bazara.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Zu hiltzeko mehatxuak, lepoa estutzea edo itotzea, armak, edo indarkeria areagotzea.\n- Zure segurtasuna, etxebizitza edo seme-alabak arriskuan jartzen dituen outing mehatxuak.\n- Lagunengandik eta komunitatetik bereiztea, edo arreta medikotik urruntzea.\n- Behartutako sexua edo onartu ez zenituen sexu-ekintzak."
+    },
+    "abuse-in-pregnancy": {
+      "title": "Tratu txarrak haurdunaldian",
+      "aliases": [
+        "tratu txarrak haurdunaldian",
+        "etxeko indarkeria haurdun nagoenean",
+        "bikotekideak jotzen nau haurdun nagoela",
+        "bikotekidearen beldurra haurdun",
+        "emaginak tratu txarrei buruz galdetzen du"
+      ],
+      "glance": "Tratu txarrak haurdunaldian hasi edo okertu ohi dira, ez dira inoiz zure errua, eta emaginek modu pribatuan lagun zaitzakete.",
+      "overview": "Etxeko tratu txarrak askotan haurdunaldian hasten dira, eta jada gertatzen ari direnean okertu egin daitezke. Fisikoak, sexualak, emozionalak edo kontrolatzaileak izan daitezke, esaterako telefonoa begiratzea, dirua kontrolatzea edo zita-etara joatea eragoztea.\n\nHaurdunaldiak estres eta mendekotasun berriak ekar ditzake, eta hori norbait kontrolatzeko erabil daiteke. Gertatzen dena dena delako, ez duzu hori eragiteko ezer egin, eta ez da zure errua.\n\nTratu txarrek zure osasunari eta zure haurrarenari eragin diezaiekete. Lesioekin, abortu naturalarekin, jaio-hilarekin, goiz jaiotzearekin eta haur txikiagoarekin lotuta daude, baita antsietatearekin eta aldarte apalarekin ere. Beldurrak ere zailagoa egiten du zeure burua zaintzea. Laguntzak arrisku hauek murriztu ditzake.",
+      "deep": "- **Emaginek ohikotasunez galdetzen dute.** Haurdunaldi aurreko arreta-zerbitzu askok emakume guztiei galdetzen diete segurtasunari buruz, normalean bakarrik. Nahi adina erantzun dezakezu. Esaten duzuna orokorrean konfidentziala da, salbuespenekin zu edo haur bat arrisku larrian bazaudete, eta emaginak azal dezake.\n- **Laguntza pribatua.** Bikotekidea beti zurekin badago, emagin batek bakarrik ikusten saia daiteke. Klinikari batek zerbitzu espezializatuekin ere lotu zaitzake, eta segurtasun-plana egiten lagundu.\n- **Erditu ondoren.** Tratu txarrak jarraitu edo okertu daitezke haurra iristen denean, beraz, merezi du laguntza mantentzea.\n- **Irakurtzeko segurtasuna.** Zure telefonoa edo kontua zelatatzen badute, erabili gailu segurua.",
+      "when_to_see_doctor": "- Esan zure emaginari, medikuari edo erizainari bikotekidearen beldur zarela, min egin dizutela edo kontrolatuta sentitzen zarela. Ez duzu frogarik behar, eta zure erritmoan hitz egin dezakezu.\n- Jaso arreta edozein lesiorengatik, txikia dirudien arren, eta minagatik, odoljarioagatik edo haurraren mugimendu gutxiagorengatik.\n- Etxeko tratu txarren aurkako laguntza-telefono batek entzun eta hurrengo urratsak pentsatzen lagun zaitzake.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Sabelean kolpeak, lepoa estutzea edo hiltzeko mehatxuak.\n- Odoljarioa, likidoa galtzea, etengabeko mina edo haurra askoz gutxiago mugitzea min egin ondoren.\n- Indarkeria okertzen ari da edo arma bat erabili da.\n- Etxera itzultzeko beldur zara, edo zeure buruari min egitea pentsatzen ari zara."
+    },
     "adenomyosis": {
       "title": "Adenomiosia",
       "aliases": [
@@ -22,6 +53,22 @@
       "deep": "Familia-medikuak normalean zure hilekoei buruz galdetuko dizu, eta baliteke sabela kontu handiz ukitzea; barne-azterketa bat proposa dezake, eta emakumezko mediku bat eska dezakezu, edo norbait zurekin egotea. Ekografia batek edo erresonantzia magnetiko batek adenomiosia aurkitzen edo beste kausa batzuk baztertzen lagun dezake.\n\nBadira sintomekin laguntzen duten tratamenduak. Osasun-profesional batek aipa ditzakeen aukeren artean daude DIU hormonala (IUS), umetokiaren barne-geruza mehetzen duena eta hilekoak arinago eta ez hain mingarri egin ditzakeena; beste antisorgailu hormonal batzuk, hala nola pilula konbinatua, progestageno hutsezko pilula (minipilula) edo adabakia; hormonarik gabeko botikak odoljario ugarirako edo minerako; eta, horiek laguntzen ez badute, kirurgia. Metodo hormonalek hilekoak arindu edo geldiarazi ditzaketenez, batzuek pilula atsedenaldi gutxiagorekin edo atsedenaldirik gabe hartzen dute; ikus \"Pilula atsedenaldirik gabe hartzea\".\n\nSabelean beroa jartzeak, TENS gailu batek eta ohiko analgesikoek mina arin dezakete. Denboran zehar zure mina, odoljarioa eta beste sintomak modu sinplean erregistratzeak zuri eta zure medikuari laguntzen dizue gauzak nola doazen eta tratamendu batek funtzionatzen duen ikusten.",
       "when_to_see_doctor": "Merezi du familia-medikuarengana joatea:\n\n- hilekoak mingarriagoak, ugariagoak edo irregularrak bihurtzen badira\n- hileko ugariek zure bizitzari eragiten badiote, edo denbora daramate horrela\n- sexu-harremanetan mina baduzu\n- 3 aste inguru badaramatzazu sabela puztuta sentitzen\n- hilekoen artean edo sexu-harremanen ondoren odola galtzen baduzu\n\nEskatu premiazko hitzordua, edo jarri harremanetan guardiako zerbitzu batekin, pelbiseko mina edo hileko mina bizia bada edo ohi baino okerragoa, eta analgesikoek lagundu ez badute.",
       "red_flags": "- Eskatu **premiazko** laguntza medikoa (jarri harremanetan mediku batekin edo **guardiako zerbitzu batekin**, edo, larria bada, deitu **{{emergency}}** zenbakira / joan ospitaleko larrialdi-zerbitzura) **hainbesteko odoljarioa baduzu non konpresa bat edo gehiago guztiz blaitzen baituzu orduro, segidan ordu gutxi batzuetan**, edo **konortea galtzeko sentsazioa, zorabioa edo arnasestua** baduzu. Odol gehiegi galtzearen seinale izan daitezke."
+    },
+    "after-sexual-assault": {
+      "title": "Sexu-eraso baten ondoren",
+      "aliases": [
+        "sexu-eraso baten ondoren",
+        "bortxatu egin naute",
+        "zer egin bortxaketa baten ondoren",
+        "sexu-erasoaren aurreko laguntza",
+        "bortxaketa-krisiaren zentroa",
+        "azterketa forentsea"
+      ],
+      "glance": "Sexu-eraso bat jasan baduzu, ez da zure errua, eta arreta medikoa eta laguntza jaso ditzakezu orain edo geroago, salatu edo salatu gabe.",
+      "overview": "Gertatu zaizuna ez da zure errua. Edozein erreakzio izan duzula ere, eta edonork egin duela ere, ez duzu inolako gauzarik egin hori merezi izateko. Jende askok blokeatu egiten da, isilik geratzen da edo ezin da mugitu eraso baten unean. Gorputzaren erantzun natural eta automatiko bat da, ez adostasuna.\n\nLehen orduetan eta egunetan, lehen urratsa leku seguru batera joatea da, eta, ahal baduzu, konfiantzazko norbaitengana. Ez dago sentitzeko edo jokatzeko modu zuzenik. Zure erritmoan joan zaitezke, eta zuk erabakitzen duzu zer gertatuko den gero.\n\nOsasun-urrats batzuek denbora-muga dute, beraz, lagungarria da ahal bada laster artatzea. Medikuak, erizainak, sexu-osasuneko zentro batek, larrialdi-zerbitzuak edo sexu-erasoetarako zerbitzu espezializatu batek lesioak aztertu eta trata ditzake, ondorengo antisorgailua eskaini, eta infekzioak antzemateko probak eta prebentziozko tratamendua eskaini. Esposizioaren ondoren GIB hartzeko arriskua murrizten duen medikazioak azkar hasita bakarrik funtzionatzen du, beraz, galdetu horri buruz lehenbailehen. Une hori igaro bada, merezi du artatzea eta laguntza bilatzea oraindik ere.",
+      "deep": "- **Frogak, erabakirik hartu gabe.** Sexu-erasoetarako zerbitzu espezializatu batek lagin forentseak hartu eta gorde ditzake zuk salatu edo ez erabaki bitartean. Ahal baduzu, saiatu aurretik ez garbitzen edo arropa ez aldatzen, baina ordurako egin baduzu ere laguntza jaso dezakezu.\n- **Laguntza.** Bortxaketa-krisiaren eta sexu-erasoen zerbitzuek doako laguntza konfidentziala eskaintzen dute, eta zurekin joan daitezke zita-etara. Ez duzu xehetasun guztiez hitz egin beharrik.\n- **Geroago.** Lo egiteko arazoak, flashbackak, antsietatea edo sentimenduen hotzak ohikoak dira. Laguntza eskuragarri dago asteetara, hilabeteetara edo urteetara.\n- **Irakurtzeko segurtasuna.** Norbaitek zure telefonoa edo kontua zelatatzen badu, erabili gailu edo leku seguru bat.",
+      "when_to_see_doctor": "- Jaso arreta ahal bezain laster, idealki lehen orduetan edo egunetan, ondorengo antisorgailua, GIBaren prebentzioa, infekzio-probak eta lesioak artatzeko.\n- Sexu-erasoetarako zerbitzu espezializatu batek hori guztia leku bakar batean antolatu eta frogak gorde ditzake nahi baduzu, salatu beharrik gabe.\n- Jarri harremanetan mediku edo erizain batekin geroago ere mina, odoljarioa edo infekzioaren zein haurdunaldiaren inguruko beldurra baduzu, edo zure aldarteak edo loak sufritzen badu.\n- Tokiko laguntza-zerbitzu batek edo laguntza-telefono batek ordu guztietan entzun dezake, inolako presiorik gabe.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Odoljario handiak, min bizia edo buruan, lepoan edo sabelean lesioak izateak berehalako arreta behar du.\n- Lepoa estutu zizuten, drogatu zintuzten edo konortea galdu zenuen.\n- Ezin duzula zeure burua seguru mantendu sentitzen duzu edo zeure buruari min egitea pentsatzen ari zara.\n- Eraso egin zizuna zurekin bizi da edo non zauden badaki."
     },
     "alcohol-in-pregnancy": {
       "title": "Alkohola haurdunaldian",
@@ -295,6 +342,21 @@
       "when_to_see_doctor": "- Haur batengatik kezkatuta bazaude, **haurren babeserako zerbitzuekin / gizarte-zerbitzuekin**, **haurrak babesteko laguntza-telefono** batekin edo **familia-medikuarekin, pediatriako erizainarekin edo haurraren ikastetxearekin** jar zaitezke harremanetan aholku eske, konfidentzialtasunez.\n- Galdetzeagatik ez zara \"gehiegi erreakzionatzen\" ari. Hobe da egiaztatzea itxarotea baino.",
       "red_flags": "- Haur bat **berehalako arriskuan** badago edo larri zaurituta badago, jarri harremanetan larrialdi-zerbitzuekin orain: **112** Europar Batasunean (Italia barne), **999** Erresuma Batuan, **911** AEBetan eta Kanadan."
     },
+    "children-and-domestic-abuse": {
+      "title": "Haurrak eta etxeko tratu txarrak",
+      "aliases": [
+        "haurrak eta etxeko tratu txarrak",
+        "haurrak etxean indarkeria ikusten",
+        "nire haurrak tratu txarrak ikusi ditu",
+        "nire seme-alabak tratu txarretatik babestea",
+        "nire haurrari tratu txarren ondoren laguntzea"
+      ],
+      "glance": "Etxeko tratu txarrek haurrei eragiten diete zuzenean min egiten ez zaienean ere. Ez da zure errua, eta laguntza badago zuretzat eta haientzat.",
+      "overview": "Haurrek helduek konturatzen direna baino gehiago nabaritzen dute askotan. Garrasiekin, beldurrarekin edo indarkeriarekin bizitzeak haur batek nola sentitzen eta jokatzen duen eragin dezake, inoiz jo ez bazaizkio ere eta lo dagoen edo gelatik kanpo dagoen arren. Batzuk isil edo antsiosa bihurtzen dira. Batzuek lo egiteko arazoak dituzte, haserre daude edo eskolan zailtasunak dituzte. Beste batzuk ondo daudela dirudi. Haur bakoitzak modu desberdinean erreakzionatzen du.\n\nTratu txarrekin bizi den gurasoa bazara, errua edo epaituko zaituzten beldurra sentitu dezakezu. Mesedez, izan leun zeureekin. Kaltea eragiten duena da erantzule, ez zu. Laguntza bilatzea zure seme-alabak babesteko modu bat da, eta zerbitzu askok familiei laguntzea dute helburu, amak errudun jarri gabe.\n\nHaurrak eta gazteak ere tratu txarrak jasan ditzakete beraiek, eta batzuk tratu txarrak egiten dituen helduak erakartzen edo mehatxatzen ditu. Haur bati zuzenean min egiten zaiola kezkatzen bazaitu, ikusi haurren tratu txarrei buruzko artikulua.",
+      "deep": "Zenbait gauzak haurrei errekuperatzen laguntzen diete.\n\n- **Heldu seguru eta egonkor bat:** Entzuten eta sinesten dien pertsona atseginak aldea handia egiten du.\n- **Hitz zintzo eta sinpleak:** Esan gertatzen ari dena ez dela haien errua eta helduak direla haiek seguru mantentzeaz arduratzen direnak.\n- **Errutina eta lasaitasuna:** Errutina ezagunek, txikiak izanda ere, segurtasuna ematen dute.\n- **Haientzako laguntza:** Eremu askotan etxeko tratu txarrek ukitutako haurrentzako zerbitzuak eta aholkulariak daude, eta eskolek ere lagun dezakete. Haurren laguntza-telefonoek haurrei konfidentzialki hitz egiteko aukera ematen diete.\n\nKontuz segurtasun-planari buruz haurrei esaten zaienarekin, haur txikiek errepika baitezakete. Laguntza-zerbitzu batek aholka dezake nola inplikatu seguru.",
+      "when_to_see_doctor": "- Ikusi mediku, erizain edo osasun-bisitari bat zure haurraren loaren, aldartearen, portaeraren edo osasunaren aldaketek kezkatzen bazaituzte. Lagundu eta bideratu zaitzakete.\n- Etxeko tratu txarren aurkako laguntza-telefono batek konfidentzialki hitz egin dezake zu eta zure seme-alabak nola seguru mantendu.\n- Eskolako erizain batek, irakasle batek edo haurren laguntza-telefono batek haur bati zuzenean lagun diezaioke.",
+      "red_flags": "- Zu edo zure seme-alabak berehalako arriskuan bazaudete, jarri harremanetan {{emergency}} zenbakiarekin.\n- Zure seme-alabei min egiteko edo kentzeko, edo zu hiltzeko mehatxuak.\n- Haur bati min egin diote, edo etxera joateko beldur da.\n- Haur batek larritasun-seinale larriak, autolesioak erakusten ditu, edo desagertu nahi duela hitz egiten du.\n- Haurrak mezuak pasatzeko, zu zelatatzeko erabiltzea, edo zuregandik urrun mantentzea."
+    },
     "coercive-control": {
       "title": "Kontrol hertsatzailea",
       "aliases": [
@@ -491,6 +553,39 @@
       "when_to_see_doctor": "Jarri harremanetan familia-medikuarekin edo medikuarekin berehala (edo farmazialariarekin, zure inguruan zerbitzu hori badago), baldin eta:\n\n- zistitisa duzula uste baduzu eta haurdun zaude\n- gizona, haurra edo adinekoa bazara\n- diabetesa, immunitate-sistema ahulduta edo gernu-hodia baduzu\n- pixan odola ikusten baduzu\n- sabel azpian edo bizkarrean mina baduzu\n- sintomak azkar okertzen ari badira edo egun pare baten buruan hobetu ez badira\n- infekzioak behin eta berriz izaten badituzu, adibidez sei hilabetean bi\n\nZenbait lekutan, farmazialari batek haurdun ez dauden emakume helduen infekzio xume bat balora eta lagun dezake. Galdetu zer dagoen eskuragarri zure inguruan.",
       "red_flags": "- Jaso berehalako laguntza medikoa, guardiako medikuarengana edo larrialdietara joanda, gernu-sintomekin batera **sukar handia, dardarak edo bizkarreko edo saihetseko mina** baduzu. Giltzurrunetako infekzio baten seinaleak izan daitezke.\n- Deitu **{{emergency}}** zenbakira edo joan larrialdietara zu edo zurekin dagoen norbait **nahasita, oso logaleturik edo hitz egiteko arazoekin** badago."
     },
+    "digital-abuse": {
+      "title": "Tratu txar digitala eta telefonoaren zelatatzea",
+      "aliases": [
+        "norbait nire telefonoa jarraitzen ari da",
+        "bikotekideak nire mezuak irakurtzen ditu",
+        "stalkerware",
+        "aztarnari ezkutua",
+        "kokapenaren jarraipena",
+        "spyware telefonoan",
+        "bikotekideak nire telefonoa begiratzen du"
+      ],
+      "glance": "Tratu txar digitala telefonoak, kontuak eta aztarnariak erabiltzea da zu zelatatzeko, kontrolatzeko edo beldurtzeko, eta ez da inoiz zure errua.",
+      "overview": "Tratu txar digitalak esan nahi du norbaitek teknologia erabiltzen duela zu zelatatzeko edo kontrolatzeko. Zure mezuak irakurtzea, zure pasahitzak jakitea, zure kokapena jarraitzea edo zure telefonoa ikusteko eskatzea izan daiteke. Gailu batean spyware-a ere izan daiteke, edo poltsa edo kotxe batean ezkutatutako aztarnari txiki bat.\n\nAskotan harreman batean gertatzen da, edo amaitu ondoren. Zelatatzea portaera kontrolatzailearen forma bat da, eta jazarpenaren parte izan daiteke. Ez duzu zuk eragin, eta ez duzu frogarik behar \"nahikoa larria\" dela serio hartzeko.\n\nSeinaleak izan daitezke tratu txarra egiten duenak kontatu ez dizkiozun gauzak jakitea, telefono bat berotzen dena edo bateria azkar galtzen duena, edo zuk aukeratu ez dituzun kontu partekatuak edo kokapen partekatua. Hauetako batek bakarrik ez du ezer frogatzen, baina elkarrekin merezi dute oharkabean ez pasatzea.",
+      "deep": "- **Pentsatu segurtasunean jardun aurretik.** Norbaitek zure telefonoa zelatatzen badu, bilaketa bat edo aplikazio berri bat ikus dezake. Erabili hark iritsi ezin duen gailu bat, esaterako lagun baten telefonoa edo ordenagailu publiko bat, honi buruz irakurtzeko.\n- **Spyware-a kentzeak pertsonari abisua eman diezaioke.** Zelatatze-aplikazio bat ezabatzen baduzu edo pasahitz bat aldatzen baduzu, konturatu daiteke, eta batzuek haserre edo kontrol handiagoz erreakzionatzen dute. Etxeko tratu txarren aurkako laguntza-telefono batek noiz eta nola egin erabakitzen lagun zaitzake.\n- **Urrats txikiek lagun dezakete.** Desaktibatu zuk aukeratu ez zenuen kokapen-partekatzea, berrikusi zure kontuetan zer gailutan hasita dagoen saioa, eta erabili hark ezagutzen ez duen helbide elektroniko berri bat. Egin hori seguru sentitzen zarenean bakarrik.\n- **Aztarnari ezkutuak.** Zure gauzetan edo ibilgailuan zerbait ezkutatuta dagoela uste baduzu, tokiko laguntza-zerbitzu batek edo poliziak egiaztatzen lagun zaitzake.\n- **Gorde erregistro bat.** Datak eta pantaila-argazkiak lagungarriak izan daitezke geroago. Gorde itzazu beste pertsonak ikusten ez duen leku batean.",
+      "when_to_see_doctor": "- Etxeko tratu txarren aurkako laguntza-telefono batek edo tokiko laguntza-zerbitzu batek gailuak egiaztatzen eta urrats seguruak planifikatzen lagun zaitzake, presiorik gabe. Ikusi \"Non lortu laguntza\" artikulua.\n- Familia-medikuak edo aholkulari batek lagun zaitzake etengabeko zelatatzeak antsiosa, lorik gabe edo urduri utzi bazaitu.\n- Baliteke poliziari kontatu nahi izatea, zure erritmoan. Ez duzu gaur erabaki beharrik.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Zuri edo besteei min egiteko mehatxuak, edo irudi pribatuak partekatzekoak.\n- Norbait zu zauden lekura azaltzen da inori esan ez diozunean.\n- Haserrea edo indarkeria pasahitz bat aldatu edo aplikazio bat ezabatu duzula jakitean.\n- Zelatatzea okertzen da joaten saiatu ondoren.\n- Armak, lepoa estutzea edo indarkeria areagotzea, edo haurdunaldian tratu txarrak."
+    },
+    "drink-spiking": {
+      "title": "Edarian drogak edo alkohola sartzea (drink spiking)",
+      "aliases": [
+        "edarian drogak",
+        "nire edarian zerbait bota dute",
+        "edari drogatua",
+        "orratzarekin drogatzea",
+        "bortxaketa-droga",
+        "drink spiking"
+      ],
+      "glance": "Edarian drogak edo alkohola sartzeak esan nahi du norbaitek zure ezagutzarik gabe alkohola edo droga gehitzen diola zure edariari, edo injekzioa jartzen dizula; ez da inoiz zure errua, eta proba denbora-mugatua da.",
+      "overview": "Zure edarian droga edo alkohol gehiago sartzen dutenean edo injekzioa jartzen dizutenean gertatzen da, zuk jakin gabe. Delitua da, eta egiten duena da erantzule, ez gertatzen zaiona.\n\nEdari bati begiratuta edo usainduta ezin da jakin. Seinaleak oso mozkortuta egotearen antzekoak izan daitezke: bat-bateko logura edo zorabioa, ibiltzeko edo hitz egiteko zailtasuna, goragalea, ikusmen lausoa, nahasmena, haluzinazioak edo memoria-hutsuneak. Edandako alkoholak azalduko lukeena baino askoz gehiago eragiten badizu, serio hartu. Marka txiki bat edo ubeldura batek orratz bidezko drogatzea adieraz dezake.\n\nZuri edo lagun bati gertatzen bazaizue, utzi edaten, esan konfiantzazko norbaiti edo langile bati, eta joan leku seguru batera konfiantzazko norbaitekin. Ez joan bakarrik edo ondo ezagutzen ez duzun norbaitekin. Geratu gaizki dagoela dirudien lagun batekin, eta ez utzi bakarrik.",
+      "deep": "- **Bilatu laguntza medikoa.** Zu edo lagun bat oso logaleta bazaudete, esnatu ezin bada, botaka egiten baduzue, arnasa hartzeko arazoak badituzue edo haluzinazioak badituzue, bilatu berehalako laguntza.\n- **Probek denbora-muga dute.** Droga askok orduetan edo egun gutxitan uzten dute gorputza, beraz, pixa- edo odol-lagina ahalik eta azkarren hartu behar da. Baliteke larrialdi-zerbitzuek ohiko proba egiten ez izatea, beraz, galdetu nork antola dezakeen, esaterako poliziak edo sexu-erasoetarako zerbitzu batek.\n- **Eraso bat jasan duzula uste baduzu,** ikusi sexu-eraso baten ondoko arretari buruzko artikulua. Arreta jaso eta frogak gorde ditzakezu salatu gabe.\n- **Orratz bidezko drogatzea.** Garbitu eremua urarekin eta xaboiarekin, estali, eta bilatu aholku medikoa azkar, prebentziozko tratamendua eskaini baitaiteke.",
+      "when_to_see_doctor": "- Bilatu aholku medikoa laster drogatu zaituztela uste baduzu, hobeto sentitzen bazara ere.\n- Galdetu pixa- edo odol-proba ahalik eta lasterren egiteari buruz, eta sexu-erasoa jasan izan baduzu arretari buruz.\n- Ikusi mediku edo erizain bat memoria-hutsuneak badituzu eta gertatutakoaz kezkatuta bazaude, edo lesioez, infekzioaz edo haurdunaldiaz.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Oso logura egotea, esnatu ezin izatea, edo arnasketa motela edo zaila izateak larrialdi-laguntza behar du.\n- Krisiak, bularreko mina edo bihotz-taupada oso azkarra.\n- Ez utzi inoiz bakarrik konortea galtzen ari den edo ibili ezin duen lagun bat.\n- Drogatuta zeundela eraso egin zizutela uste duzu."
+    },
     "economic-abuse": {
       "title": "Indarkeria ekonomikoa",
       "aliases": [
@@ -538,6 +633,22 @@
       "deep": null,
       "when_to_see_doctor": "- Denbora garrantzitsua denez, ez itxaron: farmazialari batek larrialdiko pilula azkar eman diezazuke, eta sexu-osasuneko klinika batek edo familia-medikuak DIUa jar dezake.\n- Larrialdiko antisorgailuak haurdunaldia saihesten du, ez infekzioak. Sexu-transmisiozko infekzioren bat izateko aukerarik badago, sexu-osasuneko klinika batek probei buruzko aholkua eman diezazuke.\n- Ondoren hilekoa egun batzuk baino gehiago atzeratzen bada, edo ohikoaren oso desberdina bada, merezi du haurdunaldi-test bat egitea eta osasun-profesional batekin hitz egitea.",
       "red_flags": null
+    },
+    "emotional-abuse": {
+      "title": "Tratu txar emozionala",
+      "aliases": [
+        "bikotekideak etengabe gutxiesten nau",
+        "gaslighting",
+        "isiltasun zigorra",
+        "bikotekideak umiliatua",
+        "ezertarako balio ez dudala sentitzen dut harremanean",
+        "tratu txar psikologikoa"
+      ],
+      "glance": "Tratu txar emozionala irain, umiliazio eta manipulazio-eredu bat da, zure konfiantza higatzen duena, eta benetako tratu txarra da.",
+      "overview": "Tratu txar emozionala zure sentimenduei, autoestimuari eta errealitate-sentsazioari kalte egiten dien portaera-eredu bat da. Etengabeko irainak izan daitezke, besteen aurrean barre egitea, edo guztiagatik errua botatzea. Beste forma batzuk dira isiltasun zigorra, uzteko mehatxuak edo gaslighting-a, hau da, gogoratzen duzuna edo sentitzen duzuna gaizki dagoela esatea.\n\nBakartu ere egin zaitzake, lagunak eta familia etsai bihurtuz, edo beste inork ez zintuzkeela nahi sentiaraziz. Baliteke markarik ez egotea, beraz, erraza da zeure buruarekin zalantza egitea. Baina kontatzen da.\n\nKontrol hertsatzailea lotutako baina desberdina den ideia da. Zure eguneroko bizitzaren gaineko kontrol-eredu zabalagoa da, esaterako dirua, mugimenduak eta kontaktua. Tratu txar emozionala horren parte izan daiteke, baina bakarrik ere existitu daiteke.",
+      "deep": "Denborarekin, tratu txar emozionalak antsiosa, nekatuta, lotsatuta edo zure iritzia zalantzan utz zaitzake. Etengabe barkamena eska dezakezu, kontu handiz ibili, edo maite dituzun pertsonekin harremana galdu. Egoera zail baten erreakzio normalak dira. Ez dira ahultasun seinaleak.\n\nAskotan zikloetan doa. Krudeltasunaren ondoren berotasuna, barkamenak edo promesak etor daitezke, eta horrek eredua ikustea zailagoa egiten du. Gauzak aldatuko direla itxaroteak giza izaera du.\n\nEz duzu gaur ezer erabaki beharrik. Honetan trebatutako norbaitekin hitz egiteak eredua argi ikusten eta nahi duzuna pentsatzen lagun zaitzake, zure erritmoan. Zure telefonoa zelatatzen ahal badute, erabili haiek iritsi ezin duten gailu bat.",
+      "when_to_see_doctor": "- Etxeko tratu txarren aurkako laguntza-telefono batek edo tokiko laguntza-zerbitzu batek epaitu gabe entzun eta zure aukerak azal ditzake. Ikusi \"Non lortu laguntza\".\n- Familia-medikuak edo aholkulari batek laguntza eman dezake aldarte apalarekin, antsietatearekin, lo gaizki egitearekin edo nekearekin, eta hitz egiteko leku pribatua eskaini.\n- Konfiantzazko lagun batek ere lagun zaitzake. Ez duzu dena batera azaldu beharrik.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Zu hiltzeko, zuri min egiteko edo zure seme-alabak kentzeko mehatxuak.\n- Edozein indarkeria fisiko, lepoa estutzea, edo armak dituen bikotekidea.\n- Okertzen edo sarriagotzen ari diren tratu txarrak, edo haurdunaldian hasi edo hazi direnak.\n- Joatea, besteak ikustea edo laguntza lortzea eragoztea.\n- Zeure buruari min egiteko pentsamenduak. Jarri harremanetan {{emergency}} zenbakiarekin edo konfiantzazko norbaitekin orain."
     },
     "endometriosis": {
       "title": "Endometriosia",
@@ -600,6 +711,23 @@
       "deep": null,
       "when_to_see_doctor": "- Galdetu zure **emaginari** ariketa aerobikoko programa berri bati ekin aurretik, edo osasun-arazoren bat edo haurdunaldiari buruzko kezkaren bat baduzu.\n- **Gelditu eta eskatu aholkua** ariketa egiten ari zarela gaizki sentitzen bazara, zorabioa edo arnasestu handia baduzu, edo minik, odoljariorik edo uzkurdurarik baduzu.",
       "red_flags": null
+    },
+    "female-genital-mutilation": {
+      "title": "Emakumeen genitalen ebakitzea (FGM)",
+      "aliases": [
+        "FGM",
+        "emakumeen genitalen ebaketa",
+        "emakumeen zirkunzisioa",
+        "txikitan ebakia",
+        "infibulazioa",
+        "desinfibulazioa",
+        "nire alaba FGMtik babestea"
+      ],
+      "glance": "FGM emakumeen genitalak medikuntzakoak ez diren arrazoiengatik ebaki edo aldatzea da. Ez du osasun-onurarik, eta laguntza arretatsu eta konfidentziala badago.",
+      "overview": "Emakumeen genitalen ebaketak, emakumeen genitalen mozketa ere deitua, genitalak nahita ebaki, zauritu edo aldatzea esan nahi du, medikuntzakoak ez diren arrazoiengatik. Munduko Osasun Erakundeak lau motatan sailkatzen du, kanpoko ehun genitalaren zati bat kentzetik, baginaren irekiera estutzera (infibulazioa), beste praktika kaltegarriak, esaterako zulatzea edo erretzea.\n\nFGM izan duten emakume askori txikitan ebaki zieten, askotan familiak tradizio bati jarraituz. Ez da zuk aukeratu zenuen zerbait, eta ez zara errudun. Gauza asko sentitu ditzakezu horri buruz, eta guztiak dira baliozkoak.\n\nFGMk ez du osasun-onurarik. Emakume batzuek arazo gutxi dituzte, baina beste batzuek minarekin, orbain-ehunarekin, gernu- edo baginako infekzioekin, sexu mingarriarekin edo hilekoa zailarekin bizi dira. Osasun mentalari ere eragin diezaioke, antsietatea, aldarte apala edo sufrimendua eraginez.",
+      "deep": "Haurdun bazaude edo haurdun geratzeko asmoa baduzu, esan zure emaginari edo medikuari. Zerbitzu askok FGMri buruz adeitasunez eta epaitu gabe galdetzen dute, zuretzat eta zure haurrarentzat arreta segurua planifikatu ahal izateko. FGMk erditzean eta jaiotzean zailtasunak izateko aukera handitu dezake, eta plangintza onak laguntzen du.\n\nProzedura txiki batek, desinfibulazioa (baginaren irekiera estutzen duen orbain-ehuna irekitzea) deitzen denak, ireki dezake. Ez du kendutakoa berreskuratzen, baina mina arindu, pixa egitea errazago egin, eta azterketak eta erditzea seguruagoak egin ditzake. Normalean klinika batean egiten da, idealki haurdun geratu aurretik, nahiz eta haurdunaldian ere egin daitekeen.\n\nAlaba edo beste neska baten inguruan kezkatuta bazaude, babestu dezakezu. Hitz egin mediku, erizain edo haurrak babesteko zerbitzu batekin konfidentzialki. Leku askotan FGM haurren aurkako tratu txar mota eta delitutzat jotzen da. Hitz egiten duzun pertsonak neskak seguru mantentzeko eta familiei laguntzeko daude.",
+      "when_to_see_doctor": "- Ikusi mediku, erizain edo emagin bat mina, infekzio errepikatuak, pixa egiteko zailtasuna, sexu mingarria edo FGMrekin lotutako sufrimendua baduzu. Klinika espezializatuak daude leku askotan.\n- Esan emaginari edo medikuari haurdunaldiaren hasieran, zure arreta planifikatu ahal izateko.\n- Neska bat arriskuan dagoela kezkatzen bazaitu, haurrak babesteko zerbitzu batek edo laguntza-telefono batek konfidentzialki aholkatu zaitzake.",
+      "red_flags": "- Berehalako arriskuan bazaude, edo neska bat ebakitzeko zorian badago, jarri harremanetan {{emergency}} zenbakiarekin.\n- Neska bat atzerrira eramaten ari dira \"ekitaldi berezi\" baterako edo familia-ekitaldi baterako.\n- Odoljario handiak, sukarra, min bizia, edo pixa egin ezin izatea edozein ebakitzeren ondoren.\n- Haurdun zaude, FGM izan duzu, eta ez diozu zure arreta-taldeari esan.\n- Bat-bateko beldurra, atzera egitea, edo ibiltzeko edo esertzeko zailtasuna bidaia batetik itzuli berri den neska batengan."
     },
     "fertile-window": {
       "title": "Leiho emankorra",
@@ -706,6 +834,22 @@
       "deep": null,
       "when_to_see_doctor": "- Jarraibide orokorrak dira, ez dieta zorrotza: zuretzat zer den segurua galdetu nahi baduzu, edo elikadura-behar berezirik baduzu, zure **emaginak** zurekin azter dezake.\n- \"Saihestu\" zerrendako zerbait jan baduzu, saiatu larritu gabe; esan zure emaginari kezkatuta bazaude edo gaizki sentitzen bazara.",
       "red_flags": null
+    },
+    "forced-marriage": {
+      "title": "Behartutako ezkontza",
+      "aliases": [
+        "behartutako ezkontza",
+        "ezkontzera behartua",
+        "ohorean oinarritutako tratu txarrak",
+        "ezkontza itunduta edo behartua",
+        "atzerrira eramana ezkontzeko",
+        "familiak ezkontzera behartzen nau"
+      ],
+      "glance": "Behartutako ezkontza pertsona batek edo bik askatasunez onartzen ez dutena da. Tratu txarra da, eta laguntza konfidentziala badago.",
+      "overview": "Ezkontza itundu batean, familiek bi pertsona aurkezten lagun dezakete, baina biak libre dira baietz edo ezetz esateko. Behartutako ezkontza batean, pertsona batek edo bik ez dute onartzen, edo presionatzen, mehatxatzen edo aukerarik ez dutela sentiarazten zaie. Presioa familiatik edo komunitatetik etor daiteke, eta xantaia emozionala, mehatxuak, indarkeria edo lagunengandik bereiztea izan ditzake.\n\nBehartutako ezkontza askotan \"ohorean\" oinarritutako tratu txarrekin lotuta dago, familiaren ospea babestearen izenean kaltea norbait kontrolatzeko erabiltzen denean. Honek zelatatzea, eskolatik edo lanetik urruntzea, edo norekin hitz egiten duzun edo nor maite duzunagatik mehatxatzea barne har dezake.\n\nZenbait pertsona atzerrira eramaten dituzte \"oporretara\" edo familia-ekitaldi batera, eta gero ezkontzera behartzen dituzte. Familiari zer gertatuko zaion beldur izan zaitezke ezetz esaten baduzu. Beldur hori erreala da, eta ez da zure errua. Zeure bizitza aukeratu nahi izatea ez da traizio bat.",
+      "deep": "Ez duzu gaur ezer erabaki beharrik. Behartutako ezkontzarako eta ohorean oinarritutako tratu txarretarako laguntza-telefono espezializatuak konfidentzialak dira, eta ulertzen dute zein zaila den presioa egiten dizutenak maite dituzun pertsonak direnean.\n\n- **Atzerrira eraman zaitzaketela uste baduzu:** Esan konfiantzazko norbaiti, esaterako irakasle, mediku, erizain edo lagun bati, bidaiatu aurretik. Eskatu data eta nora zoazen idatzita gordetzeko.\n- **Gorde dokumentuak seguru:** Pasaportea, NANa eta jaiotza-agiria garrantzitsuak dira. Ahal baduzu, gorde kopiak edo argazkiak etxetik kanpoko konfiantzazko norbaitekin.\n- **Mantendu laguntza lortzeko modu bat:** Gorde laguntza-zerbitzu baten zenbakia leku pribatu batean, eta gogoratu telefono edo kontu bat zelatatua izan daitekeela.",
+      "when_to_see_doctor": "- Mediku, erizain edo emagin batek konfidentzialki entzun eta zerbitzu espezializatuekin lot zaitzake. Ez zaituzte juzgatuko.\n- Behartutako ezkontzaren edo etxeko tratu txarren aurkako laguntza-telefono batek zure aukerak aztertu ditzake, zure erritmoan, eta segurtasunerako planifikatzen lagundu.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Indarkeriarekin edo heriotzarekin mehatxatzen zaituzte, edo atzerrira eramango zaituztela, uko egiten baduzu.\n- Zure pasaportea edo dokumentuak kendu dizkizute, edo etxetik irtetea galarazten dizute.\n- Atzerrirako bidaia bat planifikatuta dago eta ezkontzera behartuko zaituztela uste duzu.\n- 18 urte baino gutxiago dituzu eta ezkontzera presionatzen zaituzte."
     },
     "fsh": {
       "title": "Folikulu-hormona estimulatzailea (FSH)",
@@ -834,6 +978,22 @@
       "when_to_see_doctor": "- Onartu umetoki-lepoko azterketarako gonbidapenak, eta galdetu zure medikuari ez bazaude ziur noiz dagokizun.\n- Galdetu zure medikuari edo eskolako osasun-zerbitzuari GPB txertoari buruz, hartu ez baduzu eta ez bazaude ziur egokia zaren.\n- Joan sexu-osasuneko zentro batera edo medikuarengana genitalen edo uzkiaren inguruan bultzadak edo hazkundeak nabaritzen badituzu.\n- Joan medikuarengana hilekoen artean, sexuaren ondoren edo menopausiaren ondoren odoljarioa baduzu, edo ezohiko isuria.",
       "red_flags": null
     },
+    "image-based-abuse": {
+      "title": "Irudietan oinarritutako tratu txarrak eta sextortion",
+      "aliases": [
+        "norbaitek nire argazki biluziak partekatu ditu",
+        "nire argazkiak ateratzeko mehatxua",
+        "mendeku-pornoa",
+        "deepfake niri buruzkoa",
+        "sextortion xantaia",
+        "baimenik gabeko argazki intimoak"
+      ],
+      "glance": "Baimenik gabe irudi intimoak partekatzea, edo partekatzeko mehatxua egitea, tratu txarra da, eta errua egiten duenarena bakarrik da.",
+      "overview": "Irudietan oinarritutako tratu txarrak esan nahi du irudi edo bideo intimoak zure baimenik gabe partekatzen direla, edo partekatzeko mehatxua egiten dela. Irudiak konfiantzaz bidali izan daitezke, zuk jakin gabe atera, edo faltsutu. Editatutako eta AIak sortutako \"deepfake\" irudiak benetakoak ematen dezakete, zuk inoiz parte hartu ez baduzu ere.\n\nSextortion-a da norbaitek irudiak partekatzeko mehatxua egiten duenean, irudi gehiago, dirua edo beste zerbait bidaltzen ez baduzu. Bikotekide, bikotekide ohi edo sarean ezagutu duzun ezezagun baten partetik etor daiteke.\n\nArgazki pribatu bat bidaltzea ez zen inoiz gaizki egon. Partekatzea bai. Ez zara errudun, eta laguntza merezi duzu. Jende askok lotsa, izua edo beldurra sentitzen du. Sentimendu hauek ohikoak dira, eta laguntza badago.",
+      "deep": "- **Ez ordaindu eta ez bidali gehiago.** Ordaintzeak gutxitan amaitzen ditu mehatxuak, eta askotan eskakizun gehiago ekartzen ditu.\n- **Gorde frogak.** Atera pantaila-argazkiak mezuen, erabiltzaile-izenen, estekena eta datena, ezer ezabatu aurretik. Gorde leku pribatu batean.\n- **Gelditu kontaktua ahal baduzu.** Pertsona blokea dezakezu frogak gorde ondoren. Egin hori seguru sentitzen zarenean bakarrik.\n- **Salatu plataformari.** Zerbitzu gehienek baimenik gabe partekatutako irudi intimoak salatzeko eta kentzeko eskatzeko modua dute. Laguntza-zerbitzuek hori egiten lagun zaitzakete.\n- **Norbaiti kontatu diezaiokezu.** Konfiantzazko lagun batek, laguntza-telefono batek edo poliziak lagun zaitzakete. Zuk aukeratzen duzu erritmoa.\n- **Kontuz norbaitek zure telefonoa ikus dezakeen.** Pertsonak zure gailuak kontrolatzen edo zelatatzen baditu, irakurri honi buruz leku seguru batean.",
+      "when_to_see_doctor": "- Etxeko tratu txarren edo sexu-indarkeriaren aurkako laguntza-zerbitzu batek kentzeari, frogei eta salaketari buruz gida zaitzake, doan eta konfidentzialki.\n- Familia-medikuak edo aholkulari batek lagun zaitzake honek zure loari, aldarteari edo segurtasun-sentsazioari eragin badio.\n- Poliziari salatu diezaiokezu. Zure erabakia da, eta lehenik laguntza eska dezakezu.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Zuri min egiteko mehatxuak, edo irudiak familiari, lanari edo eskolari partekatzekoak.\n- Dirua edo irudi gehiago eskatzea, eskaera hazten joatea.\n- Zeure buruari min egiteko pentsamenduak. Jarri harremanetan {{emergency}} zenbakiarekin edo konfiantzazko norbaitekin orain bertan.\n- Pertsona bikotekide edo bikotekide ohi bat da, indarkeriazkoa ere bada, jazartzen zaitu edo kontrolatzen zaitu.\n- Haurdun zaude, edo irudiek 18 urte azpiko norbait dute."
+    },
     "iron-deficiency-anaemia": {
       "title": "Burdin-gabeziaren anemia",
       "aliases": [
@@ -848,6 +1008,22 @@
       "deep": "Medikuak, normalean, zure hilekoei, elikadurari eta osasun-historiari buruz galdetuko dizu, eta odol-analisi bat antolatuko du, odol-zenbaketa osoa deritzona, odol-globulu gorriak aztertzen dituena. Arrazoia argi ez badago, ezkutuko odola bilatzeko gorotz-lagin bat aztertu dezake edo espezialista batengana bidali. Hileko ugariak badira atzean, haiek tratatzeak lagun dezake, beraz, aipatu zure hilekoak zenbat diren.\n\nTratatu gabe uzten bada, anemiak bihotza estutu dezake, eta haurdunaldian erditzearen inguruko arriskuak handitu ditzake; beraz, merezi du aztertzea.",
       "when_to_see_doctor": "Eskatu hitzordu ez-presazkoa familia-medikuarekin edo medikuarekin maiz nekatuta, arnasestuka edo zurbil sentitzen bazara, bereziki hilekoak ugariak badira edo haurdun zaudenean edo haurdun geratzeko asmoa duzunean. Mesedez, ez hasi burdin-osagarriak zeure kabuz proba egin aurretik, medikuak benetan zerk eragiten dituen sintomak egiazta dezakeelako.",
       "red_flags": "- Jaso berehalako laguntza medikoa, guardiako medikuarengana edo larrialdietara joanda, **bularreko mina, ahulduak edo arnasestu larria** badituzu. Deitu **{{emergency}}** zenbakira larria bada."
+    },
+    "leaving-an-abusive-relationship": {
+      "title": "Tratu txarreko harreman bat uztea",
+      "aliases": [
+        "tratu txarreko harreman bat uztea",
+        "nola utzi bikotekidea",
+        "segurtasunez joatea",
+        "uzteko planifikatzea",
+        "tratu txarra utzi ondoren",
+        "ez nago prest uzteko"
+      ],
+      "glance": "Uztea urrats handia da eta zure erabakia da. Zerbitzu espezializatu batekin planifikatzeak seguruagoa egin dezake, eta ondo dago prest ez egotea.",
+      "overview": "Jende askok geratu egiten da, edo itzuli, zentzuzkoak diren arrazoiengatik: maitasuna, beldurra, dirua, seme-alabak, etxebizitza, edo gauzak aldatuko diren itxaropena. Denbora behar izatea ez da ahultasuna, eta ez da inoiz zure errua. Zuk erabakitzen duzu ea eta noiz, eta inork ez luke presionatu behar.\n\nLagungarria da jakitea utzi aurreko eta ondorengo denbora arriskutsuena izan daitekeela. Tratu txarra egiten duen bikotekideak kontrola galtzen ari dela senti dezake eta mehatxugarriagoa bihurtu. Hori ez da tranpan sentitzeko arrazoi bat. Planifikatzeko arrazoi bat da, hori egunero egiten duten pertsonekin.\n\nEtxeko tratu txarren aurkako laguntza-telefonoek bezalako zerbitzuek zure egoera konfidentzialki aztertu dezakete, jarduteko presiorik gabe. Kontuz norbaiti kontatzean, pertsonak nora zoazen jakin ez dezan.",
+      "deep": "Uztea erabakitzen baduzu, urrats txikiek lagun dezakete. Ikusi ere segurtasun-plana egiteari buruzko artikulua.\n\n- **Dokumentuak:** Pasaporteak, NANak, jaiotza-agiriak, banku- eta prestazio-datuak. Gorde kopiak edo argazkiak konfiantzazko norbaitekin.\n- **Dirua:** Ahal baduzu, gorde diru pixka bat edo ireki pertsonak ikusten ez duen kontu bat.\n- **Poltsa:** Eduki ezinbestekoak prest leku seguru batean: sendagaiak, giltzak, kargagailua, arropa, eta haurrentzako gauzak.\n- **Haurrak:** Pentsatu nora joango diren eta zer esango duzun. Laguntza-zerbitzu batek aholkatu dezake nola mantendu seguru.\n- **Telefonoak eta kontuak:** Biak zelatatuak izan daitezke. Erabili gailu segurua ahal duzunean, eta aintzat hartu partekatutako kokapenak eta kontuak.\n\nPrest ez bazaude, plan isil bat egin dezakezu oraindik, edo zenbaki bat eskura gorde prest zaudenerako.",
+      "when_to_see_doctor": "- Mediku edo erizain batek lesioak erregistratu, zure osasuna tratatu eta zerbitzu espezializatuekin lot zaitzake.\n- Etxeko tratu txarren aurkako laguntza-telefono batek planifikatzen, etxebizitza segurua aurkitzen eta zure aukerak zure erritmoan ulertzen lagun zaitzake.\n- Ikusi mediku edo aholkulari bat apal, antsiosa sentitzen bazara edo lo egiteko zailtasunak badituzu, uzten ari zaren bitartean edo ondoren.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Zu, zure seme-alabak edo beraiek hiltzeko mehatxuak uzten baduzu.\n- Lepoa estutzea edo itotzea, armak, edo okertzen ari den indarkeria.\n- Joan ondoren jarraitua, zelatatua edo behin eta berriz kontaktatua izatea.\n- Haurdun zaude, edo haur bat izan berri duzu, eta tratu txarrak areagotzen ari dira."
     },
     "lh": {
       "title": "Hormona luteinizatzailea (LH)",
@@ -1019,6 +1195,39 @@
       "deep": null,
       "when_to_see_doctor": "Jarri harremanetan zure emaginarekin, familia-medikuarekin edo guardiako mediku batekin:\n\n- 24 orduz ezin baduzu janaririk edo edaririk barruan eutsi, dena gora botatzen baduzulako\n- gernu oso iluna baduzu, edo 8 ordu baino gehiagoan pixarik egin ez baduzu\n- oso ahul sentitzen bazara, edo zutitzean zorabioa edo konortea galtzeko sentsazioa baduzu\n- sabeleko mina edo sukarra baduzu, edo odola gora botatzen baduzu\n- pisua galtzen ari bazara",
       "red_flags": "- Likidoak barruan ezin eusteak (edan eta dena gora botatzeak), gernu oso ilunarekin edo gernurik gabe, deshidratatzen ari zarela esan dezake (haurdunaldiko goragale larriak): **jarri harremanetan zure emaginarekin, familia-medikuarekin edo guardiako mediku batekin egun berean**, baliteke tratamendua behar izatea okerrera egin ez dezan."
+    },
+    "online-dating-safety": {
+      "title": "Sareko ligatzeko segurtasuna",
+      "aliases": [
+        "nire hitzordua segurua al da",
+        "maitasun-iruzurra",
+        "catfishing",
+        "ligatzeko aplikazio bateko norbaitekin elkartzea",
+        "seinale gorriak sarean ligatzean",
+        "norbaitek dirua eskatzen dit sarean"
+      ],
+      "glance": "Sarean jendea ezagutzea ederra izan daiteke, eta ohitura sinple batzuek seguru eta kontrolean egoten lagun zaitzakete.",
+      "overview": "Harreman on asko sarean hasten dira. Ohitura batzuek seguruagoa egiten dute, eta hemen ezerk ez du esan nahi guztiekin susmagarria izan behar duzunik. Baimena duzu poliki joateko, iritzia aldatzeko eta edonoiz joateko.\n\nBatzuetan, txatetan abisu-seinaleak izan daitezke oso azkar doan norbait, egun gutxian \"maite zaitut\" esaten duena, edo bideo-deiak saihesten dituena. Beste batzuk istorio kontraesankorrak dira, beste aplikazio batera pasatzeko presioa, eta dirua eskatzen duten istorio tristeak. Maitasun-iruzurrak konfiantza eraikitzen du lehenik, eta gero dirua eskatzen du. Benetako sentimenduak ez dira hori bidaltzeko arrazoi bat.\n\nPresioa, errua edo haserrea ezetz esaten duzunean ere seinaleak dira. Zure mugak arrazoi nahikoa dira.",
+      "deep": "- **Hartu zure denbora sarean.** Elkartu aurretik bideo-dei batek lagun dezake pertsona esaten duena den ikusten.\n- **Mantendu pribatua pribatu.** Itxaron zure helbidea, lantokia edo eguneroko ohiturak partekatu aurretik. Kontuz argazki intimoekin, gaizki erabil daitezkeelako.\n- **Elkartu leku publikoan.** Aukeratu leku jendetsua, eta antolatu zeure joan-etorria.\n- **Esan lagun bati.** Partekatu norekin, non eta noiz elkartuko zaren, eta adostu ordu bat zeure berri emateko. Partekatu zure kokapena zuzenean nahi baduzu.\n- **Fidatu zure sentsazioaz.** Zerbait gaizki dagoela sentitzen baduzu, joan zaitezke. Ez diozu azalpenik zor inori.\n- **Zaindu zure edaria eta zure gauzak.** Egon adi, eta gaizki edo bitxiki logura sentitzen baduzu, eskatu laguntza.\n- **Ez bidali inoiz dirurik** pertsonalki ezagutu ez duzun norbaiti.",
+      "when_to_see_doctor": "- Laguntza-telefono batek edo tokiko laguntza-zerbitzu batek entzun dezake hitzordu batek edo sareko kontaktu batek ez-seguru, presionatuta edo kontrolatuta sentiarazi bazaitu.\n- Familia-medikuak edo sexu-osasuneko zentro batek lagun zaitzake nahi ez zenuen esperientzia baten ondoren, prest sentitzen zarenean.\n- Iruzurra egin badizute, banku batek eta poliziak aholku eman dezakete. Ez da zure errua.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Mehatxatzen zaituen, jarraitzen zaituen edo gonbidatu gabe azaltzen den norbait.\n- Zure argazkiak partekatzeko mehatxuak, edo gehiago eskatzea.\n- Dirua eskatzea, edo harremana lagunengandik sekretuan mantentzeko presioa.\n- Haserrea, jeloskortasuna edo portaera kontrolatzailea azkar hazten dena.\n- Zuk onartu ez zenuen sexu-kontaktua. Ikusi adostasunari eta sexu-indarkeriari buruzko artikuluak."
+    },
+    "online-harassment": {
+      "title": "Sareko jazarpena eta trolling-a",
+      "aliases": [
+        "jendea sarean niri erasotzen",
+        "trolleatua izatea",
+        "doxxing",
+        "sareko mehatxuak",
+        "sare sozialetan erasoaldi kolektiboa",
+        "sare sozialetan jazarria",
+        "norbaitek nire helbidea argitaratu du"
+      ],
+      "glance": "Sareko jazarpena errepikatutako, nahi gabeko edo mehatxuzko kontaktua da, jasan beharrik ez duzuna.",
+      "overview": "Sareko jazarpenak irainak, mehatxuak, trolling-a eta gelditzeko eskatu ondoren iristen jarraitzen duten mezuak barne hartzen ditu. Doxxing-a ere izan daiteke, hau da, zure helbidea, lantokia edo beste xehetasun pribatu batzuk partekatzea. Erasoaldi kolektiboa da jende askok pertsona bati batera erasotzen dionean.\n\nIrreala senti daiteke pantaila batean gertatzen delako, baina ondorioak errealak dira. Antsiosa, lotsatuta, haserre edo ez-seguru senti zaitezke, eta lo egitea edo deskonektatzea zaila izan. Ez da zure errua, eta ez duzu hori merezi izateko ezer egin.\n\nBaimena duzu zure bakea babesteko. Ez duzu erantzun, zeure burua azaldu edo sarean geratu beharrik.",
+      "deep": "- **Ez erantzun.** Erantzutea sarritan elikatzen du. Mututzea, blokeatzea eta mugatzea kontrola berreskuratzeko moduak dira.\n- **Gorde erregistro bat lehenik.** Atera pantaila-argazkiak datekin eta erabiltzaile-izenekin blokeatu edo ezabatu aurretik.\n- **Salatu.** Plataforma gehienek mehatxuak eta jazarpena salatzeko aukera ematen dute. Doxxing-a eta mehatxuak poliziari ere salatu dakizkioke.\n- **Sendotu pribatutasuna.** Egin kontuak pribatu, kendu xehetasun pertsonalak, desaktibatu kokapen-etiketak eta egiaztatu zein aplikaziok ikus dezakeen zure informazioa. Erabili pasahitz sendo berri bat eta bi urratseko saio-hasiera.\n- **Zaindu zeure burua.** Hartu atsedenak, eskatu konfiantzazko norbaiti mezuak zure ordez begiratzeko, eta hitz egin horretaz. Zure ongizatea edozein kontu baino garrantzitsuagoa da.\n- **Pentsatu nor izan daitekeen.** Bikotekide edo bikotekide ohi bat izan daitekeela uste baduzu, ikusi jazarpenari eta tratu txar digitalari buruzko artikuluak.",
+      "when_to_see_doctor": "- Familia-medikuak edo aholkulari batek lagun zaitzake jazarpenak zure loari, aldarteari, gosteari edo segurtasun-sentsazioari eragiten badio.\n- Laguntza-telefono batek edo tokiko laguntza-zerbitzu batek zure aukerak aztertu ditzake, zure erritmoan.\n- Poliziak aholku eman dezake mehatxatu bazaituzte edo zure helbidea partekatu bada.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Zu hiltzeko, zuri edo zure familiari min egiteko, edo zure etxera etortzeko mehatxuak.\n- Zure helbidea, lantokia edo seme-alaben eskola partekatu dute.\n- Ezagutzen duen norbait iradokitzen duen eredu bat, adibidez bikotekide edo bikotekide ohi bat.\n- Etsita sentitzea, edo zeure buruari min egiteko pentsamenduak.\n- Irudi intimoak partekatuta edo mehatxatuta, edo haurdunaldian tratu txarrak."
     },
     "ovarian-cysts": {
       "title": "Obulutegiko kistoak",
@@ -1373,6 +1582,22 @@
       "when_to_see_doctor": "- Zure familia-medikuak, emaginak edo osasun-bisitariak erditu ondorengo edozein kezka fisiko edo emozionalekin lagun zaitzake. Ez duzu zure kontrolera arte itxaron behar.\n- Esan sukarra baduzu, odoljarioa ugaritzen edo usain ezohikoa hartzen badu, sabeleko mina okertzen bada, edo baginaren eta ipurdiaren artean mina handitzen bada. Infekzio baten seinaleak izan daitezke.\n- Esan triste, antsiatsu edo aurrera ezin duzula sentitzen bazara, edo sentimenduak bi aste inguru geroztik altxatzen ez badira.\n- Sabeleko giharren arteko tartea zortzi aste inguru geroztik oraindik nabarmen sentitzen bada, galdetu zure familia-medikuari, fisioterapeuta batengana bidal zaitzakeelako.",
       "red_flags": "- Bat-bateko odoljario oso handia, edo ahuldurik, zorabiorik edo bihotz-taupada bizkorra sentitzea: deitu {{emergency}} zenbakira edo joan larrialdietara.\n- Zeure buruari edo zure haurrari kalte egiteko pentsamenduak badituzu, jaso laguntza berehala: deitu {{emergency}} zenbakira edo joan larrialdietara."
     },
+    "reproductive-coercion": {
+      "title": "Antisorgailuen eta haurdunaldiaren inguruko hertsapena",
+      "aliases": [
+        "ugalketa-hertsapena",
+        "bikotekideak nire antisorgailuak oztopatzen ditu",
+        "haurdun geratzeko presioa",
+        "haurra edukitzera behartua",
+        "abortatzera behartua",
+        "nire pilulak ezkutatzen ditu"
+      ],
+      "glance": "Antisorgailuen eta haurdunaldiaren inguruko hertsapena zure erabakiak kontrolatzea da presioaren edo iruzurraren bidez; tratu txarra da eta ez da inoiz zure errua.",
+      "overview": "Antisorgailuen eta haurdunaldiaren inguruko hertsapenak esan nahi du norbaitek haurdunaldiari eta antisorgailuei buruzko zure aukerak oztopatzen dituela. Beste indarkeriarekin edo gabe gerta daiteke. Zure gorputzari, sexuari eta haurra noiz eta ea izan nahi duzun erabakiak zureak dira.\n\nHonela ager daiteke: zure pilulak ezkutatu edo botatzea, kondoiak manipulatzea, adabakia, eraztuna edo barruko gailu bat (kobrezkoa edo hormonala) kentzea, edo babesik ez erabiltzeari uko egitea. Haurdun geratzeko etengabeko presioa ere izan daiteke, ez baduzu mehatxuak edo promesak, edo haurdunaldia amaitzeko edo jarraitzeko presioa edo indarra. Batzuei klinikari bat ikustea edo antisorgailua lortzea eragozten diete.\n\nTranpan harrapatuta, antsiosa edo ziur ez sentitu zaitezke hau \"kontatzen\" den. Kontatzen da. Kontrol hertsatzailearen forma aitortua da, eta nahi gabeko haurdunaldia, infekzioak eta zure osasunari eta ongizateari kaltea ekar ditzake.",
+      "deep": "- **Hitz egin klinikari batekin modu pribatuan.** Eskatu bakarrik ikusteko. Esan dezakezu besteek nabaritzeko edo manipulatzeko zailak diren antisorgailu-aukerak aztertu nahi dituzula.\n- **Klinikari batek aipa ditzakeen aukerak.** Egunero egitea behar ez duten edo besteek erraz ikusi edo kendu ezin ditzaketen metodoak, esaterako inplantea, injekzioa edo barruko gailu bat (kobrezkoa edo hormonala), eta ondorengo antisorgailua behar baduzu. Zeinek komeni zaizun zure osasunaren araberakoa da.\n- **Pentsatu segurtasunean.** Jakiten duen bikotekideak gaizki erreakzionatu dezake. Laguntza-zerbitzu batek planifikatzen lagun zaitzake.\n- **Irakurtzeko segurtasuna.** Telefono, aplikazio edo kontu bat zelatatua izan daiteke, beraz, erabili gailu segurua ahal baduzu.",
+      "when_to_see_doctor": "- Ikusi mediku edo erizain bat, ahal bada bakarrik, pribatua eta oztopatzeko zaila den antisorgailuaz hitz egiteko.\n- Jaso arreta laster babesik gabeko sexua izan baduzu eta haurdunaldiaz edo infekzioaz kezkatuta bazaude, edo haurdun bazaude eta bi norabideetan presioa sentitzen baduzu.\n- Tokiko laguntza-zerbitzu batek edo etxeko tratu txarren aurkako laguntza-telefono batek presiorik gabe hitz egin dezake honi buruz.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Haurdunaldiarekin edo antisorgailuekin lotutako mehatxuak, indarkeria edo zigorra.\n- Osasun-arretatik urrun edo giltzapean mantentzea.\n- Okertzen ari den indarkeria, edo zuri min egingo dizula edo hilko zaituela mehatxatzen duen bikotekidea.\n- Haurdun zaude eta bikotekideak egingo duenaren beldur zara."
+    },
     "respect-not-control": {
       "title": "Errespetua, ez kontrola",
       "aliases": [
@@ -1484,6 +1709,22 @@
       "deep": null,
       "when_to_see_doctor": "- Joan familia-medikuarengana edo medikuarengana desiraren aldaketak molestatzen badizu, edo minarekin, lehortasunarekin edo aldarte baxuarekin batera etorri bada.\n- Aipatu botika batek edo zure antisorgailuak zerikusia izan dezakeela uste baduzu. Ez utzi botika bat zeure kabuz; medikuak aukerei buruz hitz egin dezake.\n- Eskatu aholkua desira ohiko mailara itzuli ez bada haur bat izan eta denbora luzera.\n- Medikuak kausa posibleak azter ditzake eta sexu-zailtasunetan trebatutako norbaitekin hizketa-terapia iradoki dezake (batzuetan terapia psikosexuala esaten zaio). Espezialisten zerbitzuen itxaron-zerrendak luzeak izan daitezke, beraz merezi du goiz galdetzea.",
       "red_flags": null
+    },
+    "sexual-harassment": {
+      "title": "Sexu-jazarpena",
+      "aliases": [
+        "sexu-jazarpena",
+        "nahi ez ditudan iruzkin sexualak",
+        "lanean jazarria",
+        "kaleko jazarpena",
+        "sareko sexu-jazarpena",
+        "nahi gabeko ukituak"
+      ],
+      "glance": "Sexu-jazarpena nahi ez duzun sexu-arreta edo portaera da, deseroso edo ez-seguru sentiarazten zaituena; ez da inoiz zure errua eta laguntza bila dezakezu.",
+      "overview": "Sexu-jazarpena ongi etorria ez den sexu-portaera da. Zure gorputzari buruzko iruzkinak, txisteak, gonbidapen errepikatuak, nahi gabeko mezuak edo irudiak, begiratzea, jarraitzea, ukitzea edo sexu-mesedeen aldeko presioa izan daiteke. Asmoak ez du erabakitzen: nahi ez baduzu eta eragiten badizu, kontatzen da.\n\nLanean, kalean edo garraioan, eskolan edo unibertsitatean, osasun-arretan edo kirolean, eta sarean gerta daiteke. Pertsona hori lankide, nagusi, irakasle, ezezagun edo ezagutzen duzun norbait izan daiteke. Besteak egiten duen portaera da, ez zuk zure arropagatik, tonuagatik edo atsegintasunagatik eragindako zerbait.\n\nJazarpenak higatu egin zaitzake. Antsiosa, lotsatuta, haserre edo zainduta egon zaitezke, edo leku edo pertsona batzuk saihestu nahi izan. Erreakzio hauek normalak dira. Nahi gabeko sexu-ukitzea sexu-indarkeria da, beraz, ikusi lotutako artikulua hori aplikatzen bada.",
+      "deep": "- **Gorde erregistro bat.** Idatzi data, ordua, lekua, zer esan edo egin zen eta nork ikusi zuen. Gorde mezuak eta pantaila-argazkiak leku seguru batean, besteek ikus dezaketen telefonotik edo kontutik urrun.\n- **Nora jo.** Lanean, eskolan edo unibertsitatean, askotan nagusi, giza baliabide, sindikatu edo ikasle-zerbitzu batengana edo konfiantzazko norbaitengana jo dezakezu. Kanpoan, tokiko laguntza-zerbitzu batek, aholku juridikoko zentro batek edo poliziak lagun dezakete.\n- **Zure erritmoan.** Ezetz esan dezakezu, alde egin, gelditzeko eskatu edo norbaiti kontatu. Ez duzu inori aurre egin beharrik, eta ez duzu frogarik behar laguntza eskatzeko.",
+      "when_to_see_doctor": "- Hitz egin mediku, erizain edo aholkulari batekin jazarpenak zure loari, aldarteari edo osasunari eragiten badio, edo antsiosa edo apal sentitzen bazara.\n- Mediku batek lesioak trata ditzake eta laguntza espezializatura bideratu.\n- Laguntza-telefono batek edo tokiko laguntza-zerbitzu batek aukerak konfidentzialki aztertu ditzake.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Nahi gabeko ukitzeak, bazterrean harrapatua edo jarraitua izatea, edo mehatxuak.\n- Portaera okertzen ari da edo pertsonak non bizi zaren badaki.\n- Ez-segurua sentitzen zara lanean edo eskolan, edo zeure buruari min egitea pentsatzen ari zara.\n- Sexu-presioa lan, nota edo mesede baten truke."
     },
     "sexual-violence": {
       "title": "Sexu-indarkeria eta adostasuna",
@@ -1636,6 +1877,22 @@
       "when_to_see_doctor": "- Jarri harremanetan **berehala zure emaginarekin edo amatasun-unitatearekin** (edozein unetan, egunez edo gauez) zure **haurra ohi baino gutxiago mugitzen bada edo haren mugimenduak desberdinak iruditzen bazaizkizu.** Ez itxaron inoiz pasatzen den ikusteko; aztertzera joatea da, hain zuzen, egin beharrekoa, eta ez da inoiz enbarazu bat.\n- Galera baten ondoren, emagin espezializatuak eta dolu-taldeak zuretzat daude: erabakietarako, urrats praktikoetarako eta dolurako. Ez duzu ezeri bakarrik aurre egin beharrik, eta haurraren galerarako laguntza-taldeak behar duzun bitartean daude eskuragarri.",
       "red_flags": null
     },
+    "strangulation": {
+      "title": "Bikotekideak lepoa estutzea (itotzea)",
+      "aliases": [
+        "lepoa estutzea",
+        "bikotekideak itotzen ninduen",
+        "eskuak lepoan jarri zizkidan",
+        "eskuak eztarrian",
+        "lepoan presioa",
+        "estrangulazioa"
+      ],
+      "glance": "Bikotekide batek lepoa estutzea edo itotzea arriskuaren abisu-seinale larria da, eta berehalako arreta mediko behar du ondo sentitzen bazara ere.",
+      "overview": "Lepoa estutzeak esan nahi du lepoan presioa egitea, arnasa edo odol-fluxua oztopatuz. Batzuetan bikotekideek \"itotzea\" deitzen diote, eta eztabaida batean edo sexu-harremanean gerta daiteke. Zure borondate askearen aurka egin bazizuten, indarkeria da eta ez da inoiz zure errua.\n\nEtorkizuneko kalte larrien abisu-seinalerik indartsuenetako bat da. Ikerketek aurkitu dute bikotekideak lepoa estutu dien emakumeek askoz arrisku handiagoa dutela geroago bikotekide horrek hil ditzan. Honek ez du esan nahi zuri gertatuko zaizunik. Esan nahi du une serio hartu beharrekoa dela, norbaiti kontatu eta laguntza bilatzeko.\n\nAskok marka gutxi dituzte gero, edo bat ere ez, beraz, txikia dirudi. Hasieran ondo sentitu zaitezke eta orduak edo egunak geroago okertu, lepo barruko hantura edo kaltea poliki garatu daitekeelako.",
+      "deep": "- **Zaintzeko sintomak.** Ahots ahul edo aldatua, mina edo irenstean zailtasuna, arnasteko zailtasuna, eztula, zorabioa, nahasmena, buruko mina, ikusmen-aldaketak, memoria-hutsuneak, \"izarrak ikusteko\" sentsazioa edo pixa-kontrola galtzea. Aurpegian edo lepoan markak, ubeldurak edo puntu gorriak ager daitezke.\n- **Zergatik behar duen arreta.** Lesioak odol-hodiei, arnasbideari eta garunari eragin diezaieke, ageriko zeinurik gabe ere. Klinikari batek azter zaitzake, eta esan argi lepoa estutu zizutela.\n- **Segurtasuna.** Laguntza-zerbitzu batek segurtasun handiagoz egoten laguntzen dizu, zure erritmoan, segurtasun-plan bat barne. Zure telefonoa edo kontua zelatatzen badute, erabili gailu seguru bat.",
+      "when_to_see_doctor": "- Jaso berehalako arreta medikoa edozein lepo-estutzeren ondoren, ondo sentitzen bazara edo laburra izan bazen ere, eta konortea galdu baduzu ere.\n- Esan medikuari zehazki zer gertatu den. Arreta eskatu dezakezu ezer salatu gabe.\n- Itzuli berehala sintomak agertzen badira edo geroago okertzen badira.\n- Etxeko tratu txarren aurkako laguntza-telefono batek entzun eta hurrengo urratsak planifikatzen lagun zaitzake.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Arnasteko edo irensteko zailtasuna, arnas zaratatsua, ahots oso ahula edo galdua, edo lepoaren hantura.\n- Nahasmena, buruko min handia, zorabioa, krisiak, ahultasuna edo ikusmen-aldaketak.\n- Haurdun zaude, edo konortea galdu duzu.\n- Behin baino gehiagotan gertatu da, edo pertsonak hil egingo zaitula mehatxatu du."
+    },
     "stress-and-your-periods": {
       "title": "Estresa, bizitza eta zure hilekoak",
       "aliases": [
@@ -1763,6 +2020,23 @@
       "deep": "Tiroideo hipoaktibo baten seinaleak poliki-poliki areagotzen dira: oso nekatuta sentitzea, hotza sentitzea, pisua hartzea, idorreria, aldarte baxua, azal eta ile lehorra, ilea argaltzea, kontzentratzeko zailtasuna eta ahots sarkorra.\n\nTiroideo hiperaktibo baten seinaleak hauek dira: urduri, antsiatsu edo suminkor sentitzea, lo egiteko zailtasuna, beroa sentitzea, izerdia, eskuak dardaraka, bihotz-taupada bizkorra edo irregularra, eta nahi gabe pisua galtzea.\n\nSintoma horietako askok beste kausa batzuk dituzte, beraz, ezin dute bakarrik esan zer gertatzen ari den. Medikuak zure sintomei buruz galdetu eta tiroideoa odol-analisi batekin egiaztatu dezake. Tiroideoko gaixotasunen bat aurkitzen bada, medikuak tratamendu-aukerei buruz hitz egin dezake zurekin. Haurdun bazaude edo haurdun geratzeko asmoa baduzu, bereziki merezi du esatea, tiroideo-mailak garrantzitsuak direlako haurdunaldian eta zehatzago aztertu behar izan daitezkeelako.\n\nTiroideoko gaixotasun batzuk autoimmuneak dira, hau da, gorputzaren defentsek guruina nahi gabe erasotzen dute. Pertsona batzuetan obulutegiei antzeko moduan eragin diezaieke, eta horregatik begiratzen dute medikuek irudi osoa.",
       "when_to_see_doctor": "Merezi du familia-medikuarengana edo medikuarengana joatea:\n\n- zure hilekoak nabarmen ugariagoak, arinagoak, irregularrak bihurtu badira edo gelditu badira, eta zergatik ez dakizu\n- haurdun geratzea kostatzen ari bazaizu\n- tiroideoaren moduko hainbat sintoma batera badituzu, hala nola ezohiko nekea, hotza edo beroa sentitzea, pisu-aldaketak, aldarte baxua edo antsietatea, edo bihotz-taupada bizkorra\n- lepoaren aurrealdean hantura nabaritzen baduzu\n- tiroideoko gaixotasun ezagun bat baduzu eta haurdun zaude edo haurdun geratzeko asmoa duzu",
       "red_flags": "- Jaso **berehalako** laguntza medikoa: deitu **{{emergency}}** zenbakira edo joan larrialdietara **bihotz-taupada oso bizkorra edo irregularra, bularreko mina edo arnasa hartzeko zailtasunarekin** batera, edo tiroideoko gaixotasuna duzula **oso gaixo, nahasita edo logaleturik** sentitzen bazara."
+    },
+    "trafficking-and-exploitation": {
+      "title": "Pertsonen salerosketa eta ustiapena",
+      "aliases": [
+        "pertsonen salerosketa",
+        "salerosketaren biktima",
+        "lan behartua",
+        "sexu-ustiapena",
+        "zorraren morroitza",
+        "enplegatzaileak pasaportea kendu dit",
+        "esklabutza modernoa"
+      ],
+      "glance": "Salerosketa norbait indarraren, mehatxuen edo iruzurraren bidez kontrolatu eta mozkinagatik erabiltzea da. Laguntza badago, eta ez da inoiz zure errua.",
+      "overview": "Salerosketak eta ustiapenak esan nahi dute norbait mugitu, atxiki edo kontrolatzen duela beste batek bere onurarako. Emakumeak, haurrak eta gizonak sexu-ustiapenerako, lan behartuerako edo etxeko zerbitzu behartuerako saldu daitezke. Lan-eskaintza, harreman edo bizitza hobe baten promesarekin has daiteke, eta gero aldatu.\n\nSeinaleak izan daitezke pasaportea edo dokumentuak kentzea, inoiz ordainduko ez duzun zor bat duzula esatea, mehatxatu edo zelatatzea, libre ez egotea joateko edo familiarekin harremanetan jartzeko, edo zure borondatearen aurka lan egitera edo sexu-harremana izatera behartzea. Laguntza eskatzen baduzu atxilotuko zaituztela edo bidaliko zaituztela esan dezakete. Kontrol-taktikak dira.\n\nEz zara errudun, hasieran lagun egin bazenu edo fisikoki giltzapean ez bazeunden ere. Zure immigrazio-egoera edozein dela ere, laguntza-zerbitzuek zure aukerei eta eskubideei buruz aholka dezakete, eta ez duzu ezer berehala erabaki beharrik.",
+      "deep": "Batzuek ez dute beren burua salerosketaren biktima gisa ikusten, ez zituztelako bahitu. Garrantzitsua da behartuta, iruzurrez edo kontrolpean zauden.\n\n- **Ahal baduzu, jarri harremanetan segurtasunez.** Laguntza-telefono batek edo laguntza-zerbitzu batek konfidentzialki eta hizkuntza askotan hitz egin dezake zurekin.\n- **Kontuz zure telefonoarekin.** Zelatatua izan daiteke.\n- **Osasun-arreta zuretzat da.** Mediku, erizain edo klinika batek konfidentzialki trata zaitzake eta laguntzarekin lot zaitzake.\n\nBeste norbaiten inguruan kezkatuta bazaude, laguntza-telefono bati edo osasun-profesional bati kontatu diezaiokezu nabaritu duzuna.",
+      "when_to_see_doctor": "- Ikusi mediku edo erizain bat konfidentzialki lesioengatik, haurdunaldiagatik, infekzioengatik, edo gaizki edo oso beldurtuta sentitzen bazara. Zerbitzu espezializatuekin lot zaitzakete.\n- Laguntza-telefono batek edo laguntza-zerbitzu batek zure eskubideak eta aukerak azal ditzake. Laguntza-zerbitzuek zure egoeraz eta segurtasunaz aholka dezakete.\n- Aholkularitzak ustiapenak osasun mentalean dituen ondorioetan lagun dezake.",
+      "red_flags": "- Berehalako arriskuan bazaude, jarri harremanetan {{emergency}} zenbakiarekin.\n- Zure dokumentuak kendu dizkizute, edo ezin duzu bizi zaren edo lan egiten duzun lekutik irten.\n- Zure borondatearen aurka lan egitera edo sexu-harremana izatera behartzen zaituzte, edo hazten doan zor bat ordaintzera.\n- Mehatxatzen zaituzte, edo zure familia mehatxatzen dute.\n- Indarkeria, giltzapeko ateak, edo norbait besteekiko zure kontaktu guztiak kontrolatzen."
     },
     "twin-pregnancy": {
       "title": "Biki-haurdunaldia eta haurdunaldi anizkoitza",

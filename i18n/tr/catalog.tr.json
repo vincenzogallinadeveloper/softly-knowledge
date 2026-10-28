@@ -6,6 +6,37 @@
     "review": "Machine-translated (DeepL) from en — needs native review."
   },
   "atoms": {
+    "abuse-in-lgbtq-relationships": {
+      "title": "LGBTQ+ ilişkilerde istismar",
+      "aliases": [
+        "eşcinsel ilişkide istismar",
+        "LGBTQ aile içi şiddet",
+        "cinsel kimliğimi açıklamakla tehdit edildim",
+        "istismarcı kız arkadaş",
+        "istismarcı queer partner",
+        "eşcinsel ilişkide şiddet"
+      ],
+      "glance": "İstismar, eşcinsel ve queer ilişkiler dahil her ilişkide yaşanabilir. Asla sizin suçunuz değildir ve destek herkes içindir.",
+      "overview": "İstismar, içindeki insanların cinsiyeti veya cinsel yönelimi ne olursa olsun her ilişkide yaşanabilir. Fiziksel, cinsel, duygusal ya da kontrolcü olabilir ve kimin ne olduğuyla değil, güçle ilgilidir.\n\nEşcinsel ve queer ilişkilerde, bunu görmeyi veya hakkında konuşmayı zorlaştıran ek baskılar olabilir. Size inanılmayacağından ya da insanların iki kadın arasında veya aynı cinsiyetten iki kişi arasında istismarın “olamayacağını” düşüneceğinden endişe edebilirsiniz. Konuşmanın topluluğunuz hakkında kötü bir izlenim bırakacağından korkabilirsiniz. Bunların hiçbiri durumu daha az gerçek yapmaz.\n\nBazı taktikler özeldir. Bir partner sizi aileniz, iş yeriniz ya da arkadaşlarınız karşısında cinsel kimliğinizi ifşa etmekle (“outing”: kişinin cinsel yönelimini ya da cinsiyet kimliğini rızası olmadan açığa vurmak) tehdit edebilir. Kim olduğunuz yüzünden kimsenin size yardım etmeyeceğini söyleyebilir. Sizi topluluğunuzdan koparabilir veya sizi küçümsemek için cinsiyet kimliğinizi ya da cinsel yöneliminizi kullanabilir. Tıbbi bakımı ya da hormonları kontrol edebilir. Bunlar istismar ve kontrol biçimleridir.",
+      "deep": "Kimi sevdiğinizden bağımsız olarak saygıyı ve güvenliği hak ediyorsunuz. Bazı yardım hatları ve hizmetler LGBTQ+ bireyler tarafından ve onlar için işletilir, pek çok genel hizmet de herkesi kabul eder. Ayrıntıları paylaşmadan önce bir hizmetin LGBTQ+ dostu olup olmadığını sorabilirsiniz.\n\n- **Yardım istemek için kimliğinizi açıklamış olmanız gerekmez.** İyi bir hizmet gizliliğinize saygı gösterir.\n- **Bir telefon ya da hesap izleniyor olabilir.** Mümkün olduğunda güvenli bir cihaz kullanın.\n- **Hikâyeniz önemlidir,** “yeterince ciddi” olup olmadığından emin olmasanız bile.",
+      "when_to_see_doctor": "- Bir doktor veya hemşire gizlilik içinde sizi dinleyebilir, yaralanmaları tedavi edebilir ve sağlığınıza ve iyi oluşunuza destek olabilir. İstediğinizden fazlasını paylaşmanız gerekmez.\n- Aile içi şiddet yardım hattı ya da LGBTQ+ destek hizmeti, baskı olmadan durumunuzu konuşabilir.\n- Kendinizi yalnız, kaygılı veya çökkün hissediyorsanız bir danışman yardımcı olabilir.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Sizi öldürmekle tehdit etmek, boğazın sıkılması, silahlar veya tırmanan şiddet.\n- Güvenliğinizi, barınmanızı ya da çocuklarınızı riske atan, kimliğinizi ifşa etme tehditleri.\n- Arkadaşlarınızdan ve topluluğunuzdan koparılmak ya da tıbbi bakımdan alıkonulmak.\n- Zorla cinsel ilişki veya rıza göstermediğiniz cinsel eylemler."
+    },
+    "abuse-in-pregnancy": {
+      "title": "Hamilelikte istismar",
+      "aliases": [
+        "hamilelikte istismar",
+        "hamileyken aile içi şiddet",
+        "hamileyim eşim bana vuruyor",
+        "hamileyken partnerimden korkuyorum",
+        "ebe istismarı soruyor"
+      ],
+      "glance": "İstismar çoğu zaman hamilelik sırasında başlar ya da artar; asla sizin suçunuz değildir ve ebeler size gizlilik içinde yardımcı olabilir.",
+      "overview": "Aile içi istismar çoğu zaman hamilelik sırasında başlar ve zaten varsa kötüleşebilir. Fiziksel, cinsel, duygusal ya da kontrolcü olabilir; örneğin telefonunuza bakmak, parayı kontrol etmek veya randevulara gitmenizi engellemek gibi.\n\nHamilelik yeni bir stres ve bağımlılık getirebilir ve bu, birini kontrol etmek için kullanılabilir. Ne olursa olsun, buna yol açan bir şey yapmadınız ve bu sizin suçunuz değil.\n\nİstismar sizin ve bebeğinizin sağlığını etkileyebilir. Yaralanmalar, düşük, ölü doğum, erken doğum ve daha küçük bir bebekle, ayrıca kaygı ve düşük ruh haliyle bağlantılıdır. Korku, kendinize bakmanızı da zorlaştırır. Destek bu riskleri azaltabilir.",
+      "deep": "- **Ebeler rutin olarak sorar.** Pek çok doğum öncesi hizmet her kadına güvenliğini sorar, genellikle yalnızken. İstediğiniz kadar ya da az yanıt verebilirsiniz. Söyledikleriniz genellikle gizli tutulur; siz ya da bir çocuk ciddi risk altındaysa istisnalar vardır ve ebe bunu size açıklayabilir.\n- **Özel yardım.** Bir partner sürekli yanınızdaysa ebe sizinle yalnız görüşmeye çalışabilir. Bir sağlık çalışanı sizi uzman hizmetlerle de buluşturabilir ve bir güvenlik planı yapmanıza yardımcı olabilir.\n- **Doğumdan sonra.** İstismar bebek geldikten sonra sürebilir veya kötüleşebilir; bu yüzden desteği sürdürmeye değer.\n- **Okurken güvenlik.** Telefonunuz ya da hesabınız izleniyor olabilirse güvenli bir cihaz kullanın.",
+      "when_to_see_doctor": "- Bir partnerden korkuyorsanız, yaralandıysanız veya kontrol altında hissediyorsanız ebenize, doktorunuza ya da hemşirenize söyleyin. Kanıta ihtiyacınız yok ve kendi hızınızda konuşabilirsiniz.\n- Küçük görünse bile her yaralanma için, ayrıca ağrı, kanama veya bebek hareketlerinde azalma için bakım alın.\n- Aile içi şiddet yardım hattı sizi dinleyebilir ve sonraki adımları düşünmenize yardımcı olabilir.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Karına darbeler, boğazın sıkılması ya da öldürme tehditleri.\n- Yaralandıktan sonra kanama, sıvı gelmesi, sürekli ağrı veya bebeğin çok daha az hareket etmesi.\n- Şiddet giderek kötüleşiyor ya da silah kullanıldı.\n- Eve gitmekten korkuyorsunuz ya da kendinize zarar vermeyi düşünüyorsunuz."
+    },
     "adenomyosis": {
       "title": "Adenomyozis",
       "aliases": [
@@ -22,6 +53,22 @@
       "deep": "Aile hekimi genellikle adet dönemlerinizi sorar ve karnınızı nazikçe elle muayene edebilir; iç muayene önerilebilir ve muayeneyi kadın bir doktorun yapmasını ya da yanınızda birinin bulunmasını isteyebilirsiniz. Ultrason veya MR, adenomyozisi saptamaya ya da başka nedenleri dışlamaya yardımcı olabilir.\n\nBelirtilere yardımcı olabilecek tedaviler vardır. Bir hekimin sizinle konuşabileceği seçenekler arasında rahim iç zarını incelten ve adet kanamasını daha hafif ve daha az ağrılı hale getirebilen hormonal spiral (IUS); kombine doğum kontrol hapı, sadece progestojen içeren hap veya bant gibi diğer hormonal doğum kontrol yöntemleri; ağır kanama ya da ağrı için hormon içermeyen ilaçlar ve bunlar işe yaramazsa cerrahi bulunur. Hormonal yöntemler adet kanamasını hafifletebildiği veya durdurabildiği için bazı kişiler hapı daha az ara vererek ya da hiç ara vermeden kullanır; bkz. “Hapı ara vermeden kullanmak”.\n\nKarna sıcak uygulamak, bir TENS cihazı ve bilinen ağrı kesiciler ağrıyı hafifletebilir. Ağrınızın, kanamanızın ve diğer belirtilerinizin zaman içinde basit bir kaydını tutmak, hem sizin hem de doktorunuzun durumun nasıl gittiğini ve bir tedavinin işe yarayıp yaramadığını görmesine yardımcı olur.",
       "when_to_see_doctor": "Aşağıdaki durumlarda bir aile hekimine başvurmanızda fayda vardır:\n\n- Adet kanamalarınız daha ağrılı, daha yoğun veya düzensiz hale geldiyse\n- Ağır adet kanamaları hayatınızı etkiliyorsa ya da bir süredir devam ediyorsa\n- Cinsel ilişki sırasında ağrınız oluyorsa\n- Yaklaşık 3 haftadır kendinizi şişkin hissediyorsanız\n- Adetler arasında veya cinsel ilişkiden sonra kanamanız oluyorsa\n\nPelvik ağrınız veya adet ağrınız şiddetliyse ya da her zamankinden kötüyse ve ağrı kesiciler işe yaramadıysa, acil bir randevu isteyin veya nöbetçi doktora başvurun.",
       "red_flags": "- **Acil** tıbbi yardım alın — bir hekime veya **nöbetçi doktora** başvurun ya da durum ciddiyse **{{emergency}}** numarasını arayın / acil servise gidin — eğer\n  **kanamanız o kadar şiddetliyse ki birkaç saat boyunca her saatte bir ped veya daha fazlasını ıslatıyorsanız** ya da\n  **bayılma hissi, baş dönmesi veya nefes darlığı** hissediyorsanız. Bunlar aşırı kan kaybının belirtileri olabilir."
+    },
+    "after-sexual-assault": {
+      "title": "Cinsel saldırıdan sonra",
+      "aliases": [
+        "cinsel saldırıdan sonra",
+        "tecavüze uğradım",
+        "tecavüzden sonra ne yapmalı",
+        "cinsel saldırı yardımı",
+        "adli muayene",
+        "kriz merkezi"
+      ],
+      "glance": "Cinsel saldırıya uğradıysanız bu sizin suçunuz değildir; şikâyet etseniz de etmeseniz de şimdi ya da daha sonra tıbbi bakım ve destek alabilirsiniz.",
+      "overview": "Başınıza gelen şey sizin suçunuz değil. Nasıl tepki verdiğiniz ya da bunu kimin yaptığı fark etmez; bunu hak edecek hiçbir şey yapmadınız. Pek çok kişi saldırı sırasında donup kalır, sessizleşir ya da kıpırdayamaz. Bu, vücudun normal ve otomatik bir tepkisidir, rıza anlamına gelmez.\n\nİlk saatlerde ve günlerde ilk adım, güvenli bir yere ve mümkünse güvendiğiniz birinin yanına gitmektir. Doğru bir his ya da davranış biçimi yoktur. Kendi hızınızda ilerleyebilirsiniz ve bundan sonra ne olacağına siz karar verirsiniz.\n\nBazı sağlık adımları zamana bağlıdır; bu yüzden mümkünse bir an önce bakım almak iyi olur. Bir doktor, hemşire, cinsel sağlık kliniği, acil servis ya da cinsel saldırı konusunda uzman bir hizmet yaralanmalarınızı kontrol edip tedavi edebilir, acil doğum kontrolü sunabilir, enfeksiyonlar için testler ve önleyici tedavi önerebilir. Maruziyetten sonra HIV riskini azaltan ilaç ancak hızlıca başlanırsa işe yarar; bu yüzden bunu erkenden sorun. Bu süreyi geçtiyseniz de bakım ve destek aramaya değer.",
+      "deep": "- **Karar vermeden delil.** Cinsel saldırı konusunda uzman bir hizmet, şikâyet edip etmeyeceğinize karar verirken adli örnekleri çoğu zaman alıp saklayabilir. Mümkünse önce yıkanmamaya ya da kıyafet değiştirmemeye çalışın; ama bunu zaten yaptıysanız da yardım alabilirsiniz.\n- **Destek.** Tecavüz kriz ve cinsel saldırı hizmetleri ücretsiz ve gizli destek sunar, randevulara sizinle gelebilir. Her ayrıntıyı anlatmak zorunda değilsiniz.\n- **Daha sonra.** Uyku sorunları, geri dönüşler (flashback), kaygı ya da duygusal uyuşukluk sık görülür. Yardım, aylar ve hatta yıllar sonra bile mevcuttur.\n- **Okurken güvenlik.** Biri telefonunuzu ya da hesabınızı izliyor olabilirse, güvenli bir cihaz ya da yer kullanın.",
+      "when_to_see_doctor": "- Acil doğum kontrolü, HIV önleme, enfeksiyon testleri ve olası yaralanmalar için, tercihen ilk saatler veya günler içinde, mümkün olan en kısa sürede bakım alın.\n- Cinsel saldırı konusunda uzman bir hizmet bunların hepsini tek yerde ayarlayabilir ve isterseniz şikâyet etmeniz gerekmeden delilleri saklayabilir.\n- Ağrı, kanama ya da enfeksiyon veya gebelik korkusu yaşıyorsanız ya da ruh haliniz veya uykunuz bozuluyorsa, daha sonra da bir doktora veya hemşireye başvurun.\n- Yerel bir destek hizmeti ya da yardım hattı her saatte, hiçbir baskı olmadan sizi dinleyebilir.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Aşırı kanama, şiddetli ağrı ya da baş, boyun veya karın bölgesinde yaralanma acil bakım gerektirir.\n- Boğazınız sıkıldı, size uyuşturucu verildi ya da bilincinizi kaybettiniz.\n- Kendinizi güvende tutamayacağınızı hissediyorsunuz ya da kendinize zarar vermeyi düşünüyorsunuz.\n- Size saldıran kişi sizinle birlikte yaşıyor ya da nerede olduğunuzu biliyor."
     },
     "alcohol-in-pregnancy": {
       "title": "Hamilelikte alkol",
@@ -287,6 +334,21 @@
       "when_to_see_doctor": "- Bir çocuk hakkında endişeleriniz varsa, **çocuk koruma / sosyal hizmetler** birimlerine, özel bir **çocuk koruma yardım hattına** veya **aile hekimine, sağlık görevlisine ya da çocuğun okuluna** danışabilirsiniz — tüm bilgiler gizli tutulacaktır.\n- Sormakla “aşırı tepki” vermiyorsunuz. Beklemektense kontrol etmek daha iyidir.",
       "red_flags": "- Bir çocuk **acil tehlike** altındaysa veya ciddi şekilde yaralanmışsa, derhal acil servisleri arayın: AB'de (İtalya dahil) **112**, Birleşik Krallık'ta **999**, ABD ve Kanada'da **911**."
     },
+    "children-and-domestic-abuse": {
+      "title": "Çocuklar ve aile içi istismar",
+      "aliases": [
+        "çocuklar ve aile içi şiddet",
+        "çocuklar evde şiddet görüyor",
+        "çocuğum istismara tanık oldu",
+        "çocuklarımı istismardan korumak",
+        "istismardan sonra çocuğuma yardım"
+      ],
+      "glance": "Çocuklar, doğrudan zarar görmeseler bile evdeki istismardan etkilenir. Bu sizin suçunuz değildir ve hem sizin hem onların için destek vardır.",
+      "overview": "Çocuklar çoğu zaman yetişkinlerin fark ettiğinden fazlasını fark eder. Bağırış, korku ya da şiddetle yaşamak, hiç dövülmese ve uyuyor ya da odada olmasa bile bir çocuğun nasıl hissettiğini ve nasıl davrandığını etkileyebilir. Bazıları sessizleşir veya kaygılı olur. Bazılarının uyku sorunları vardır, öfkelidir ya da okulda zorlanır. Diğerleri iyi görünür. Her çocuk farklı tepki verir.\n\nİstismarla yaşayan bir ebeveynseniz suçluluk ya da yargılanma korkusu hissedebilirsiniz. Lütfen kendinize nazik olun. Zarar veren kişi sorumludur, siz değil. Yardım aramak çocuklarınızı korumanın bir yoludur ve pek çok hizmet anneleri suçlamayı değil, aileleri desteklemeyi amaçlar.\n\nÇocuklar ve gençler kendileri de istismara uğrayabilir ve bazıları istismarcı yetişkin tarafından işin içine çekilir veya tehdit edilir. Bir çocuğun doğrudan zarar görmesinden endişeleniyorsanız çocuk istismarı hakkındaki makaleye bakın.",
+      "deep": "Bazı şeyler çocukların iyileşmesine yardımcı olur.\n\n- **Güvenli, istikrarlı bir yetişkin:** Dinleyen ve onlara inanan tek bir şefkatli kişi büyük fark yaratır.\n- **Dürüst, basit sözler:** Olanların onların suçu olmadığını ve onları güvende tutmaktan yetişkinlerin sorumlu olduğunu söyleyin.\n- **Rutin ve sakinlik:** Küçük de olsa tanıdık rutinler güven verir.\n- **Onlar için destek:** Pek çok bölgede aile içi istismardan etkilenen çocuklar için hizmetler ve danışmanlar vardır; okullar da yardımcı olabilir. Çocuk yardım hatları çocukların gizlilik içinde konuşmasını sağlar.\n\nÇocuklara bir güvenlik planı hakkında ne söylendiğine dikkat edin; küçük çocuklar bunu tekrar edebilir. Bir destek hizmeti, onları güvenli biçimde nasıl dahil edeceğiniz konusunda tavsiye verebilir.",
+      "when_to_see_doctor": "- Çocuğunuzun uykusunda, ruh halinde, davranışında veya sağlığında sizi endişelendiren değişiklikler varsa bir doktora, hemşireye ya da sağlık ziyaretçisine görünün. Yardımcı olabilir ve sizi yönlendirebilirler.\n- Aile içi şiddet yardım hattı, sizi ve çocuklarınızı nasıl güvende tutacağınızı gizlilik içinde konuşabilir.\n- Bir okul hemşiresi, öğretmen ya da çocuk yardım hattı bir çocuğa doğrudan destek olabilir.",
+      "red_flags": "- Siz veya çocuklarınız acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Çocuklarınıza zarar vermekle ya da onları almakla, ya da sizi öldürmekle tehdit etmek.\n- Bir çocuk yaralandı ya da eve gitmekten korkuyor.\n- Bir çocuk ciddi sıkıntı belirtileri gösteriyor, kendine zarar veriyor ya da yok olmak istediğinden söz ediyor.\n- Çocukların mesaj taşımak veya sizi gözetlemek için kullanılması ya da sizden uzak tutulması."
+    },
     "coercive-control": {
       "title": "Zorlayıcı kontrol",
       "aliases": [
@@ -474,6 +536,39 @@
       "when_to_see_doctor": "Şu durumlarda aile hekimine ya da doktora hemen başvur; yaşadığın yerde mevcutsa eczacıya da danışabilirsin:\n\n- sistit olduğunu düşünüyorsun ve hamilesin\n- erkeksin, bir çocuksun ya da yaşlısın\n- diyabetin, zayıflamış bir bağışıklık sistemin ya da idrar sondan varsa\n- idrarında kan görüyorsan\n- karnının alt kısmında ya da sırtında ağrın varsa\n- belirtilerin hızla kötüleşiyor ya da birkaç gün sonra düzelmedi\n- enfeksiyonlar tekrar tekrar geliyor, örneğin altı ay içinde iki kez\n\nBazı yerlerde eczacı, hamile olmayan yetişkin kadınlardaki basit enfeksiyonları değerlendirip yardımcı olabilir. Yaşadığın yerde neyin mevcut olduğunu sor.",
       "red_flags": "- Yüksek ateş, titreme ya da kaburganın altında veya yan tarafında ağrı gibi idrar belirtilerine eşlik eden durumlar varsa **acil tıbbi yardım** al; mesai saatleri dışındaki bir hekime ya da acil servise git. Bunlar böbrek enfeksiyonunun işareti olabilir.\n- Sen ya da yanındaki biri **kafası karışmış, çok uyuşuk ya da konuşmakta zorlanıyorsa**, **{{emergency}}** numarasını ara ya da acil servise git."
     },
+    "digital-abuse": {
+      "title": "Dijital istismar ve telefonun izlenmesi",
+      "aliases": [
+        "telefonumu takip ediyorlar",
+        "partnerim mesajlarımı okuyor",
+        "casus yazılım",
+        "gizli takip cihazı",
+        "konum takibi",
+        "telefonda casus yazılım",
+        "partnerim telefonumu karıştırıyor"
+      ],
+      "glance": "Dijital istismar, telefonları, hesapları ve takip cihazlarını sizi izlemek, kontrol etmek ya da korkutmak için kullanmaktır ve asla sizin suçunuz değildir.",
+      "overview": "Dijital istismar, birinin sizi izlemek veya kontrol etmek için teknolojiyi kullanması demektir. Mesajlarınızı okumak, şifrelerinizi bilmek, konumunuzu takip etmek ya da telefonunuzu görmeyi talep etmek olabilir. Bir cihazdaki casus yazılım ya da çantaya veya arabaya saklanmış küçük bir takip cihazı da olabilir.\n\nÇoğu zaman bir ilişki içinde ya da ilişki bittikten sonra yaşanır. İzleme, kontrolcü davranışın bir biçimidir ve ısrarlı takibin (stalking) parçası olabilir. Buna siz yol açmadınız ve ciddiye almak için bunun “yeterince ciddi” olduğuna dair kanıta ihtiyacınız yok.\n\nBelirtiler arasında, istismarcının ona hiç söylemediğiniz şeyleri bilmesi, telefonun ısınması veya bataryanın hızla bitmesi, ya da sizin seçmediğiniz ortak hesaplar ve konum paylaşımı olabilir. Bunların hiçbiri tek başına bir şey kanıtlamaz, ama bir arada görülürse dikkate değerdir.",
+      "deep": "- **Harekete geçmeden önce güvenliğinizi düşünün.** Biri telefonunuzu izliyorsa bir aramayı ya da yeni bir uygulamayı görebilir. Bu konuda okumak için ulaşamayacağı bir cihaz kullanın; örneğin bir arkadaşınızın telefonu ya da herkese açık bir bilgisayar.\n- **Casus yazılımı kaldırmak kişiyi uyarabilir.** Bir izleme uygulamasını silerseniz veya şifre değiştirirseniz fark edebilir; bazı insanlar buna daha fazla öfke ya da kontrolle karşılık verir. Aile içi şiddet yardım hattı bunu ne zaman ve nasıl yapacağınıza karar vermenize yardımcı olabilir.\n- **Küçük adımlar yardımcı olabilir.** Kendi isteğinizle vermediğiniz konum paylaşımını kapatın, hesaplarınızda hangi cihazların oturum açtığını gözden geçirin ve onun bilmediği yeni bir e-posta adresi kullanın. Bunu yalnızca güvenli hissettiğinizde yapın.\n- **Gizli takip cihazları.** Eşyalarınızda veya aracınızda bir şey gizlenmiş olabileceğini düşünüyorsanız, yerel bir destek hizmeti ya da polis kontrol etmenize yardımcı olabilir.\n- **Kayıt tutun.** Tarihler ve ekran görüntüleri daha sonra işe yarayabilir. Bunları diğer kişinin göremeyeceği bir yerde saklayın.",
+      "when_to_see_doctor": "- Aile içi şiddet yardım hattı ya da yerel bir destek hizmeti, baskı yapmadan cihazlarınızı kontrol etmenize ve güvenli adımlar planlamanıza yardımcı olabilir. “Nereden yardım alabilirsiniz?” makalesine bakın.\n- Sürekli izlenmek sizi kaygılı, uykusuz veya diken üstünde bıraktıysa bir aile hekimi ya da danışman size destek olabilir.\n- Polise, kendi hızınızda bildirmek isteyebilirsiniz. Bugün karar vermek zorunda değilsiniz.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Sizi ya da başkalarını yaralamakla ya da özel görüntülerinizi paylaşmakla tehdit etmek.\n- Kimseye söylemediğiniz hâlde birinin bulunduğunuz yerde belirmesi.\n- Bir şifreyi değiştirdiğinizi veya bir uygulamayı sildiğinizi fark ettikten sonra öfke ya da şiddet.\n- Ayrılmaya çalıştıktan sonra kötüleşen izleme.\n- Silahlar, boğazın sıkılması ya da tırmanan şiddet veya hamilelikte istismar."
+    },
+    "drink-spiking": {
+      "title": "İçeceğe uyuşturucu katılması",
+      "aliases": [
+        "içeceğe uyuşturucu katma",
+        "içeceğime bir şey katıldı",
+        "uyuşturulmuş içecek",
+        "iğneyle uyuşturma",
+        "tecavüz ilacı",
+        "içeceğime bir şey koydular"
+      ],
+      "glance": "İçeceğe uyuşturucu katılması, birinin bilginiz olmadan içeceğinize alkol ya da bir madde katması veya size iğne yapması demektir; asla sizin suçunuz değildir ve test yaptırmak zamana bağlıdır.",
+      "overview": "Bu, bilginiz olmadan içeceğinize bir madde ya da fazladan alkol katılması veya size iğne yapılmasıdır. Bir suçtur ve sorumlusu bunu yapan kişidir, başına gelen kişi asla değil.\n\nBir içeceğe bakarak veya koklayarak anlayamazsınız. Belirtiler çok sarhoş olmaya benzeyebilir: ani uyku hali ya da baş dönmesi, yürüme veya konuşma güçlüğü, mide bulantısı, bulanık görme, kafa karışıklığı, halüsinasyonlar veya hafıza boşlukları. İçtiğiniz alkolün açıklayacağından çok daha fazla etkilenmişseniz bunu ciddiye alın. Küçük bir iz ya da morluk, iğneyle yapılmış bir müdahaleye işaret edebilir.\n\nBu size ya da bir arkadaşınıza olursa içmeyi bırakın, güvendiğiniz birine ya da bir görevliye söyleyin ve güvendiğiniz biriyle güvenli bir yere gidin. Tek başınıza ya da iyi tanımadığınız biriyle ayrılmayın. Kendini kötü hisseden bir arkadaşınızın yanında kalın ve onu yalnız bırakmayın.",
+      "deep": "- **Tıbbi yardım alın.** Siz ya da arkadaşınız çok uykulu hissediyorsanız, uyandırılamıyorsanız, kusuyorsanız, nefes almakta zorlanıyorsanız ya da halüsinasyon görüyorsanız acil yardım alın.\n- **Testler zamana bağlıdır.** Pek çok madde saatler ile birkaç gün içinde vücuttan atılır; bu yüzden idrar ya da kan örneği mümkün olan en kısa sürede alınmalıdır. Acil servisler bu testi rutin olarak yapmayabilir, bu yüzden bunu kimin ayarlayabileceğini sorun; örneğin polis ya da cinsel saldırı hizmeti.\n- **Saldırıya uğradığınızı düşünüyorsanız** cinsel saldırıdan sonra bakım hakkındaki makaleye bakın. Şikâyet etmeden de bakım alabilir ve delilleri sakladırabilirsiniz.\n- **İğneyle yapılan müdahale.** Bölgeyi sabun ve suyla yıkayın, üzerini örtün ve hızlıca tıbbi tavsiye alın; çünkü önleyici tedavi önerilebilir.",
+      "when_to_see_doctor": "- İçeceğinize bir şey katıldığını düşünüyorsanız, kendinizi daha iyi hissetseniz bile en kısa sürede tıbbi tavsiye alın.\n- Mümkün olan en erken zamanda idrar veya kan testi hakkında ve cinsel saldırıya uğramış olma ihtimaliniz varsa bakım hakkında sorun.\n- Hafıza boşluklarınız varsa ve ne olduğu, yaralanmalar, enfeksiyon veya gebelik konusunda endişeleniyorsanız bir doktora veya hemşireye görünün.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Çok uykulu olmak, uyandırılamamak ya da yavaş veya güç nefes almak acil yardım gerektirir.\n- Nöbet, göğüs ağrısı veya çok hızlı kalp atışı.\n- Bayılmak üzere olan ya da yürüyemeyen bir arkadaş asla yalnız bırakılmamalıdır.\n- Uyuşturulmuşken saldırıya uğramış olabileceğinizi düşünüyorsunuz."
+    },
     "economic-abuse": {
       "title": "Ekonomik istismar",
       "aliases": [
@@ -520,6 +615,22 @@
       "deep": null,
       "when_to_see_doctor": "- Zamanla ilgili bir konu olduğu için beklemeyin — bir eczacı acil durum hapını hızlı bir şekilde temin edebilir ve\n  bir cinsel sağlık kliniği veya aile hekimi bakırlı spirali takabilir.\n- Acil kontrasepsiyon, enfeksiyonu değil hamileliği önlemeye yöneliktir. Cinsel yolla bulaşan bir enfeksiyon\n  olasılığı varsa, bir cinsel sağlık kliniği test yaptırma konusunda tavsiyede bulunabilir.\n- Adetiniz birkaç günden fazla gecikirse veya normalden çok farklıysa,\n  gebelik testi yaptırıp bir sağlık uzmanıyla görüşmeniz faydalı olacaktır.",
       "red_flags": null
+    },
+    "emotional-abuse": {
+      "title": "Duygusal istismar",
+      "aliases": [
+        "partnerim sürekli beni aşağılıyor",
+        "gaslighting",
+        "küsüp konuşmama",
+        "partnerim tarafından küçük düşürüldüm",
+        "ilişkimde değersiz hissediyorum",
+        "psikolojik istismar"
+      ],
+      "glance": "Duygusal istismar, özgüveninizi aşındıran bir hakaret, aşağılama ve manipülasyon örüntüsüdür ve gerçek bir istismardır.",
+      "overview": "Duygusal istismar, duygularınıza, kendi değerinize ve gerçeklik algınıza zarar veren bir davranış örüntüsüdür. Sürekli hakaretler, başkalarının önünde alay etmek ya da her şey için sizi suçlamak gibi görünebilir. Diğer biçimleri, küsüp konuşmamak, terk etmekle tehdit etmek ya da hatırladıklarınızın veya hissettiklerinizin yanlış olduğunun söylendiği gaslighting’dir (gerçeklik algınızı sarsma).\n\nAyrıca arkadaşlarınızı ve ailenizi düşman gösterip ya da başka kimsenin sizi istemeyeceğini hissettirerek sizi yalıtabilir. İz olmayabilir, bu yüzden kendinizden şüphe duymak kolaydır. Yine de sayılır.\n\nZorlayıcı kontrol ilişkili ama farklı bir kavramdır. Para, hareket ve iletişim gibi günlük yaşamınız üzerinde daha geniş bir kontrol örüntüsüdür. Duygusal istismar bunun bir parçası olabilir, ama tek başına da var olabilir.",
+      "deep": "Zamanla duygusal istismar sizi kaygılı, bitkin, utanmış veya kendi muhakemenizden emin olmayan bırakabilir. Sürekli özür dileyebilir, yumurta kabuklarının üstünde yürür gibi davranabilir ya da sevdiğiniz insanlarla bağınızı kaybedebilirsiniz. Bunlar zor bir duruma verilen normal tepkilerdir. Zayıflık işareti değildir.\n\nÇoğu zaman döngüler hâlinde ilerler. Zalimliği sıcaklık, özür ya da vaatler izleyebilir ve bu, örüntüyü görmeyi zorlaştırabilir. Her şeyin değişeceğini ummak insanidir.\n\nBugün hiçbir şeye karar vermek zorunda değilsiniz. Bu konuda eğitim almış biriyle konuşmak örüntüyü net görmenize ve kendi hızınızda ne istediğinizi düşünmenize yardımcı olabilir. Telefonunuz izleniyor olabilirse, onun erişemeyeceği bir cihaz kullanın.",
+      "when_to_see_doctor": "- Aile içi şiddet yardım hattı ya da yerel bir destek hizmeti sizi yargılamadan dinleyebilir ve seçeneklerinizi açıklayabilir. “Nereden yardım alabilirsiniz?” makalesine bakın.\n- Bir aile hekimi veya danışman, düşük ruh hali, kaygı, kötü uyku ya da bitkinlik konusunda size destek olabilir ve konuşmak için özel bir alan sunabilir.\n- Güvendiğiniz bir arkadaş da yardımcı olabilir. Her şeyi bir seferde açıklamak zorunda değilsiniz.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Sizi öldürmekle, yaralamakla ya da çocuklarınızı almakla tehdit etmek.\n- Her türlü fiziksel şiddet, boğazın sıkılması veya silahı olan bir partner.\n- Kötüleşen ya da sıklaşan ya da hamilelikte başlayan veya artan istismar.\n- Ayrılmanızın, başkalarını görmenizin veya yardım almanızın engellenmesi.\n- Kendinize zarar verme düşünceleri. Lütfen şimdi {{emergency}} ile veya güvendiğiniz biriyle iletişime geçin."
     },
     "endometriosis": {
       "title": "Endometriozis",
@@ -572,6 +683,23 @@
       "deep": null,
       "when_to_see_doctor": "- Yeni bir aerobik egzersiz programına başlamadan önce veya herhangi bir\n  sağlık sorununuz ya da hamileliğinizle ilgili endişeniz varsa **ebenize** danışın.\n- Egzersiz sırasında kendinizi iyi hissetmezseniz, baş dönmesi yaşarsanız veya çok nefes darlığı çekerseniz ya da herhangi bir ağrı,\n  kanama veya kasılma hissederseniz **egzersizi durdurun ve tıbbi tavsiye alın**.",
       "red_flags": null
+    },
+    "female-genital-mutilation": {
+      "title": "Kadın genital mutilasyonu (FGM)",
+      "aliases": [
+        "FGM",
+        "kadın sünneti",
+        "kadın genital kesimi",
+        "çocukken kesildim",
+        "enfibülasyon",
+        "deinfibülasyon",
+        "kızımı FGM'den korumak"
+      ],
+      "glance": "FGM, kadın genital organlarının tıbbi olmayan nedenlerle kesilmesi veya değiştirilmesidir. Sağlığa hiçbir yararı yoktur ve şefkatli, gizli destek mevcuttur.",
+      "overview": "Kadın genital mutilasyonu, diğer adıyla kadın genital kesimi, kadın genital organlarının tıbbi olmayan nedenlerle bilerek kesilmesi, yaralanması veya değiştirilmesi demektir. Dünya Sağlık Örgütü bunu dört türe ayırır: dış genital dokunun bir kısmının alınmasından vajina girişinin daraltılmasına ve delme veya yakma gibi diğer zararlı uygulamalara kadar.\n\nFGM’ye maruz kalan pek çok kadın çocukken, çoğu zaman bir geleneği izleyen aile tarafından kesilmiştir. Bunu siz seçmediniz ve suçlu değilsiniz. Bu konuda pek çok şey hissedebilirsiniz ve hepsi geçerlidir.\n\nFGM’nin sağlığa hiçbir yararı yoktur. Bazı kadınlar az sorun yaşarken, diğerleri ağrı, yara dokusu, idrar yolu veya vajina enfeksiyonları, ağrılı cinsel ilişki ya da zor adet dönemleriyle yaşar. Ayrıca kaygı, düşük ruh hali veya sıkıntıyla ruh sağlığını da etkileyebilir.",
+      "deep": "Hamileyseniz ya da hamile kalmayı planlıyorsanız ebenize veya doktorunuza söyleyin. Pek çok hizmet FGM’yi nazikçe ve yargılamadan sorar; böylece sizin ve bebeğiniz için güvenli bir bakım planlayabilirler. FGM, doğum eyleminde ve doğumda zorluk yaşama olasılığını artırabilir ve iyi bir planlama yardımcı olur.\n\nDeinfibülasyon denen küçük bir işlem, vajina girişini daraltan yara dokusunu açabilir. Alınan şeyi geri getirmez, ama ağrıyı hafifletebilir, idrar yapmayı kolaylaştırabilir ve muayeneleri ve doğumu daha güvenli hale getirebilir. Genellikle bir klinikte, tercihen hamilelikten önce yapılır; ancak hamilelik sırasında da yapılabilir.\n\nBir kızınız ya da başka bir kız çocuğu için endişeleniyorsanız onu koruyabilirsiniz. Bir doktorla, hemşireyle veya çocuk koruma hizmetiyle gizlilik içinde konuşun. Pek çok yerde FGM bir çocuk istismarı biçimi ve suç olarak kabul edilir. Konuştuğunuz kişiler kız çocuklarını güvende tutmak ve ailelere destek olmak için oradadır.",
+      "when_to_see_doctor": "- FGM ile bağlantılı ağrı, tekrarlayan enfeksiyonlar, idrar yapmada güçlük, ağrılı cinsel ilişki ya da sıkıntı yaşıyorsanız bir doktora, hemşireye veya ebeye görünün. Pek çok yerde uzman klinikler vardır.\n- Bakımınızı planlayabilmeleri için hamileliğin erken döneminde ebenize veya doktorunuza söyleyin.\n- Bir kız çocuğunun risk altında olduğundan endişeleniyorsanız, bir çocuk koruma hizmeti ya da yardım hattı size gizlilik içinde tavsiye verebilir.",
+      "red_flags": "- Acil tehlikedeyseniz ya da bir kız çocuğu kesilmek üzereyse {{emergency}} ile iletişime geçin.\n- Bir kız çocuğu “özel” bir tören veya aile etkinliği için yurt dışına götürülüyor.\n- Herhangi bir kesikten sonra aşırı kanama, ateş, şiddetli ağrı veya idrar yapamama.\n- Hamilesiniz, FGM’ye maruz kaldınız ve bakım ekibinize söylemediniz.\n- Bir geziden yeni dönmüş bir kız çocuğunda ani korku, içe kapanma veya yürümede ya da oturmada güçlük."
     },
     "fertile-window": {
       "title": "Gebe kalma dönemi",
@@ -672,6 +800,22 @@
       "deep": null,
       "when_to_see_doctor": "- Bu genel bir kılavuzdur, katı bir diyet değildir — sizin için neyin güvenli olduğu konusunda sorularınız varsa ya da\n  özel bir beslenme ihtiyacınız varsa, **ebeniz** bu konuyu sizinle görüşebilir.\n- \"Kaçınılması gerekenler\" listesindeki bir şeyi yediyseniz, paniğe kapılmamaya çalışın; endişeleniyorsanız veya\n  kendinizi iyi hissetmiyorsanız ebeye bunu bildirin.",
       "red_flags": null
+    },
+    "forced-marriage": {
+      "title": "Zorla evlilik",
+      "aliases": [
+        "zorla evlilik",
+        "evlenmeye zorlanıyorum",
+        "namus temelli şiddet",
+        "görücü usulü ya da zorla evlilik",
+        "evlenmek için yurt dışına götürüldüm",
+        "ailem beni evlenmeye zorluyor"
+      ],
+      "glance": "Zorla evlilik, iki kişiden birinin veya her ikisinin özgürce razı olmadığı bir evliliktir. Bir istismardır ve gizli yardım mevcuttur.",
+      "overview": "Görücü usulü bir evlilikte aileler iki kişinin tanışmasına yardım edebilir, ama her ikisi de evet ya da hayır demekte özgürdür. Zorla evlilikte ise kişilerden biri veya ikisi razı değildir ya da baskı görür, tehdit edilir veya başka seçeneği olmadığını hissettirilir. Baskı aileden ya da çevreden gelebilir ve duygusal şantaj, tehdit, şiddet ya da arkadaşlardan koparılmayı içerebilir.\n\nZorla evlilik çoğu zaman, aile itibarını korumak adına birini kontrol etmek için zarar verilen namus temelli şiddetle bağlantılıdır. Bu, izlenmeyi, okuldan veya işten alıkonulmayı ya da kimle konuştuğunuz veya kimi sevdiğiniz için tehdit edilmeyi içerebilir.\n\nBazı kişiler “tatil” ya da bir aile etkinliği için yurt dışına götürülür ve sonra evlenmeye zorlanır. Hayır derseniz ailenize ne olacağından korkuyor olabilirsiniz. Bu korku gerçektir ve sizin suçunuz değildir. Kendi hayatınızı seçmek istemek bir ihanet değildir.",
+      "deep": "Bugün hiçbir şeye karar vermek zorunda değilsiniz. Zorla evlilik ve namus temelli şiddet konusundaki uzman yardım hatları gizlidir ve size baskı yapanların sevdiğiniz insanlar olmasının ne kadar zor olduğunu anlarlar.\n\n- **Yurt dışına götürülme ihtimaliniz varsa:** Seyahat etmeden önce bir öğretmen, doktor, hemşire ya da arkadaş gibi güvendiğiniz birine söyleyin. Tarihi ve nereye gittiğinizi not etmesini isteyin.\n- **Belgelerinizi güvende tutun:** Pasaport, kimlik ve doğum belgesi önemlidir. Mümkünse kopyalarını ya da fotoğraflarını ev dışında güvendiğiniz bir kişide bulundurun.\n- **Yardıma ulaşmanın bir yolunu saklayın:** Bir destek hizmetinin numarasını özel bir yerde kaydedin ve bir telefonun ya da hesabın izleniyor olabileceğini unutmayın.",
+      "when_to_see_doctor": "- Bir doktor, hemşire ya da ebe gizlilik içinde sizi dinleyebilir ve sizi uzman hizmetlere ulaştırabilir. Sizi yargılamazlar.\n- Zorla evlilik veya aile içi şiddet yardım hattı, kendi hızınızda seçeneklerinizi konuşabilir ve güvenlik için plan yapmanıza yardımcı olabilir.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Reddederseniz şiddet ya da ölümle veya yurt dışına götürülmekle tehdit ediliyorsunuz.\n- Pasaportunuz ya da belgeleriniz alındı veya evden çıkmanız engelleniyor.\n- Yurt dışına bir seyahat planlanıyor ve evlenmeye zorlanacağınızı düşünüyorsunuz.\n- 18 yaşın altındasınız ve bir evliliğe baskı görüyorsunuz."
     },
     "fsh": {
       "title": "Folikül uyarıcı hormon (FSH)",
@@ -792,6 +936,22 @@
       "when_to_see_doctor": "- Rahim ağzı taraması davetlerini kabul et ve sıra sende olup olmadığından emin değilsen doktoruna sor.\n- HPV aşısını yaptırmadıysan ve uygun olup olmadığından emin değilsen doktoruna ya da okul sağlık hizmetine sor.\n- Genital bölgede ya da anüsün çevresinde şişlik ya da çıkıntı fark edersen bir cinsel sağlık kliniğine ya da doktoruna görün.\n- Adetler arasında, cinsel ilişkiden sonra ya da menopozdan sonra kanama ya da olağandışı akıntı için bir doktora görün.",
       "red_flags": null
     },
+    "image-based-abuse": {
+      "title": "Görüntü temelli istismar ve cinsel şantaj",
+      "aliases": [
+        "çıplak fotoğraflarımı paylaştı",
+        "fotoğraflarımı sızdırmakla tehdit etti",
+        "intikam pornosu",
+        "deepfake görüntüm",
+        "cinsel şantaj",
+        "rızasız mahrem fotoğraflar"
+      ],
+      "glance": "Mahrem görüntüleri rızanız olmadan paylaşmak ya da paylaşmakla tehdit etmek istismardır ve suç yalnızca bunu yapan kişiye aittir.",
+      "overview": "Görüntü temelli istismar, mahrem fotoğraf veya videoların rızanız olmadan paylaşılması ya da paylaşılmakla tehdit edilmesi demektir. Görüntüler güvenle gönderilmiş, haberiniz olmadan çekilmiş ya da sahte olabilir. Düzenlenmiş ve yapay zekâyla üretilmiş “deepfake” görüntüler, siz hiç katılmamış olsanız bile gerçek gibi görünebilir.\n\nCinsel şantaj (sextortion), birinin daha fazla görüntü, para ya da başka bir şey göndermezseniz görüntüleri paylaşmakla tehdit etmesidir. Bir partnerden, bir eski sevgiliden ya da çevrimiçi tanıştığınız bir yabancıdan gelebilir.\n\nÖzel bir fotoğraf göndermek hiçbir zaman yanlış olmadı. Onu paylaşmak yanlıştır. Suçlu siz değilsiniz ve desteği hak ediyorsunuz. Pek çok kişi utanç, panik veya korku hisseder. Bu duygular yaygındır ve yardım mevcuttur.",
+      "deep": "- **Ödeme yapmayın, daha fazlasını göndermeyin.** Ödeme tehditleri nadiren bitirir, çoğu zaman daha fazla talebe yol açar.\n- **Delilleri saklayın.** Bir şey silinmeden önce mesajların, kullanıcı adlarının, bağlantıların ve tarihlerin ekran görüntülerini alın. Bunları özel bir yerde saklayın.\n- **Mümkünse iletişimi kesin.** Delilleri kaydettikten sonra kişiyi engelleyebilirsiniz. Bunu yalnızca güvenli hissettiğinizde yapın.\n- **Platforma bildirin.** Çoğu hizmette rızasız paylaşılan mahrem görüntüleri bildirmenin ve kaldırılmasını istemenin bir yolu vardır. Destek hizmetleri bunu yapmanıza yardımcı olabilir.\n- **Birine anlatabilirsiniz.** Güvendiğiniz bir arkadaş, bir yardım hattı ya da polis yardımcı olabilir. Hızı siz seçersiniz.\n- **Telefonunuzu kimlerin görebildiğine dikkat edin.** Kişi cihazlarınızı kontrol ediyor ya da izliyorsa bunu güvenli bir yerde okuyun.",
+      "when_to_see_doctor": "- Aile içi şiddet veya cinsel şiddet destek hizmeti, kaldırma, delil ve bildirim konusunda ücretsiz ve gizli olarak size yol gösterebilir.\n- Bu durum uykunuzu, ruh halinizi ya da güvenlik duygunuzu etkilediyse bir aile hekimi veya danışman yardımcı olabilir.\n- Polise bildirebilirsiniz. Bu sizin tercihinizdir ve önce destek isteyebilirsiniz.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Sizi yaralamakla ya da görüntüleri aileniz, iş yeriniz veya okulunuzla paylaşmakla tehdit etmek.\n- Giderek artan para ya da daha fazla görüntü talepleri.\n- Kendinize zarar verme düşünceleri. Lütfen şimdi {{emergency}} ile veya güvendiğiniz biriyle iletişime geçin.\n- Kişi, aynı zamanda şiddet uygulayan, sizi takip eden ya da kontrol eden şu anki veya eski bir partner.\n- Hamilesiniz ya da görüntüler 18 yaşın altındaki biriyle ilgili."
+    },
     "iron-deficiency-anaemia": {
       "title": "Demir eksikliği anemisi",
       "aliases": [
@@ -807,6 +967,22 @@
       "deep": "Doktorun genellikle adetlerini, beslenmeni ve sağlık geçmişini sorar; kırmızı kan hücrelerini ölçen tam kan sayımı adı verilen bir kan testi ister. Neden net değilse dışkıda gizli kan araması yapabilir ya da seni bir uzmana yönlendirebilir. Ağır adetler sorunun kaynağıysa bunları tedavi etmek yardımcı olur; bu yüzden adetlerinin ne kadar ağır olduğunu söylemeyi unutma.\n\nTedavi edilmeyen anemi kalbi zorlayabilir ve hamilelikte doğum çevresindeki riskleri artırabilir; bu yüzden kontrol ettirmek değerlidir.",
       "when_to_see_doctor": "Sık sık yorgun, nefessiz ya da solgun hissediyorsan aile hekimine ya da doktora acil olmayan bir randevu al; özellikle adetlerin ağırsa, hamileysen ya da hamile kalmayı planlıyorsan. Test yaptırmadan kendi başına demir takviyesine başlama; doktor belirtilerinin gerçekte neyden kaynaklandığını kontrol edebilir.",
       "red_flags": "- Ciddi durumda mesai dışı bir hekime ya da acil servise giderek **acil** tıbbi yardım al: **göğüs ağrısı, bayılma ya da ciddi nefes darlığı** varsa **{{emergency}}** numarasını ara."
+    },
+    "leaving-an-abusive-relationship": {
+      "title": "İstismarcı bir ilişkiden ayrılmak",
+      "aliases": [
+        "istismarcı ilişkiden ayrılmak",
+        "partnerimden nasıl ayrılırım",
+        "güvenle ayrılmak",
+        "ayrılmayı planlamak",
+        "istismardan sonra",
+        "ayrılmaya hazır değilim"
+      ],
+      "glance": "Ayrılmak büyük bir adımdır ve karar sizindir. Uzman bir hizmetle plan yapmak bunu daha güvenli kılabilir ve hazır olmamak da sorun değildir.",
+      "overview": "Pek çok kişi anlaşılır nedenlerle kalır ya da geri döner: sevgi, korku, para, çocuklar, barınma veya her şeyin değişeceği umudu. Zamana ihtiyaç duymak zayıflık değildir ve asla sizin suçunuz değildir. Ayrılıp ayrılmayacağınıza ve ne zaman ayrılacağınıza siz karar verirsiniz; kimse sizi zorlamamalıdır.\n\nAyrılma sürecinin ve hemen sonrasının en tehlikeli dönem olabileceğini bilmek yardımcı olur. İstismarcı bir partner kontrolü kaybettiğini hissedip daha tehditkâr hale gelebilir. Bu, kendinizi çaresiz hissetmeniz için bir neden değildir. Bu işi her gün yapan insanlarla birlikte plan yapmanız için bir nedendir.\n\nAile içi şiddet yardım hatları gibi hizmetler, harekete geçme baskısı olmadan durumunuzu gizlilik içinde konuşabilir. Kime anlattığınıza dikkat edin; böylece kişi nereye gideceğinizi öğrenmez.",
+      "deep": "Ayrılmaya karar verirseniz küçük adımlar yardımcı olabilir. Güvenlik planı yapmak hakkındaki makaleye de bakın.\n\n- **Belgeler:** Pasaportlar, kimlikler, doğum belgeleri, banka ve yardım bilgileri. Kopyalarını ya da fotoğraflarını güvendiğiniz biriyle saklayın.\n- **Para:** Mümkünse biraz nakit ayırın ya da kişinin göremeyeceği bir hesap açın.\n- **Bir çanta:** Temel eşyaları güvenli bir yerde hazır tutun: ilaçlar, anahtarlar, şarj aleti, kıyafetler ve çocuklar için eşyalar.\n- **Çocuklar:** Nereye gideceklerini ve onlara ne söyleyeceğinizi düşünün. Bir destek hizmeti onları güvende tutma konusunda tavsiye verebilir.\n- **Telefonlar ve hesaplar:** İkisi de izleniyor olabilir. Mümkün olduğunda güvenli bir cihaz kullanın ve ortak konumlarınızı ve hesaplarınızı gözden geçirin.\n\nHazır değilseniz yine de sessiz bir plan yapabilir ya da hazır olduğunuz zaman için bir numarayı elinizin altında tutabilirsiniz.",
+      "when_to_see_doctor": "- Bir doktor veya hemşire yaralanmalarınızı kayıt altına alabilir, sağlığınızı tedavi edebilir ve sizi uzman hizmetlerle buluşturabilir.\n- Aile içi şiddet yardım hattı, plan yapmanıza, güvenli barınma bulmanıza ve seçeneklerinizi kendi hızınızda anlamanıza yardımcı olabilir.\n- Ayrılırken veya ayrıldıktan sonra kendinizi çökkün, kaygılı hissediyorsanız ya da uyumakta zorlanıyorsanız bir doktora veya danışmana görünün.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Ayrılırsanız sizi, çocuklarınızı ya da kendisini öldürmekle tehdit etmek.\n- Boğazın sıkılması, silahlar veya kötüleşen şiddet.\n- Ayrıldıktan sonra tekrar tekrar takip edilmek, izlenmek ya da aranmak.\n- Hamilesiniz ya da yeni doğum yaptınız ve istismar artıyor."
     },
     "lh": {
       "title": "Luteinize edici hormon (LH)",
@@ -965,6 +1141,39 @@
       "deep": null,
       "when_to_see_doctor": "Aşağıdaki durumlarda ebenize, aile hekiminize veya bir nöbetçi doktora başvurun:\n\n- 24 saat boyunca hiçbir yiyecek veya içeceği midenizde tutamıyorsanız\n- idrarınız çok koyu renkteyse veya 8 saatten fazla süredir idrara çıkmıyorsanız\n- ayağa kalktığınızda kendinizi çok halsiz hissediyorsanız, başınız dönüyorsa veya bayılacak gibi oluyorsanız\n- karın ağrınız, yüksek ateşiniz varsa veya kan kusuyorsanız\n- kilo kaybediyorsanız",
       "red_flags": "- Sıvıları midenizde tutamama durumu, idrarın çok koyu olması veya hiç idrar çıkmaması, dehidratasyon yaşadığınız anlamına gelebilir\n  (şiddetli gebelik bulantısı) — **aynı gün ebenizle, aile hekiminizle veya bir nöbetçi doktorla iletişime geçin**, çünkü durumun\n  kötüleşmesini önlemek için tedaviye ihtiyacınız olabilir."
+    },
+    "online-dating-safety": {
+      "title": "Çevrimiçi flörtte güvenlik",
+      "aliases": [
+        "buluşacağım kişi güvenli mi",
+        "aşk dolandırıcılığı",
+        "sahte profil",
+        "flört uygulamasından biriyle buluşmak",
+        "çevrimiçi flörtte tehlike işaretleri",
+        "internette biri para istiyor"
+      ],
+      "glance": "İnternette insanlarla tanışmak güzel olabilir ve birkaç basit alışkanlık güvende ve kontrolde kalmanıza yardımcı olabilir.",
+      "overview": "Pek çok güzel ilişki internette başlar. Birkaç alışkanlık bunu daha güvenli kılar ve burada yazılanların hiçbiri herkesten şüphelenmeniz gerektiği anlamına gelmez. Yavaş gitmeye, fikrinizi değiştirmeye ve istediğiniz an ayrılmaya hakkınız var.\n\nSohbetlerde uyarı işaretleri arasında çok hızlı ilerleyen, birkaç gün içinde “seni seviyorum” diyen ya da görüntülü görüşmeden kaçınan biri olabilir. Diğerleri tutarsız hikâyeler, başka bir uygulamaya geçmek için baskı ve para talebiyle biten üzücü hikâyelerdir. Aşk dolandırıcılığı önce güven oluşturur, sonra para konusunda yardım ister. Gerçek duygular, para göndermek için bir neden değildir.\n\nHayır dediğinizde baskı, suçluluk ya da öfke de birer işarettir. Sınırlarınız yeterli bir gerekçedir.",
+      "deep": "- **İnternette acele etmeyin.** Buluşmadan önce görüntülü görüşme, kişinin söylediği kişi olup olmadığını anlamanıza yardımcı olabilir.\n- **Özel bilgileri özel tutun.** Adresinizi, iş yerinizi ya da günlük rutininizi paylaşmak için bekleyin. Kötüye kullanılabilecek mahrem fotoğraflara dikkat edin.\n- **Herkese açık yerde buluşun.** Kalabalık bir yer seçin ve gidiş dönüşünüzü kendiniz ayarlayın.\n- **Bir arkadaşınıza söyleyin.** Kiminle, nerede ve ne zaman buluşacağınızı paylaşın ve haber vermek için bir saat kararlaştırın. İsterseniz canlı konumunuzu onunla paylaşın.\n- **İç sesinize güvenin.** Bir şey ters geliyorsa ayrılabilirsiniz. Açıklama borçlu değilsiniz.\n- **İçeceğinize ve eşyalarınıza dikkat edin.** Onlardan haberdar olun; kendinizi iyi hissetmiyorsanız ya da garip bir uykulu hâl varsa yardım isteyin.\n- **Yüz yüze tanışmadığınız birine asla para göndermeyin.**",
+      "when_to_see_doctor": "- Bir buluşma ya da çevrimiçi bir temas sizi güvensiz, baskı altında veya kontrol edilmiş hissettirdiyse bir yardım hattı ya da yerel destek hizmeti sizi dinleyebilir.\n- İstenmeyen bir deneyimden sonra, kendinizi hazır hissettiğinizde bir aile hekimi veya cinsel sağlık kliniği size destek olabilir.\n- Dolandırıldıysanız bir banka ve polis size yol gösterebilir. Bu sizin suçunuz değil.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Sizi tehdit eden, takip eden ya da davetsiz beliren biri.\n- Fotoğraflarınızı paylaşmakla tehdit etmek ya da daha fazlasını talep etmek.\n- Para talepleri ya da ilişkiyi arkadaşlarınızdan gizli tutmanız için baskı.\n- Hızla artan öfke, kıskançlık veya kontrolcü davranış.\n- Rıza göstermediğiniz cinsel temas. Rıza ve cinsel şiddet hakkındaki makalelere bakın."
+    },
+    "online-harassment": {
+      "title": "Çevrimiçi taciz ve trollük",
+      "aliases": [
+        "internette bana saldırıyorlar",
+        "trollenmek",
+        "kişisel bilgilerin ifşası",
+        "çevrimiçi tehditler",
+        "sosyal medyada linç",
+        "sosyal medyada taciz",
+        "adresimi paylaştılar"
+      ],
+      "glance": "Çevrimiçi taciz, tekrarlayan, istenmeyen ya da tehdit içeren iletişimdir ve buna katlanmak zorunda değilsiniz.",
+      "overview": "Çevrimiçi taciz; hakaretleri, tehditleri, trollüğü ve durmalarını istedikten sonra da gelmeye devam eden mesajları kapsar. Adresinizin, iş yerinizin veya başka özel bilgilerinizin paylaşılması anlamına gelen ifşayı (doxxing) da içerebilir. Linç ise birçok kişinin aynı anda tek bir kişiye saldırmasıdır.\n\nBir ekranda gerçekleştiği için gerçek dışı gelebilir, ama etkileri gerçektir. Kaygılı, utanmış, öfkeli veya güvensiz hissedebilir, uyumakta ya da kafanızı boşaltmakta zorlanabilirsiniz. Bu sizin suçunuz değil ve bunu hak edecek bir şey yapmadınız.\n\nHuzurunuzu korumaya hakkınız var. Yanıt vermek, kendinizi açıklamak ya da çevrimiçi kalmak zorunda değilsiniz.",
+      "deep": "- **Karşılık vermeyin.** Yanıt vermek çoğu zaman olayı besler. Sessize almak, engellemek ve kısıtlamak kontrolü geri almanın yollarıdır.\n- **Önce kayıt tutun.** Engellemeden veya silmeden önce tarih ve kullanıcı adlarıyla ekran görüntüleri alın.\n- **Bildirin.** Çoğu platform tehditleri ve tacizi bildirmenize izin verir. Kişisel bilgilerin ifşası ve tehditler polise de bildirilebilir.\n- **Gizliliği sıkılaştırın.** Hesaplarınızı gizli yapın, kişisel bilgileri kaldırın, konum etiketlerini kapatın ve hangi uygulamaların bilgilerinizi görebildiğini kontrol edin. Yeni, güçlü bir şifre ve iki adımlı girişi kullanın.\n- **Kendinize iyi bakın.** Ara verin, güvendiğiniz birinden mesajlara sizin için bakmasını isteyin ve konuşun. İyi oluşunuz herhangi bir hesaptan daha önemlidir.\n- **Kim olduğunu düşünün.** Bir partner ya da eski sevgili olabilirse, ısrarlı takip ve dijital istismar hakkındaki makalelere bakın.",
+      "when_to_see_doctor": "- Taciz uykunuzu, ruh halinizi, iştahınızı ya da güvenlik duygunuzu etkiliyorsa bir aile hekimi veya danışman yardımcı olabilir.\n- Bir yardım hattı ya da yerel destek hizmeti, kendi hızınızda seçeneklerinizi sizinle konuşabilir.\n- Tehdit edildiyseniz ya da adresiniz paylaşıldıysa polis size yol gösterebilir.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Sizi öldürmekle, size veya ailenize zarar vermekle ya da evinize gelmekle tehdit etmek.\n- Adresiniz, iş yeriniz veya çocuklarınızın okulu paylaşıldı.\n- Bir partner ya da eski sevgili gibi tanıdık birine işaret eden bir örüntü.\n- Umutsuzluk hissi ya da kendinize zarar verme düşünceleri.\n- Mahrem görüntülerin paylaşılması veya bununla tehdit edilmesi ya da hamilelikte istismar."
     },
     "ovarian-cysts": {
       "title": "Yumurtalık kistleri",
@@ -1298,6 +1507,22 @@
       "when_to_see_doctor": "- Doğum sonrası fiziksel ya da duygusal bir endişen varsa aile hekiminden, ebenden ya da sağlık ziyaretçinden yardım alabilirsin. Kontrolünü beklemene gerek yok.\n- Ateşin, giderek artan ya da alışılmadık kokulu kanaman, kötüleşen karın ağrın ya da vajinan ile makat arasındaki artan ağrın varsa bunu söyle. Bunlar enfeksiyonun işareti olabilir.\n- Kendini çökkün, kaygılı ya da başa çıkamıyor hissediyorsan ya da duyguların yaklaşık iki haftadan sonra hafiflemiyorsa bunu söyle.\n- Karın kaslarındaki aralık yaklaşık sekiz haftada hâlâ belirgin hissediliyorsa, bir fizyoterapiste yönlendirebilecek aile hekimine danış.",
       "red_flags": "- Birden, çok şiddetli kanama ya da başının dönmesi, bayılacak gibi olman ya da kalbinin hızla çarpması: {{emergency}} numarasını ara ya da acil servise git.\n- Kendine ya da bebeğine zarar verme düşüncelerin varsa, hemen yardım al: {{emergency}} numarasını ara ya da acil servise git."
     },
+    "reproductive-coercion": {
+      "title": "Üremeye yönelik zorlama",
+      "aliases": [
+        "üremeye yönelik zorlama",
+        "partnerim doğum kontrolümü baltalıyor",
+        "hamile kalmam için baskı",
+        "zorla çocuk doğurtma",
+        "zorla kürtaj",
+        "haplarımı saklıyor"
+      ],
+      "glance": "Üremeye yönelik zorlama, doğum kontrolü ya da gebelik tercihlerinizi baskı veya hileyle kontrol etmektir; bir istismardır ve asla sizin suçunuz değildir.",
+      "overview": "Üremeye yönelik zorlama, birinin gebelik ve doğum kontrolüyle ilgili tercihlerinize müdahale etmesi demektir. Başka bir şiddetle birlikte veya o olmadan da yaşanabilir. Bedeniniz, cinsellik ve çocuk sahibi olup olmayacağınız ve ne zaman olacağınız konusundaki kararlar size aittir.\n\nHaplarınızı saklamak ya da atmak, prezervatife müdahale etmek, bir yamayı, halkayı ya da spirali çıkarmak veya korunmayı reddetmek gibi görünebilir. Hamile kalmanız için sürekli baskı, bunu yapmazsanız tehditler ya da vaatler, gebeliği sonlandırmanız veya sürdürmeniz için baskı ya da zorlama da olabilir. Bazı kişiler bir sağlık çalışanına gitmekten veya doğum kontrolü almaktan alıkonur.\n\nKendinizi çaresiz, kaygılı ya da bunun gerçekten “sayılıp sayılmadığından” emin olmayan hissedebilirsiniz. Sayılır. Bu, kabul görmüş bir zorlayıcı kontrol biçimidir ve istenmeyen gebeliğe, enfeksiyonlara ve sağlığınıza ve iyilik halinize zarar vermeye yol açabilir.",
+      "deep": "- **Bir sağlık çalışanıyla özel olarak konuşun.** Yalnız muayene edilmek isteyin. Başkalarının fark etmesi veya müdahale etmesi zor doğum kontrol seçeneklerini konuşmak istediğinizi söyleyebilirsiniz.\n- **Sağlık çalışanının önerebileceği seçenekler.** Günlük uygulamaya bağlı olmayan veya başkalarının kolayca göremeyeceği ya da çıkaramayacağı yöntemler; örneğin implant, iğne ya da spiral ve gerekirse acil doğum kontrolü. Hangisinin size uygun olduğu sağlığınıza bağlıdır.\n- **Güvenliğinizi düşünün.** Öğrenen bir partner kötü tepki verebilir. Bir destek hizmeti plan yapmanıza yardımcı olabilir.\n- **Okurken güvenlik.** Telefon, uygulama ya da hesap izleniyor olabilir; mümkünse güvenli bir cihaz kullanın.",
+      "when_to_see_doctor": "- Gizli kalan ve müdahale edilmesi zor bir doğum kontrolü konuşmak için, mümkünse yalnız başınıza bir doktora veya hemşireye görünün.\n- Korunmasız cinsel ilişki yaşadıysanız ve gebelik veya enfeksiyon konusunda endişeliyseniz ya da hamileyseniz ve bir yöne ya da diğerine baskı hissediyorsanız en kısa sürede bakım alın.\n- Yerel bir destek hizmeti ya da aile içi şiddet yardım hattı bunu baskı olmadan sizinle konuşabilir.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Gebelik veya doğum kontrolüyle bağlantılı tehditler, şiddet ya da cezalandırma.\n- Sağlık hizmetinden alıkonulmak ya da kilitli tutulmak.\n- Giderek kötüleşen şiddet ya da sizi yaralamakla veya öldürmekle tehdit eden bir partner.\n- Hamilesiniz ve bir partnerin ne yapacağından korkuyorsunuz."
+    },
     "respect-not-control": {
       "title": "Kontrol değil, saygı",
       "aliases": [
@@ -1409,6 +1634,22 @@
       "deep": null,
       "when_to_see_doctor": "- İstekteki bir değişiklik seni rahatsız ediyorsa ya da ağrı, kuruluk veya düşük ruh hali eşlik ediyorsa aile hekimine ya da doktora görün.\n- Bir ilacın ya da doğum kontrol yönteminin bunda rolü olabileceğini düşünüyorsan bunu söyle. İlacı kendi başına bırakma; bir doktor seçenekleri seninle konuşabilir.\n- Bebek doğurduktan epey sonra isteğin her zamanki düzeyine dönmediyse tavsiye al.\n- Bir doktor olası nedenlere bakabilir ve cinsel zorluklar konusunda eğitimli biriyle konuşma terapisini (bazen psikoseksüel terapi denir) önerebilir. Uzman hizmetlerde bekleme süreleri uzun olabileceğinden, erken sormaya değer.",
       "red_flags": null
+    },
+    "sexual-harassment": {
+      "title": "Cinsel taciz",
+      "aliases": [
+        "cinsel taciz",
+        "istenmeyen cinsel yorumlar",
+        "iş yerinde taciz",
+        "sokakta taciz",
+        "çevrimiçi cinsel taciz",
+        "sarkıntılık"
+      ],
+      "glance": "Cinsel taciz, sizi rahatsız eden veya kendinizi güvensiz hissettiren, istenmeyen cinsel ilgi veya davranıştır; asla sizin suçunuz değildir ve destek arayabilirsiniz.",
+      "overview": "Cinsel taciz, istenmeyen cinsel davranıştır. Bedeninizle ilgili yorumlar, şakalar, tekrarlanan davetler, istenmeyen mesajlar ya da görüntüler, dik dik bakma, takip etme, dokunma ya da cinsel yakınlık için baskı olabilir. Karar veren niyet değildir: istenmiyorsa ve sizi etkiliyorsa taciz sayılır.\n\nİş yerinde, sokakta veya toplu taşımada, okulda ya da üniversitede, sağlık hizmetlerinde ya da sporda ve çevrimiçi ortamda yaşanabilir. Kişi bir iş arkadaşı, bir yönetici, bir öğretmen, bir yabancı ya da tanıdığınız biri olabilir. Bu, karşı tarafın davranışıdır; kıyafetinizin, ses tonunuzun ya da sıcakkanlılığınızın yol açtığı bir şey asla değildir.\n\nTaciz insanı yıpratabilir. Kaygılı, utanmış, öfkeli ya da diken üstünde hissedebilir, belirli yerlerden veya kişilerden kaçınmak isteyebilirsiniz. Bu tepkiler normaldir. İstenmeyen cinsel dokunuş bir cinsel şiddet biçimidir; bu sizin için geçerliyse ilgili makaleye bakın.",
+      "deep": "- **Kayıt tutun.** Tarihi, saati, yeri, ne söylendiğini ya da yapıldığını ve kimin gördüğünü not edin. Mesajları ve ekran görüntülerini, başkalarının görebileceği bir telefondan veya hesaptan uzakta, güvenli bir yerde saklayın.\n- **Nereye başvurulur.** İş yerinde, okulda ya da üniversitede çoğu zaman bir yöneticiye, insan kaynaklarına, bir sendikaya veya öğrenci birimine ya da güvendiğiniz bir kişiye gidebilirsiniz. Dışarıda, yerel bir destek hizmeti, hukuki danışma merkezi ya da polis yardımcı olabilir.\n- **Kendi hızınızda.** Hayır diyebilir, uzaklaşabilir, durdurmalarını isteyebilir veya birine anlatabilirsiniz. Kimseyle yüzleşmek zorunda değilsiniz ve destek istemek için kanıta ihtiyacınız yok.",
+      "when_to_see_doctor": "- Taciz uykunuzu, ruh halinizi veya sağlığınızı etkiliyorsa ya da kaygılı veya çökkün hissediyorsanız bir doktorla, hemşireyle ya da danışmanla konuşun.\n- Bir doktor yaralanmaları tedavi edebilir ve sizi uzman desteğe yönlendirebilir.\n- Bir yardım hattı ya da yerel destek hizmeti seçenekleri gizlilik içinde sizinle konuşabilir.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- İstenmeyen dokunma, köşeye sıkıştırılma veya takip edilme ya da tehditler.\n- Davranış tırmanıyor ya da kişi nerede yaşadığınızı biliyor.\n- İş yerinde veya okulda kendinizi güvensiz hissediyorsunuz ya da kendinize zarar vermeyi düşünüyorsunuz.\n- Bir iş, not veya iyilik karşılığında cinsel ilişki için baskı."
     },
     "sexual-violence": {
       "title": "Cinsel şiddet ve rıza",
@@ -1549,6 +1790,22 @@
       "when_to_see_doctor": "- **Bebeğiniz\n  her zamankinden daha az hareket ediyorsa veya hareketleri farklı geliyorsa** — gece gündüz fark etmeksizin — **hemen ebe veya doğum servisinize başvurun**. Durumun geçip geçmeyeceğini görmek için asla beklemeyin;\n  kontrol ettirmek kesinlikle yapılması gereken doğru şeydir ve asla zahmetli bir şey değildir.\n- Bir bebek kaybının ardından, uzman ebeler ve yas destek ekipleri kararlar,\n  pratik adımlar ve yas süreci boyunca yanınızda olacaktır. Bunların hiçbiriyle tek başınıza yüzleşmek zorunda değilsiniz ve bebek kaybı\n  destek grupları, ihtiyacınız olduğu sürece hizmetinizdedir.",
       "red_flags": null
     },
+    "strangulation": {
+      "title": "Partner tarafından boğazın sıkılması",
+      "aliases": [
+        "boğazın sıkılması",
+        "partner tarafından boğulma",
+        "partnerim boynuma elini koydu",
+        "ölümcül olmayan boğma",
+        "elleri boğazımda",
+        "boğazımı sıktı"
+      ],
+      "glance": "Bir partner tarafından boğazınızın sıkılması ciddi bir tehlike işaretidir ve kendinizi iyi hissetseniz bile acil tıbbi bakım gerektirir.",
+      "overview": "Boğaz sıkma (strangülasyon), boyuna uygulanan ve nefesi ya da kan akışını engelleyen baskı demektir. Partnerler bazen buna “boğmak” der; bir tartışma sırasında ya da cinsellik sırasında olabilir. Size özgür rızanız olmadan yapıldıysa bu şiddettir ve asla sizin suçunuz değildir.\n\nBu, ileride ciddi zarar görme riskinin en güçlü uyarı işaretlerinden biridir. Araştırmalar, bir partner tarafından boğazı sıkılan kadınların, daha sonra aynı partner tarafından öldürülme riskinin çok daha yüksek olduğunu göstermiştir. Bu, aynısının sizin başınıza geleceği anlamına gelmez. Bunun ciddiye alınması, birine anlatılması ve destek alınması gereken bir an olduğu anlamına gelir.\n\nPek çok kişide sonrasında çok az iz kalır ya da hiç iz kalmaz, bu yüzden önemsiz görünebilir. Başta kendinizi iyi hissedip saatler ya da günler sonra kötüleşebilirsiniz, çünkü boynun içindeki şişlik veya hasar yavaş yavaş gelişebilir.",
+      "deep": "- **Dikkat edilecek belirtiler.** Kısık ya da değişmiş ses, ağrı veya yutma güçlüğü, nefes darlığı, öksürük, baş dönmesi, kafa karışıklığı, baş ağrısı, görme değişiklikleri, hafıza boşlukları, “gözlerin önünde yıldızlar uçuşması” ya da idrarı tutamama. Yüzde veya boyunda izler, morluklar ya da kırmızı noktalar belirebilir.\n- **Neden bakım gerekir.** Hasar, görünür bir belirti olmasa bile kan damarlarını, solunum yolunu ve beyni etkileyebilir. Bir sağlık çalışanı sizi muayene edebilir; ona boğazınızın sıkıldığını açıkça söyleyin.\n- **Güvenlik.** Bir destek hizmeti, güvenlik planı da dahil olmak üzere, kendi hızınızda daha güvende kalmanın yollarını düşünmenize yardımcı olabilir. Telefonunuz ya da hesabınız izleniyor olabilirse güvenli bir cihaz kullanın.",
+      "when_to_see_doctor": "- Boğazınız her ne şekilde sıkılmış olursa olsun, kendinizi iyi hissetseniz, kısa sürmüş olsa ve hatta bayılmış olsanız da acil tıbbi bakım alın.\n- Doktora tam olarak ne olduğunu anlatın. Hiçbir şey bildirmeden de bakım isteyebilirsiniz.\n- Belirtiler daha sonra ortaya çıkar ya da kötüleşirse hemen geri dönün.\n- Aile içi şiddet yardım hattı sizi dinleyebilir ve sonraki adımları planlamanıza yardımcı olabilir.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Nefes almada ya da yutkunmada güçlük, gürültülü nefes, çok kısık ya da kaybolmuş ses veya boyunda şişlik.\n- Kafa karışıklığı, şiddetli baş ağrısı, bayılma, nöbet, güçsüzlük veya görme değişiklikleri.\n- Hamilesiniz ya da bayıldınız.\n- Bu birden fazla kez oldu ya da kişi sizi öldürmekle tehdit etti."
+    },
     "stress-and-your-periods": {
       "title": "Stres, yaşam ve adet dönemleriniz",
       "aliases": [
@@ -1672,6 +1929,23 @@
       "deep": "Az çalışan tiroide işaret eden belirtiler yavaşça birikme eğilimindedir: çok yorgun hissetmek, üşümek, kilo almak, kabızlık, çökkün ruh hali, kuru cilt ve saç, saç incelmesi, konsantrasyon güçlüğü ve kısık ses.\n\nAşırı çalışan tiroide işaret eden belirtiler arasında gergin, endişeli ya da huysuz hissetmek, uyku sorunu, sıcak basması, terleme, titreyen eller, hızlı ya da düzensiz kalp atışı ve çaba harcamadan kilo vermek yer alır.\n\nBu belirtilerin birçoğunun başka nedenleri olabileceğinden, tek başlarına neyin olup bittiğini söyleyemezler. Doktor belirtilerini sorabilir ve tiroidini kan testiyle kontrol edebilir. Bir tiroid durumu bulunursa doktor seninle tedavi seçeneklerini konuşabilir. Hamileysen ya da hamile kalmayı planlıyorsan bunu özellikle bildirmen önemlidir; çünkü tiroid düzeyleri hamilelik için önemlidir ve daha yakından takip edilmesi gerekebilir.\n\nBazı tiroid durumları otoimmündür; yani vücudun savunma sistemi yanlışlıkla bezi hedef alır. Bazı kişilerde yumurtalıklar da benzer şekilde etkilenebilir; doktorların bütün tabloya bakmasının bir nedeni de budur.",
       "when_to_see_doctor": "Şu durumlarda aile hekimine ya da doktora görünmek iyi olur:\n\n- adetlerin belirgin şekilde ağırlaştı, hafifledi, düzensizleşti ya da durdu ve nedenini bilmiyorsun\n- hamile kalmakta zorlanıyorsun\n- birlikte birkaç tiroid tipi belirtin var; örneğin alışılmadık yorgunluk, üşüme ya da sıcak basması, kilo değişiklikleri, çökkün ruh hali ya da kaygı veya hızlı çarpan bir kalp\n- boynunun ön kısmında şişlik fark ediyorsun\n- bilinen bir tiroid durumun var ve hamileysen ya da hamile kalmayı planlıyorsan",
       "red_flags": "- **Acil** tıbbi yardım al — **{{emergency}}** numarasını ara ya da acil servise git — eğer tiroid durumun varken **çok hızlı ya da düzensiz kalp atışın ile göğüs ağrın ya da nefes almakta zorluğun** varsa veya **kendini çok kötü, kafan karışık ya da uyuşuk hissediyorsan**."
+    },
+    "trafficking-and-exploitation": {
+      "title": "İnsan ticareti ve sömürü",
+      "aliases": [
+        "insan ticareti",
+        "insan ticaretine kurban gitmek",
+        "zorla çalıştırma",
+        "cinsel sömürü",
+        "borç esareti",
+        "işveren pasaportumu aldı",
+        "modern kölelik"
+      ],
+      "glance": "İnsan ticareti, birinin zor, tehdit ya da aldatmayla kontrol edilip kâr için kullanılmasıdır. Yardım mevcuttur ve asla sizin suçunuz değildir.",
+      "overview": "İnsan ticareti ve sömürü, birinin başka biri tarafından kendi çıkarı için bir yerden bir yere götürülmesi, alıkonulması veya kontrol edilmesi demektir. Kadınlar, çocuklar ve erkekler cinsel sömürü, zorla çalıştırma ya da evde köle gibi çalıştırılma amacıyla insan ticaretine konu olabilir. Bir iş, bir ilişki ya da daha iyi bir hayat vaadiyle başlayıp sonra değişebilir.\n\nBelirtiler arasında pasaportunuzun ya da belgelerinizin alınması, asla ödeyemeyeceğiniz bir borcunuz olduğunun söylenmesi, tehdit edilmek ya da izlenmek, ayrılmakta ya da ailenizle iletişim kurmakta özgür olmamak, iradeniz dışında çalıştırılmak veya cinsel ilişkiye zorlanmak olabilir. Yardım isterseniz tutuklanacağınız veya sınır dışı edileceğiniz söylenmiş olabilir. Bunlar kontrol taktikleridir.\n\nBaşta razı olmuş olsanız ya da fiziksel olarak kilitli tutulmasanız bile suçlu siz değilsiniz. Göçmenlik statünüz ne olursa olsun, destek hizmetleri seçenekleriniz ve haklarınız konusunda tavsiye verebilir ve hemen bir şeye karar vermek zorunda değilsiniz.",
+      "deep": "Bazı kişiler kaçırılmadıkları için kendilerini insan ticaretinin mağduru olarak görmez. Önemli olan, zorlanıp, aldatılıp ya da kontrol edilip edilmediğinizdir.\n\n- **Mümkünse güvenli bir şekilde ulaşın.** Bir yardım hattı ya da destek hizmeti sizinle gizlilik içinde ve pek çok dilde konuşabilir.\n- **Telefonunuza dikkat edin.** İzleniyor olabilir.\n- **Sağlık hizmeti sizin içindir.** Bir doktor, hemşire veya klinik sizi gizlilik içinde tedavi edebilir ve sizi desteğe ulaştırabilir.\n\nBaşka biri için endişeleniyorsanız fark ettiklerinizi bir yardım hattına veya sağlık çalışanına söyleyebilirsiniz.",
+      "when_to_see_doctor": "- Yaralanmalar, hamilelik, enfeksiyonlar için ya da kendinizi iyi hissetmiyorsanız veya çok korkuyorsanız gizlilik içinde bir doktora veya hemşireye görünün. Sizi uzman hizmetlere ulaştırabilirler.\n- Bir yardım hattı ya da destek hizmeti haklarınızı ve seçeneklerinizi açıklayabilir. Destek hizmetleri statünüz ve güvenliğiniz konusunda tavsiye verebilir.\n- Danışmanlık, sömürünün ruh sağlığı üzerindeki etkilerinde yardımcı olabilir.",
+      "red_flags": "- Acil tehlikedeyseniz {{emergency}} ile iletişime geçin.\n- Belgeleriniz alındı ya da yaşadığınız veya çalıştığınız yerden ayrılamıyorsunuz.\n- İradeniz dışında çalıştırılıyor veya cinsel ilişkiye zorlanıyorsunuz ya da sürekli büyüyen bir borcu ödemeniz isteniyor.\n- Tehdit ediliyorsunuz ya da ailenize tehdit var.\n- Şiddet, kilitli kapılar ya da başkalarıyla tüm iletişiminizi kontrol eden biri."
     },
     "twin-pregnancy": {
       "title": "İkiz ve çoğul gebelik",

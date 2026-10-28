@@ -7,6 +7,37 @@
     "partial": false
   },
   "atoms": {
+    "abuse-in-lgbtq-relationships": {
+      "title": "Vold i LGBTQ+-forhold",
+      "aliases": [
+        "vold i forhold af samme køn",
+        "LGBTQ vold i hjemmet",
+        "truet med at blive outet",
+        "voldelig kæreste",
+        "voldelig queer partner",
+        "vold i et homoseksuelt forhold"
+      ],
+      "glance": "Vold kan forekomme i ethvert forhold, også forhold mellem personer af samme køn og queer-forhold. Det er aldrig din skyld, og støtte er for alle.",
+      "overview": "Vold kan forekomme i ethvert forhold, uanset køn eller seksualitet hos dem, der er i det. Det kan være fysisk, seksuelt, psykisk eller kontrollerende, og det handler om magt, ikke om, hvem nogen er.\n\nI forhold mellem personer af samme køn og i queer-forhold kan der være ekstra pres, som gør det sværere at se eller tale om. Du er måske bekymret for ikke at blive troet eller for, at folk tror, at vold »ikke kan ske« mellem to kvinder eller mellem personer af samme køn. Du frygter måske, at det vil kaste et dårligt lys på dit fællesskab. Intet af dette gør det mindre virkeligt.\n\nNogle metoder er specifikke. En partner kan true med at »oute« dig over for familie, arbejde eller venner. Vedkommende kan sige, at ingen vil hjælpe dig på grund af, hvem du er. Vedkommende kan afskære dig fra dit fællesskab eller bruge din kønsidentitet eller seksualitet til at nedgøre dig. Vedkommende kan kontrollere din lægehjælp eller dine hormoner. Det er former for vold og kontrol.",
+      "deep": "Du fortjener respekt og tryghed, uanset hvem du elsker. Nogle hjælpelinjer og tjenester drives af og for LGBTQ+-personer, og mange almindelige tjenester byder alle velkommen. Du kan spørge, om en tjeneste er LGBTQ+-venlig, før du deler detaljer.\n\n- **Du behøver ikke være åben** for at bede om hjælp. En god tjeneste respekterer dit privatliv.\n- **En telefon eller konto kan være overvåget.** Brug en sikker enhed, hvor du kan.\n- **Din historie tæller,** selv om du er usikker på, om den er »alvorlig nok«.",
+      "when_to_see_doctor": "- En læge eller sygeplejerske kan lytte i fortrolighed, behandle skader og støtte dit helbred og din trivsel. Du behøver ikke dele mere, end du har lyst til.\n- En hjælpelinje for vold i hjemmet eller en LGBTQ+-støttetjeneste kan tale din situation igennem uden pres.\n- En rådgiver kan hjælpe, hvis du føler dig isoleret, nervøs eller nedtrykt.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Trusler om at dræbe dig, strangulering, våben eller eskalerende vold.\n- Trusler om at oute dig, som bringer din sikkerhed, bolig eller dine børn i fare.\n- At blive afskåret fra venner og fællesskab eller holdt fra lægehjælp.\n- Tvunget sex eller seksuelle handlinger, du ikke har givet samtykke til."
+    },
+    "abuse-in-pregnancy": {
+      "title": "Vold under graviditet",
+      "aliases": [
+        "vold under graviditet",
+        "vold i hjemmet mens jeg er gravid",
+        "partneren slår mig gravid",
+        "bange for min partner gravid",
+        "jordemoderen spørger om vold"
+      ],
+      "glance": "Vold begynder eller forværres ofte under graviditeten, det er aldrig din skyld, og jordemødre kan hjælpe dig i enrum.",
+      "overview": "Vold i hjemmet begynder ofte under graviditeten, og hvis det allerede foregår, kan det blive værre. Det kan være fysisk, seksuelt, psykisk eller kontrollerende, for eksempel at nogen tjekker din telefon, styrer pengene eller forhindrer dig i at komme til aftaler.\n\nGraviditet kan give nyt pres og ny afhængighed, og det kan bruges til at kontrollere en anden. Uanset hvad der sker, har du ikke gjort noget for at forårsage det, og det er ikke din skyld.\n\nVold kan påvirke dit helbred og dit barns. Det hænger sammen med skader, abort, dødfødsel, for tidlig fødsel og et mindre barn samt angst og nedtrykthed. At være bange gør det også sværere at passe på sig selv. Støtte kan mindske disse risici.",
+      "deep": "- **Jordemødre spørger rutinemæssigt.** Mange graviditetsforløb spørger alle kvinder om tryghed, som regel alene. Du kan svare så meget eller så lidt, du vil. Det, du siger, behandles som regel fortroligt, med undtagelser, hvis du eller et barn er i alvorlig fare, og jordemoderen kan forklare dette.\n- **Privat hjælp.** Hvis en partner altid er med dig, kan en jordemoder forsøge at se dig alene. En læge kan også forbinde dig med specialiserede tjenester og hjælpe dig med at lave en sikkerhedsplan.\n- **Efter fødslen.** Vold kan fortsætte eller blive værre, efter barnet er kommet, så det er værd at holde fast i støtten.\n- **Tryghed, når du læser.** Hvis din telefon eller konto kan overvåges, så brug en sikker enhed.",
+      "when_to_see_doctor": "- Fortæl din jordemoder, læge eller sygeplejerske, hvis du er bange for en partner, er blevet såret eller føler dig kontrolleret. Du behøver ikke bevis, og du kan fortælle det i dit eget tempo.\n- Søg hjælp ved enhver skade, selv om den virker lille, og ved smerter, blødning eller færre fosterbevægelser.\n- En hjælpelinje for vold i hjemmet kan lytte og hjælpe dig med at tænke næste skridt igennem.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Slag mod maven, strangulering eller trusler om at dræbe.\n- Blødning, væske, der siver, vedvarende smerter, eller at barnet bevæger sig meget mindre, efter du er blevet slået.\n- Volden bliver værre, eller der er brugt et våben.\n- Du er bange for at tage hjem, eller du tænker på at skade dig selv."
+    },
     "adenomyosis": {
       "title": "Adenomyose",
       "aliases": [
@@ -22,6 +53,22 @@
       "deep": "Din læge vil som regel spørge ind til din menstruation og kan forsigtigt mærke på din mave; der kan også\nblive foreslået en gynækologisk undersøgelse, og du kan bede om en kvindelig læge eller om at have nogen\nmed. En ultralydsscanning eller en MR-scanning kan hjælpe med at finde adenomyose eller udelukke andre årsager.\n\nDer findes behandlinger, der kan lindre symptomerne. Muligheder, som en læge kan tale med dig om, er bl.a.\nhormonspiralen (IUS), der gør livmoderslimhinden tyndere og kan gøre menstruationen lettere og mindre\nsmertefuld; anden hormonel prævention, f.eks. kombinationspillen, minipillen eller p-plasteret;\nikke-hormonel medicin mod kraftig blødning eller smerter; og, hvis det ikke hjælper, en operation. Fordi\nhormonelle metoder kan gøre menstruationen lettere eller få den til at udeblive, tager nogle p-pillen med\nfærre pauser eller helt uden — se »At tage p-pillen uden pauser«.\n\nVarme på maven, en TENS-maskine og almindelige smertestillende midler kan tage toppen af smerterne. Hvis\ndu løbende noterer dine smerter, din blødning og andre symptomer på en enkel måde, kan du og din læge\nbedre se, hvordan det går, og om en behandling virker.",
       "when_to_see_doctor": "Det er en god idé at opsøge din praktiserende læge, hvis:\n\n- din menstruation bliver mere smertefuld, kraftigere eller uregelmæssig\n- kraftige menstruationer påvirker dit liv eller har stået på i et stykke tid\n- du har smerter under samleje\n- du har følt dig oppustet i omkring 3 uger\n- du bløder mellem menstruationerne eller efter samleje\n\nBed om en akut tid, eller kontakt lægevagten, hvis dine smerter i bækkenet eller dine\nmenstruationssmerter er stærke eller værre end normalt, og smertestillende ikke har hjulpet.",
       "red_flags": "- Søg **akut** lægehjælp — kontakt en læge eller **lægevagten**, eller ring til **{{emergency}}** / tag til akutmodtagelsen, hvis det er alvorligt — hvis du\n  **bløder så kraftigt, at du gennembløder et bind eller flere hver time i flere timer i træk**, eller hvis du\n  føler dig **ved at besvime, er svimmel eller har åndenød**. Dette kan være tegn på, at du mister for meget blod."
+    },
+    "after-sexual-assault": {
+      "title": "Efter et seksuelt overgreb",
+      "aliases": [
+        "efter seksuelt overgreb",
+        "jeg er blevet voldtaget",
+        "hvad skal jeg gøre efter voldtægt",
+        "hjælp efter seksuelt overgreb",
+        "center for voldtægtsofre",
+        "retsmedicinsk undersøgelse"
+      ],
+      "glance": "Hvis du har været udsat for et seksuelt overgreb, er det ikke din skyld, og du kan få lægehjælp og støtte nu eller senere, med eller uden anmeldelse.",
+      "overview": "Det, der skete for dig, var ikke din skyld. Uanset hvordan du reagerede, og uanset hvem det var, har du ikke gjort noget for at fortjene det. Mange mennesker fryser, bliver stille eller kan ikke bevæge sig under et overgreb. Det er en normal, automatisk reaktion i kroppen, og det er ikke samtykke.\n\nDe første timer og dage er første skridt at komme et sikkert sted hen og, hvis du kan, til en, du stoler på. Der er ingen rigtig måde at føle eller handle på. Du kan gå i dit eget tempo, og det er dig, der bestemmer, hvad der sker derefter.\n\nVisse sundhedstiltag er tidsfølsomme, så det hjælper at få behandling hurtigt, hvis du kan. En læge, sygeplejerske, klinik for seksuel sundhed, akutmodtagelse eller et specialiseret center for seksuelle overgreb kan undersøge og behandle eventuelle skader, tilbyde nødprævention samt tests og forebyggende behandling mod infektioner. Medicin, der nedsætter risikoen for hiv efter udsættelse, virker kun, hvis den påbegyndes hurtigt, så spørg om det tidligt. Hvis der er gået længere tid, er det stadig værd at søge behandling og støtte.",
+      "deep": "- **Dokumentation uden beslutning.** Et specialiseret center for seksuelle overgreb kan ofte tage retsmedicinske prøver og gemme dem, mens du beslutter, om du vil anmelde. Hvis du kan, så prøv at undgå at vaske dig eller skifte tøj først, men du kan stadig få hjælp, hvis du allerede har gjort det.\n- **Støtte.** Krisecentre for voldtægtsofre og centre for seksuelle overgreb tilbyder gratis, privat støtte og kan følge med dig til aftaler. Du behøver ikke fortælle om hver eneste detalje.\n- **Senere.** Søvnproblemer, flashbacks, angst eller følelsesløshed er almindeligt. Der er hjælp at få uger, måneder eller år efter.\n- **Tryghed, når du læser.** Hvis nogen kan overvåge din telefon eller konto, så brug en enhed eller et sted, der er sikkert.",
+      "when_to_see_doctor": "- Søg behandling så hurtigt, du kan, helst inden for de første timer eller dage, til nødprævention, hiv-forebyggelse, tests for infektioner og eventuelle skader.\n- Et specialiseret center for seksuelle overgreb kan ordne alt dette ét sted og gemme dokumentation, hvis du ønsker det, uden at du behøver at anmelde.\n- Kontakt også senere en læge eller sygeplejerske, hvis du har smerter, blødning eller frygter infektion eller graviditet, eller hvis dit humør eller din søvn lider.\n- En lokal støttetjeneste eller hjælpelinje kan lytte til enhver tid, uden pres.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Kraftig blødning, stærke smerter eller skader på hoved, hals eller mave kræver akut behandling.\n- Du blev kvalt, bedøvet eller mistede bevidstheden.\n- Du føler, at du ikke kan holde dig selv i sikkerhed, eller du overvejer at skade dig selv.\n- Personen, der overfaldt dig, bor sammen med dig eller ved, hvor du er."
     },
     "alcohol-in-pregnancy": {
       "title": "Alkohol under graviditeten",
@@ -285,6 +332,21 @@
       "when_to_see_doctor": "- Hvis du er bekymret for et barn, kan du kontakte **børneværn/socialforvaltningen**, en særlig **hjælpelinje for børneværn** eller en **praktiserende læge, sundhedsplejerske eller barnets skole** for at få rådgivning — i fuld fortrolighed.\n- Du \"overreagerer\" ikke ved at spørge. Det er bedre at tjekke end at vente.",
       "red_flags": "- Hvis et barn er i **umiddelbar fare** eller alvorligt såret, skal du straks kontakte alarmtjenesterne: **112** i EU (herunder Italien), **999** i Storbritannien, **911** i USA og Canada."
     },
+    "children-and-domestic-abuse": {
+      "title": "Børn og vold i hjemmet",
+      "aliases": [
+        "børn og vold i hjemmet",
+        "børn der ser vold derhjemme",
+        "mit barn har overværet vold",
+        "beskytte mine børn mod vold",
+        "hjælpe mit barn efter vold"
+      ],
+      "glance": "Børn bliver påvirket af vold i hjemmet, selv når de ikke selv bliver skadet. Det er ikke din skyld, og der findes støtte til dig og til dem.",
+      "overview": "Børn lægger ofte mærke til mere, end voksne tror. At leve med råben, frygt eller vold kan påvirke, hvordan et barn har det og opfører sig, selv om det aldrig bliver slået, og selv om det sover eller er ude af rummet. Nogle bliver stille eller nervøse. Nogle har svært ved at sove, er vrede eller har det svært i skolen. Andre virker til at have det fint. Hvert barn reagerer forskelligt.\n\nHvis du er forælder og lever med vold, kan du føle skyld eller frygt for at blive dømt. Vær venlig mod dig selv. Den, der skader, har ansvaret, ikke dig. At søge hjælp er en måde at beskytte dine børn på, og mange tjenester vil støtte familier, ikke give mødre skylden.\n\nBørn og unge kan også selv blive udsat for vold, og nogle bliver trukket ind i eller truet af den voldelige voksne. Hvis du er bekymret for, at et barn bliver skadet direkte, så læs artiklen om børnemishandling.",
+      "deep": "Nogle ting hjælper børn med at komme sig.\n\n- **En tryg, stabil voksen:** Én omsorgsfuld person, der lytter og tror på dem, gør en stor forskel.\n- **Ærlige, enkle ord:** Fortæl dem, at det, der sker, ikke er deres skyld, og at voksne har ansvaret for at holde dem i sikkerhed.\n- **Rutiner og ro:** Velkendte rutiner, også små, giver tryghed.\n- **Støtte til dem:** Mange steder findes tjenester og rådgivere til børn, der er påvirket af vold i hjemmet, og skolen kan også hjælpe. Børnelinjer lader børn tale i fortrolighed.\n\nVær forsigtig med, hvad børn får at vide om en sikkerhedsplan, da små børn kan gentage den. En støttetjeneste kan rådgive om, hvordan du kan inddrage dem på en sikker måde.",
+      "when_to_see_doctor": "- Tal med en læge, sygeplejerske eller sundhedsplejerske, hvis dit barn har ændringer i søvn, humør, adfærd eller helbred, som bekymrer dig. De kan hjælpe og henvise videre.\n- En hjælpelinje for vold i hjemmet kan i fortrolighed tale om, hvordan du kan holde dig selv og dine børn i sikkerhed.\n- En skolesygeplejerske, lærer eller børnelinje kan støtte et barn direkte.",
+      "red_flags": "- Hvis du eller dine børn er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Trusler om at skade eller tage dine børn eller om at dræbe dig.\n- Et barn er blevet skadet eller er bange for at tage hjem.\n- Et barn viser tegn på alvorlig lidelse, selvskade eller siger, at det gerne vil forsvinde.\n- Børn, der bruges til at overbringe beskeder, spionere på dig eller holdes væk fra dig."
+    },
     "coercive-control": {
       "title": "Tvangskontrol",
       "aliases": [
@@ -470,6 +532,39 @@
       "when_to_see_doctor": "Kontakt din praktiserende læge hurtigst muligt, eller et apotek, hvor den tjeneste findes for dig, hvis:\n\n- du tror, du har cystitis, og du er gravid\n- du er mand, barn eller ældre\n- du har diabetes, et svækket immunforsvar eller et urinkateter\n- du kan se blod i urinen\n- du har smerter i underlivet eller ryggen\n- dine symptomer bliver hurtigt værre, eller de ikke er blevet bedre efter et par dage\n- du får infektioner igen og igen, for eksempel to inden for seks måneder\n\nDe steder, hvor det er muligt, kan et apotek vurdere og hjælpe ved en simpel infektion hos voksne kvinder, der ikke er gravide. Spørg, hvad der findes, hvor du bor.",
       "red_flags": "- Søg akut lægehjælp hos vagtlægen eller på akutmodtagelsen, hvis du har **høj feber, rystelser eller smerter i ryggen eller siden** sammen med urinsymptomer. Det kan være tegn på en nyreinfektion.\n- Ring til **{{emergency}}** eller tag til akutmodtagelsen, hvis du eller en, du er sammen med, er **forvirret, meget døsig eller har svært ved at tale**."
     },
+    "digital-abuse": {
+      "title": "Digital vold og overvågning af telefonen",
+      "aliases": [
+        "nogen sporer min telefon",
+        "partneren læser mine beskeder",
+        "stalkerware",
+        "skjult tracker",
+        "lokationssporing",
+        "spyware på telefonen",
+        "partneren tjekker min telefon"
+      ],
+      "glance": "Digital vold er, når telefoner, konti og trackere bruges til at overvåge, kontrollere eller skræmme dig, og det er aldrig din skyld.",
+      "overview": "Digital vold betyder, at nogen bruger teknologi til at overvåge eller kontrollere dig. Det kan være at læse dine beskeder, kende dine adgangskoder, følge din placering eller kræve at se din telefon. Det kan også være spyware på en enhed eller en lille tracker skjult i en taske eller en bil.\n\nDet sker ofte i et forhold eller efter, at et forhold er slut. Overvågning er en form for kontrollerende adfærd og kan være en del af stalking. Du har ikke forårsaget det, og du behøver ikke bevis for, at det er »alvorligt nok«, for at tage det alvorligt.\n\nTegn kan være, at den, der krænker dig, ved ting, du aldrig har fortalt, at telefonen bliver varm eller hurtigt løber tør for batteri, eller at der er delte konti og lokationsdeling, som du ikke selv har valgt. Intet af dette beviser noget alene, men sammen er de værd at lægge mærke til.",
+      "deep": "- **Tænk på sikkerheden, før du handler.** Hvis nogen overvåger din telefon, kan de se en søgning eller en ny app. Brug en enhed, de ikke kan komme til, for eksempel en vens telefon eller en offentlig computer, til at læse om dette.\n- **At fjerne spyware kan advare personen.** Hvis du sletter en overvågningsapp eller skifter en adgangskode, kan de opdage det, og nogle reagerer med mere vrede eller kontrol. En hjælpelinje for vold i hjemmet kan hjælpe dig med at beslutte, hvornår og hvordan du gør det.\n- **Små skridt kan hjælpe.** Slå lokationsdeling fra, som du ikke selv har valgt, gennemgå, hvilke enheder der er logget ind på dine konti, og brug en ny e-mailadresse, som de ikke kender. Gør kun dette, når det føles sikkert.\n- **Skjulte trackere.** Hvis du tror, der er noget skjult i dine ting eller dit køretøj, kan en lokal støttetjeneste eller politiet hjælpe dig med at undersøge det.\n- **Før optegnelser.** Datoer og skærmbilleder kan hjælpe senere. Opbevar dem et sted, hvor den anden person ikke kan se dem.",
+      "when_to_see_doctor": "- En hjælpelinje for vold i hjemmet eller en lokal støttetjeneste kan hjælpe dig med at tjekke enheder og planlægge sikre skridt, uden pres. Se artiklen »Hvor kan man få hjælp«.\n- En praktiserende læge eller rådgiver kan støtte dig, hvis den konstante overvågning har gjort dig nervøs, søvnløs eller anspændt.\n- Du vil måske fortælle det til politiet, i dit eget tempo. Du behøver ikke beslutte dig i dag.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Trusler om at skade dig eller andre eller om at dele private billeder.\n- Nogen dukker op, hvor du er, selv om du ikke har fortalt det til nogen.\n- Vrede eller vold, efter at personen opdager, at du har skiftet en adgangskode eller slettet en app.\n- Overvågning, der bliver værre, efter du forsøger at forlade personen.\n- Våben, strangulering eller eskalerende vold eller vold under graviditet."
+    },
+    "drink-spiking": {
+      "title": "Stoffer i drinken",
+      "aliases": [
+        "stoffer i drinken",
+        "min drink blev tilsat noget",
+        "bedøvet drink",
+        "spiking med sprøjte",
+        "stoffer i glasset",
+        "nogen kom noget i min drink"
+      ],
+      "glance": "Spiking betyder, at nogen putter alkohol eller et stof i din drink eller giver dig en indsprøjtning uden din viden. Det er aldrig din skyld, og en test er tidsfølsom.",
+      "overview": "Spiking er, når et stof eller ekstra alkohol kommer i din drink, eller du får en indsprøjtning, uden at du ved det. Det er en forbrydelse, og den, der gør det, har ansvaret, aldrig den, det går ud over.\n\nMan kan ikke se eller lugte sig til, om en drink er tilsat noget. Tegnene kan ligne at være meget fuld: pludselig døsighed eller svimmelhed, besvær med at gå eller tale, kvalme, sløret syn, forvirring, hallucinationer eller huller i hukommelsen. Hvis du er meget mere påvirket, end den alkohol, du har drukket, kan forklare, så tag det alvorligt. Et lille mærke eller blåt mærke kan tyde på spiking med sprøjte.\n\nHvis det sker for dig eller en veninde: Stop med at drikke, fortæl det til en, du stoler på, eller til personalet, og kom et sikkert sted hen sammen med en, du stoler på. Tag ikke afsted alene eller med en, du ikke kender godt. Bliv hos en veninde, der virker utilpas, og lad hende ikke være alene.",
+      "deep": "- **Søg lægehjælp.** Hvis du eller en veninde er meget søvnig, ikke kan vækkes, kaster op, har svært ved at trække vejret eller har hallucinationer, så søg akut hjælp.\n- **Tests er tidsfølsomme.** Mange stoffer forlader kroppen inden for timer til få dage, så en urin- eller blodprøve bør tages så hurtigt som muligt. Akutmodtagelser tester måske ikke rutinemæssigt, så spørg, hvem der kan ordne det, for eksempel politiet eller et center for seksuelle overgreb.\n- **Hvis du tror, du blev udsat for et overgreb,** så læs artiklen om hjælp efter et seksuelt overgreb. Du kan få behandling og gemme dokumentation uden at anmelde.\n- **Spiking med sprøjte.** Vask stedet med sæbe og vand, dæk det til og søg hurtigt lægeråd, da forebyggende behandling kan blive tilbudt.",
+      "when_to_see_doctor": "- Søg lægeråd hurtigt, hvis du tror, du blev udsat for spiking, selv om du har det bedre.\n- Spørg om en urin- eller blodprøve så tidligt som muligt, og om behandling, hvis du kan være blevet udsat for et seksuelt overgreb.\n- Kontakt en læge eller sygeplejerske, hvis du har huller i hukommelsen og er bekymret for, hvad der skete, eller for skader, infektion eller graviditet.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Hvis du er meget døsig, ikke kan vækkes eller trækker vejret langsomt eller besværet, kræver det akut hjælp.\n- Kramper, brystsmerter eller meget hurtig puls.\n- En veninde, der er ved at besvime eller ikke kan gå, må aldrig efterlades alene.\n- Du tror, du kan være blevet udsat for et overgreb, mens du var bedøvet."
+    },
     "economic-abuse": {
       "title": "Økonomisk vold",
       "aliases": [
@@ -513,6 +608,22 @@
       "deep": null,
       "when_to_see_doctor": "- Da det haster, skal du ikke vente — en apoteker kan hurtigt udlevere nødpillen, og\n  en seksualklinik eller en praktiserende læge kan lægge en kobberspiral op.\n- Nødprævention handler om at forhindre graviditet, ikke infektioner. Hvis der er den mindste risiko for en\n  seksuelt overført infektion, kan en seksualklinik rådgive dig om testning.\n- Hvis din menstruation derefter er mere end et par dage forsinket eller meget anderledes end normalt, er det en god idé at tage\n  en graviditetstest og tale med en læge.",
       "red_flags": null
+    },
+    "emotional-abuse": {
+      "title": "Psykisk vold",
+      "aliases": [
+        "partneren nedgør mig hele tiden",
+        "gaslighting",
+        "tavshed som straf",
+        "ydmyget af min partner",
+        "føler mig værdiløs i forholdet",
+        "psykisk mishandling"
+      ],
+      "glance": "Psykisk vold er et mønster af fornærmelser, ydmygelse og manipulation, der nedbryder din selvtillid, og det er rigtig vold.",
+      "overview": "Psykisk vold er et mønster af adfærd, der skader dine følelser, dit selvværd og din virkelighedsopfattelse. Det kan vise sig som konstante fornærmelser, at nogen gør nar af dig foran andre eller giver dig skylden for alt. Andre former er tavshed som straf, trusler om at gå eller gaslighting, altså at få at vide, at det, du husker eller føler, er forkert.\n\nDet kan også isolere dig, ved at få venner og familie til at virke som fjender eller ved at få dig til at føle, at ingen andre vil have dig. Der er måske ingen mærker, så det er let at tvivle på sig selv. Det tæller alligevel.\n\nTvangskontrol er et beslægtet, men anderledes begreb. Det er et bredere mønster af kontrol over dit daglige liv, for eksempel penge, bevægelser og kontakter. Psykisk vold kan være en del af det, men kan også forekomme alene.",
+      "deep": "Med tiden kan psykisk vold gøre dig nervøs, udmattet, skamfuld eller usikker på din egen dømmekraft. Du undskylder måske hele tiden, går på æggeskaller eller mister kontakten med mennesker, du elsker. Det er normale reaktioner på en svær situation. De er ikke tegn på svaghed.\n\nDet foregår ofte i cyklusser. Grusomhed kan følges af varme, undskyldninger eller løfter, hvilket kan gøre det sværere at se mønstret. At håbe på, at tingene ændrer sig, er menneskeligt.\n\nDu behøver ikke beslutte noget i dag. At tale med en, der er uddannet til det, kan hjælpe dig med at se mønstret klart og overveje, hvad du vil, i dit eget tempo. Hvis din telefon kan være overvåget, så brug en enhed, personen ikke har adgang til.",
+      "when_to_see_doctor": "- En hjælpelinje for vold i hjemmet eller en lokal støttetjeneste kan lytte uden at dømme og forklare dine muligheder. Se »Hvor kan man få hjælp«.\n- En praktiserende læge eller rådgiver kan støtte dig ved nedtrykthed, angst, dårlig søvn eller udmattelse og kan tilbyde et privat rum at tale i.\n- En veninde, du stoler på, kan også hjælpe. Du behøver ikke forklare alt på én gang.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Trusler om at dræbe dig, skade dig eller tage dine børn.\n- Enhver fysisk vold, strangulering eller en partner, der har våben.\n- Vold, der bliver værre eller hyppigere, eller som begyndte eller voksede under graviditeten.\n- At blive forhindret i at forlade personen, se andre eller få hjælp.\n- Tanker om at skade dig selv. Kontakt {{emergency}} eller en, du stoler på, nu."
     },
     "endometriosis": {
       "title": "Endometriose",
@@ -565,6 +676,24 @@
       "deep": null,
       "when_to_see_doctor": "- Tal med din **jordemoder**, inden du går i gang med et nyt aerobisk træningsprogram, eller hvis du har en\n  sundhedsmæssig tilstand eller bekymringer vedrørende din graviditet.\n- **Stop og søg råd**, hvis du føler dig utilpas, svimmel eller meget forpustet, eller hvis du oplever smerter,\n  blødning eller veer under træningen.",
       "red_flags": null
+    },
+    "female-genital-mutilation": {
+      "title": "Kvindelig kønslemlæstelse (omskæring)",
+      "aliases": [
+        "kønslemlæstelse",
+        "FGM",
+        "kvindelig omskæring",
+        "pigeomskæring",
+        "skåret som barn",
+        "infibulation",
+        "deinfibulation",
+        "beskytte min datter mod omskæring"
+      ],
+      "glance": "FGM er at skære i eller ændre de kvindelige kønsorganer af ikke-medicinske grunde. Det har ingen sundhedsmæssige fordele, og der findes omsorgsfuld, fortrolig støtte.",
+      "overview": "Kvindelig omskæring, også kaldet female genital mutilation (FGM), betyder bevidst at skære i, skade eller ændre de kvindelige kønsorganer af grunde, der ikke er medicinske. Verdenssundhedsorganisationen inddeler det i fire typer, fra at fjerne en del af det ydre kønsvæv, til at gøre skedeåbningen smallere, til andre skadelige indgreb som at stikke eller brænde.\n\nMange kvinder, der er blevet omskåret, blev skåret som børn, ofte af familien som følge af en tradition. Det er ikke noget, du valgte, og du har ingen skyld. Du kan føle mange ting om det, og alle er gyldige.\n\nFGM har ingen sundhedsmæssige fordele. Nogle kvinder har få problemer, mens andre lever med smerter, arvæv, urin- eller skedeinfektioner, smertefuld sex eller vanskelige menstruationer. Det kan også påvirke den mentale sundhed med angst, nedtrykthed eller lidelse.",
+      "deep": "Hvis du er gravid eller planlægger at blive det, så fortæl det til din jordemoder eller læge. Mange steder spørger om FGM venligt og uden at dømme, så de kan planlægge sikker pleje for dig og dit barn. FGM kan øge risikoen for komplikationer under fødslen, og god planlægning hjælper.\n\nEt lille indgreb kaldet deinfibulation kan åbne arvæv, der gør skedeåbningen snæver. Det genopretter ikke det, der blev fjernet, men det kan lindre smerter, gøre det lettere at tisse og gøre undersøgelser og fødsel mere sikre. Det foregår som regel på en klinik, helst før en graviditet, men kan også gøres under graviditeten.\n\nHvis du er bekymret for en datter eller en anden pige, kan du beskytte hende. Tal i fortrolighed med en læge, sygeplejerske eller en børnebeskyttelsestjeneste. Mange steder betragtes FGM som en form for børnemishandling og som en forbrydelse. De, du taler med, er der for at beskytte piger og støtte familier.",
+      "when_to_see_doctor": "- Tal med en læge, sygeplejerske eller jordemoder, hvis du har smerter, tilbagevendende infektioner, besvær med at tisse, smertefuld sex eller lidelse knyttet til FGM. Der findes specialiserede klinikker mange steder.\n- Fortæl det til din jordemoder eller læge tidligt i graviditeten, så de kan planlægge din behandling.\n- Hvis du er bekymret for, at en pige er i fare, kan en børnebeskyttelsestjeneste eller hjælpelinje rådgive dig fortroligt.",
+      "red_flags": "- Hvis du er i umiddelbar fare, eller en pige er ved at blive skåret, skal du kontakte {{emergency}}.\n- En pige bliver taget til udlandet til en »særlig« ceremoni eller familiebegivenhed.\n- Kraftig blødning, feber, stærke smerter eller manglende evne til at tisse efter ethvert indgreb.\n- Du er gravid, har været udsat for FGM og har ikke fortalt det til dit behandlerteam.\n- Pludselig frygt, tilbagetrækning eller besvær med at gå eller sidde hos en pige, der lige er kommet hjem fra en rejse."
     },
     "fertile-window": {
       "title": "Det frugtbare vindue",
@@ -665,6 +794,22 @@
       "deep": null,
       "when_to_see_doctor": "- Dette er generelle retningslinjer, ikke en streng diæt — hvis du har spørgsmål om, hvad der er sikkert for dig, eller\n  har et specifikt kostbehov, kan din **jordemoder** hjælpe dig med at finde ud af det.\n- Hvis du har spist noget fra listen over ting, du bør undgå, skal du prøve ikke at gå i panik; sig det til din jordemoder, hvis\n  du er bekymret eller føler dig utilpas.",
       "red_flags": null
+    },
+    "forced-marriage": {
+      "title": "Tvangsægteskab",
+      "aliases": [
+        "tvangsægteskab",
+        "tvunget til at blive gift",
+        "æresrelateret vold",
+        "arrangeret eller tvunget ægteskab",
+        "taget til udlandet for at blive gift",
+        "familien tvinger mig til at gifte mig"
+      ],
+      "glance": "Et tvangsægteskab er et ægteskab, som den ene eller begge parter ikke frit har sagt ja til. Det er overgreb, og der findes fortrolig hjælp.",
+      "overview": "I et arrangeret ægteskab kan familier hjælpe med at præsentere to personer for hinanden, men begge er frie til at sige ja eller nej. I et tvangsægteskab går den ene eller begge ikke ind på det eller bliver presset, truet eller får at føle, at de ikke har noget valg. Presset kan komme fra familie eller omgivelser og kan omfatte følelsesmæssig afpresning, trusler, vold eller at blive afskåret fra venner.\n\nTvangsægteskab hænger ofte sammen med æresrelateret vold, hvor skade bruges til at kontrollere nogen i navnet på at beskytte familiens omdømme. Det kan omfatte at blive overvåget, at blive holdt væk fra skole eller arbejde eller at blive truet for, hvem man taler med, eller hvem man elsker.\n\nNogle bliver taget til udlandet på en »ferie« eller til en familiebegivenhed og derefter tvunget til at blive gift. Du kan være bange for, hvad der vil ske med din familie, hvis du siger nej. Den frygt er virkelig, og det er ikke din skyld. At ville vælge sit eget liv er ikke et svigt.",
+      "deep": "Du behøver ikke beslutte noget i dag. Specialiserede hjælpelinjer for tvangsægteskab og æresrelateret vold er fortrolige, og de forstår, hvor svært det er, når dem, der presser dig, er dem, du elsker.\n\n- **Hvis du måske bliver taget til udlandet:** Fortæl det til en, du stoler på, for eksempel en lærer, læge, sygeplejerske eller veninde, før du rejser. Bed dem om at notere datoen og hvor du skal hen.\n- **Opbevar dokumenter sikkert:** Pas, id-papirer og fødselsattest er vigtige. Hvis du kan, så opbevar kopier eller fotos hos en, du stoler på uden for hjemmet.\n- **Hav en vej til hjælp:** Gem nummeret til en støttetjeneste et privat sted, og husk, at en telefon eller konto kan være overvåget.",
+      "when_to_see_doctor": "- En læge, sygeplejerske eller jordemoder kan lytte i fortrolighed og forbinde dig med specialiserede tjenester. De vil ikke dømme dig.\n- En hjælpelinje for tvangsægteskab eller vold i hjemmet kan tale dine muligheder igennem, i dit eget tempo, og hjælpe dig med at planlægge for din sikkerhed.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Du trues med vold eller død eller med at blive taget til udlandet, hvis du nægter.\n- Dit pas eller dine dokumenter er taget fra dig, eller du bliver forhindret i at forlade huset.\n- En rejse til udlandet er planlagt, og du tror, at du vil blive tvunget til at blive gift.\n- Du er under 18 år og bliver presset til ægteskab."
     },
     "fsh": {
       "title": "Follikelstimulerende hormon (FSH)",
@@ -785,6 +930,22 @@
       "when_to_see_doctor": "- Tag imod invitationer til screening for livmoderhalskræft, og spørg din læge, hvis du ikke er sikker på, om du er ved at skulle til.\n- Spørg din læge eller skolens sundhedstjeneste om HPV-vaccinen, hvis du ikke har fået den og er i tvivl om, hvorvidt du er berettiget.\n- Kontakt en klinik for seksuel sundhed eller din læge, hvis du bemærker knuder eller vækster omkring kønsorganerne eller anus.\n- Se en læge ved blødning mellem menstruationerne, efter samleje eller efter overgangsalderen, eller ved usædvanlig udflod.",
       "red_flags": null
     },
+    "image-based-abuse": {
+      "title": "Billedbaseret overgreb og sextortion",
+      "aliases": [
+        "nogen delte mine nøgenbilleder",
+        "truet med at lække mine billeder",
+        "hævnporno",
+        "deepfake af mig",
+        "sextortion afpresning",
+        "intime billeder uden samtykke"
+      ],
+      "glance": "At dele eller true med at dele intime billeder uden samtykke er overgreb, og skylden ligger kun hos den, der gør det.",
+      "overview": "Billedbaseret overgreb betyder, at intime billeder eller videoer deles, eller at nogen truer med at dele dem, uden dit samtykke. Billederne kan være sendt i tillid, taget uden din viden eller være forfalskede. Redigerede og AI-skabte »deepfake«-billeder kan se ægte ud, selv om du aldrig har medvirket.\n\nSextortion er, når nogen truer med at dele billeder, medmindre du sender flere billeder, penge eller noget andet. Det kan komme fra en partner, en ekskæreste eller en fremmed, du har mødt online.\n\nAt sende et privat billede var aldrig forkert. At dele det er. Du har ingen skyld, og du fortjener støtte. Mange føler skam, panik eller frygt. Disse følelser er almindelige, og der findes hjælp.",
+      "deep": "- **Betal ikke, og send ikke mere.** At betale får sjældent truslerne til at stoppe og fører ofte til flere krav.\n- **Gem dokumentation.** Tag skærmbilleder af beskeder, brugernavne, links og datoer, før noget slettes. Gem dem et privat sted.\n- **Afbryd kontakten, hvis du kan.** Du kan blokere personen, efter du har gemt dokumentationen. Gør kun dette, når det føles sikkert.\n- **Anmeld til platformen.** De fleste tjenester har en måde at anmelde intime billeder, der er delt uden samtykke, og at bede om fjernelse. Støttetjenester kan hjælpe dig med dette.\n- **Du kan fortælle det til nogen.** En veninde, du stoler på, en hjælpelinje eller politiet kan hjælpe. Du bestemmer tempoet.\n- **Vær opmærksom på, hvem der kan se din telefon.** Hvis personen styrer eller overvåger dine enheder, så læs om dette et sikkert sted.",
+      "when_to_see_doctor": "- En støttetjeneste for vold i hjemmet eller seksuel vold kan vejlede dig om fjernelse, dokumentation og anmeldelse, gratis og i fortrolighed.\n- En praktiserende læge eller rådgiver kan hjælpe, hvis dette har påvirket din søvn, dit humør eller din følelse af tryghed.\n- Du kan anmelde til politiet. Det er dit valg, og du kan bede om støtte først.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Trusler om at skade dig eller om at dele billeder med familie, arbejdsplads eller skole.\n- Krav om penge eller flere billeder, der bliver ved med at vokse.\n- Tanker om at skade dig selv. Kontakt {{emergency}} eller en, du stoler på, lige nu.\n- Personen er en nuværende eller tidligere partner, som også er voldelig, stalker dig eller kontrollerer dig.\n- Du er gravid, eller billederne forestiller en person under 18 år."
+    },
     "iron-deficiency-anaemia": {
       "title": "Jernmangelanæmi",
       "aliases": [
@@ -800,6 +961,22 @@
       "deep": "Din læge vil normalt spørge til din menstruation, kost og helbredshistorie og bestille en blodprøve, en såkaldt fuld blodtælling, der kontrollerer dine røde blodlegemer. Hvis årsagen ikke er tydelig, kan de undersøge for skjult blod i en afføringsprøve eller henvise dig til en specialist. Hvis kraftig menstruation er årsagen, kan behandling af den hjælpe, så nævn, hvor kraftig din er.\n\nUbehandlet kan anæmi belaste hjertet, og under graviditet kan det øge risikoen omkring fødslen, så det er værd at få det undersøgt.",
       "when_to_see_doctor": "Bestil en tid hos din praktiserende læge, der ikke haster, hvis du ofte føler dig træt, forpustet eller bleg, især hvis din menstruation er kraftig, eller du er gravid eller planlægger en graviditet. Start venligst ikke selv med jerntilskud, før du er blevet testet, for en læge kan undersøge, hvad der faktisk ligger bag dine symptomer.",
       "red_flags": "- Søg akut lægehjælp hos vagtlægen eller på akutmodtagelsen, hvis du har **brystsmerter, besvimelse eller svær åndenød**. Ring til **{{emergency}}**, hvis det er alvorligt."
+    },
+    "leaving-an-abusive-relationship": {
+      "title": "At forlade et voldeligt forhold",
+      "aliases": [
+        "forlade et voldeligt forhold",
+        "hvordan forlader jeg min partner",
+        "forlade trygt",
+        "planlægge at gå",
+        "efter at have forladt volden",
+        "jeg er ikke klar til at gå"
+      ],
+      "glance": "At gå er et stort skridt og dit eget valg. At planlægge med en specialiseret tjeneste kan gøre det tryggere, og det er i orden ikke at være klar.",
+      "overview": "Mange bliver, eller vender tilbage, af grunde, der giver mening: kærlighed, frygt, penge, børn, bolig eller håb om, at tingene ændrer sig. At have brug for tid er ikke svaghed, og det er aldrig din skyld. Du bestemmer, om og hvornår, og ingen skal presse dig.\n\nDet er godt at vide, at tiden omkring og lige efter, at man forlader en partner, kan være den farligste. En voldelig partner kan føle, at vedkommende mister kontrollen, og blive mere truende. Det er ingen grund til at føle sig fanget. Det er en grund til at planlægge sammen med mennesker, der gør dette hver dag.\n\nTjenester som hjælpelinjer for vold i hjemmet kan tale din situation igennem i fortrolighed, uden pres for at handle. Vær forsigtig med, hvem du fortæller det til, så personen ikke finder ud af, hvor du skal hen.",
+      "deep": "Hvis du beslutter dig for at gå, kan små skridt hjælpe. Se også artiklen om at lave en sikkerhedsplan.\n\n- **Dokumenter:** Pas, id-papirer, fødselsattester, bank- og ydelsesoplysninger. Opbevar kopier eller fotos hos en, du stoler på.\n- **Penge:** Hvis du kan, så læg lidt kontanter til side eller opret en konto, som personen ikke kan se.\n- **En taske:** Hav det vigtigste klar et sikkert sted: medicin, nøgler, oplader, tøj og ting til børnene.\n- **Børn:** Tænk over, hvor de skal hen, og hvad du vil sige. En støttetjeneste kan rådgive om, hvordan du holder dem i sikkerhed.\n- **Telefoner og konti:** Begge kan være overvåget. Brug en sikker enhed, hvor du kan, og tænk over delte lokationer og konti.\n\nHvis du ikke er klar, kan du alligevel lave en stille plan eller bare have et nummer ved hånden til den dag, du er.",
+      "when_to_see_doctor": "- En læge eller sygeplejerske kan registrere skader, tage sig af dit helbred og sætte dig i kontakt med specialiserede tjenester.\n- En hjælpelinje for vold i hjemmet kan hjælpe dig med at planlægge, finde sikker bolig og forstå dine muligheder i dit eget tempo.\n- Tal med en læge eller rådgiver, hvis du føler dig nedtrykt, nervøs eller har svært ved at sove, mens du forlader forholdet eller bagefter.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Trusler om at dræbe dig, dine børn eller sig selv, hvis du går.\n- Strangulering, våben eller vold, der bliver værre.\n- At blive forfulgt, overvåget eller kontaktet igen og igen, efter du er gået.\n- Du er gravid eller har lige født, og volden tager til."
     },
     "lh": {
       "title": "Luteiniserende hormon (LH)",
@@ -956,6 +1133,39 @@
       "deep": null,
       "when_to_see_doctor": "Kontakt din jordemoder, din praktiserende læge eller lægevagten, hvis du:\n\n- ikke kan holde mad eller drikke nede i 24 timer\n- har meget mørk urin eller ikke har tisset i mere end 8 timer\n- føler dig meget svag, svimmel eller ved at besvime, når du rejser dig op\n- har mavesmerter, høj feber eller kaster blod op\n- taber dig i vægt",
       "red_flags": "- Hvis du ikke kan holde væske nede, og din urin er meget mørk eller helt fraværende, kan det betyde, at du er ved at blive dehydreret\n  (svær graviditetskvalme) — **kontakt din jordemoder, din praktiserende læge eller lægevagten samme dag**, da du muligvis\n  har brug for behandling for at forhindre, at det bliver værre."
+    },
+    "online-dating-safety": {
+      "title": "Sikkerhed ved online dating",
+      "aliases": [
+        "er min date sikker",
+        "romantisk svindel",
+        "catfishing",
+        "mødes med en fra en datingapp",
+        "advarselstegn ved onlinedating",
+        "nogen beder om penge online"
+      ],
+      "glance": "At møde mennesker online kan være dejligt, og nogle enkle vaner kan hjælpe dig med at være sikker og have styringen.",
+      "overview": "Mange gode forhold begynder online. Nogle få vaner gør det tryggere, og intet her betyder, at du skal være mistænksom over for alle. Du har lov til at tage det langsomt, ombestemme dig og gå, når som helst.\n\nAdvarselstegn i chats kan være en, der går meget hurtigt frem, siger »jeg elsker dig« inden for få dage eller undgår videoopkald. Andre er modstridende historier, pres for at flytte til en anden app og triste historier, der ender med en anmodning om penge. En romantisk svindel opbygger først tillid og beder så om hjælp med penge. Ægte følelser er ingen grund til at sende dem.\n\nPres, skyldfølelse eller vrede, når du siger nej, er også tegn. Dine grænser er grund nok.",
+      "deep": "- **Tag dig tid online.** Et videoopkald, før I mødes, kan vise, om personen er den, vedkommende udgiver sig for at være.\n- **Hold private oplysninger private.** Vent med at dele din adresse, arbejdsplads eller daglige rutiner. Vær forsigtig med intime billeder, som kan blive misbrugt.\n- **Mød op et offentligt sted.** Vælg et sted med mange mennesker, og sørg selv for transport frem og tilbage.\n- **Fortæl det til en veninde.** Del, hvem du mødes med, hvor og hvornår, og aftal et tidspunkt, hvor du melder tilbage. Del din live-lokation med hende, hvis du vil.\n- **Stol på din mavefornemmelse.** Hvis noget føles forkert, kan du gå. Du skylder ingen en forklaring.\n- **Pas på din drink og dine ting.** Hold øje med dem, og hvis du bliver utilpas eller mærkeligt døsig, så bed om hjælp.\n- **Send aldrig penge** til en, du ikke har mødt i virkeligheden.",
+      "when_to_see_doctor": "- En hjælpelinje eller lokal støttetjeneste kan lytte, hvis en date eller en kontakt online har fået dig til at føle dig utryg, presset eller kontrolleret.\n- En praktiserende læge eller klinik for seksuel sundhed kan støtte dig efter en uønsket oplevelse, når du føler dig klar.\n- Hvis du er blevet snydt, kan en bank og politiet rådgive. Det er ikke din skyld.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- En, der truer dig, følger efter dig eller dukker uventet op.\n- Trusler om at dele dine billeder eller krav om flere.\n- Anmodninger om penge eller pres for at holde forholdet hemmeligt for venner.\n- Vrede, jalousi eller kontrollerende adfærd, der vokser hurtigt.\n- Seksuel kontakt, du ikke har givet samtykke til. Se artiklerne om samtykke og seksuel vold."
+    },
+    "online-harassment": {
+      "title": "Chikane og trolling online",
+      "aliases": [
+        "folk angriber mig online",
+        "udsat for trolling",
+        "doxxing",
+        "trusler online",
+        "shitstorm på sociale medier",
+        "chikaneret på sociale medier",
+        "nogen har lagt min adresse ud"
+      ],
+      "glance": "Chikane online er gentagen, uønsket eller truende kontakt, som du ikke behøver at finde dig i.",
+      "overview": "Chikane online omfatter fornærmelser, trusler, trolling og beskeder, der bliver ved med at komme, efter du har bedt dem stoppe. Det kan også være doxxing, altså at din adresse, arbejdsplads eller andre private oplysninger bliver delt. En shitstorm er, når mange angriber én person på én gang.\n\nDet kan føles uvirkeligt, fordi det foregår på en skærm, men følgerne er virkelige. Du kan føle dig nervøs, skamfuld, vred eller utryg og have svært ved at sove eller slappe af. Det er ikke din skyld, og du har ikke gjort noget for at fortjene det.\n\nDu har lov til at beskytte din ro. Du behøver ikke svare, forklare dig eller blive online.",
+      "deep": "- **Lad være med at indgå i debatten.** At svare giver ofte næring til det. At gøre tavs, blokere og begrænse er måder at tage kontrollen tilbage på.\n- **Før optegnelser først.** Tag skærmbilleder med datoer og brugernavne, før du blokerer eller sletter.\n- **Anmeld det.** De fleste platforme lader dig anmelde trusler og chikane. Doxxing og trusler kan også anmeldes til politiet.\n- **Stram privatlivsindstillingerne.** Gør konti private, fjern personlige oplysninger, slå lokationsmærker fra og tjek, hvilke apps der kan se dine oplysninger. Brug en ny stærk adgangskode og totrinsbekræftelse.\n- **Pas på dig selv.** Hold pauser, bed en, du stoler på, om at se beskederne for dig, og tal om det. Din trivsel er vigtigere end nogen konto.\n- **Tænk over, hvem det er.** Hvis det kan være en partner eller ekskæreste, så læs artiklerne om stalking og digital vold.",
+      "when_to_see_doctor": "- En praktiserende læge eller rådgiver kan hjælpe, hvis chikanen påvirker din søvn, dit humør, din appetit eller din følelse af tryghed.\n- En hjælpelinje eller lokal støttetjeneste kan tale dine muligheder igennem i dit eget tempo.\n- Politiet kan rådgive, hvis du er blevet truet, eller din adresse er blevet delt.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Trusler om at dræbe, om at skade dig eller din familie eller om at komme til dit hjem.\n- Din adresse, arbejdsplads eller dine børns skole er blevet delt.\n- Et mønster, der tyder på en, du kender, for eksempel en partner eller ekskæreste.\n- Du føler dig håbløs eller har tanker om at skade dig selv.\n- Intime billeder er delt eller truet delt, eller vold under graviditet."
     },
     "ovarian-cysts": {
       "title": "Ovariecyster",
@@ -1290,6 +1500,22 @@
       "when_to_see_doctor": "- Din praktiserende læge, jordemoder eller sundhedsplejerske kan hjælpe med enhver fysisk eller følelsesmæssig bekymring efter fødslen. Du behøver ikke vente på dit eftersyn.\n- Fortæl dem, hvis du har feber, blødning, der bliver kraftigere eller lugter usædvanligt, stadigt værre mavesmerter eller stigende smerte mellem skeden og endetarmen. Det kan være tegn på en infektion.\n- Fortæl dem, hvis du føler dig nedtrykt, angst eller ude af stand til at klare det, eller hvis følelserne ikke løfter sig efter cirka to uger.\n- Hvis åbningen i dine mavemuskler stadig er tydelig cirka otte uger efter fødslen, så spørg din praktiserende læge, som kan henvise dig til en fysioterapeut.",
       "red_flags": "- Pludselig, meget kraftig blødning, eller hvis du føler dig svimmel, besvimelsesnær eller dit hjerte banker kraftigt: ring til {{emergency}} eller tag til akutmodtagelsen.\n- Hvis du har tanker om at skade dig selv eller din baby, så søg hjælp med det samme: ring til {{emergency}} eller tag til akutmodtagelsen."
     },
+    "reproductive-coercion": {
+      "title": "Reproduktiv tvang",
+      "aliases": [
+        "reproduktiv tvang",
+        "partneren saboterer min prævention",
+        "pres for at blive gravid",
+        "tvunget til at få barn",
+        "tvunget til abort",
+        "han skjuler mine p-piller"
+      ],
+      "glance": "Reproduktiv tvang er, når nogen styrer dine valg om prævention eller graviditet gennem pres eller list. Det er overgreb og aldrig din skyld.",
+      "overview": "Reproduktiv tvang betyder, at nogen blander sig i dine valg om graviditet og prævention. Det kan forekomme med eller uden anden vold. Beslutninger om din krop, om sex og om, hvorvidt og hvornår du vil have et barn, tilhører dig.\n\nDet kan handle om, at nogen skjuler eller smider dine p-piller væk, piller ved kondomer, fjerner et plaster, en ring eller en spiral eller nægter at bruge beskyttelse. Det kan også være konstant pres for at blive gravid, trusler eller løfter, hvis du ikke bliver det, eller pres eller tvang til at afbryde en graviditet eller til at gennemføre den. Nogle bliver forhindret i at komme til lægen eller få prævention.\n\nDu kan føle dig fanget, nervøs eller usikker på, om det »tæller«. Det gør det. Det er en anerkendt form for tvangskontrol, og det kan føre til utilsigtet graviditet, infektioner og skade på dit helbred og din trivsel.",
+      "deep": "- **Tal med en læge i enrum.** Bed om at blive set alene. Du kan sige, at du gerne vil tale om præventionsmetoder, som er svære for andre at opdage eller pille ved.\n- **Muligheder, en læge kan tale om.** Metoder, der ikke afhænger af daglig handling, eller som andre ikke let kan se eller fjerne, for eksempel p-stav, indsprøjtning eller spiral (kobberspiral eller hormonspiral), samt nødprævention, hvis du har brug for det. Hvad der passer til dig, afhænger af dit helbred.\n- **Tænk på sikkerheden.** En partner, der finder ud af det, kan reagere dårligt. En støttetjeneste kan hjælpe dig med at planlægge.\n- **Tryghed, når du læser.** En telefon, app eller konto kan være overvåget, så brug en sikker enhed, hvis du kan.",
+      "when_to_see_doctor": "- Tal med en læge eller sygeplejerske, helst alene, om prævention, der er privat og svær at pille ved.\n- Søg hjælp hurtigt, hvis du har haft ubeskyttet sex og er bekymret for graviditet eller infektion, eller hvis du er gravid og føler dig presset i den ene eller anden retning.\n- En lokal støttetjeneste eller hjælpelinje for vold i hjemmet kan tale det igennem uden pres.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Trusler, vold eller straf i forbindelse med graviditet eller prævention.\n- At blive holdt fra sundhedsvæsenet eller spærret inde.\n- Vold, der bliver værre, eller en partner, der truer med at skade eller dræbe dig.\n- Du er gravid og bange for, hvad en partner vil gøre."
+    },
     "respect-not-control": {
       "title": "Respekt, ikke kontrol",
       "aliases": [
@@ -1402,6 +1628,22 @@
       "deep": null,
       "when_to_see_doctor": "- Se din praktiserende læge, hvis en ændring i lysten generer dig, eller hvis den er sammen med smerte, tørhed eller lavt humør.\n- Nævn det, hvis du tror, at en medicin eller din prævention kan have en rolle. Stop ikke med en medicin på egen hånd; en læge kan drøfte mulighederne.\n- Søg rådgivning, hvis lysten ikke er vendt tilbage til dit sædvanlige niveau et godt stykke tid efter, at du har fået et barn.\n- En læge kan undersøge mulige årsager og kan foreslå samtaleterapi med en person, der er uddannet i seksuelle vanskeligheder (nogle gange kaldet psykoseksuel terapi). Ventetiderne til specialistbehandling kan være lange, så det er værd at spørge tidligt.",
       "red_flags": null
+    },
+    "sexual-harassment": {
+      "title": "Seksuel chikane",
+      "aliases": [
+        "seksuel chikane",
+        "uønskede seksuelle kommentarer",
+        "chikaneret på arbejdet",
+        "chikane på gaden",
+        "seksuel chikane online",
+        "befamling"
+      ],
+      "glance": "Seksuel chikane er uønsket seksuel opmærksomhed eller adfærd, der får dig til at føle dig utilpas eller utryg. Det er aldrig din skyld, og du kan søge støtte.",
+      "overview": "Seksuel chikane er uønsket seksuel adfærd. Det kan være kommentarer om din krop, jokes, gentagne invitationer, uønskede beskeder eller billeder, stirren, forfølgelse, berøring eller pres for seksuelle tjenester. Hensigten afgør det ikke: Hvis det er uønsket og påvirker dig, tæller det.\n\nDet kan ske på arbejdet, på gaden eller i offentlig transport, i skolen eller på universitetet, i sundhedsvæsenet eller idrætten og online. Personen kan være en kollega, en leder, en lærer, en fremmed eller en, du kender. Det er den anden persons adfærd, aldrig noget, du har forårsaget med dit tøj, din tone eller din venlighed.\n\nChikane kan slide på dig. Du kan føle dig nervøs, skamfuld, vred eller på vagt eller have lyst til at undgå bestemte steder eller personer. Disse reaktioner er normale. Uønsket seksuel berøring er en form for seksuel vold, så læs den relaterede artikel, hvis det gælder dig.",
+      "deep": "- **Før optegnelser.** Skriv dato, tidspunkt, sted, hvad der blev sagt eller gjort, og hvem der så det, ned. Gem beskeder og skærmbilleder et sikkert sted, væk fra en telefon eller konto, som andre kan se.\n- **Hvor du kan henvende dig.** På arbejdet, i skolen eller på universitetet kan du ofte gå til en leder, HR, en fagforening, en studievejledning eller en, du stoler på. Uden for disse steder kan en lokal støttetjeneste, en retshjælp eller politiet hjælpe.\n- **I dit tempo.** Du kan sige nej, gå væk, bede om, at det stopper, eller fortælle det til nogen. Du behøver ikke konfrontere nogen, og du behøver ikke bevis for at bede om støtte.",
+      "when_to_see_doctor": "- Tal med en læge, sygeplejerske eller rådgiver, hvis chikanen påvirker din søvn, dit humør eller dit helbred, eller du føler dig nervøs eller nedtrykt.\n- En læge kan behandle eventuelle skader og henvise dig til specialiseret støtte.\n- En hjælpelinje eller lokal støttetjeneste kan tale mulighederne igennem i fortrolighed.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Uønsket berøring, at blive kørt op i et hjørne eller forfulgt, eller trusler.\n- Adfærden eskalerer, eller personen ved, hvor du bor.\n- Du føler dig utryg på arbejdet eller i skolen, eller du tænker på at skade dig selv.\n- Pres for sex til gengæld for et job, en karakter eller en tjeneste."
     },
     "sexual-violence": {
       "title": "Seksuel vold og samtykke",
@@ -1544,6 +1786,22 @@
       "when_to_see_doctor": "- Kontakt straks din **jordemoder eller fødeafdelingen** — når som helst, dag eller nat — hvis dit **barn\n  bevæger sig mindre end normalt, eller hvis bevægelserne føles anderledes.** Vent aldrig for at se, om det går over; det er\n  helt rigtigt at få det tjekket, og det er aldrig til besvær.\n- Efter et tab står specialiserede jordemødre og sorgteams klar til at hjælpe dig — med beslutningerne,\n  de praktiske foranstaltninger og sorgen. Du behøver ikke at stå alene med noget af det, og der er støttegrupper\n  for forældre, der har mistet et barn, så længe du har brug for dem.",
       "red_flags": null
     },
+    "strangulation": {
+      "title": "Kvælning og strangulering fra en partner",
+      "aliases": [
+        "kvælning",
+        "kvalt af partner",
+        "partneren tog fat om min hals",
+        "strangulering uden dødelig udgang",
+        "hænder om halsen",
+        "blev kvalt"
+      ],
+      "glance": "At blive kvalt af en partner er et alvorligt faresignal og kræver akut lægehjælp, selv om du har det fint.",
+      "overview": "Strangulering betyder tryk mod halsen, der blokerer for vejrtrækningen eller blodgennemstrømningen. Partnere kalder det nogle gange kvælning, og det kan ske under et skænderi eller under sex. Hvis det blev gjort mod dig uden dit frie samtykke, er det vold og aldrig din skyld.\n\nDet er et af de stærkeste faresignaler for alvorlig skade senere. Forskning har vist, at kvinder, der er blevet kvalt af en partner, har en meget højere risiko for senere at blive dræbt af den samme partner. Det betyder ikke, at det vil ske for dig. Det betyder, at det er et øjeblik, der skal tages alvorligt, hvor du bør fortælle det til nogen og søge støtte.\n\nMange har kun få eller ingen mærker bagefter, så det kan se ubetydeligt ud. Du kan have det fint i starten og så få det værre efter timer eller dage, fordi hævelse eller skader inde i halsen kan udvikle sig langsomt.",
+      "deep": "- **Symptomer, du skal være opmærksom på.** Hæs eller forandret stemme, smerter eller besvær med at synke, åndedrætsbesvær, hoste, svimmelhed, forvirring, hovedpine, synsforandringer, huller i hukommelsen, en fornemmelse af at »se stjerner« eller at miste kontrollen over blæren. Mærker, blå mærker eller røde prikker i ansigtet eller på halsen kan opstå.\n- **Hvorfor det kræver behandling.** Skaden kan påvirke blodkar, luftveje og hjerne, selv uden synlige tegn. En læge kan undersøge dig, og sig tydeligt, at du blev kvalt.\n- **Tryghed.** En støttetjeneste kan hjælpe dig med at overveje, hvordan du kan blive tryggere, i dit eget tempo, blandt andet med en sikkerhedsplan. Hvis din telefon eller konto kan overvåges, så brug en sikker enhed.",
+      "when_to_see_doctor": "- Søg akut lægehjælp efter enhver strangulering, også selv om du har det godt, eller det varede kort, og også selv om du besvimede.\n- Fortæl lægen præcis, hvad der skete. Du kan bede om behandling uden at anmelde noget.\n- Søg straks hjælp igen, hvis symptomer opstår eller forværres senere.\n- En hjælpelinje for vold i hjemmet kan lytte og hjælpe dig med at planlægge næste skridt.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Besvær med at trække vejret eller synke, støjende vejrtrækning, meget hæs eller tabt stemme eller hævelse af halsen.\n- Forvirring, kraftig hovedpine, besvimelse, kramper, svaghed eller synsforandringer.\n- Du er gravid, eller du besvimede.\n- Det er sket mere end én gang, eller personen har truet med at slå dig ihjel."
+    },
     "stress-and-your-periods": {
       "title": "Stress, livet og din menstruation",
       "aliases": [
@@ -1670,6 +1928,23 @@
       "deep": "Tegn, der peger på en underaktiv skjoldbruskkirtel, udvikler sig ofte langsomt: at være meget træt, at fryse, at tage på i vægt, forstoppelse, lavt humør, tør hud og hår, tyndt hår, besvær med koncentrationen og en hæs stemme.\n\nTegn, der peger på en overaktiv skjoldbruskkirtel, omfatter at være nervøs, angst eller irritabel, søvnbesvær, at have varmt, svede, rystende hænder, et hurtigt eller uregelmæssigt hjerteslag og at tabe sig uden at forsøge det.\n\nMange af disse symptomer kan have andre årsager, så de kan ikke alene fortælle, hvad der foregår. En læge kan spørge til dine symptomer og undersøge din skjoldbruskkirtel med en blodprøve. Hvis der findes en skjoldbruskkirtellidelse, kan en læge drøfte behandlingsmuligheder med dig. Hvis du er gravid eller planlægger en graviditet, er det især værd at fortælle det, fordi niveauerne af skjoldbruskkirtelhormon har betydning for graviditeten og kan kræve tættere kontrol.\n\nNogle skjoldbruskkirtellidelser er autoimmune, hvilket betyder, at kroppens forsvar fejlagtigt angriber kirtlen. Hos nogle kan æggestokkene blive påvirket på lignende måde, og det er en af grundene til, at læger ser på hele billedet.",
       "when_to_see_doctor": "Det er værd at kontakte en praktiserende læge, hvis:\n\n- din menstruation er blevet mærkbart kraftigere, svagere eller uregelmæssig, eller den er holdt op, og du ikke ved hvorfor\n- du har svært ved at blive gravid\n- du har flere skjoldbruskkirtellignende symptomer samtidig, såsom usædvanlig træthed, at fryse eller have varmt, vægtændringer, lavt humør eller angst, eller et hurtigt hjerteslag\n- du bemærker hævelse forrest på halsen\n- du kender en skjoldbruskkirtellidelse og er gravid eller planlægger at blive det",
       "red_flags": "- Søg **akut** lægehjælp. Ring til **{{emergency}}** eller tag til akutmodtagelsen, hvis du har **et meget hurtigt eller uregelmæssigt hjerteslag med brystsmerter eller besvær med at trække vejret**, eller hvis du føler dig **ekstremt utilpas, forvirret eller døsig** med en skjoldbruskkirtellidelse."
+    },
+    "trafficking-and-exploitation": {
+      "title": "Menneskehandel og udnyttelse",
+      "aliases": [
+        "menneskehandel",
+        "udsat for menneskehandel",
+        "tvangsarbejde",
+        "seksuel udnyttelse",
+        "gældsslaveri",
+        "arbejdsgiveren tog mit pas",
+        "moderne slaveri"
+      ],
+      "glance": "Menneskehandel er, når nogen kontrolleres og udnyttes for profit gennem tvang, trusler eller bedrag. Der findes hjælp, og det er aldrig din skyld.",
+      "overview": "Menneskehandel og udnyttelse betyder, at nogen flyttes, holdes fast eller kontrolleres af en anden person til dennes egen fordel. Kvinder, børn og mænd kan blive handlet til seksuel udnyttelse, tvangsarbejde eller tvunget husligt arbejde. Det kan begynde med et løfte om et job, et forhold eller et bedre liv og så ændre sig.\n\nTegn kan være, at dit pas eller dine dokumenter tages fra dig, at du får at vide, at du skylder en gæld, du aldrig kan betale af, at du bliver truet eller overvåget, at du ikke er fri til at gå eller kontakte din familie, eller at du bliver tvunget til at arbejde eller have sex mod din vilje. Du kan få at vide, at du bliver anholdt eller sendt væk, hvis du beder om hjælp. Det er kontrolteknikker.\n\nDu har ingen skyld, selv om du fulgte med i starten, eller du ikke var fysisk låst inde. Uanset din opholdsstatus kan støttetjenester rådgive om dine muligheder og rettigheder, og du behøver ikke beslutte noget med det samme.",
+      "deep": "Nogle ser ikke sig selv som ofre for menneskehandel, fordi de ikke blev kidnappet. Det, der betyder noget, er, om du bliver tvunget, bedraget eller kontrolleret.\n\n- **Hvis du kan, så søg hjælp på en sikker måde.** En hjælpelinje eller støttetjeneste kan tale med dig i fortrolighed og på mange sprog.\n- **Vær forsigtig med din telefon.** Den kan være overvåget.\n- **Sundhedsvæsenet er til for dig.** En læge, sygeplejerske eller klinik kan behandle dig i fortrolighed og forbinde dig med støtte.\n\nHvis du er bekymret for en anden, kan du fortælle en hjælpelinje eller sundhedsperson, hvad du har lagt mærke til.",
+      "when_to_see_doctor": "- Tal med en læge eller sygeplejerske i fortrolighed ved skader, graviditet, infektioner, eller hvis du har det dårligt eller er meget bange. De kan forbinde dig med specialiserede tjenester.\n- En hjælpelinje eller støttetjeneste kan forklare dine rettigheder og muligheder. Støttetjenester kan rådgive om din status og sikkerhed.\n- Samtaleterapi kan hjælpe med udnyttelsens følger for den mentale sundhed.",
+      "red_flags": "- Hvis du er i umiddelbar fare, skal du kontakte {{emergency}}.\n- Dine dokumenter er taget fra dig, eller du kan ikke forlade det sted, hvor du bor eller arbejder.\n- Du bliver tvunget til at arbejde eller have sex mod din vilje eller til at betale en gæld, der bliver ved med at vokse.\n- Du bliver truet, eller din familie bliver truet.\n- Vold, låste døre eller nogen, der styrer al din kontakt med andre."
     },
     "twin-pregnancy": {
       "title": "Tvillinge- og flerfoldsgraviditet",

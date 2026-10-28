@@ -6,6 +6,37 @@
     "review": "Translated by Claude from en (no MT service); red flags back-checked — needs native review."
   },
   "atoms": {
+    "abuse-in-lgbtq-relationships": {
+      "title": "Abuzul în relațiile LGBTQ+",
+      "aliases": [
+        "abuz în relațiile între persoane de același sex",
+        "violență domestică lgbtq",
+        "amenințată că voi fi dată în vileag",
+        "prietenă abuzivă",
+        "partener queer abuziv",
+        "abuz într-o relație gay"
+      ],
+      "glance": "Abuzul poate apărea în orice relație, inclusiv între persoane de același sex și în cele queer. Nu este niciodată vina ta, iar sprijinul este pentru toată lumea.",
+      "overview": "Abuzul poate apărea în orice relație, indiferent de genul sau de orientarea sexuală a persoanelor implicate. Poate fi fizic, sexual, emoțional sau de control și este despre putere, nu despre cine este cineva.\n\nÎn relațiile între persoane de același sex și în cele queer pot exista presiuni suplimentare care fac mai greu de văzut sau de vorbit despre asta. Poți să te temi că nu vei fi crezută sau că oamenii vor crede că abuzul „nu poate exista” între două femei sau între persoane de același sex. Poți să te temi că dacă vorbești, vei arunca o lumină proastă asupra comunității tale. Nimic din toate acestea nu o face mai puțin reală.\n\nUnele tactici sunt specifice. Un partener poate amenința că te va „da în vileag” familiei, colegilor sau prietenilor. Poate spune că nimeni nu te va ajuta din cauza cine ești. Te poate izola de comunitatea ta sau poate folosi identitatea ta de gen ori orientarea sexuală ca să te umilească. Poate controla îngrijirile medicale sau hormonii. Acestea sunt forme de abuz și control.",
+      "deep": "Meriți respect și siguranță indiferent pe cine iubești. Unele linii de ajutor și servicii sunt conduse de și pentru persoane LGBTQ+, iar multe servicii generale primesc pe oricine. Poți întreba dacă un serviciu este prietenos cu persoanele LGBTQ+ înainte să împărtășești detalii.\n\n- **Nu trebuie să fii „ieșită din dulap”** ca să ceri ajutor. Un serviciu bun îți va respecta confidențialitatea.\n- **Un telefon sau un cont poate fi urmărit.** Folosește un dispozitiv sigur unde poți.\n- **Povestea ta contează,** chiar dacă nu ești sigură că este „destul de gravă”.",
+      "when_to_see_doctor": "- Un medic sau o asistentă te poate asculta confidențial, poate trata leziunile și îți poate sprijini sănătatea și bunăstarea. Nu trebuie să spui mai mult decât vrei.\n- O linie de ajutor pentru violența domestică sau un serviciu de sprijin LGBTQ+ poate discuta situația ta fără presiune.\n- Un consilier te poate ajuta dacă te simți izolată, anxioasă sau abătută.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Amenințări că te va ucide, strangulare sau sufocare, arme sau violență în escaladare.\n- Amenințări că vei fi dată în vileag, care îți pun în pericol siguranța, locuința sau copiii.\n- Să fii izolată de prieteni și de comunitate sau împiedicată să primești îngrijiri medicale.\n- Sex forțat sau acte sexuale la care nu ai consimțit."
+    },
+    "abuse-in-pregnancy": {
+      "title": "Abuzul în sarcină",
+      "aliases": [
+        "abuzul în sarcină",
+        "violență domestică în timpul sarcinii",
+        "partenerul mă lovește cât sunt însărcinată",
+        "mă tem de partener și sunt însărcinată",
+        "moașa mă întreabă despre abuz"
+      ],
+      "glance": "Abuzul începe sau se agravează adesea în sarcină, nu este niciodată vina ta, iar moașele te pot ajuta în privat.",
+      "overview": "Violența domestică începe adesea în timpul sarcinii, iar acolo unde există deja, se poate agrava. Poate fi fizică, sexuală, emoțională sau de control, de exemplu verificarea telefonului tău, controlul banilor sau împiedicarea ta de a merge la consultații.\n\nSarcina poate aduce stres nou și dependență, iar acestea pot fi folosite pentru a controla pe cineva. Orice s-ar întâmpla, nu ai făcut nimic ca să-l provoci și nu este vina ta.\n\nAbuzul poate afecta sănătatea ta și pe cea a bebelușului. Este asociat cu leziuni, pierdere de sarcină, naștere de făt mort, naștere prematură și un bebeluș mai mic, precum și cu anxietate și dispoziție scăzută. Frica îți îngreunează și grija de tine. Sprijinul poate reduce aceste riscuri.",
+      "deep": "- **Moașele întreabă de rutină.** Multe servicii de îngrijire prenatală întreabă fiecare femeie despre siguranță, de obicei în privat. Poți răspunde cât vrei. Ce spui este în general păstrat confidențial, cu excepția cazurilor în care tu sau un copil sunteți în pericol grav, iar moașa îți poate explica asta.\n- **Ajutor în privat.** Dacă partenerul este mereu cu tine, moașa poate încerca să te vadă singură. Un medic te poate lega și de servicii specializate și te poate ajuta să faci un plan de siguranță.\n- **După naștere.** Abuzul poate continua sau se poate agrava după venirea bebelușului, așa că merită să păstrezi sprijinul.\n- **Siguranța când citești.** Dacă telefonul sau contul tău ar putea fi urmărit, folosește un dispozitiv sigur.",
+      "when_to_see_doctor": "- Spune-i moașei, medicului sau asistentei dacă te temi de un partener, ai fost rănită sau te simți controlată. Nu ai nevoie de dovezi și poți vorbi în ritmul tău.\n- Cere îngrijiri pentru orice leziune, chiar dacă pare minoră, și pentru durere, sângerare sau mișcări mai rare ale bebelușului.\n- O linie de ajutor pentru violența domestică te poate asculta și te poate ajuta să te gândești la pașii următori.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Lovituri în abdomen, strangulare sau amenințări cu moartea.\n- Sângerare, scurgere de lichid, durere constantă sau bebelușul se mișcă mult mai puțin după ce ai fost rănită.\n- Violența se agravează sau a fost folosită o armă.\n- Ți-e teamă să te întorci acasă sau te gândești să-ți faci rău."
+    },
     "adenomyosis": {
       "title": "Adenomioza",
       "aliases": [
@@ -20,6 +51,22 @@
       "deep": "De obicei, medicul de familie te va întreba despre menstruații și îți poate palpa ușor burta; ți se poate propune un examen intern (ginecologic), iar tu poți cere să te consulte o doctoriță sau ca cineva să stea cu tine. O ecografie sau un RMN pot ajuta la depistarea adenomiozei sau la excluderea altor cauze.\n\nTratamentele pot ajuta la ameliorarea simptomelor. Printre opțiunile pe care le poate discuta cu tine un medic se numără steriletul hormonal (SIU), care subțiază mucoasa uterului și poate face menstruațiile mai ușoare și mai puțin dureroase; alte metode contraceptive hormonale, cum ar fi pilula combinată, pilula doar cu progestativ sau plasturele contraceptiv; medicamente nehormonale pentru sângerarea abundentă sau durere; iar dacă acestea nu ajută, intervenția chirurgicală. Pentru că metodele hormonale pot face menstruațiile mai ușoare sau le pot opri, unele femei iau pilula cu mai puține pauze sau fără pauze; vezi „Pilula luată fără pauze”.\n\nCăldura pe burtă, un aparat TENS și calmantele obișnuite pot atenua durerea. Dacă ții o evidență simplă a durerii, a sângerărilor și a altor simptome în timp, îți va fi mai ușor, ție și medicului, să vedeți cum evoluează lucrurile și dacă un tratament funcționează.",
       "when_to_see_doctor": "Merită să mergi la medicul de familie dacă:\n\n- menstruațiile devin mai dureroase, mai abundente sau neregulate\n- menstruațiile abundente îți afectează viața sau durează de ceva vreme\n- ai durere în timpul actului sexual\n- te simți balonată de aproximativ 3 săptămâni\n- sângerezi între menstruații sau după actul sexual\n\nCere o programare urgentă sau contactează un serviciu de gardă dacă durerea pelviană sau menstruală este puternică ori mai rea decât de obicei și calmantele nu au ajutat.",
       "red_flags": "- Cere ajutor medical **urgent** (contactează un medic sau un **serviciu de gardă** ori sună la **{{emergency}}** / mergi la urgențe dacă situația este gravă) dacă **sângerezi atât de abundent încât îmbibi un absorbant sau mai mult în fiecare oră, câteva ore la rând** ori dacă simți că **leșini, ai amețeli sau îți lipsește aerul**. Acestea pot fi semne că pierzi prea mult sânge."
+    },
+    "after-sexual-assault": {
+      "title": "După o agresiune sexuală",
+      "aliases": [
+        "după o agresiune sexuală",
+        "am fost violată",
+        "ce fac după un viol",
+        "ajutor după agresiune sexuală",
+        "centru de criză pentru viol",
+        "examen medico-legal"
+      ],
+      "glance": "Dacă ai fost agresată sexual, nu este vina ta și poți primi îngrijiri medicale și sprijin acum sau mai târziu, cu sau fără o sesizare.",
+      "overview": "Ceea ce ți s-a întâmplat nu este vina ta. Oricum ai reacționat și oricine ar fi fost autorul, nu ai făcut nimic ca să meriți asta. Multe persoane îngheață, tac sau nu se pot mișca în timpul unei agresiuni. Este un răspuns normal, automat al corpului, nu consimțământ.\n\nÎn primele ore și zile, primul pas este să ajungi într-un loc sigur și, dacă poți, lângă cineva în care ai încredere. Nu există un mod corect de a te simți sau de a acționa. Poți merge în ritmul tău și tu decizi ce urmează.\n\nUnii pași legați de sănătate sunt limitați în timp, așa că ajută să ceri îngrijiri cât mai repede, dacă poți. Un medic, o asistentă, o clinică de sănătate sexuală, un departament de urgență sau un serviciu specializat pentru agresiuni sexuale pot verifica și trata eventualele leziuni, pot oferi contracepție de urgență și pot propune teste și tratament preventiv pentru infecții. Medicamentul care scade riscul de HIV după expunere funcționează doar dacă este început repede, așa că întreabă despre el din timp. Dacă acest moment a trecut, merită totuși să ceri îngrijiri și sprijin.",
+      "deep": "- **Probe fără o decizie.** Un serviciu specializat pentru agresiuni sexuale poate adesea să recolteze probe medico-legale și să le păstreze cât timp te hotărăști dacă faci sesizare. Dacă poți, încearcă să nu te speli și să nu-ți schimbi hainele înainte, dar poți primi ajutor și dacă ai făcut-o deja.\n- **Sprijin.** Centrele de criză pentru viol și serviciile pentru agresiuni sexuale oferă sprijin gratuit și confidențial și te pot însoți la programări. Nu trebuie să povestești fiecare detaliu.\n- **Mai târziu.** Problemele de somn, flashback-urile, anxietatea sau amorțeala sunt frecvente. Ajutorul există și după săptămâni, luni sau ani.\n- **Siguranța când citești.** Dacă cineva îți poate urmări telefonul sau contul, folosește un dispozitiv sau un loc sigur.",
+      "when_to_see_doctor": "- Cere îngrijiri cât mai repede, ideal în primele ore sau zile, pentru contracepție de urgență, prevenirea HIV, teste pentru infecții și eventualele leziuni.\n- Un serviciu specializat pentru agresiuni sexuale poate organiza toate acestea într-un singur loc și poate păstra probele dacă vrei, fără obligația de a face sesizare.\n- Adresează-te unui medic sau unei asistente și mai târziu, dacă ai dureri, sângerări sau temeri legate de infecții sau sarcină, sau dacă starea de spirit ori somnul au de suferit.\n- Un serviciu local de sprijin sau o linie de ajutor te poate asculta la orice oră, fără presiune.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Sângerările abundente, durerea severă sau leziunile la cap, la gât sau la abdomen necesită îngrijiri urgente.\n- Ai fost strangulată, drogată sau ți-ai pierdut cunoștința.\n- Simți că nu te poți ține în siguranță sau te gândești să-ți faci rău.\n- Persoana care te-a agresat locuiește cu tine sau știe unde ești."
     },
     "alcohol-in-pregnancy": {
       "title": "Alcoolul în sarcină",
@@ -303,6 +350,21 @@
       "when_to_see_doctor": "- Dacă ești îngrijorată pentru un copil, poți contacta **protecția copilului / serviciile sociale**, o **linie telefonică dedicată protecției copilului** sau **medicul de familie, asistenta medicală comunitară ori școala copilului** pentru sfaturi, în mod confidențial.\n- Nu „exagerezi” dacă întrebi. E mai bine să verifici decât să aștepți.",
       "red_flags": "- Dacă un copil este în **pericol imediat** sau grav rănit, contactează acum serviciile de urgență: **112** în UE (inclusiv în Italia), **999** în Regatul Unit, **911** în SUA și Canada."
     },
+    "children-and-domestic-abuse": {
+      "title": "Copiii și violența domestică",
+      "aliases": [
+        "copiii și violența domestică",
+        "copiii văd violența acasă",
+        "copilul meu a asistat la abuz",
+        "cum îmi protejez copiii de abuz",
+        "cum îmi ajut copilul după abuz"
+      ],
+      "glance": "Copiii sunt afectați de abuzul din casă chiar și atunci când nu sunt răniți direct. Nu este vina ta și există sprijin pentru tine și pentru ei.",
+      "overview": "Copiii observă adesea mai mult decât își dau seama adulții. Să trăiești cu țipete, frică sau violență poate afecta cum se simte și cum se comportă un copil, chiar dacă nu este lovit niciodată și chiar dacă doarme sau este în afara camerei. Unii devin tăcuți sau anxioși. Unii dorm prost, sunt furioși sau au dificultăți la școală. Alții par să fie bine. Fiecare copil reacționează diferit.\n\nDacă ești un părinte care trăiește cu abuz, poți simți vinovăție sau teama de a fi judecată. Te rog, fii blândă cu tine. Răspunzătoare este persoana care provoacă răul, nu tu. A cere ajutor este o modalitate de a-ți proteja copiii, iar multe servicii își propun să sprijine familiile, nu să le dea vina pe mame.\n\nCopiii și tinerii pot fi și ei abuzați direct, iar unii sunt atrași sau amenințați de adultul abuziv. Dacă ești îngrijorată că un copil este rănit direct, vezi articolul despre abuzul asupra copiilor.",
+      "deep": "Unele lucruri îi ajută pe copii să se refacă.\n\n- **Un adult sigur și constant:** O singură persoană grijulie, care îi ascultă și îi crede, face o mare diferență.\n- **Cuvinte sincere și simple:** Spune-le că ceea ce se întâmplă nu este vina lor și că adulții sunt responsabili să-i țină în siguranță.\n- **Rutină și calm:** Rutinele familiare, chiar și mici, aduc siguranță.\n- **Sprijin pentru ei:** În multe zone există servicii și consilieri pentru copiii afectați de violența domestică, iar școlile pot ajuta și ele. Liniile de ajutor pentru copii le permit să vorbească confidențial.\n\nFii atentă la ce li se spune copiilor despre un plan de siguranță, deoarece copiii mici pot repeta. Un serviciu de sprijin te poate sfătui cum să-i implici în siguranță.",
+      "when_to_see_doctor": "- Mergi la un medic, o asistentă sau o asistentă comunitară dacă copilul tău are schimbări de somn, de dispoziție, de comportament sau de sănătate care te îngrijorează. Te pot ajuta și te pot îndruma mai departe.\n- O linie de ajutor pentru violența domestică poate discuta cum să vă țineți în siguranță pe tine și pe copiii tăi, confidențial.\n- O asistentă școlară, un profesor sau o linie de ajutor pentru copii poate sprijini direct un copil.",
+      "red_flags": "- Dacă tu sau copiii tăi sunteți în pericol imediat, contactează {{emergency}}.\n- Amenințări că îți vor răni sau îți vor lua copiii ori că te vor ucide.\n- Un copil a fost rănit sau se teme să meargă acasă.\n- Un copil arată semne de suferință serioasă, de automutilare sau spune că vrea să dispară.\n- Copiii sunt folosiți pentru a transmite mesaje, pentru a te spiona sau sunt ținuți departe de tine."
+    },
     "coercive-control": {
       "title": "Controlul coercitiv",
       "aliases": [
@@ -505,6 +567,39 @@
       "when_to_see_doctor": "Contactează rapid medicul de familie sau alt medic, ori farmacistul, acolo unde acest serviciu există pentru tine, dacă:\n\n- crezi că ai cistită și ești gravidă\n- ești bărbat, copil sau persoană în vârstă\n- ai diabet, un sistem imunitar slăbit sau un cateter urinar\n- vezi sânge în urină\n- ai durere în partea de jos a abdomenului sau a spatelui\n- simptomele se agravează rapid sau nu s-au ameliorat după câteva zile\n- faci infecții din nou, de exemplu două în șase luni\n\nÎn unele locuri, un farmacist poate evalua și ajuta în cazul unei infecții simple la femeile adulte care nu sunt gravide. Întreabă ce este disponibil acolo unde locuiești.",
       "red_flags": "- Ai nevoie de ajutor medical **urgent**, de la un medic de gardă sau de la camera de urgențe, dacă ai **febră mare, tremurături sau durere în spate ori în lateral** împreună cu simptome urinare. Acestea pot fi semne ale unei infecții a rinichilor.\n- Sună la **{{emergency}}** sau mergi la camera de urgențe dacă tu sau cineva lângă tine este **confuz, foarte somnoros sau are dificultăți la vorbire**."
     },
+    "digital-abuse": {
+      "title": "Abuz digital și monitorizarea telefonului",
+      "aliases": [
+        "cineva îmi urmărește telefonul",
+        "partenerul îmi citește mesajele",
+        "program spion",
+        "dispozitiv de urmărire ascuns",
+        "urmărirea locației",
+        "spyware pe telefon",
+        "partenerul îmi verifică telefonul"
+      ],
+      "glance": "Abuzul digital înseamnă folosirea telefoanelor, a conturilor și a dispozitivelor de urmărire pentru a te supraveghea, a te controla sau a te speria și nu este niciodată vina ta.",
+      "overview": "Abuzul digital înseamnă că cineva folosește tehnologia ca să te monitorizeze sau să te controleze. Poate însemna citirea mesajelor tale, cunoașterea parolelor, urmărirea locației tale sau cererea de a-ți vedea telefonul. Poate fi și un program spion pe un dispozitiv sau un mic dispozitiv de urmărire ascuns într-o geantă ori într-o mașină.\n\nSe întâmplă adesea într-o relație sau după încheierea ei. Monitorizarea este o formă de comportament de control și poate face parte din stalking. Nu tu ai provocat-o și nu ai nevoie de dovezi că este „destul de gravă” ca s-o iei în serios.\n\nSemnele pot include un abuzator care știe lucruri pe care nu i le-ai spus niciodată, un telefon care se încălzește sau își pierde repede bateria ori conturi comune și partajarea locației pe care nu le-ai ales. Niciunul dintre ele nu dovedește nimic singur, dar împreună merită remarcate.",
+      "deep": "- **Gândește-te la siguranță înainte să acționezi.** Dacă cineva îți urmărește telefonul, poate vedea o căutare sau o aplicație nouă. Folosește un dispozitiv la care nu are acces, de exemplu telefonul unei prietene sau un computer public, ca să citești despre asta.\n- **Eliminarea programelor spion poate alerta persoana.** Dacă ștergi o aplicație de monitorizare sau schimbi o parolă, poate observa, iar unii oameni reacționează cu mai multă furie sau control. O linie de ajutor pentru violența domestică te poate ajuta să hotărăști când și cum să o faci.\n- **Pașii mici pot ajuta.** Oprește partajarea locației pe care nu ai ales-o, verifică ce dispozitive sunt conectate la conturile tale și folosește o adresă de e-mail nouă pe care el nu o cunoaște. Fă asta doar când ți se pare sigur.\n- **Dispozitive de urmărire ascunse.** Dacă crezi că ceva este ascuns printre lucrurile tale sau în vehicul, un serviciu local de sprijin sau poliția te pot ajuta să verifici.\n- **Ține o evidență.** Datele și capturile de ecran pot ajuta mai târziu. Păstrează-le într-un loc pe care cealaltă persoană nu îl poate vedea.",
+      "when_to_see_doctor": "- O linie de ajutor pentru violența domestică sau un serviciu local de sprijin te poate ajuta să verifici dispozitivele și să planifici pași siguri, fără presiune. Vezi articolul „Unde găsești ajutor”.\n- Un medic de familie sau un consilier te poate sprijini dacă monitorizarea constantă te-a lăsat anxioasă, fără somn sau încordată.\n- Poți alege să anunți poliția, în ritmul tău. Nu trebuie să te hotărăști astăzi.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Amenințări că te vor răni pe tine sau pe alții ori că vor distribui imagini private.\n- Cineva apare acolo unde ești, deși nu ai spus nimănui.\n- Furie sau violență după ce află că ți-ai schimbat o parolă sau ai șters o aplicație.\n- Monitorizare care se agravează după ce încerci să pleci.\n- Arme, strangulare sau violență în escaladare ori abuz în timpul sarcinii."
+    },
+    "drink-spiking": {
+      "title": "Drogarea băuturii",
+      "aliases": [
+        "drogarea băuturii",
+        "mi-au pus ceva în băutură",
+        "băutură drogată",
+        "drogare cu acul",
+        "drogul violului",
+        "cineva mi-a pus ceva în pahar"
+      ],
+      "glance": "Drogarea băuturii înseamnă că cineva adaugă alcool sau un drog în băutura ta ori te injectează fără știrea ta; nu este niciodată vina ta, iar testul este limitat în timp.",
+      "overview": "Drogarea băuturii înseamnă că ți se pune un drog sau alcool în plus în băutură ori ești injectată fără să știi. Este o infracțiune, iar răspunderea îi revine celui care o face, niciodată persoanei căreia i se întâmplă.\n\nNu poți ști după aspectul sau mirosul băuturii. Semnele pot semăna cu o stare de ebrietate puternică: somnolență sau amețeală bruscă, dificultăți la mers sau la vorbit, greață, vedere încețoșată, confuzie, halucinații sau lacune de memorie. Dacă te simți mult mai afectată decât ar explica alcoolul băut, ia asta în serios. O mică urmă sau o vânătaie poate indica drogarea cu acul.\n\nDacă ți se întâmplă ție sau unei prietene, oprește-te din băut, spune unei persoane de încredere sau unui membru al personalului și du-te într-un loc sigur împreună cu cineva în care ai încredere. Nu pleca singură și nici cu cineva pe care nu-l cunoști bine. Rămâi cu o prietenă care pare să se simtă rău și nu o lăsa singură.",
+      "deep": "- **Cere ajutor medical.** Dacă tu sau o prietenă sunteți foarte somnoroase, nu puteți fi trezite, vomitați, respirați greu sau aveți halucinații, cereți ajutor urgent.\n- **Testele sunt limitate în timp.** Multe droguri părăsesc corpul în câteva ore până la câteva zile, așa că o probă de urină sau de sânge trebuie recoltată cât mai repede. Departamentele de urgență s-ar putea să nu testeze de rutină, așa că întreabă cine o poate organiza, de exemplu poliția sau un serviciu pentru agresiuni sexuale.\n- **Dacă crezi că ai fost agresată,** vezi articolul despre îngrijirile după o agresiune sexuală. Poți primi îngrijiri și păstra probe fără să faci sesizare.\n- **Drogarea cu acul.** Spală zona cu apă și săpun, acoperă-o și cere repede un sfat medical, deoarece ți se poate oferi un tratament preventiv.",
+      "when_to_see_doctor": "- Cere curând un sfat medical dacă crezi că băutura ți-a fost drogată, chiar dacă te simți mai bine.\n- Întreabă cât mai devreme despre un test de urină sau de sânge și despre îngrijiri, dacă este posibil să fi fost agresată sexual.\n- Adresează-te unui medic sau unei asistente dacă ai lacune de memorie și te îngrijorează ce s-a întâmplat, sau pentru leziuni, infecții ori sarcină.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Somnolența puternică, imposibilitatea de a fi trezită sau respirația lentă ori dificilă necesită ajutor de urgență.\n- Convulsii, durere în piept sau bătăi foarte rapide ale inimii.\n- O prietenă care leșină sau nu poate merge nu trebuie lăsată niciodată singură.\n- Crezi că ai fost agresată cât timp erai drogată."
+    },
     "economic-abuse": {
       "title": "Abuzul economic",
       "aliases": [
@@ -554,6 +649,22 @@
       "deep": null,
       "when_to_see_doctor": "- Pentru că timpul contează, nu aștepta: un farmacist îți poate da repede pilula de urgență, iar un cabinet de sănătate sexuală sau medicul de familie îți pot monta steriletul.\n- Contracepția de urgență previne sarcina, nu infecțiile. Dacă există orice risc de infecție cu transmitere sexuală, un cabinet de sănătate sexuală te poate sfătui în privința testării.\n- Dacă apoi menstruația întârzie mai mult de câteva zile sau este foarte diferită de cum e de obicei, merită să faci un test de sarcină și să vorbești cu un medic.",
       "red_flags": null
+    },
+    "emotional-abuse": {
+      "title": "Abuzul emoțional",
+      "aliases": [
+        "partenerul mă desconsideră mereu",
+        "gaslighting",
+        "tratamentul tăcerii",
+        "umilită de partener",
+        "mă simt fără valoare în relație",
+        "abuz psihologic"
+      ],
+      "glance": "Abuzul emoțional este un tipar de insulte, umilire și manipulare care îți erodează încrederea și este abuz adevărat.",
+      "overview": "Abuzul emoțional este un tipar de comportament care îți face rău emoțiilor, valorii de sine și simțului realității. Poate arăta ca insulte constante, batjocură în fața altora sau învinuirea ta pentru orice. Alte forme sunt tratamentul tăcerii, amenințările cu părăsirea sau gaslighting-ul, adică ți se spune că ceea ce îți amintești sau simți este greșit.\n\nPoate să te și izoleze, făcând prietenii și familia să pară dușmani sau făcându-te să crezi că nimeni altcineva nu te-ar vrea. Poate să nu existe urme, așa că este ușor să te îndoiești de tine. Contează totuși.\n\nControlul coercitiv este o idee înrudită, dar diferită. Este un tipar mai larg de control asupra vieții tale de zi cu zi, de exemplu banii, deplasările și contactele. Abuzul emoțional poate face parte din el, dar poate exista și singur.",
+      "deep": "În timp, abuzul emoțional te poate lăsa anxioasă, epuizată, rușinată sau nesigură pe propria judecată. Poți să te scuzi întruna, să mergi ca pe ouă sau să pierzi legătura cu oamenii pe care îi iubești. Sunt reacții normale la o situație grea. Nu sunt semne de slăbiciune.\n\nAdesea merge în cicluri. Cruzimea poate fi urmată de căldură, scuze sau promisiuni, ceea ce poate face mai greu de văzut tiparul. A spera că lucrurile se vor schimba este omenesc.\n\nNu trebuie să hotărăști nimic astăzi. Să vorbești cu cineva pregătit pentru asta te poate ajuta să vezi clar tiparul și să te gândești la ce vrei, în ritmul tău. Dacă telefonul tău ar putea fi urmărit, folosește un dispozitiv la care el nu are acces.",
+      "when_to_see_doctor": "- O linie de ajutor pentru violența domestică sau un serviciu local de sprijin te poate asculta fără să te judece și îți poate explica opțiunile. Vezi „Unde găsești ajutor”.\n- Un medic de familie sau un consilier te poate sprijini în caz de dispoziție scăzută, anxietate, somn slab sau epuizare și îți poate oferi un spațiu privat pentru a vorbi.\n- O prietenă de încredere te poate ajuta și ea. Nu trebuie să explici totul deodată.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Amenințări că te va ucide, te va răni sau îți va lua copiii.\n- Orice violență fizică, strangulare sau un partener care are arme.\n- Abuz care se agravează sau devine mai frecvent ori care a început sau a crescut în timpul sarcinii.\n- Să fii împiedicată să pleci, să vezi alte persoane sau să primești ajutor.\n- Gânduri de a-ți face rău. Te rog să contactezi {{emergency}} sau o persoană de încredere acum."
     },
     "endometriosis": {
       "title": "Endometrioza",
@@ -618,6 +729,23 @@
       "deep": null,
       "when_to_see_doctor": "- Întreab-o pe **moașă** înainte să începi un program nou de exerciții aerobice sau dacă ai o problemă de sănătate ori o îngrijorare legată de sarcină.\n- **Oprește-te și cere sfatul** dacă nu te simți bine, ai amețeli sau îți lipsește mult aerul ori dacă ai orice durere, sângerare sau contracții în timp ce faci mișcare.",
       "red_flags": null
+    },
+    "female-genital-mutilation": {
+      "title": "Mutilarea genitală feminină (MGF)",
+      "aliases": [
+        "MGF",
+        "tăierea organelor genitale feminine",
+        "circumcizie feminină",
+        "tăiată în copilărie",
+        "infibulare",
+        "dezinfibulare",
+        "cum îmi protejez fiica de MGF"
+      ],
+      "glance": "MGF este tăierea sau modificarea organelor genitale feminine din motive nemedicale. Nu are niciun beneficiu pentru sănătate și există sprijin atent și confidențial.",
+      "overview": "Mutilarea genitală feminină, numită și tăierea organelor genitale feminine, înseamnă tăierea, rănirea sau modificarea deliberată a organelor genitale feminine din motive care nu sunt medicale. Organizația Mondială a Sănătății o împarte în patru tipuri, de la îndepărtarea unei părți din țesutul genital extern, la îngustarea orificiului vaginal, până la alte practici dăunătoare, cum ar fi înțeparea sau arderea.\n\nMulte femei care au suferit MGF au fost tăiate în copilărie, adesea de familie, urmând o tradiție. Nu este ceva ce ai ales și nu ești de vină. Poți simți multe în legătură cu asta și toate sunt valide.\n\nMGF nu are niciun beneficiu pentru sănătate. Unele femei au puține probleme, iar altele trăiesc cu durere, țesut cicatricial, infecții urinare sau vaginale, sex dureros ori menstruații dificile. Poate afecta și sănătatea mintală, cu anxietate, dispoziție scăzută sau suferință.",
+      "deep": "Dacă ești însărcinată sau plănuiești o sarcină, spune moașei sau medicului tău. Multe servicii întreabă despre MGF cu blândețe și fără judecată, ca să poată planifica îngrijiri sigure pentru tine și bebeluș. MGF poate crește șansa de dificultăți la travaliu și naștere, iar o bună planificare ajută.\n\nO mică procedură numită dezinfibulare poate deschide țesutul cicatricial care îngustează orificiul vaginal. Nu readuce ce a fost îndepărtat, dar poate ușura durerea, poate face urinarea mai ușoară și poate face examinările și nașterea mai sigure. De obicei se face într-o clinică, ideal înainte de sarcină, deși se poate face și în timpul sarcinii.\n\nDacă ești îngrijorată pentru o fiică sau pentru o altă fată, o poți proteja. Vorbește confidențial cu un medic, o asistentă sau un serviciu de protecție a copilului. În multe locuri MGF este considerată o formă de abuz asupra copilului și o infracțiune. Persoanele cu care vorbești sunt acolo ca să țină fetele în siguranță și să sprijine familiile.",
+      "when_to_see_doctor": "- Mergi la un medic, o asistentă sau o moașă dacă ai dureri, infecții repetate, dificultăți la urinare, sex dureros sau suferință legate de MGF. În multe locuri există clinici specializate.\n- Spune-i moașei sau medicului devreme în sarcină, ca să-ți poată planifica îngrijirea.\n- Dacă ești îngrijorată că o fată este în pericol, un serviciu de protecție a copilului sau o linie de ajutor te poate sfătui confidențial.",
+      "red_flags": "- Dacă ești în pericol imediat sau o fată este pe cale să fie tăiată, contactează {{emergency}}.\n- O fată este dusă în străinătate pentru o ceremonie „specială” sau un eveniment de familie.\n- Sângerare abundentă, febră, durere severă sau imposibilitatea de a urina după orice tăiere.\n- Ești însărcinată, ai suferit MGF și nu ai spus echipei care te îngrijește.\n- Frică bruscă, retragere sau dificultăți la mers ori la ședere la o fată care s-a întors de curând dintr-o călătorie."
     },
     "fertile-window": {
       "title": "Fereastra fertilă",
@@ -730,6 +858,22 @@
       "deep": null,
       "when_to_see_doctor": "- Acestea sunt recomandări generale, nu o dietă strictă; dacă ai întrebări despre ce este sigur pentru tine sau o nevoie alimentară anume, **moașa** poate discuta cu tine.\n- Dacă ai mâncat ceva de pe lista „de evitat”, încearcă să nu te panichezi; spune-i moașei dacă ești îngrijorată sau nu te simți bine.",
       "red_flags": null
+    },
+    "forced-marriage": {
+      "title": "Căsătoria forțată",
+      "aliases": [
+        "căsătorie forțată",
+        "sunt obligată să mă mărit",
+        "abuz în numele onoarei",
+        "căsătorie aranjată sau forțată",
+        "dusă în străinătate ca să mă căsătoresc",
+        "familia mă forțează să mă mărit"
+      ],
+      "glance": "O căsătorie forțată este una la care una sau ambele persoane nu consimt liber. Este abuz și există ajutor confidențial.",
+      "overview": "Într-o căsătorie aranjată, familiile pot ajuta două persoane să se cunoască, dar ambele sunt libere să spună da sau nu. Într-o căsătorie forțată, una sau ambele persoane nu sunt de acord ori sunt supuse la presiuni, amenințări sau făcute să simtă că nu au de ales. Presiunea poate veni din partea familiei sau a comunității și poate include șantaj emoțional, amenințări, violență sau izolarea de prieteni.\n\nCăsătoria forțată este adesea legată de abuzul în numele onoarei, în care răul este folosit pentru a controla pe cineva în numele protejării reputației familiei. Poate include supravegherea, interzicerea școlii sau a serviciului ori amenințări legate de cu cine vorbești sau pe cine iubești.\n\nUnele persoane sunt duse în străinătate la o „vacanță” sau la un eveniment de familie și apoi sunt obligate să se căsătorească. Poți să te temi de ce se va întâmpla cu familia ta dacă refuzi. Frica aceea este reală și nu este vina ta. A vrea să-ți alegi propria viață nu este o trădare.",
+      "deep": "Nu trebuie să hotărăști nimic astăzi. Liniile de ajutor specializate pentru căsătorie forțată și abuz în numele onoarei sunt confidențiale și înțeleg cât de greu este când cei care te presează sunt oamenii pe care îi iubești.\n\n- **Dacă ai putea fi dusă în străinătate:** Spune unei persoane de încredere, de exemplu unui profesor, medic, asistentă sau prietenă, înainte să călătorești. Roagă-o să noteze data și unde mergi.\n- **Păstrează documentele în siguranță:** Pașaportul, actul de identitate și certificatul de naștere sunt importante. Dacă poți, păstrează copii sau poze la o persoană de încredere din afara casei.\n- **Păstrează o cale de a ajunge la ajutor:** Salvează numărul unui serviciu de sprijin într-un loc privat și ține minte că un telefon sau un cont poate fi urmărit.",
+      "when_to_see_doctor": "- Un medic, o asistentă sau o moașă te poate asculta confidențial și te poate lega de servicii specializate. Nu te vor judeca.\n- O linie de ajutor pentru căsătorie forțată sau violență domestică poate discuta opțiunile tale, în ritmul tău, și te poate ajuta să-ți planifici siguranța.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Ești amenințată cu violența sau cu moartea ori cu a fi dusă în străinătate dacă refuzi.\n- Ți-au fost luate pașaportul sau documentele ori ești împiedicată să pleci din casă.\n- O călătorie în străinătate este planificată și crezi că vei fi obligată să te căsătorești.\n- Ai sub 18 ani și ești presată să te căsătorești."
     },
     "fsh": {
       "title": "Hormonul foliculostimulant (FSH)",
@@ -860,6 +1004,22 @@
       "when_to_see_doctor": "- Răspunde la invitațiile pentru screeningul cervical și întreabă medicul dacă nu ești sigură că ți-a venit rândul.\n- Întreabă medicul sau serviciul de sănătate din școală despre vaccinul HPV dacă nu l-ai făcut și nu ești sigură dacă ești eligibilă.\n- Mergi la o clinică de sănătate sexuală sau la medic dacă observi umflături sau excrescențe în jurul organelor genitale sau al anusului.\n- Mergi la medic pentru sângerări între menstruații, după actul sexual sau după menopauză, ori pentru secreții neobișnuite.",
       "red_flags": null
     },
+    "image-based-abuse": {
+      "title": "Abuz prin imagini intime și șantaj sexual",
+      "aliases": [
+        "cineva mi-a distribuit pozele intime",
+        "amenință că îmi publică pozele",
+        "porno din răzbunare",
+        "deepfake cu mine",
+        "șantaj sexual",
+        "poze intime fără consimțământ"
+      ],
+      "glance": "Distribuirea sau amenințarea cu distribuirea de imagini intime fără consimțământ este abuz, iar vina aparține doar persoanei care o face.",
+      "overview": "Abuzul prin imagini înseamnă că imagini sau videoclipuri intime sunt distribuite sau există amenințarea că vor fi distribuite fără consimțământul tău. Imaginile pot fi trimise din încredere, făcute fără știrea ta sau falsificate. Imaginile editate sau create cu inteligență artificială, de tip „deepfake”, pot părea reale, deși nu ai participat niciodată.\n\nȘantajul sexual înseamnă că cineva amenință că va distribui imagini dacă nu trimiți mai multe imagini, bani sau altceva. Poate veni de la un partener, de la un fost sau de la un necunoscut cunoscut online.\n\nSă trimiți o poză privată nu a fost niciodată o greșeală. Să o distribui este. Nu ești de vină și meriți sprijin. Multe persoane simt rușine, panică sau frică. Aceste sentimente sunt frecvente și există ajutor.",
+      "deep": "- **Nu plăti și nu trimite mai mult.** Plata rareori pune capăt amenințărilor și duce adesea la noi pretenții.\n- **Păstrează dovezile.** Fă capturi de ecran ale mesajelor, numelor de utilizator, linkurilor și datelor înainte să fie șterse. Salvează-le într-un loc privat.\n- **Oprește contactul, dacă poți.** Poți bloca persoana după ce ai salvat dovezile. Fă asta doar când ți se pare sigur.\n- **Raportează la platformă.** Majoritatea serviciilor au o modalitate de a raporta imaginile intime distribuite fără consimțământ și de a cere eliminarea lor. Serviciile de sprijin te pot ajuta.\n- **Poți spune cuiva.** O prietenă de încredere, o linie de ajutor sau poliția te pot ajuta. Tu alegi ritmul.\n- **Fii atentă cine îți poate vedea telefonul.** Dacă persoana îți controlează sau îți urmărește dispozitivele, citește despre asta într-un loc sigur.",
+      "when_to_see_doctor": "- Un serviciu de sprijin pentru violența domestică sau sexuală te poate îndruma în privința eliminării imaginilor, a dovezilor și a sesizării, gratuit și confidențial.\n- Un medic de familie sau un consilier te poate ajuta dacă asta ți-a afectat somnul, starea de spirit sau sentimentul de siguranță.\n- Poți face sesizare la poliție. Este alegerea ta și poți cere mai întâi sprijin.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Amenințări că te vor răni sau că vor trimite imaginile familiei, colegilor de serviciu ori școlii.\n- Pretenții de bani sau de mai multe imagini care cresc mereu.\n- Gânduri de a-ți face rău. Te rog să contactezi {{emergency}} sau o persoană de încredere chiar acum.\n- Persoana este un partener actual sau fost care este și violent, te urmărește sau te controlează.\n- Ești însărcinată sau imaginile implică o persoană sub 18 ani."
+    },
     "iron-deficiency-anaemia": {
       "title": "Anemie feriprivă",
       "aliases": [
@@ -874,6 +1034,22 @@
       "deep": "Medicul te va întreba de obicei despre menstruații, alimentație și istoricul medical și va cere un test de sânge numit hemoleucogramă completă, care verifică globulele roșii. Dacă cauza nu este clară, pot verifica sânge ascuns în scaun sau te pot trimite la un specialist. Dacă menstruațiile abundente sunt în spatele problemei, tratarea lor poate ajuta, așa că menționează cât de abundente sunt.\n\nNetratată, anemia poate solicita inima, iar în sarcină poate crește riscurile legate de naștere, de aceea merită verificată.",
       "when_to_see_doctor": "Fă o programare fără caracter urgent la medicul de familie dacă te simți des obosită, cu dificultăți de respirație sau palidă, mai ales dacă menstruațiile sunt abundente sau ești gravidă ori plănuiești o sarcină. Nu începe singură suplimente cu fier înainte de analize, deoarece un medic poate verifica ce se află de fapt în spatele simptomelor tale.",
       "red_flags": "- Caută ajutor medical urgent, de la un medic de gardă sau de la camera de urgențe, dacă ai **dureri în piept, leșin sau dificultăți severe de respirație**. Sună la **{{emergency}}** dacă situația este gravă."
+    },
+    "leaving-an-abusive-relationship": {
+      "title": "Părăsirea unei relații abuzive",
+      "aliases": [
+        "părăsirea unei relații abuzive",
+        "cum îmi părăsesc partenerul",
+        "plecare în siguranță",
+        "planificarea plecării",
+        "după ce am plecat dintr-o relație abuzivă",
+        "nu sunt pregătită să plec"
+      ],
+      "glance": "A pleca este un pas mare și este alegerea ta. Planificarea cu un serviciu specializat o poate face mai sigură și este în regulă să nu fii pregătită.",
+      "overview": "Multe persoane rămân sau se întorc din motive care au sens: dragoste, frică, bani, copii, locuință sau speranța că lucrurile se vor schimba. Faptul că ai nevoie de timp nu este slăbiciune și nu este niciodată vina ta. Tu hotărăști dacă și când, iar nimeni nu trebuie să te forțeze.\n\nAjută să știi că perioada din jurul plecării și imediat după aceea poate fi cea mai periculoasă. Un partener abuziv poate simți că pierde controlul și poate deveni mai amenințător. Nu este un motiv să te simți prinsă în capcană. Este un motiv să planifici, cu oameni care fac asta în fiecare zi.\n\nServicii precum liniile de ajutor pentru violența domestică pot discuta situația ta confidențial, fără presiunea de a acționa. Fii atentă cui spui, ca persoana să nu afle unde mergi.",
+      "deep": "Dacă hotărăști să pleci, pașii mici pot ajuta. Vezi și articolul despre cum faci un plan de siguranță.\n\n- **Documente:** Pașapoarte, acte de identitate, certificate de naștere, date bancare și despre ajutoare. Păstrează copii sau poze la o persoană în care ai încredere.\n- **Bani:** Dacă poți, pune deoparte puțini bani cash sau deschide un cont pe care persoana nu îl vede.\n- **O geantă:** Ține lucrurile esențiale pregătite într-un loc sigur: medicamente, chei, încărcător, haine și lucruri pentru copii.\n- **Copii:** Gândește-te unde vor merge și ce vei spune. Un serviciu de sprijin te poate sfătui cum să-i ții în siguranță.\n- **Telefoane și conturi:** Ambele pot fi urmărite. Folosește un dispozitiv sigur unde poți și gândește-te la locațiile și conturile comune.\n\nDacă nu ești pregătită, tot poți face un plan discret sau poți ține pur și simplu un număr la îndemână pentru momentul în care vei fi.",
+      "when_to_see_doctor": "- Un medic sau o asistentă poate consemna leziunile, poate avea grijă de sănătatea ta și te poate pune în legătură cu servicii specializate.\n- O linie de ajutor pentru violența domestică te poate ajuta să planifici, să găsești o locuință sigură și să-ți înțelegi opțiunile în ritmul tău.\n- Mergi la un medic sau la un consilier dacă te simți abătută, anxioasă sau ai greutăți cu somnul, în timpul plecării sau după aceea.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Amenințări că te va ucide pe tine, copiii tăi sau pe sine dacă pleci.\n- Strangulare sau sufocare, arme sau violență care se agravează.\n- Să fii urmărită, supravegheată sau contactată mereu după ce pleci.\n- Ești însărcinată sau abia ai născut și abuzul se intensifică."
     },
     "lh": {
       "title": "Hormonul luteinizant (LH)",
@@ -1050,6 +1226,39 @@
       "deep": null,
       "when_to_see_doctor": "Contactează moașa, medicul de familie sau un medic de gardă dacă:\n\n- nu poți ține nimic în stomac (vomiți orice mâncare sau băutură) timp de 24 de ore\n- ai urina foarte închisă la culoare sau nu ai urinat de mai mult de 8 ore\n- te simți foarte slăbită, amețită sau simți că leșini când te ridici în picioare\n- ai dureri de burtă, febră sau vomiți sânge\n- slăbești",
       "red_flags": "- Dacă vomiți tot ce bei și nu poți ține lichidele în stomac, iar urina este foarte închisă la culoare sau lipsește, s-ar putea să te deshidratezi (greață și vărsături severe de sarcină): **contactează moașa, medicul de familie sau un medic de gardă chiar în aceeași zi**, pentru că s-ar putea să ai nevoie de tratament ca situația să nu se agraveze."
+    },
+    "online-dating-safety": {
+      "title": "Siguranța întâlnirilor online",
+      "aliases": [
+        "este sigură întâlnirea mea",
+        "înșelătorie sentimentală",
+        "profil fals",
+        "întâlnire cu cineva dintr-o aplicație",
+        "semnale de alarmă la întâlnirile online",
+        "cineva îmi cere bani online"
+      ],
+      "glance": "Să cunoști oameni online poate fi minunat, iar câteva obiceiuri simple te pot ajuta să rămâi în siguranță și să ai controlul.",
+      "overview": "Multe relații frumoase încep online. Câteva obiceiuri o fac mai sigură și nimic din ce urmează nu înseamnă că trebuie să fii suspicioasă cu toată lumea. Ai dreptul să mergi încet, să te răzgândești și să pleci oricând.\n\nSemnele de avertizare în conversații pot include o persoană care se mișcă foarte repede, spune „te iubesc” în câteva zile sau evită apelurile video. Altele sunt poveștile care nu se potrivesc, presiunea de a trece pe altă aplicație și poveștile triste care se termină cu o cerere de bani. O înșelătorie sentimentală construiește întâi încredere, apoi cere ajutor cu bani. Sentimentele reale nu sunt un motiv să-i trimiți.\n\nPresiunea, vinovăția sau furia când spui nu sunt, de asemenea, semne. Limitele tale sunt un motiv suficient.",
+      "deep": "- **Nu te grăbi online.** Un apel video înainte de întâlnire poate ajuta să vezi dacă persoana este cine spune că este.\n- **Păstrează private detaliile personale.** Așteaptă înainte să-ți dai adresa, locul de muncă sau rutina zilnică. Fii atentă cu pozele intime, care pot fi folosite abuziv.\n- **Întâlnește-te într-un loc public.** Alege un loc aglomerat și organizează-ți singură drumul dus-întors.\n- **Spune unei prietene.** Spune-i cu cine te vezi, unde și când și stabiliți o oră la care îi dai de veste. Dacă vrei, partajează-ți locația în timp real cu ea.\n- **Ai încredere în intuiție.** Dacă ceva nu e în regulă, poți pleca. Nu datorezi o explicație.\n- **Ai grijă de băutura și de lucrurile tale.** Fii atentă la ele, iar dacă te simți rău sau ciudat de somnoroasă, cere ajutor.\n- **Nu trimite niciodată bani** unei persoane pe care nu ai cunoscut-o personal.",
+      "when_to_see_doctor": "- O linie de ajutor sau un serviciu local de sprijin te poate asculta dacă o întâlnire sau un contact online te-a făcut să te simți nesigură, presată sau controlată.\n- Un medic de familie sau o clinică de sănătate sexuală te poate sprijini după o experiență nedorită, când te simți pregătită.\n- Dacă ai fost înșelată, banca și poliția te pot sfătui. Nu este vina ta.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Cineva care te amenință, te urmărește sau apare nepoftit.\n- Amenințări că îți va distribui pozele sau pretenția de a primi mai multe.\n- Cereri de bani sau presiunea de a ține relația secretă față de prieteni.\n- Furie, gelozie sau comportament de control care cresc rapid.\n- Contact sexual la care nu ai consimțit. Vezi articolele despre consimțământ și violența sexuală."
+    },
+    "online-harassment": {
+      "title": "Hărțuirea online și trolling-ul",
+      "aliases": [
+        "mă atacă oamenii online",
+        "sunt victima trolling-ului",
+        "dezvăluirea datelor personale",
+        "amenințări online",
+        "atac în grup pe rețelele sociale",
+        "hărțuită pe rețelele sociale",
+        "cineva mi-a postat adresa"
+      ],
+      "glance": "Hărțuirea online este un contact repetat, nedorit sau amenințător pe care nu ești obligată să-l suporți.",
+      "overview": "Hărțuirea online include insulte, amenințări, trolling și mesaje care continuă să vină după ce ai cerut să înceteze. Poate include și doxxing, adică publicarea adresei, a locului de muncă sau a altor detalii private. Atacul în grup este atunci când mulți oameni atacă o persoană în același timp.\n\nPoate părea ireal pentru că se întâmplă pe un ecran, dar efectele sunt reale. Poți să te simți anxioasă, rușinată, furioasă sau nesigură și să-ți fie greu să dormi sau să te deconectezi. Nu este vina ta și nu ai făcut nimic ca s-o meriți.\n\nAi dreptul să-ți protejezi liniștea. Nu trebuie să răspunzi, să te explici sau să rămâi online.",
+      "deep": "- **Nu intra în dialog.** Răspunsul alimentează adesea situația. Dezactivarea notificărilor, blocarea și restricționarea sunt modalități de a-ți recăpăta controlul.\n- **Păstrează mai întâi dovezile.** Fă capturi de ecran cu date și nume de utilizator înainte să blochezi sau să ștergi.\n- **Raportează.** Majoritatea platformelor îți permit să raportezi amenințările și hărțuirea. Doxxing-ul și amenințările pot fi raportate și poliției.\n- **Întărește confidențialitatea.** Fă conturile private, elimină detaliile personale, oprește etichetarea locației și verifică ce aplicații îți văd informațiile. Folosește o parolă nouă și puternică și autentificarea în doi pași.\n- **Ai grijă de tine.** Fă pauze, roagă o persoană de încredere să se uite la mesaje în locul tău și vorbește despre asta. Bunăstarea ta contează mai mult decât orice cont.\n- **Gândește-te cine este.** Dacă ar putea fi un partener sau un fost, vezi articolele despre stalking și abuz digital.",
+      "when_to_see_doctor": "- Un medic de familie sau un consilier te poate ajuta dacă hărțuirea îți afectează somnul, starea de spirit, pofta de mâncare sau sentimentul de siguranță.\n- O linie de ajutor sau un serviciu local de sprijin poate discuta opțiunile tale, în ritmul tău.\n- Poliția te poate sfătui dacă ai fost amenințată sau ți s-a distribuit adresa.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Amenințări cu moartea, cu rănirea ta sau a familiei ori că vor veni la tine acasă.\n- Adresa, locul de muncă sau școala copiilor tăi au fost distribuite.\n- Un tipar care sugerează o persoană cunoscută, cum ar fi un partener sau un fost.\n- Sentimentul de lipsă de speranță sau gânduri de a-ți face rău.\n- Imagini intime distribuite sau cu amenințarea distribuirii ori abuz în timpul sarcinii."
     },
     "ovarian-cysts": {
       "title": "Chisturi ovariene",
@@ -1416,6 +1625,22 @@
       "when_to_see_doctor": "- Medicul de familie, moașa sau asistentul medical comunitar te pot ajuta cu orice îngrijorare fizică sau emoțională după naștere. Nu trebuie să aștepți controlul.\n- Spune-le dacă ai febră, sângerare care devine mai abundentă sau are un miros neobișnuit, durere de burtă care se agravează sau durere care crește între vagin și anus. Acestea pot fi semne ale unei infecții.\n- Spune-le dacă te simți tristă, anxioasă sau incapabilă să te descurci ori dacă sentimentele nu se ridică după aproximativ două săptămâni.\n- Dacă spațiul din mușchii abdomenului se simte în continuare evident în jur de opt săptămâni, cere medicului de familie o trimitere la un fizioterapeut.",
       "red_flags": "- Sângerare bruscă, foarte abundentă, sau te simți amețită, ai senzația că leșini ori ți bate inima foarte tare: sună la {{emergency}} sau mergi la camera de urgențe.\n- Dacă ai gânduri de a-ți face rău ție sau bebelușului tău, cere ajutor imediat: sună la {{emergency}} sau mergi la camera de urgențe."
     },
+    "reproductive-coercion": {
+      "title": "Constrângere reproductivă",
+      "aliases": [
+        "constrângere reproductivă",
+        "partenerul îmi sabotează contracepția",
+        "presiune să rămân însărcinată",
+        "forțată să fac un copil",
+        "avort forțat",
+        "îmi ascunde pastilele"
+      ],
+      "glance": "Constrângerea reproductivă înseamnă controlul contracepției sau al alegerilor tale privind sarcina prin presiune sau păcăleală; este abuz și nu este niciodată vina ta.",
+      "overview": "Constrângerea reproductivă înseamnă că cineva se amestecă în alegerile tale privind sarcina și contracepția. Se poate întâmpla cu sau fără alte forme de violență. Deciziile despre corpul tău, despre sex și despre dacă și când vrei un copil îți aparțin.\n\nPoate însemna să ți se ascundă sau să ți se arunce pastilele, să fie perforate prezervativele, să ți se scoată un plasture, un inel sau un dispozitiv intrauterin ori să se refuze folosirea protecției. Poate fi și o presiune constantă de a rămâne însărcinată, amenințări sau promisiuni dacă nu o faci, ori presiune sau forță de a întrerupe o sarcină sau de a o duce la capăt. Unor persoane li se interzice să meargă la medic sau să primească contracepție.\n\nPoți să te simți prinsă în capcană, anxioasă sau nesigură dacă asta „contează”. Contează. Este o formă recunoscută de control coercitiv și poate duce la sarcină nedorită, infecții și afectarea sănătății și a bunăstării tale.",
+      "deep": "- **Vorbește cu un medic în privat.** Cere să fii consultată singură. Poți spune că vrei să discuți metode de contracepție pe care alții le observă sau le modifică greu.\n- **Opțiuni pe care le poate discuta un medic.** Metode care nu depind de o acțiune zilnică sau pe care alții nu le pot vedea ori scoate ușor, cum ar fi un implant, o injecție sau un dispozitiv intrauterin (cupru sau hormonal), împreună cu contracepția de urgență dacă ai nevoie. Ce ți se potrivește depinde de sănătatea ta.\n- **Gândește-te la siguranță.** Un partener care află poate reacționa rău. Un serviciu de sprijin te poate ajuta să planifici.\n- **Siguranța când citești.** Un telefon, o aplicație sau un cont pot fi urmărite, așa că folosește un dispozitiv sigur dacă poți.",
+      "when_to_see_doctor": "- Mergi la un medic sau la o asistentă, singură dacă se poate, ca să discutați despre contracepție discretă și greu de modificat.\n- Cere îngrijiri curând dacă ai avut raporturi neprotejate și te îngrijorează o sarcină sau o infecție ori dacă ești însărcinată și simți presiune într-o parte sau alta.\n- Un serviciu local de sprijin sau o linie de ajutor pentru violența domestică poate discuta asta cu tine, fără presiune.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Amenințări, violență sau pedepse legate de sarcină ori de contracepție.\n- Să ți se interzică accesul la îngrijiri medicale sau să fii ținută închisă.\n- Violență care se agravează sau un partener care amenință că te rănește sau te ucide.\n- Ești însărcinată și te temi de ce va face partenerul."
+    },
     "respect-not-control": {
       "title": "Respect, nu control",
       "aliases": [
@@ -1530,6 +1755,22 @@
       "deep": null,
       "when_to_see_doctor": "- Mergi la medicul de familie sau la alt medic dacă o schimbare a dorinței te deranjează sau dacă este însoțită de durere, uscăciune sau stare de spirit scăzută.\n- Menționează dacă crezi că un medicament sau contracepția ta ar putea fi implicate. Nu opri un medicament de una singură; medicul îți poate discuta opțiunile.\n- Cere sfat dacă dorința nu a revenit la nivelul obișnuit la mult timp după ce ai născut.\n- Un medic poate analiza posibilele cauze și poate sugera terapia prin discuții cu cineva pregătit în dificultăți sexuale (uneori numită terapie psihosexuală). Timpii de așteptare pentru serviciile specializate pot fi lungi, așa că merită să întrebi din timp.",
       "red_flags": null
+    },
+    "sexual-harassment": {
+      "title": "Hărțuirea sexuală",
+      "aliases": [
+        "hărțuire sexuală",
+        "comentarii sexuale nedorite",
+        "hărțuită la serviciu",
+        "hărțuire pe stradă",
+        "hărțuire sexuală online",
+        "atingeri nedorite"
+      ],
+      "glance": "Hărțuirea sexuală este atenție sau comportament sexual nedorit care te face să te simți inconfortabil sau nesigură; nu este niciodată vina ta și poți cere sprijin.",
+      "overview": "Hărțuirea sexuală este un comportament sexual nedorit. Poate însemna comentarii despre corpul tău, glume, invitații repetate, mesaje sau imagini nedorite, privit insistent, urmărire, atingeri sau presiune pentru favoruri sexuale. Intenția nu hotărăște: dacă este nedorit și te afectează, contează.\n\nSe poate întâmpla la serviciu, pe stradă sau în transportul în comun, la școală sau la universitate, în sănătate sau în sport și online. Persoana poate fi un coleg, un șef, un profesor, un străin sau cineva pe care îl cunoști. Este comportamentul celeilalte persoane, nu ceva provocat de hainele tale, de tonul tău sau de amabilitatea ta.\n\nHărțuirea te poate epuiza. Poți să te simți anxioasă, rușinată, furioasă sau încordată ori să vrei să eviți anumite locuri sau persoane. Aceste reacții sunt normale. Atingerea sexuală nedorită este o formă de violență sexuală, așa că vezi articolul corespunzător dacă ți se aplică.",
+      "deep": "- **Ține o evidență.** Notează data, ora, locul, ce s-a spus sau s-a făcut și cine a văzut. Salvează mesajele și capturile de ecran într-un loc sigur, departe de un telefon sau un cont pe care alții îl pot vedea.\n- **Unde te poți adresa.** La serviciu, la școală sau la universitate, poți merge adesea la un șef, la resurse umane, la un sindicat sau serviciu pentru studenți ori la o persoană de încredere. În afara acestora, un serviciu local de sprijin, un centru de consiliere juridică sau poliția te pot ajuta.\n- **În ritmul tău.** Poți spune nu, poți pleca, poți cere să înceteze sau poți spune cuiva. Nu ești obligată să confrunți pe nimeni și nu ai nevoie de dovezi ca să ceri sprijin.",
+      "when_to_see_doctor": "- Vorbește cu un medic, o asistentă sau un consilier dacă hărțuirea îți afectează somnul, starea de spirit sau sănătatea ori te simți anxioasă sau abătută.\n- Un medic poate trata eventualele leziuni și te poate îndruma către sprijin specializat.\n- O linie de ajutor sau un serviciu local de sprijin poate discuta opțiunile în confidențialitate.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Atingeri nedorite, să fii încolțită sau urmărită ori amenințări.\n- Comportamentul se intensifică sau persoana știe unde locuiești.\n- Nu te simți în siguranță la serviciu sau la școală ori te gândești să-ți faci rău.\n- Presiune pentru sex în schimbul unui loc de muncă, al unei note sau al unui favor."
     },
     "sexual-violence": {
       "title": "Violența sexuală și consimțământul",
@@ -1684,6 +1925,22 @@
       "when_to_see_doctor": "- Contactează **imediat moașa sau maternitatea**, oricând, zi sau noapte, dacă **bebelușul se mișcă mai puțin decât de obicei sau mișcările lui par diferite.** Nu aștepta niciodată să vezi dacă trece; să fii consultată este exact lucrul potrivit și nu deranjezi niciodată pe nimeni.\n- După o pierdere, moașele specializate și echipele de sprijin pentru doliu sunt acolo pentru tine: pentru decizii, pentru pașii practici și pentru durere. Nu trebuie să treci singură prin nimic din toate acestea, iar grupurile de sprijin pentru pierderea unui copil sunt disponibile atât timp cât ai nevoie de ele.",
       "red_flags": null
     },
+    "strangulation": {
+      "title": "Strangulare și sufocare de către partener",
+      "aliases": [
+        "strangulare",
+        "sufocare de către partener",
+        "partenerul mi-a pus mâinile pe gât",
+        "strangulare nefatală",
+        "mâini în jurul gâtului",
+        "am fost strangulată"
+      ],
+      "glance": "Dacă un partener te-a strangulat sau te-a sufocat apăsându-te pe gât, este un semn grav de pericol și necesită îngrijiri medicale urgente, chiar dacă te simți bine.",
+      "overview": "Strangularea înseamnă presiune pe gât care blochează respirația sau circulația sângelui. Partenerii o numesc uneori sufocare și se poate întâmpla într-o ceartă sau în timpul sexului. Dacă ți s-a făcut fără acordul tău liber, este violență și nu este niciodată vina ta.\n\nEste unul dintre cele mai puternice semne de avertizare pentru vătămări grave în viitor. Cercetările au arătat că femeile care au fost strangulate de un partener au un risc mult mai mare de a fi ucise ulterior de acesta. Asta nu înseamnă că ți se va întâmpla și ție. Înseamnă că este un moment care trebuie luat în serios, să spui cuiva și să primești sprijin.\n\nMulte persoane au puține semne sau deloc după aceea, așa că poate părea ceva minor. La început te poți simți bine și apoi să te simți mai rău după ore sau zile, pentru că umflarea sau leziunile din interiorul gâtului se pot dezvolta lent.",
+      "deep": "- **Simptome de urmărit.** Voce răgușită sau schimbată, durere sau dificultăți la înghițire, dificultăți de respirație, tuse, amețeli, confuzie, durere de cap, modificări ale vederii, lacune de memorie, senzația de „stele în fața ochilor” sau pierderea controlului vezicii urinare. Pot apărea semne, vânătăi sau puncte roșii pe față ori pe gât.\n- **De ce necesită îngrijiri.** Leziunea poate afecta vasele de sânge, căile respiratorii și creierul, chiar și fără semne vizibile. Un medic te poate examina, iar tu spune-i clar că ai fost strangulată.\n- **Siguranță.** Un serviciu de sprijin te poate ajuta să te gândești cum să fii mai în siguranță, în ritmul tău, inclusiv printr-un plan de siguranță. Dacă telefonul sau contul tău ar putea fi urmărit, folosește un dispozitiv sigur.",
+      "when_to_see_doctor": "- Cere îngrijiri medicale urgente după orice strangulare, chiar dacă te simți bine sau a fost scurtă și chiar dacă ți-ai pierdut cunoștința.\n- Spune-i medicului exact ce s-a întâmplat. Poți cere îngrijiri fără să raportezi nimic.\n- Întoarce-te imediat dacă simptomele apar sau se agravează mai târziu.\n- O linie de ajutor pentru violența domestică te poate asculta și te poate ajuta să planifici pașii următori.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Dificultăți de respirație sau de înghițire, respirație zgomotoasă, voce foarte răgușită sau pierdută ori umflarea gâtului.\n- Confuzie, durere de cap severă, leșin, convulsii, slăbiciune sau modificări ale vederii.\n- Ești însărcinată sau ți-ai pierdut cunoștința.\n- S-a întâmplat de mai multe ori sau persoana a amenințat că te ucide."
+    },
     "stress-and-your-periods": {
       "title": "Stresul, viața și menstruația",
       "aliases": [
@@ -1814,6 +2071,23 @@
       "deep": "Semnele care indică o tiroidă hipoactivă tind să se instaleze treptat: oboseală accentuată, senzația de frig, îngrășare, constipație, stare de spirit scăzută, piele și păr uscate, subțierea părului, dificultăți de concentrare și voce răgușită.\n\nSemnele care indică o tiroidă hiperactivă includ nervozitate, anxietate sau iritabilitate, probleme de somn, senzația de căldură, transpirație, mâini tremurânde, bătăi rapide sau neregulate ale inimii și scădere în greutate fără să încerci.\n\nMulte dintre aceste simptome au și alte cauze, așa că nu pot spune singure ce se întâmplă. Un medic poate afla despre simptome și poate verifica tiroida printr-o analiză de sânge. Dacă se descoperă o afecțiune a tiroidei, medicul îți poate discuta opțiunile de tratament. Dacă ești gravidă sau plănuiești o sarcină, merită să îi spui în mod special, deoarece nivelul hormonilor tiroidieni contează pentru sarcină și poate necesita o monitorizare mai atentă.\n\nUnele afecțiuni ale tiroidei sunt autoimune, ceea ce înseamnă că apărările organismului vizează greșit glanda. La unele persoane ovarele pot fi afectate într-un mod asemănător, și acesta este unul dintre motivele pentru care medicii privesc imaginea de ansamblu.",
       "when_to_see_doctor": "Merită să mergi la medicul de familie sau la alt medic dacă:\n\n- menstruația ta a devenit vizibil mai abundentă, mai ușoară, neregulată sau s-a oprit, iar tu nu știi de ce\n- îți este greu să rămâi însărcinată\n- ai mai multe simptome asemănătoare cu cele ale tiroidei în același timp, precum oboseală neobișnuită, senzația de frig sau de căldură, schimbări de greutate, stare de spirit scăzută sau anxietate ori bătăi rapide ale inimii\n- observi o umflătură în partea din față a gâtului\n- ai o afecțiune cunoscută a tiroidei și ești gravidă sau plănuiești să fii",
       "red_flags": "- Ai nevoie de ajutor medical **urgent** — sună la **{{emergency}}** sau mergi la camera de urgențe — dacă ai **bătăi foarte rapide sau neregulate ale inimii cu durere în piept sau dificultăți de respirație**, sau te simți **extrem de rău, confuză sau somnoroasă**, având o afecțiune a tiroidei."
+    },
+    "trafficking-and-exploitation": {
+      "title": "Traficul de persoane și exploatarea",
+      "aliases": [
+        "trafic de persoane",
+        "victimă a traficului",
+        "muncă forțată",
+        "exploatare sexuală",
+        "sclavie pentru datorii",
+        "angajatorul mi-a luat pașaportul",
+        "sclavie modernă"
+      ],
+      "glance": "Traficul înseamnă că cineva este controlat și folosit pentru profit prin forță, amenințări sau înșelăciune. Există ajutor și nu este niciodată vina ta.",
+      "overview": "Traficul și exploatarea înseamnă că o persoană este mutată, ținută sau controlată de altcineva în folosul acestuia. Femeile, copiii și bărbații pot fi victime ale traficului în scopul exploatării sexuale, al muncii forțate sau al servituții domestice. Poate începe cu promisiunea unui loc de muncă, a unei relații sau a unei vieți mai bune și apoi se schimbă.\n\nSemnele pot include luarea pașaportului sau a documentelor, faptul că ți se spune că ai o datorie pe care nu o vei putea plăti niciodată, amenințări sau supraveghere, lipsa libertății de a pleca sau de a lua legătura cu familia ori obligarea de a munci sau de a avea sex împotriva voinței tale. Ți se poate spune că vei fi arestată sau trimisă înapoi dacă ceri ajutor. Acestea sunt tactici de control.\n\nNu ești de vină, chiar dacă ai fost de acord la început sau nu ai fost închisă fizic. Oricare ar fi statutul tău de imigrare, serviciile de sprijin te pot sfătui cu privire la opțiunile și drepturile tale și nu trebuie să hotărăști nimic imediat.",
+      "deep": "Unele persoane nu se văd ca victime ale traficului, pentru că nu au fost răpite. Contează dacă ești forțată, înșelată sau controlată.\n\n- **Dacă poți, cere ajutor în siguranță.** O linie de ajutor sau un serviciu de sprijin poate vorbi cu tine confidențial și în multe limbi.\n- **Ai grijă cu telefonul.** Poate fi urmărit.\n- **Îngrijirea medicală este pentru tine.** Un medic, o asistentă sau o clinică te poate trata confidențial și te poate lega de sprijin.\n\nDacă ești îngrijorată pentru altcineva, poți spune unei linii de ajutor sau unui profesionist din sănătate ce ai observat.",
+      "when_to_see_doctor": "- Mergi confidențial la un medic sau la o asistentă pentru leziuni, sarcină, infecții sau dacă te simți rău ori foarte speriată. Te pot lega de servicii specializate.\n- O linie de ajutor sau un serviciu de sprijin îți poate explica drepturile și opțiunile. Serviciile de sprijin te pot sfătui cu privire la statutul și siguranța ta.\n- Consilierea poate ajuta în privința efectelor exploatării asupra sănătății mintale.",
+      "red_flags": "- Dacă ești în pericol imediat, contactează {{emergency}}.\n- Ți-au fost luate documentele sau nu poți pleca de unde locuiești ori lucrezi.\n- Ești obligată să muncești sau să ai sex împotriva voinței tale ori să plătești o datorie care crește mereu.\n- Ești amenințată sau este amenințată familia ta.\n- Violență, uși încuiate sau cineva care îți controlează toate contactele cu alte persoane."
     },
     "twin-pregnancy": {
       "title": "Sarcina gemelară și multiplă",

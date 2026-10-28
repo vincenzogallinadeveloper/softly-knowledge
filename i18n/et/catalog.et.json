@@ -6,6 +6,37 @@
     "review": "Translated by Claude from en (no MT service); red flags back-checked — needs native review."
   },
   "atoms": {
+    "abuse-in-lgbtq-relationships": {
+      "title": "Vägivald LGBTQ+ suhetes",
+      "aliases": [
+        "vägivald samasooliste suhetes",
+        "LGBTQ lähisuhtevägivald",
+        "ähvardati paljastamisega",
+        "vägivaldne tüdruksõber",
+        "vägivaldne queer partner",
+        "vägivald geisuhtes"
+      ],
+      "glance": "Vägivald võib juhtuda igas suhtes, ka samasoolistes ja queer-suhetes. See ei ole kunagi sinu süü ja tugi on kõigile.",
+      "overview": "Vägivald võib juhtuda igas suhtes, olenemata selles olevate inimeste soost või seksuaalsusest. See võib olla füüsiline, seksuaalne, emotsionaalne või kontrolliv ning see on võimust, mitte sellest, kes keegi on.\n\nSamasoolistes ja queer-suhetes võib olla lisasurvet, mis muudab selle nägemise või sellest rääkimise raskemaks. Sa võid muretseda, et sind ei uskuta, või et inimesed arvavad, et vägivald „ei saa juhtuda“ kahe naise või samast soost inimeste vahel. Sa võid karta, et rääkimine heidab halba valgust su kogukonnale. Miski sellest ei tee seda vähem päriseks.\n\nMõned taktikad on spetsiifilised. Partner võib ähvardada sind perekonnale, tööl või sõpradele „paljastada“, see tähendab avaldada sinu seksuaalsust või sooidentiteeti ilma sinu nõusolekuta. Ta võib öelda, et keegi ei aita sind sinu olemuse tõttu. Ta võib sind su kogukonnast eraldada või kasutada su sooidentiteeti või seksuaalsust sind alandamiseks. Ta võib kontrollida meditsiinilist abi või hormoone. Need on vägivalla ja kontrolli vormid.",
+      "deep": "Sa väärid austust ja turvalisust, kellegi sa ka ei armastaks. Mõned abiliinid ja teenused on LGBTQ+ inimeste poolt ja neile, ning paljud üldteenused võtavad vastu kõiki. Sa võid enne üksikasjade jagamist küsida, kas teenus on LGBTQ+ sõbralik.\n\n- **Sa ei pea olema avalikult välja tulnud,** et abi paluda. Hea teenus austab su privaatsust.\n- **Telefoni või kontot võidakse jälgida.** Kasuta võimaluse korral turvalist seadet.\n- **Sinu lugu loeb,** isegi kui sa ei ole kindel, kas see on „piisavalt tõsine“.",
+      "when_to_see_doctor": "- Arst või õde saab sind konfidentsiaalselt kuulata, vigastusi ravida ning toetada su tervist ja heaolu. Sa ei pea jagama rohkem, kui soovid.\n- Lähisuhtevägivalla abiliin või LGBTQ+ tugiteenus saab sinu olukorda arutada ilma survetuta.\n- Nõustaja saab aidata, kui tunned end isoleerituna, ärevalt või kurvalt.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Ähvardused sind tappa, kägistamine, relvad või süvenev vägivald.\n- Ähvardused sind paljastada, mis seavad ohtu sinu turvalisuse, eluaseme või lapsed.\n- Sind eraldatakse sõpradest ja kogukonnast või hoitakse meditsiinilisest abist eemal.\n- Sunnitud seks või seksuaalaktid, millega sa ei nõustunud."
+    },
+    "abuse-in-pregnancy": {
+      "title": "Vägivald raseduse ajal",
+      "aliases": [
+        "vägivald raseduse ajal",
+        "lähisuhtevägivald rasedana",
+        "partner lööb mind rasedana",
+        "kardan partnerit raseduse ajal",
+        "ämmaemand küsib vägivalla kohta"
+      ],
+      "glance": "Vägivald algab või süveneb sageli raseduse ajal, see ei ole kunagi sinu süü ja ämmaemandad saavad sind privaatselt aidata.",
+      "overview": "Lähisuhtevägivald algab sageli raseduse ajal ja kui see juba toimub, võib see süveneda. See võib olla füüsiline, seksuaalne, emotsionaalne või kontrolliv, näiteks telefoni kontrollimine, raha üle kontrolli omamine või arstivisiitidel käimise takistamine.\n\nRasedus võib tuua uut stressi ja sõltuvust ning seda võidakse kasutada inimese kontrollimiseks. Mis ka ei toimuks, sa ei teinud midagi, mis seda põhjustaks, ja see ei ole sinu süü.\n\nVägivald võib mõjutada sinu ja su lapse tervist. See on seotud vigastuste, raseduse katkemise, surnultsünni, enneaegse sünni ja väiksema lapsega ning ärevuse ja madala meeleoluga. Hirm teeb ka enda eest hoolitsemise raskemaks. Tugi võib neid riske vähendada.",
+      "deep": "- **Ämmaemandad küsivad rutiinselt.** Paljud sünnitusabi teenused küsivad igalt naiselt turvalisuse kohta, tavaliselt üksi. Võid vastata nii palju või vähe, kui soovid. Seda, mida ütled, hoitakse üldiselt konfidentsiaalsena, välja arvatud juhul, kui sina või laps olete tõsises ohus, ning ämmaemand saab seda selgitada.\n- **Privaatne abi.** Kui partner on alati sinuga, võib ämmaemand püüda sind üksi näha. Arst saab ühendada sind ka eriteenustega ja aidata turvaplaani koostada.\n- **Pärast sünnitust.** Vägivald võib jätkuda või süveneda pärast lapse sündi, seega tasub tuge alles hoida.\n- **Lugemise turvalisus.** Kui su telefoni või kontot võidakse jälgida, kasuta turvalist seadet.",
+      "when_to_see_doctor": "- Ütle oma ämmaemandale, arstile või õele, kui kardad partnerit, oled saanud viga või tunned end kontrollituna. Sul ei ole vaja tõendeid ja sa võid rääkida omas tempos.\n- Otsi abi mis tahes vigastuse korral, isegi kui see tundub väike, ning valu, veritsuse või lapse liigutuste vähenemise korral.\n- Lähisuhtevägivalla abiliin saab sind kuulata ja aidata järgmisi samme läbi mõelda.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Löögid kõhtu, kägistamine või ähvardused sind tappa.\n- Veritsus, vedeliku leke, püsiv valu või laps liigub pärast viga saamist palju vähem.\n- Vägivald süveneb või on kasutatud relva.\n- Sa kardad koju minna või mõtled endale viga teha."
+    },
     "adenomyosis": {
       "title": "Adenomüoos",
       "aliases": [
@@ -21,6 +52,22 @@
       "deep": "Perearst küsib tavaliselt su menstruatsiooni kohta ja võib õrnalt su kõhtu katsuda; võidakse soovitada ka günekoloogilist läbivaatust ning sa võid paluda naissoost arsti või et keegi oleks sinuga kaasas. Ultraheliuuring või magnetresonantstomograafia (MRT) aitab adenomüoosi leida või muid põhjuseid välistada.\n\nSümptomite leevendamiseks on olemas ravi. Võimalused, millest arst võib sinuga rääkida, on näiteks hormoonspiraal (IUS), mis õhendab emaka limaskesta ning võib muuta menstruatsiooni nõrgemaks ja vähem valulikuks; muud hormonaalsed rasestumisvastased vahendid, nagu kombineeritud rasestumisvastased tabletid, minipill või rasestumisvastane plaaster; mittehormonaalsed ravimid rohke veritsuse või valu vastu; ja kui need ei aita, operatsioon. Kuna hormonaalsed meetodid võivad menstruatsiooni nõrgemaks muuta või selle ära lõpetada, võtavad mõned tablette vähemate pausidega või üldse ilma pausita – vaata „Rasestumisvastaste tablettide võtmine ilma pausita“.\n\nSoojus kõhule, TENS-aparaat ja tavalised valuvaigistid aitavad valu leevendada. Kui paned aja jooksul lihtsalt kirja oma valu, veritsuse ja muud sümptomid, aitab see sul ja arstil näha, kuidas läheb ja kas ravi toimib.",
       "when_to_see_doctor": "Tasub pöörduda perearsti poole, kui:\n\n- su menstruatsioon muutub valulikumaks, rohkemaks või ebaregulaarseks\n- rohke menstruatsioon mõjutab su elu või on kestnud juba mõnda aega\n- sul on valu seksi ajal\n- sul on olnud puhitus umbes 3 nädalat\n- sul on veritsust menstruatsioonide vahel või pärast seksi\n\nPalu kiiret vastuvõtuaega või võta ühendust valvearstiga, kui vaagna- või menstruatsioonivalu on tugev või tavalisest hullem ja valuvaigistid ei ole aidanud.",
       "red_flags": "- Otsi **kiiresti** arstiabi – võta ühendust arsti või **valvearstiga** või helista numbrile **{{emergency}}** / mine erakorralise meditsiini osakonda, kui olukord on tõsine –, kui **veritsus on nii tugev, et hügieenisidemeid (üks või rohkem) saab täiesti läbimärjaks iga tunni järel paar tundi järjest**, või kui sul on **minestamistunne, pearinglus või õhupuudus**. Need võivad olla liigse verekaotuse märgid."
+    },
+    "after-sexual-assault": {
+      "title": "Pärast seksuaalvägivalda",
+      "aliases": [
+        "pärast seksuaalvägivalda",
+        "mind vägistati",
+        "mida teha pärast vägistamist",
+        "seksuaalvägivalla abi",
+        "vägistamiskriis",
+        "kohtuarstlik läbivaatus"
+      ],
+      "glance": "Kui oled langenud seksuaalvägivalla ohvriks, ei ole see sinu süü ning sa võid saada arstiabi ja tuge kohe või hiljem – olenemata sellest, kas teatad sellest või mitte.",
+      "overview": "See, mis sinuga juhtus, ei ole sinu süü. Olenemata sellest, kuidas sa reageerisid ja kes seda tegi, ei teinud sa midagi, millega oleksid seda ära teeninud. Paljud inimesed tarduvad, jäävad vait või ei saa rünnaku ajal liigutada. See on keha tavaline automaatne reaktsioon, mitte nõusolek.\n\nEsimestel tundidel ja päevadel on esimene samm jõuda turvalisse kohta ja, kui saad, kellegi juurde, keda usaldad. Õiget viisi tunda või käituda ei ole. Sa võid minna omas tempos ja sina otsustad, mis edasi saab.\n\nMõned tervisega seotud sammud on ajaliselt piiratud, seega on abiks pöörduda arsti poole varakult, kui saad. Arst, õde, seksuaaltervise kliinik, erakorralise meditsiini osakond või seksuaalvägivalla ohvritele mõeldud eriteenistus saab kontrollida ja ravida vigastusi, pakkuda hädaabi rasestumisvastast vahendit ning teha uuringuid ja pakkuda ennetavat ravi nakkuste vastu. HIVi riski pärast kokkupuudet vähendav ravim toimib vaid siis, kui seda alustada kiiresti, seega küsi selle kohta varakult. Kui see aeg on möödas, tasub abi ja tuge siiski otsida.",
+      "deep": "- **Tõendid ilma otsustamiseta.** Seksuaalvägivalla eriteenistus saab sageli võtta kohtuarstlikud proovid ja hoida neid alles, kuni otsustad, kas teatada. Kui saad, püüa enne mitte pesta ega riideid vahetada, kuid abi saad ka siis, kui oled seda juba teinud.\n- **Tugi.** Vägistamiskriisi- ja seksuaalvägivalla teenistused pakuvad tasuta ja privaatset tuge ning võivad sinuga vastuvõtule kaasa tulla. Sa ei pea rääkima iga üksikasja.\n- **Hiljem.** Unehäired, tagasivaated, ärevus või tuimus on tavalised. Abi on saadaval nädalaid, kuid ja aastaid hiljem.\n- **Lugemise turvalisus.** Kui keegi võib sinu telefoni või kontot jälgida, kasuta turvalist seadet või kohta.",
+      "when_to_see_doctor": "- Otsi abi nii pea kui võimalik, ideaalis esimestel tundidel või päevadel – hädaabi rasestumisvastase vahendi, HIVi ennetuse, nakkuste uuringute ja vigastuste tarbeks.\n- Seksuaalvägivalla eriteenistus saab korraldada kõik selle ühes kohas ja soovi korral tõendid alles hoida, ilma et peaksid politseile teatama.\n- Pöördu arsti või õe poole ka hiljem, kui sul on valu, veritsus või hirm nakkuse või raseduse pärast või kui su meeleolu või uni kannatab.\n- Kohalik tugiteenus või abiliin võib sind kuulata mis tahes ajal, ilma survetuta.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Tugev veritsus, tugev valu või vigastused peas, kaelas või kõhus vajavad kiiret abi.\n- Sind kägistati, sulle anti uimastit või kaotasid teadvuse.\n- Sa tunned, et ei suuda end kaitsta, või mõtled endale viga teha.\n- Inimene, kes sind ründas, elab sinuga või teab, kus sa oled."
     },
     "alcohol-in-pregnancy": {
       "title": "Alkohol raseduse ajal",
@@ -297,6 +344,21 @@
       "when_to_see_doctor": "- Kui muretsed mõne lapse pärast, võid nõu saamiseks konfidentsiaalselt pöörduda **lastekaitse või sotsiaaltöötaja** poole, helistada **lasteabi telefonile** või pöörduda **perearsti, pereõe või lapse kooli** poole.\n- Küsides ei reageeri sa „üle“. Parem on kontrollida kui oodata.",
       "red_flags": "- Kui laps on **vahetus ohus** või tõsiselt vigastatud, võta kohe ühendust hädaabiga: **112** ELis (sh Itaalias), **999** Ühendkuningriigis, **911** USAs ja Kanadas."
     },
+    "children-and-domestic-abuse": {
+      "title": "Lapsed ja lähisuhtevägivald",
+      "aliases": [
+        "lapsed ja lähisuhtevägivald",
+        "lapsed näevad kodus vägivalda",
+        "mu laps oli vägivalla tunnistaja",
+        "oma laste kaitsmine vägivalla eest",
+        "lapse aitamine pärast vägivalda"
+      ],
+      "glance": "Kodune vägivald mõjutab lapsi isegi siis, kui neid otse ei vigastata. See ei ole sinu süü ning tuge on olemas nii sulle kui neile.",
+      "overview": "Lapsed märkavad sageli rohkem, kui täiskasvanud aru saavad. Karjumise, hirmu või vägivallaga koos elamine võib mõjutada lapse tundeid ja käitumist, isegi kui teda kunagi ei lööda ja isegi kui ta magab või on toast väljas. Mõned muutuvad vaikseks või ärevaks. Mõnel on raskusi magamisega, nad on vihased või neil on koolis raskusi. Teised tunduvad korras. Iga laps reageerib erinevalt.\n\nKui oled vanem, kes elab vägivalla all, võid tunda süüd või hirmu hukkamõistu ees. Palun ole enda vastu leebe. Vastutab see, kes kahju põhjustab, mitte sina. Abi otsimine on viis oma lapsi kaitsta ning paljud teenused püüavad toetada peresid, mitte emasid süüdistada.\n\nLapsi ja noori võidakse ka ise väärkohelda ning mõnda tõmmatakse vägivaldse täiskasvanu poolt asjasse või ähvardatakse. Kui muretsed, et last vigastatakse otse, vaata artiklit lapse väärkohtlemisest.",
+      "deep": "Mõned asjad aitavad lastel taastuda.\n\n- **Turvaline ja stabiilne täiskasvanu:** Üks hooliv inimene, kes kuulab ja usub neid, muudab palju.\n- **Ausad ja lihtsad sõnad:** Ütle neile, et toimuv ei ole nende süü ja et täiskasvanud vastutavad nende turvalisuse eest.\n- **Rutiin ja rahu:** Tuttav rutiin, isegi väike, annab turvatunde.\n- **Tugi neile:** Paljudes piirkondades on teenused ja nõustajad lastele, keda lähisuhtevägivald mõjutab, ning ka koolid saavad aidata. Lasteabiliinid võimaldavad lastel konfidentsiaalselt rääkida.\n\nOle ettevaatlik, mida lastele turvaplaanist räägitakse, sest väikesed lapsed võivad seda korrata. Tugiteenus saab nõustada, kuidas neid turvaliselt kaasata.",
+      "when_to_see_doctor": "- Mine arsti, õe või tervisenõuniku juurde, kui lapse uni, meeleolu, käitumine või tervis on muutunud nii, et see sind muretsema paneb. Nad saavad aidata ja edasi suunata.\n- Lähisuhtevägivalla abiliin saab konfidentsiaalselt arutada, kuidas hoida turvaliselt sind ja su lapsi.\n- Koolitervishoiutöötaja, õpetaja või lasteabiliin saab last otse toetada.",
+      "red_flags": "- Kui sina või su lapsed on vahetus ohus, võta ühendust numbril {{emergency}}.\n- Ähvardused su lapsi vigastada või ära võtta või sind tappa.\n- Last on vigastatud või ta kardab koju minna.\n- Laps näitab tõsise ahastuse märke, enesevigastamist või räägib soovist kaduda.\n- Lapsi kasutatakse sõnumite edastamiseks, sinu jälgimiseks või neid hoitakse sinust eemal."
+    },
     "coercive-control": {
       "title": "Sundkontroll",
       "aliases": [
@@ -489,6 +551,39 @@
       "when_to_see_doctor": "Pöördu kiiresti perearsti või arsti poole, või apteekri poole, kui see teenus sinu elukohas olemas on, kui:\n\n- arvad, et sul on tsüstiit, ja oled rase\n- oled mees, laps või eakas inimene\n- sul on diabeet, nõrgenenud immuunsus või kusekateeter\n- näed uriinis verd\n- sul on valu alakõhus või seljas\n- sümptomid halvenevad kiiresti või ei ole paari päevaga paranenud\n- infektsioonid korduvad, näiteks kaks poole aasta jooksul\n\nMõnes kohas saab apteeker hinnata ja aidata lihtsa infektsiooni korral täiskasvanud mitterasedatel naistel. Uuri, mis võimalused on sinu elukohas.",
       "red_flags": "- Otsi kiiret arstiabi, päevivälise arsti või erakorralise meditsiini osakonna kaudu, kui sul on kuseteede sümptomite kõrval **kõrge palavik, külmavärinad või valu seljas või küljes**. Need võivad olla neeruinfektsiooni tunnused.\n- Helista numbrile **{{emergency}}** või mine erakorralise meditsiini osakonda, kui sina või keegi su kõrval on **segaduses, väga unine või tal on raskusi rääkimisega**."
     },
+    "digital-abuse": {
+      "title": "Digitaalne vägivald ja telefoni jälgimine",
+      "aliases": [
+        "keegi jälgib mu telefoni",
+        "partner loeb mu sõnumeid",
+        "jälgimistarkvara",
+        "peidetud jälgija",
+        "asukoha jälgimine",
+        "nuhkvara telefonis",
+        "partner kontrollib mu telefoni"
+      ],
+      "glance": "Digitaalne vägivald on telefonide, kontode ja jälgijate kasutamine sinu jälgimiseks, kontrollimiseks või hirmutamiseks ning see ei ole kunagi sinu süü.",
+      "overview": "Digitaalne vägivald tähendab, et keegi kasutab tehnoloogiat sinu jälgimiseks või kontrollimiseks. See võib olla sõnumite lugemine, paroolide teadmine, asukoha jälgimine või telefoni nägemise nõudmine. See võib olla ka nuhkvara seadmes või väike jälgija, mis on peidetud kotti või autosse.\n\nSee juhtub sageli suhtes või pärast selle lõppu. Jälgimine on kontrolliva käitumise vorm ja võib olla osa jälitamisest. Sa ei põhjustanud seda ja sul ei ole vaja tõestada, et see on „piisavalt tõsine“, et seda tõsiselt võtta.\n\nMärkideks võivad olla, et vägivallatseja teab asju, mida sa talle kunagi ei rääkinud, telefon kuumeneb või tühjeneb kiiresti aku või jagatud kontod ja asukohajagamine, mida sa ei valinud. Ükski neist üksi midagi ei tõesta, kuid koos tasub neid tähele panna.",
+      "deep": "- **Mõtle turvalisusele enne tegutsemist.** Kui keegi jälgib su telefoni, võib ta näha otsingut või uut rakendust. Kasuta selle teema lugemiseks seadet, millele ta ligi ei pääse, näiteks sõbranna telefoni või avalikku arvutit.\n- **Nuhkvara eemaldamine võib inimest hoiatada.** Kui kustutad jälgimisrakenduse või vahetad parooli, võib ta seda märgata ja mõned reageerivad suurema vihaga või kontrolliga. Lähisuhtevägivalla abiliin aitab sul otsustada, millal ja kuidas seda teha.\n- **Väikesed sammud võivad aidata.** Lülita välja asukohajagamine, mida sa ei valinud, vaata üle, millised seadmed on sinu kontodesse sisse logitud, ja kasuta uut e-posti aadressi, mida ta ei tea. Tee seda ainult siis, kui see tundub turvaline.\n- **Peidetud jälgijad.** Kui arvad, et midagi on peidetud su asjadesse või sõidukisse, saab kohalik tugiteenus või politsei aidata seda kontrollida.\n- **Pea arvestust.** Kuupäevad ja ekraanipildid võivad hiljem abiks olla. Hoia neid kohas, kuhu teine inimene ei näe.",
+      "when_to_see_doctor": "- Lähisuhtevägivalla abiliin või kohalik tugiteenus saab aidata seadmeid kontrollida ja turvalisi samme planeerida, ilma survetuta. Vaata artiklit „Kust saada abi“.\n- Perearst või nõustaja saab sind toetada, kui pidev jälgimine on teinud sind ärevaks, unetuks või pingesse.\n- Sa võid soovida politseile teatada, omas tempos. Sa ei pea seda täna otsustama.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Ähvardused sind või teisi vigastada või jagada privaatseid pilte.\n- Keegi ilmub sinna, kus sa oled, kuigi sa ei ole kellelegi rääkinud.\n- Viha või vägivald pärast seda, kui ta avastab, et vahetasid parooli või kustutasid rakenduse.\n- Jälgimine, mis süveneb pärast seda, kui proovid lahkuda.\n- Relvad, kägistamine või süvenev vägivald või vägivald raseduse ajal."
+    },
+    "drink-spiking": {
+      "title": "Joogi sisse lisamine",
+      "aliases": [
+        "joogi sisse lisamine",
+        "mu jooki lisati midagi",
+        "uimastatud jook",
+        "nõelaga süstimine",
+        "vägistamisuimasti",
+        "keegi pani mu jooki midagi"
+      ],
+      "glance": "Joogi sisse lisamine tähendab, et keegi lisab sinu jooki alkoholi või uimastit või süstib sulle midagi sinu teadmata; see ei ole kunagi sinu süü ja test on ajakriitiline.",
+      "overview": "Joogi sisse lisamine on see, kui sinu joogile lisatakse uimastit või lisaalkoholi või sulle süstitakse midagi, ilma et sa seda teaksid. See on kuritegu ja vastutab see, kes seda teeb, mitte see, kellega see juhtub.\n\nJooki vaadates või nuusutades ei saa seda teada. Märgid võivad meenutada väga purjus olekut: äkiline unisus või pearinglus, raskused kõndimise või rääkimisega, iiveldus, hägune nägemine, segasus, hallutsinatsioonid või mälulüngad. Kui tunned end palju rohkem mõjutatuna, kui joodud alkohol seletaks, võta seda tõsiselt. Väike jälg või verevalum võib viidata nõelaga süstimisele.\n\nKui see juhtub sinuga või sõbrannaga, lõpeta joomine, ütle kellelegi, keda usaldad, või personalile ning mine turvalisse kohta koos kellegagi, keda usaldad. Ära lahku üksi ega kellegagi, keda hästi ei tunne. Jää halvasti tundva sõbranna juurde ja ära jäta teda üksi.",
+      "deep": "- **Otsi arstiabi.** Kui sina või sõbranna olete väga unine, teda ei saa äratada, oksendab, tal on hingamisraskus või hallutsinatsioonid, otsi kiiret abi.\n- **Testid on ajakriitilised.** Paljud uimastid lahkuvad kehast tundide kuni mõne päeva jooksul, seega tuleks uriini- või veeniproov võtta võimalikult kiiresti. Erakorralise meditsiini osakonnad ei pruugi seda rutiinselt teha, seega küsi, kes saab selle korraldada – näiteks politsei või seksuaalvägivalla teenistus.\n- **Kui arvad, et sind rünnati,** loe artiklit abist pärast seksuaalvägivalda. Abi ja tõendite säilitamine on võimalik ilma teatamata.\n- **Nõelaga süstimine.** Pese piirkonda seebi ja veega, kata see ning küsi kiiresti arstiabi, sest võidakse pakkuda ennetavat ravi.",
+      "when_to_see_doctor": "- Otsi peagi arstiabi, kui arvad, et sinu jooki lisati midagi, isegi kui tunned end paremini.\n- Küsi uriini- või veeniproovi kohta võimalikult varakult ja abi kohta, kui sind võidi seksuaalselt rünnata.\n- Mine arsti või õe juurde, kui sul on mälulüngad ja muretsed toimunu pärast või vigastuste, nakkuse või raseduse pärast.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Väga unine olek, äratamatus või aeglane või raske hingamine vajab hädaabi.\n- Krambid, valu rinnus või väga kiire südametegevus.\n- Sõbrannat, kes minestab või ei saa kõndida, ei tohi kunagi üksi jätta.\n- Sa arvad, et sind võidi uimastatuna rünnata."
+    },
     "economic-abuse": {
       "title": "Majanduslik vägivald",
       "aliases": [
@@ -535,6 +630,22 @@
       "deep": null,
       "when_to_see_doctor": "- Kuna aeg on oluline, ära oota – apteeker saab sulle erakorralise rasestumisvastase tableti kiiresti anda ning seksuaaltervise kliinikus või perearsti juures saab paigaldada vaskspiraali.\n- Erakorraline rasestumisvastane kaitse hoiab ära rasedust, mitte nakkust. Kui on vähimgi võimalus sugulisel teel leviva nakkuse saamiseks, oskab seksuaaltervise kliinik anda nõu testimise kohta.\n- Kui su menstruatsioon hilineb seejärel rohkem kui paar päeva või on tavalisest väga erinev, tasub teha rasedustest ja rääkida arstiga.",
       "red_flags": null
+    },
+    "emotional-abuse": {
+      "title": "Emotsionaalne vägivald",
+      "aliases": [
+        "partner alandab mind pidevalt",
+        "gaslighting",
+        "vaikimisega karistamine",
+        "partner alandas mind",
+        "tunnen end suhtes väärtusetuna",
+        "psühholoogiline vägivald"
+      ],
+      "glance": "Emotsionaalne vägivald on solvangute, alandamise ja manipuleerimise muster, mis kurnab sinu enesekindlust, ning see on päris vägivald.",
+      "overview": "Emotsionaalne vägivald on käitumismuster, mis kahjustab sinu tundeid, enesehinnangut ja tunnetust tegelikkusest. See võib välja näha nagu pidevad solvangud, sinu üle naermine teiste ees või sinu süüdistamine kõiges. Teised vormid on vaikimisega karistamine, lahkumisega ähvardamine või gaslighting ehk see, kui sulle öeldakse, et see, mida mäletad või tunned, on vale.\n\nSee võib sind ka isoleerida, pannes sõbrad ja perekonna tunduma vaenlastena või pannes sind tundma, et keegi teine sind ei tahaks. Jälgi ei pruugi olla, seega on endas lihtne kahelda. See loeb siiski.\n\nSundkontroll on seotud, kuid erinev mõiste. See on laiem kontrollimuster sinu igapäevaelu üle, näiteks raha, liikumise ja suhtluse osas. Emotsionaalne vägivald võib olla selle osa, kuid võib eksisteerida ka üksi.",
+      "deep": "Aja jooksul võib emotsionaalne vägivald jätta sind ärevaks, kurnatuks, häbi täis või oma otsustusvõimes ebakindlaks. Sa võid pidevalt vabandada, kõndida nagu munadel või kaotada kontakti inimestega, keda armastad. Need on tavalised reaktsioonid rasketele oludele. Need ei ole nõrkuse märgid.\n\nSee käib sageli tsüklitena. Julmusele võib järgneda soojus, vabandused või lubadused, mis teevad mustri nägemise raskemaks. Lootus, et asjad muutuvad, on inimlik.\n\nSa ei pea täna midagi otsustama. Rääkimine kellegagi, kes on selleks koolitatud, võib aidata sul mustrit selgelt näha ja mõelda, mida sa tahad, omas tempos. Kui su telefoni võidakse jälgida, kasuta seadet, millele ta ligi ei pääse.",
+      "when_to_see_doctor": "- Lähisuhtevägivalla abiliin või kohalik tugiteenus saab sind hinnanguteta kuulata ja su võimalusi selgitada. Vaata „Kust saada abi“.\n- Perearst või nõustaja saab sind toetada madala meeleolu, ärevuse, halva une või kurnatuse korral ja pakkuda privaatset ruumi rääkimiseks.\n- Ka usaldusväärne sõber võib aidata. Sa ei pea kõike korraga selgitama.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Ähvardused sind tappa, vigastada või sinu lapsed ära võtta.\n- Mis tahes füüsiline vägivald, kägistamine või partner, kellel on relvad.\n- Vägivald, mis süveneb või muutub sagedasemaks või mis algas või süvenes raseduse ajal.\n- Sind takistatakse lahkumast, teisi nägemast või abi saamast.\n- Mõtted endale viga teha. Palun võta kohe ühendust numbril {{emergency}} või kellegagi, keda usaldad."
     },
     "endometriosis": {
       "title": "Endometrioos",
@@ -595,6 +706,23 @@
       "deep": null,
       "when_to_see_doctor": "- Räägi oma **ämmaemandaga** enne, kui alustad uut aeroobset treeningkava, või kui sul on mõni terviseprobleem või rasedusega seotud mure.\n- **Lõpeta ja küsi nõu**, kui treeningu ajal tunned end halvasti, sul on pearinglus või tugev hingeldus või tekib mis tahes valu, veritsus või emakakokkutõmbed.",
       "red_flags": null
+    },
+    "female-genital-mutilation": {
+      "title": "Naiste suguelundite moonutamine (FGM)",
+      "aliases": [
+        "FGM",
+        "naiste suguelundite lõikamine",
+        "naiste ümberlõikamine",
+        "lapsena ära lõigatud",
+        "infibulatsioon",
+        "deinfibulatsioon",
+        "tütre kaitsmine FGMi eest"
+      ],
+      "glance": "FGM on naiste suguelundite lõikamine või muutmine mittemeditsiinilistel põhjustel. Sellel ei ole tervisele kasu ning hooliv konfidentsiaalne tugi on olemas.",
+      "overview": "Naiste suguelundite moonutamine, mida nimetatakse ka naiste suguelundite lõikamiseks, tähendab naiste suguelundite tahtlikku lõikamist, vigastamist või muutmist põhjustel, mis ei ole meditsiinilised. Maailma Terviseorganisatsioon jagab selle nelja tüüpi, alates välissuguelundite koe osalisest eemaldamisest kuni tupe avause ahendamiseni ja muude kahjulike tavadeni, nagu torkimine või põletamine.\n\nPaljud naised, kellele FGM on tehtud, lõigati lapsena, sageli perekonna poolt traditsiooni järgides. See ei ole midagi, mille sa valisid, ja sa ei ole süüdi. Sa võid tunda palju asju ja kõik need on õigustatud.\n\nFGMil ei ole tervisele kasu. Mõnel naisel on vähe probleeme, teised elavad valuga, armkoega, kuseteede või tupe infektsioonidega, valuliku seksiga või raskete menstruatsioonidega. See võib mõjutada ka vaimset tervist ärevuse, madala meeleolu või ahastusega.",
+      "deep": "Kui oled rase või plaanid rasestuda, ütle oma ämmaemandale või arstile. Paljud teenused küsivad FGMi kohta lahkelt ja hinnanguteta, et nad saaksid planeerida turvalist hooldust sulle ja su lapsele. FGM võib suurendada tüsistuste tõenäosust sünnitusel ja hea planeerimine aitab.\n\nVäike protseduur nimega deinfibulatsioon võib avada armkoe, mis ahendab tupe avaust. See ei taasta eemaldatut, kuid see võib leevendada valu, muuta urineerimise kergemaks ning uuringud ja sünnituse turvalisemaks. Seda tehakse tavaliselt kliinikus, ideaalis enne rasedust, kuigi seda saab teha ka raseduse ajal.\n\nKui muretsed tütre või mõne teise tüdruku pärast, saad teda kaitsta. Räägi konfidentsiaalselt arsti, õe või lastekaitseteenistusega. Paljudes kohtades käsitletakse FGMi lapsevägivalla vormi ja kuriteona. Inimesed, kellega räägid, on seal tüdrukute turvalisuse ja perede toetamise jaoks.",
+      "when_to_see_doctor": "- Mine arsti, õe või ämmaemanda juurde, kui sul on valu, korduvad infektsioonid, urineerimisraskus, valulik seks või FGMiga seotud ahastus. Eriarstikeskusi on paljudes kohtades.\n- Ütle oma ämmaemandale või arstile raseduse alguses, et nad saaksid sinu hooldust planeerida.\n- Kui muretsed, et tüdrukut ähvardab oht, saab lastekaitseteenistus või abiliin sind konfidentsiaalselt nõustada.",
+      "red_flags": "- Kui oled vahetus ohus või tüdrukut hakatakse lõikama, võta ühendust numbril {{emergency}}.\n- Tüdrukut viiakse välismaale „erilisele“ tseremooniale või perekondlikule sündmusele.\n- Tugev veritsus, palavik, tugev valu või võimetus urineerida pärast mis tahes lõikamist.\n- Oled rase, sulle on tehtud FGM ja sa ei ole oma hooldusmeeskonnale rääkinud.\n- Äkiline hirm, endasse tõmbumine või kõndimis- ja istumisraskus tüdrukul, kes on äsja reisilt naasnud."
     },
     "fertile-window": {
       "title": "Viljakusperiood",
@@ -698,6 +826,22 @@
       "deep": null,
       "when_to_see_doctor": "- Tegemist on üldiste soovitustega, mitte rangete toitumisjuhistega – kui sul on küsimusi selle kohta, mis on sinu jaoks ohutu, või kui sul on konkreetseid toitumisvajadusi, võid seda oma **ämmaemandaga** arutada.\n- Kui oled söönud midagi, mis on „vältida“ nimekirjas, ära paanitse; räägi sellest oma ämmaemandale, kui oled mures või tunned end halvasti.",
       "red_flags": null
+    },
+    "forced-marriage": {
+      "title": "Sundabielu",
+      "aliases": [
+        "sundabielu",
+        "sunnitakse abielluma",
+        "au nimel vägivald",
+        "kokkuleppeline või sundabielu",
+        "viidi välismaale abielluma",
+        "perekond sunnib mind abielluma"
+      ],
+      "glance": "Sundabielu on abielu, millega üks või mõlemad inimesed ei nõustu vabatahtlikult. See on vägivald ja konfidentsiaalset abi on olemas.",
+      "overview": "Kokkuleppelises abielus võivad perekonnad aidata kahel inimesel tutvuda, kuid mõlemad on vabad ütlema jah või ei. Sundabielus üks või mõlemad ei nõustu või neid survestatakse, ähvardatakse või pannakse tundma, et neil pole valikut. Surve võib tulla perekonnalt või kogukonnalt ning hõlmata emotsionaalset väljapressimist, ähvardusi, vägivalda või sõpradest eraldamist.\n\nSundabielu on sageli seotud au nimel toimepandava vägivallaga, kus kahju kasutatakse inimese kontrollimiseks perekonna maine kaitsmise nimel. See võib tähendada jälgimist, koolis või tööl käimise takistamist või ähvardusi selle pärast, kellega räägid või keda armastad.\n\nMõnda viiakse välismaale „puhkusele“ või perekondlikule sündmusele ja seal sunnitakse abielluma. Sa võid kartta, mis su perekonnaga juhtub, kui ütled ei. See hirm on päris ja see ei ole sinu süü. Soov oma elu ise valida ei ole reetmine.",
+      "deep": "Sa ei pea täna midagi otsustama. Sundabielu ja au nimel toimepandava vägivalla eriabiliinid on konfidentsiaalsed ning nad mõistavad, kui raske on see, kui sind survestavad inimesed, keda armastad.\n\n- **Kui sind võidakse viia välismaale:** Räägi kellelegi, keda usaldad, näiteks õpetajale, arstile, õele või sõbrale, enne reisi. Palu tal märkida üles kuupäev ja see, kuhu sa lähed.\n- **Hoia dokumendid kindlas kohas:** Pass, isikutunnistus ja sünnitunnistus on olulised. Kui saad, hoia koopiaid või fotosid usaldusväärse inimese juures väljaspool kodu.\n- **Hoia abi saamise võimalus:** Salvesta tugiteenuse number privaatsesse kohta ning pea meeles, et telefoni või kontot võidakse jälgida.",
+      "when_to_see_doctor": "- Arst, õde või ämmaemand saab sind konfidentsiaalselt kuulata ja ühendada sind eriteenustega. Nad ei mõista sind hukka.\n- Sundabielu või lähisuhtevägivalla abiliin saab sinu võimalusi omas tempos arutada ja aidata turvalisust planeerida.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Sind ähvardatakse vägivalla või surmaga või välismaale viimisega, kui keeldud.\n- Su pass või dokumendid on ära võetud või sind takistatakse majast lahkumast.\n- Reis välismaale on planeeritud ja sa arvad, et sind sunnitakse abielluma.\n- Oled alla 18-aastane ja sind survestatakse abielluma."
     },
     "fsh": {
       "title": "Folliikuleid stimuleeriv hormoon (FSH)",
@@ -823,6 +967,22 @@
       "when_to_see_doctor": "- Võta vastu kutsed emakakaela sõeluuringule ja küsi arstilt, kui sa ei ole kindel, kas on sinu kord.\n- Küsi arstilt või kooli tervishoiuteenistusest HPV vaktsiini kohta, kui sa ei ole seda saanud ja ei ole kindel, kas sul on selleks õigus.\n- Pöördu seksuaaltervise kliiniku või arsti poole, kui märkad muhke või kasvajaid suguelundite või päraku ümbruses.\n- Pöördu arsti poole veritsuse korral menstruatsioonide vahel, pärast vahekorda või pärast menopausi, või ebatavalise eritise korral.",
       "red_flags": null
     },
+    "image-based-abuse": {
+      "title": "Piltidega vägivald ja seksuaalne väljapressimine",
+      "aliases": [
+        "keegi jagas mu alastipilte",
+        "ähvardati mu pilte lekitada",
+        "kättemaksuporno",
+        "süvavõlts minust",
+        "seksuaalne väljapressimine",
+        "intiimpildid ilma nõusolekuta"
+      ],
+      "glance": "Intiimpiltide jagamine või selle ähvardamine ilma nõusolekuta on vägivald ja süü kuulub ainult sellele, kes seda teeb.",
+      "overview": "Piltidega vägivald tähendab, et intiimpilte või videoid jagatakse või ähvardatakse jagada ilma sinu nõusolekuta. Pildid võidi saata usalduse alusel, teha sinu teadmata või võltsida. Muudetud ja tehisintellekti loodud „süvavõltsingud“ võivad tunduda tõelised, kuigi sa neis kunagi ei osalenud.\n\nSeksuaalne väljapressimine on see, kui keegi ähvardab pilte jagada, kui sa ei saada rohkem pilte, raha või midagi muud. See võib tulla partnerilt, endiselt või internetis tuttavaks saanud võõralt.\n\nPrivaatse pildi saatmine ei olnud kunagi vale. Selle jagamine on. Sa ei ole süüdi ja väärid tuge. Paljud tunnevad häbi, paanikat või hirmu. Need tunded on tavalised ja abi on olemas.",
+      "deep": "- **Ära maksa ega saada rohkem.** Maksmine lõpetab ähvardused harva ja viib sageli uute nõudmisteni.\n- **Säilita tõendid.** Tee ekraanipildid sõnumitest, kasutajanimedest, linkidest ja kuupäevadest, enne kui midagi kustutatakse. Salvesta need privaatsesse kohta.\n- **Lõpeta kontakt, kui saad.** Võid inimese blokeerida pärast tõendite salvestamist. Tee seda ainult siis, kui see tundub turvaline.\n- **Teata platvormile.** Enamikul teenustel on viis intiimpiltide kohta, mida on ilma nõusolekuta jagatud, teatada ja nende eemaldamist paluda. Tugiteenused saavad sind selles aidata.\n- **Sa võid kellelegi rääkida.** Usaldusväärne sõber, abiliin või politsei saab aidata. Tempo valid sina.\n- **Ole ettevaatlik, kes sinu telefoni näeb.** Kui inimene kontrollib või jälgib su seadmeid, loe sellest turvalises kohas.",
+      "when_to_see_doctor": "- Lähisuhte- või seksuaalvägivalla tugiteenus saab sind nõustada eemaldamise, tõendite ja teatamise osas, tasuta ja konfidentsiaalselt.\n- Perearst või nõustaja saab aidata, kui see on mõjutanud sinu und, meeleolu või turvatunnet.\n- Sa võid politseile teatada. See on sinu valik ja võid enne tuge paluda.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Ähvardused sind vigastada või saata pilte perele, tööle või kooli.\n- Raha või rohkemate piltide nõudmised, mis kasvavad.\n- Mõtted endale viga teha. Palun võta kohe ühendust numbril {{emergency}} või kellegagi, keda usaldad.\n- Inimene on praegune või endine partner, kes on ka vägivaldne, jälitab sind või kontrollib sind.\n- Oled rase või pildid puudutavad kedagi alla 18-aastast."
+    },
     "iron-deficiency-anaemia": {
       "title": "Rauapuudusaneemia",
       "aliases": [
@@ -838,6 +998,22 @@
       "deep": "Arst küsib tavaliselt sinu menstruatsioonide, toitumise ja terviseloo kohta ning korraldab vereanalüüsi, mida nimetatakse üldiseks vereanalüüsiks ja mis kontrollib punaseid vereliblesid. Kui põhjus ei ole selge, võib ta kontrollida roojaproovist varjatud verd või suunata sind eriarsti juurde. Kui taga on rohked menstruatsioonid, võib nende ravimine aidata, seega maini, kui rohked need on.\n\nRavimata aneemia võib koormata südant ja raseduse ajal suurendada sünnitusega seotud riske, seega tasub end kontrollida lasta.",
       "when_to_see_doctor": "Broneeri mitteakuutne aeg perearsti või arsti juurde, kui tunned end sageli väsinuna, hingeldad või oled kahvatu, eriti kui sul on rohked menstruatsioonid või oled rase või planeerid rasedust. Palun ära alusta rauapreparaate omapead enne uuringuid, sest arst saab kontrollida, mis su sümptomite taga tegelikult on.",
       "red_flags": "- Otsi kiiret arstiabi, päevivälise arsti või erakorralise meditsiini osakonna kaudu, kui sul on **valu rinnus, minestamine või tugev hingeldus**. Helista numbrile **{{emergency}}**, kui see on tõsine."
+    },
+    "leaving-an-abusive-relationship": {
+      "title": "Vägivaldsest suhtest lahkumine",
+      "aliases": [
+        "vägivaldsest suhtest lahkumine",
+        "kuidas oma partnerist lahkuda",
+        "turvaliselt lahkumine",
+        "lahkumise planeerimine",
+        "pärast vägivaldsest suhtest lahkumist",
+        "ma ei ole lahkumiseks valmis"
+      ],
+      "glance": "Lahkumine on suur samm ja see on sinu valik. Planeerimine eriteenistusega võib muuta selle turvalisemaks ning on okei, kui sa ei ole valmis.",
+      "overview": "Paljud jäävad või lähevad tagasi põhjustel, mis on mõistetavad: armastus, hirm, raha, lapsed, eluase või lootus, et asjad muutuvad. Aja vajamine ei ole nõrkus ja see ei ole kunagi sinu süü. Sina otsustad, kas ja millal, ning keegi ei tohiks sind peale suruda.\n\nOn abiks teada, et lahkumise ümber ja vahetult pärast seda olev aeg võib olla kõige ohtlikum. Vägivaldne partner võib tunda, et kaotab kontrolli, ja muutuda ähvardavamaks. See ei ole põhjus end lõksus tunda. See on põhjus planeerida, koos inimestega, kes seda iga päev teevad.\n\nTeenused, nagu lähisuhtevägivalla abiliinid, saavad su olukorda konfidentsiaalselt arutada, ilma survetuta tegutseda. Ole ettevaatlik, kellele räägid, et inimene ei saaks teada, kuhu sa lähed.",
+      "deep": "Kui otsustad lahkuda, võivad väikesed sammud aidata. Vaata ka artiklit turvaplaani koostamisest.\n\n- **Dokumendid:** Passid, isikutunnistused, sünnitunnistused, panga- ja toetuste andmed. Hoia koopiaid või fotosid kellegi juures, keda usaldad.\n- **Raha:** Kui saad, pane kõrvale veidi sularaha või ava konto, mida see inimene ei näe.\n- **Kott:** Hoia hädavajalik valmis turvalises kohas: ravimid, võtmed, laadija, riided ja lastele vajalikud asjad.\n- **Lapsed:** Mõtle, kuhu nad lähevad ja mida sa ütled. Tugiteenus saab nõustada, kuidas neid turvaliselt hoida.\n- **Telefonid ja kontod:** Mõlemat võidakse jälgida. Kasuta võimaluse korral turvalist seadet ning mõtle jagatud asukohtade ja kontode peale.\n\nKui sa ei ole valmis, võid siiski teha vaikse plaani või lihtsalt hoida numbrit käepärast selle jaoks, kui oled.",
+      "when_to_see_doctor": "- Arst või õde saab vigastused dokumenteerida, su tervist ravida ja ühendada sind eriteenustega.\n- Lähisuhtevägivalla abiliin saab aidata sul planeerida, leida turvalist eluaset ja mõista oma võimalusi omas tempos.\n- Mine arsti või nõustaja juurde, kui tunned end kurvalt, ärevalt või sul on unehäired, lahkumise ajal või pärast seda.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Ähvardused sind, su lapsi või iseennast tappa, kui lahkud.\n- Kägistamine, relvad või süvenev vägivald.\n- Sind jälitatakse, jälgitakse või võetakse sinuga korduvalt ühendust pärast lahkumist.\n- Oled rase või oled äsja sünnitanud ja vägivald süveneb."
     },
     "lh": {
       "title": "Luteiniseeriv hormoon (LH)",
@@ -1004,6 +1180,39 @@
       "deep": null,
       "when_to_see_doctor": "Võta ühendust ämmaemanda, perearsti või valvearstiga, kui:\n\n- kõik, mida sööd ja jood, tuleb 24 tunni jooksul oksendades tagasi\n- su uriin on väga tume või sa ei ole urineerinud rohkem kui 8 tundi\n- tunned end püsti tõustes väga nõrgana, sul on pearinglus või minestamistunne\n- sul on kõhuvalu, palavik või sa oksendad verd\n- sa kaotad kaalu",
       "red_flags": "- Kui kogu joodud vedelik tuleb oksendades tagasi ja su uriin on väga tume või seda ei tule üldse, võib see tähendada, et sul tekib vedelikupuudus (raske raseduse iiveldus) – **võta samal päeval ühendust ämmaemanda, perearsti või valvearstiga**, sest võid vajada ravi, et seisund ei halveneks."
+    },
+    "online-dating-safety": {
+      "title": "Ohutus internetis kohtamisel",
+      "aliases": [
+        "kas mu kohtingupartner on turvaline",
+        "armastuspettus",
+        "võltsprofiil",
+        "kohtumine tutvumisrakendusest",
+        "ohumärgid internetikohtingutel",
+        "keegi küsib internetis raha"
+      ],
+      "glance": "Inimestega internetis tutvumine võib olla tore ja mõned lihtsad harjumused aitavad sul olla turvaline ja ohjad enda käes hoida.",
+      "overview": "Paljud head suhted algavad internetis. Mõned harjumused muudavad selle turvalisemaks ja miski siin ei tähenda, et pead kõiki kahtlustama. Sul on lubatud minna aeglaselt, meelt muuta ja igal ajal lahkuda.\n\nHoiatavad märgid vestluses võivad olla inimene, kes liigub väga kiiresti, ütleb „ma armastan sind“ mõne päeva jooksul või väldib videokõnesid. Teised on vasturääkivad lood, surve minna üle teise rakendusse ja kurvad lood, mis lõppevad rahapalvega. Armastuspettus ehitab kõigepealt usaldust ja palub siis rahaga abi. Tõelised tunded ei ole põhjus raha saata.\n\nSurve, süütunne või viha, kui ütled ei, on samuti märgid. Sinu piirid on piisav põhjus.",
+      "deep": "- **Anna internetis endale aega.** Videokõne enne kohtumist võib aidata näha, kas inimene on see, kes ta väidab end olevat.\n- **Hoia privaatne privaatsena.** Oota enne aadressi, töökoha või päevarutiini jagamist. Ole ettevaatlik intiimpiltidega, mida saab kuritarvitada.\n- **Kohtu avalikus kohas.** Vali rahvarohke koht ja korralda oma tee sinna ja tagasi.\n- **Räägi sõbrannale.** Jaga, keda kohtud, kus ja millal, ning leppige kokku aeg, millal end teada annad. Jaga soovi korral temaga oma asukohta reaalajas.\n- **Usalda sisetunnet.** Kui midagi tundub valesti, võid minna. Sa ei pea selgitama.\n- **Jälgi oma jooki ja asju.** Ole nende suhtes tähelepanelik ja kui tunned end halvasti või kummaliselt unisena, palu abi.\n- **Ära kunagi saada raha** kellelegi, keda sa ei ole isiklikult kohanud.",
+      "when_to_see_doctor": "- Abiliin või kohalik tugiteenus saab sind kuulata, kui kohting või internetikontakt on pannud sind tundma end ebaturvaliselt, survestatuna või kontrollituna.\n- Perearst või seksuaaltervise kliinik saab sind toetada pärast ebameeldivat kogemust, kui oled valmis.\n- Kui sind on petetud, saavad pank ja politsei nõu anda. See ei ole sinu süü.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Keegi ähvardab sind, jälitab sind või ilmub kutsumata.\n- Ähvardused su pilte jagada või nõudmised rohkemate järele.\n- Rahapalved või surve hoida suhet sõprade eest saladuses.\n- Viha, armukadedus või kontrolliv käitumine, mis kasvab kiiresti.\n- Seksuaalne kontakt, millega sa ei nõustunud. Vaata artikleid nõusolekust ja seksuaalvägivallast."
+    },
+    "online-harassment": {
+      "title": "Internetis ahistamine ja trollimine",
+      "aliases": [
+        "inimesed ründavad mind internetis",
+        "mind trollitakse",
+        "andmete avalikustamine",
+        "ähvardused internetis",
+        "rünnak sotsiaalmeedias",
+        "ahistamine sotsiaalmeedias",
+        "keegi postitas mu aadressi"
+      ],
+      "glance": "Internetis ahistamine on korduv, soovimatu või ähvardav kontakt, millega sa ei pea leppima.",
+      "overview": "Internetis ahistamine hõlmab solvanguid, ähvardusi, trollimist ja sõnumeid, mis jätkuvad pärast seda, kui oled palunud neil lõppeda. See võib hõlmata ka doksimist ehk su aadressi, töökoha või muude privaatsete andmete jagamist. Rünnakulaine on see, kui paljud ründavad korraga ühte inimest.\n\nSee võib tunduda ebareaalne, sest toimub ekraanil, kuid mõjud on päris. Sa võid tunda ärevust, häbi, viha või ebaturvalisust ning sul võib olla raske magada või lahti ühendada. See ei ole sinu süü ja sa ei teinud midagi, millega seda ära oleksid teeninud.\n\nSul on õigus oma rahu kaitsta. Sa ei pea vastama, end õigustama ega internetis olema.",
+      "deep": "- **Ära astu vastasseisu.** Vastamine toidab seda sageli. Vaigistamine, blokeerimine ja piiramine on viisid kontroll tagasi võtta.\n- **Pea esmalt arvestust.** Tee ekraanipildid kuupäevade ja kasutajanimedega, enne kui blokeerid või kustutad.\n- **Teata sellest.** Enamik platvorme lubab ähvardustest ja ahistamisest teatada. Doksimisest ja ähvardustest võib teatada ka politseile.\n- **Karista privaatsusseadeid.** Tee kontod privaatseks, eemalda isiklikud andmed, lülita välja asukohamärgised ja kontrolli, millised rakendused su teavet näevad. Kasuta uut tugevat parooli ja kaheastmelist sisselogimist.\n- **Hoolitse enda eest.** Tee pause, palu usaldusväärsel inimesel sõnumeid enda eest vaadata ja räägi sellest. Sinu heaolu on olulisem kui ükski konto.\n- **Mõtle, kes see on.** Kui see võib olla partner või endine, vaata artikleid jälitamisest ja digitaalsest vägivallast.",
+      "when_to_see_doctor": "- Perearst või nõustaja saab aidata, kui ahistamine mõjutab sinu und, meeleolu, söögiisu või turvatunnet.\n- Abiliin või kohalik tugiteenus saab sinuga võimalusi arutada, omas tempos.\n- Politsei saab nõu anda, kui sind on ähvardatud või su aadress on jagatud.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Ähvardused sind tappa, sind või su perekonda vigastada või tulla su koju.\n- Su aadress, töökoht või laste kool on jagatud.\n- Muster, mis viitab tuttavale inimesele, näiteks partnerile või endisele.\n- Lootusetuse tunne või mõtted endale viga teha.\n- Intiimpilte on jagatud või nendega ähvardatud või vägivald raseduse ajal."
     },
     "ovarian-cysts": {
       "title": "Munasarjatsüstid",
@@ -1353,6 +1562,22 @@
       "when_to_see_doctor": "- Sinu perearst, ämmaemand või tervisenõustaja saab aidata mis tahes füüsilise või emotsionaalse murega pärast sünnitust. Sa ei pea kontrolli ootama.\n- Ütle neile, kui sul on palavik, veritsus, mis muutub rohkemaks või lõhnab ebatavaliselt, süvenev kõhuvalu või suurenev valu tupe ja päraku vahel. Need võivad olla infektsiooni märgid.\n- Ütle neile, kui tunned end masendununa, ärevana või ei tule toime, või kui tunded ei leevendu umbes kahe nädala jooksul.\n- Kui kõhulihaste vahe tundub umbes kaheksa nädala pärast ikka veel märgatav, küsi perearstilt, kes saab suunata sind füsioterapeudi juurde.",
       "red_flags": "- Äkiline väga tugev veritsus või nõrkus-, uimasus- või kiire südamelöögi tunne: helista numbrile {{emergency}} või mine erakorralise meditsiini osakonda.\n- Kui sul on mõtteid endale või oma lapsele haiget teha, otsi kohe abi: helista numbrile {{emergency}} või mine erakorralise meditsiini osakonda."
     },
+    "reproductive-coercion": {
+      "title": "Reproduktiivne sundimine",
+      "aliases": [
+        "reproduktiivne sundimine",
+        "partner sabotreerib mu rasestumisvastaseid vahendeid",
+        "surve rasestuda",
+        "sunnitud last saama",
+        "sunnitud abort",
+        "partner peidab mu pillid"
+      ],
+      "glance": "Reproduktiivne sundimine tähendab su rasestumisvastaste vahendite või raseduse otsuste kontrollimist surve või trikkidega; see on vägivald ja mitte kunagi sinu süü.",
+      "overview": "Reproduktiivne sundimine tähendab, et keegi sekkub sinu otsustesse raseduse ja rasestumisvältimise kohta. See võib juhtuda koos muu vägivallaga või ilma. Otsused su keha, seksi ning selle üle, kas ja millal laps saada, kuuluvad sulle.\n\nSee võib tähendada pillide peitmist või äraviskamist, kondoomidega manipuleerimist, plaastri, rõnga või emakasisese vahendi eemaldamist või kaitsevahendi kasutamisest keeldumist. See võib olla ka pidev surve rasestuda, ähvardused või lubadused, kui seda ei tee, või surve või sundus rasedus katkestada või see jätkata. Mõnel inimesel keelatakse arsti juures käimine või rasestumisvastaste vahendite hankimine.\n\nSa võid tunda end lõksus, ärevana või ebakindlana, kas see „loeb“. See loeb. See on tunnustatud sundkontrolli vorm ning see võib viia soovimatu raseduse, nakkuste ning su tervise ja heaolu kahjustamiseni.",
+      "deep": "- **Räägi arstiga privaatselt.** Palu, et sind võetaks vastu üksi. Võid öelda, et soovid arutada rasestumisvastaseid võimalusi, mida teistel on raske märgata või rikkuda.\n- **Võimalused, mida arst võib arutada.** Meetodid, mis ei sõltu igapäevasest tegevusest või mida teised ei näe ega eemalda kergesti, nagu implantaat, süst või emakasisene vahend, ning hädaabi rasestumisvastane vahend, kui seda vajad. Mis sulle sobib, sõltub su tervisest.\n- **Mõtle turvalisusele.** Partner, kes sellest teada saab, võib halvasti reageerida. Tugiteenus aitab sul seda planeerida.\n- **Lugemise turvalisus.** Telefoni, rakendust või kontot võidakse jälgida, seega kasuta võimaluse korral turvalist seadet.",
+      "when_to_see_doctor": "- Mine arsti või õe juurde, võimalusel üksi, et arutada rasestumisvastaseid vahendeid, mis on privaatsed ja mida on raske rikkuda.\n- Otsi abi peagi, kui sul oli kaitsmata seks ja muretsed raseduse või nakkuse pärast või kui oled rase ja tunned survet ükskõik kummas suunas.\n- Kohalik tugiteenus või lähisuhtevägivalla abiliin saab seda arutada ilma survetuta.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Ähvardused, vägivald või karistus, mis on seotud rasedusega või rasestumisvältimisega.\n- Sind hoitakse tervishoiust eemal või lukus.\n- Vägivald süveneb või partner ähvardab sind vigastada või tappa.\n- Oled rase ja kardad, mida partner teeb."
+    },
     "respect-not-control": {
       "title": "Austus, mitte kontroll",
       "aliases": [
@@ -1464,6 +1689,22 @@
       "deep": null,
       "when_to_see_doctor": "- Pöördu perearsti või arsti poole, kui iha muutus muretseb sind või sellega on kaasnenud valu, kuivus või madal meeleolu.\n- Maini seda, kui arvad, et selles võib osaleda mõni ravim või sinu rasestumisvastane vahend. Ära lõpeta ravimi võtmist omal käel; arst saab võimalusi läbi rääkida.\n- Küsi nõu, kui iha ei ole pärast lapse saamist mõne aja möödudes tavapärasele tasemele tagasi jõudnud.\n- Arst saab vaadata võimalikke põhjuseid ja võib soovitada vestlusravi seksuaalprobleemidele koolitatud inimesega (mõnikord nimetatakse seda psühhoseksuaalteraapiaks). Eriteenistuste ooteajad võivad olla pikad, seega tasub varakult küsida.",
       "red_flags": null
+    },
+    "sexual-harassment": {
+      "title": "Seksuaalne ahistamine",
+      "aliases": [
+        "seksuaalne ahistamine",
+        "soovimatud seksuaalsed märkused",
+        "ahistamine tööl",
+        "ahistamine tänaval",
+        "seksuaalne ahistamine internetis",
+        "katsumine"
+      ],
+      "glance": "Seksuaalne ahistamine on soovimatu seksuaalne tähelepanu või käitumine, mis paneb sind end ebamugavalt või ebaturvaliselt tundma; see ei ole kunagi sinu süü ja sa võid tuge otsida.",
+      "overview": "Seksuaalne ahistamine on soovimatu seksuaalne käitumine. See võivad olla märkused su keha kohta, naljad, korduvad kutsed, soovimatud sõnumid või pildid, jõllitamine, jälitamine, katsumine või surve seksuaalsete teenete saamiseks. Otsustav ei ole kavatsus: kui see on soovimatu ja mõjutab sind, loeb see.\n\nSee võib juhtuda tööl, tänaval või ühistranspordis, koolis või ülikoolis, tervishoius või spordis ning internetis. Inimene võib olla kolleeg, juht, õpetaja, võõras või keegi tuttav. See on teise inimese käitumine, mitte midagi, mille oled oma riiete, tooni või sõbralikkusega esile kutsunud.\n\nAhistamine võib kurnata. Sa võid tunda ärevust, häbi, viha või pinget või tahta teatud kohti või inimesi vältida. Need reaktsioonid on tavalised. Soovimatu seksuaalne puudutamine on seksuaalvägivalla vorm, seega loe vastavat artiklit, kui see sind puudutab.",
+      "deep": "- **Pea arvestust.** Märgi üles kuupäev, kellaaeg, koht, mida öeldi või tehti ja kes nägi. Salvesta sõnumid ja ekraanipildid turvalisse kohta, eemale telefonist või kontost, mida teised näevad.\n- **Kuhu pöörduda.** Tööl, koolis või ülikoolis võid sageli pöörduda juhi, personaliosakonna, ametiühingu, üliõpilasteenistuse või usaldusväärse inimese poole. Väljaspool võivad aidata kohalik tugiteenus, õigusabikeskus või politsei.\n- **Omas tempos.** Võid öelda ei, ära minna, paluda sellel lõppeda või kellelegi rääkida. Sa ei pea kellegagi vastamisi minema ja tõendeid ei ole vaja, et tuge paluda.",
+      "when_to_see_doctor": "- Räägi arsti, õe või nõustajaga, kui ahistamine mõjutab sinu und, meeleolu või tervist või tunned ärevust või kurbust.\n- Arst saab ravida vigastusi ja suunata sind eritoe juurde.\n- Abiliin või kohalik tugiteenus saab võimalusi konfidentsiaalselt arutada.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Soovimatu puudutamine, nurka surumine või jälitamine või ähvardused.\n- Käitumine süveneb või inimene teab, kus sa elad.\n- Sa tunned end tööl või koolis ebaturvaliselt või mõtled endale viga teha.\n- Surve seksile töökoha, hinde või teene eest."
     },
     "sexual-violence": {
       "title": "Seksuaalne vägivald ja nõusolek",
@@ -1613,6 +1854,22 @@
       "when_to_see_doctor": "- Võta **kohe ühendust ämmaemanda või sünnitusosakonnaga** – ükskõik mis ajal, päeval või öösel –, kui su **laps liigub tavalisest vähem või tema liigutused tunduvad teistsugused.** Ära kunagi oota, kas see möödub; kontrolli minek on täpselt õige tegu ja sa ei tüüta sellega kunagi kedagi.\n- Pärast kaotust on sinu jaoks olemas spetsialiseerunud ämmaemandad ja leinatoe meeskonnad – otsuste, praktiliste sammude ja leina jaoks. Sa ei pea millegagi sellest üksi silmitsi seisma ning lapse kaotuse tugirühmad on sinu jaoks olemas nii kaua, kui neid vajad.",
       "red_flags": null
     },
+    "strangulation": {
+      "title": "Partneri kägistamine ja kaela suruv vägivald",
+      "aliases": [
+        "kägistamine",
+        "partner suruss mu kurgust",
+        "partner pani käed mu kaela ümber",
+        "mittesurmaga lõppev kägistamine",
+        "käed ümber kõri",
+        "mind kägistati"
+      ],
+      "glance": "Partneri poolt kägistamine on tõsine ohumärk ja vajab kiiret arstiabi isegi siis, kui end hästi tunned.",
+      "overview": "Kägistamine tähendab survet kaelale, mis takistab hingamist või verevoolu. Partnerid nimetavad seda vahel kägistamiseks või lämmatamiseks ning see võib juhtuda tüli ajal või seksi käigus. Kui seda tehti sinuga ilma sinu vaba nõusolekuta, on see vägivald ja mitte kunagi sinu süü.\n\nSee on üks tugevamaid hoiatusmärke tulevase tõsise kahju kohta. Uuringud on näidanud, et naistel, keda partner on kägistanud, on oluliselt suurem risk, et see partner nad hiljem tapab. See ei tähenda, et see sinuga juhtub. See tähendab, et tegemist on hetkega, mida tasub tõsiselt võtta, kellelegi rääkida ja abi saada.\n\nPaljudel inimestel ei ole pärast märke või on neid vähe, seega võib see tunduda väike. Alguses võid end hästi tunda ja siis tunnid või päevad hiljem halveneda, sest kaela sees võib turse või kahjustus areneda aeglaselt.",
+      "deep": "- **Jälgitavad sümptomid.** Käre või muutunud hääl, valu või raskus neelamisel, hingamisraskus, köha, pearinglus, segasus, peavalu, nägemismuutused, mälulüngad, tunne, et „näed tähti“, või põie kontrolli kaotus. Näol või kaelal võivad ilmuda jäljed, verevalumid või punased täpid.\n- **Miks abi on vajalik.** Vigastus võib mõjutada veresooni, hingamisteid ja aju isegi nähtavate märkideta. Arst saab sind uurida – ütle talle selgelt, et sind kägistati.\n- **Turvalisus.** Tugiteenus aitab sul mõelda, kuidas olla turvalisem, omas tempos, sh turvaplaani abil. Kui su telefoni või kontot võidakse jälgida, kasuta turvalist seadet.",
+      "when_to_see_doctor": "- Otsi kiiret arstiabi pärast mis tahes kägistamist, isegi kui tunned end hästi või see oli lühike ja isegi kui jäid minestama.\n- Ütle arstile täpselt, mis juhtus. Sa võid abi paluda ilma midagi teatamata.\n- Pöördu kohe tagasi, kui sümptomid ilmnevad või süvenevad hiljem.\n- Lähisuhtevägivalla abiliin saab sind kuulata ja aidata järgmisi samme planeerida.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Hingamis- või neelamisraskus, lärmakas hingamine, väga käre või kadunud hääl või kaela turse.\n- Segasus, tugev peavalu, minestamine, krambid, nõrkus või nägemismuutused.\n- Oled rase või jäid minestama.\n- See on juhtunud rohkem kui korra või inimene on ähvardanud sind tappa."
+    },
     "stress-and-your-periods": {
       "title": "Stress, elu ja menstruatsioon",
       "aliases": [
@@ -1741,6 +1998,23 @@
       "deep": "Kilpnäärme alatalitlusele viitavad märgid arenevad tavaliselt aeglaselt: suur väsimus, külmatunne, kehakaalu tõus, kõhukinnisus, madal meeleolu, kuiv nahk ja juuksed, juuste hõrenemine, keskendumisraskused ja käheda häälega rääkimine.\n\nÜletalitlusele viitavad märgid on närvilisus, ärevus või ärrituvus, unehäired, kuumatunne, higistamine, värisevad käed, kiire või ebaregulaarne südamelöök ja tahtmatu kehakaalu langus.\n\nPaljudel neist sümptomitest on ka muid põhjuseid, seega ei saa need ainuüksi öelda, mis toimub. Arst saab küsida sinu sümptomite kohta ja kontrollida kilpnääret vereanalüüsiga. Kui kilpnäärmehaigus leitakse, saab arst sinuga arutada ravivõimalusi. Kui oled rase või plaanid rasedust, tasub sellest eriti öelda, sest kilpnäärmehormoonide tase on raseduse jaoks oluline ja seda võib vaja minna tihedamalt kontrollida.\n\nMõned kilpnäärmehaigused on autoimmuunsed, mis tähendab, et keha kaitsesüsteem ründab ekslikult nääret. Mõnel naisel võivad sarnasel viisil mõjutatud olla ka munasarjad, mistõttu vaatavad arstid tervikpilti.",
       "when_to_see_doctor": "Tasub pöörduda perearsti või arsti poole, kui:\n\n- sinu menstruatsioon on märgatavalt rohkem, vähem, ebaregulaarseks muutunud või peatunud ja sa ei tea, miks\n- sul on raske rasestuda\n- sul on koos mitu kilpnäärmehäirele viitavat sümptomit, näiteks ebatavaline väsimus, külma- või kuumatunne, kehakaalu muutused, madal meeleolu või ärevus või kiire südamelöök\n- märkad kaela esiküljel turset\n- sul on teadaolev kilpnäärmehaigus ja oled rase või plaanid rasedust",
       "red_flags": "- Otsi **kiiresti** arstiabi – helista numbrile **{{emergency}}** või mine erakorralise meditsiini osakonda –, kui sul on **väga kiire või ebaregulaarne südamelöök koos rinnavalu või hingamisraskusega** või kui sul on kilpnäärmehaigus ja tunned end **äärmiselt halvasti, oled segaduses või unine**."
+    },
+    "trafficking-and-exploitation": {
+      "title": "Inimkaubandus ja ärakasutamine",
+      "aliases": [
+        "inimkaubandus",
+        "mind kaubeldakse",
+        "sunnitud töö",
+        "seksuaalne ärakasutamine",
+        "võlaorjus",
+        "tööandja võttis mu passi",
+        "kaasaegne orjus"
+      ],
+      "glance": "Inimkaubandus on see, kui keegi on kontrolli all ja teda kasutatakse kasumi saamiseks jõu, ähvarduste või pettusega. Abi on olemas ja see ei ole kunagi sinu süü.",
+      "overview": "Inimkaubandus ja ärakasutamine tähendavad, et keegi viiakse, hoitakse või kontrollitakse teise inimese poolt tema enda kasu saamiseks. Naisi, lapsi ja mehi võidakse inimkaubanduses kasutada seksuaalseks ärakasutamiseks, sundtööks või kodustes tingimustes orjatööks. See võib alata töö, suhte või parema elu lubadusega ja siis muutuda.\n\nMärkideks võivad olla, et sinu pass või dokumendid võetakse ära, sulle öeldakse, et oled võlgu, mida kunagi tasuda ei saa, sind ähvardatakse või jälgitakse, sa ei ole vaba lahkuma ega perega ühendust võtma või sind sunnitakse tööle või seksi tegema vastu oma tahtmist. Sulle võidakse öelda, et sind arreteeritakse või saadetakse ära, kui abi palud. Need on kontrolli taktikad.\n\nSa ei ole süüdi, isegi kui nõustusid alguses või sind ei hoitud füüsiliselt lukus. Olenemata oma sisserändajastaatusest saavad tugiteenused sind nõustada sinu võimaluste ja õiguste osas ning sa ei pea midagi kohe otsustama.",
+      "deep": "Mõned inimesed ei näe end inimkaubanduse ohvrina, sest neid ei röövitud. Oluline on see, kas sind sunnitakse, petetakse või kontrollitakse.\n\n- **Kui saad, võta turvaliselt ühendust.** Abiliin või tugiteenus saab sinuga rääkida konfidentsiaalselt ja paljudes keeltes.\n- **Ole oma telefoniga ettevaatlik.** Seda võidakse jälgida.\n- **Tervishoid on sinu jaoks.** Arst, õde või kliinik saab sind konfidentsiaalselt ravida ja ühendada tugiga.\n\nKui muretsed kellegi teise pärast, võid abiliinile või tervishoiutöötajale rääkida, mida oled märganud.",
+      "when_to_see_doctor": "- Mine konfidentsiaalselt arsti või õe juurde vigastuste, raseduse, infektsioonide korral või kui tunned end halvasti või oled väga hirmunud. Nad saavad sind ühendada eriteenustega.\n- Abiliin või tugiteenus saab selgitada sinu õigusi ja võimalusi. Tugiteenused saavad nõustada sinu staatuse ja turvalisuse osas.\n- Nõustamine võib aidata ärakasutamise mõjudega vaimsele tervisele.",
+      "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Sinu dokumendid on ära võetud või sa ei saa lahkuda kohast, kus elad või töötad.\n- Sind sunnitakse tööle või seksi tegema vastu oma tahtmist või tasuma võlga, mis kasvab.\n- Sind ähvardatakse või sinu perekonda ähvardatakse.\n- Vägivald, lukustatud uksed või keegi kontrollib kogu sinu suhtlust teistega."
     },
     "twin-pregnancy": {
       "title": "Kaksik- ja mitmikrasedus",

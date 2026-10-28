@@ -6,6 +6,37 @@
     "review": "Translated by Claude from en (no MT service); red flags back-checked — needs native review."
   },
   "atoms": {
+    "abuse-in-lgbtq-relationships": {
+      "title": "Násilí ve vztazích LGBTQ+ lidí",
+      "aliases": [
+        "násilí v párech stejného pohlaví",
+        "domácí násilí LGBTQ",
+        "vyhrožování odhalením orientace",
+        "násilná přítelkyně",
+        "násilná queer partnerka",
+        "násilí v gay vztahu"
+      ],
+      "glance": "Násilí se může objevit v jakémkoli vztahu, včetně vztahů dvou lidí stejného pohlaví a queer vztahů. Nikdy to není vaše vina a podpora je pro každého.",
+      "overview": "Násilí se může objevit v jakémkoli vztahu, bez ohledu na pohlaví či sexualitu lidí v něm. Může být fyzické, sexuální, citové nebo kontrolující a jde o moc, ne o to, kdo kdo je.\n\nV párech stejného pohlaví a queer vztazích mohou být dodatečné tlaky, které ztěžují násilí rozpoznat nebo o něm mluvit. Můžete se bát, že vám nebudou věřit, nebo že lidé budou myslet, že násilí „nemůže nastat“ mezi dvěma ženami či lidmi stejného pohlaví. Můžete se bát, že mluvit nahlas by poškodilo vaši komunitu. Nic z toho ho nečiní méně skutečným.\n\nNěkteré taktiky jsou specifické. Partner může vyhrožovat „odhalením“ vaší orientace nebo genderové identity bez vašeho souhlasu rodině, v práci či přátelům. Může tvrdit, že vám nikdo nepomůže kvůli tomu, kým jste. Může vás odřezávat od vaší komunity nebo používat vaši genderovou identitu či sexualitu k ponižování. Může ovládat lékařskou péči nebo hormony. To jsou formy násilí a ovládání.",
+      "deep": "Zasloužíte si respekt a bezpečí, ať milujete kohokoli. Některé linky a služby provozují LGBTQ+ lidé pro LGBTQ+ lidi a mnoho obecných služeb vítá každého. Můžete se zeptat, zda je služba LGBTQ+ friendly, než sdělíte podrobnosti.\n\n- **Nemusíte být „venku“** (veřejně otevřená o své orientaci), abyste požádala o pomoc. Dobrá služba bude respektovat vaše soukromí.\n- **Telefon či účet mohou být sledovány.** Pokud můžete, použijte bezpečné zařízení.\n- **Váš příběh se počítá,** i když si nejste jistá, zda je „dost vážný“.",
+      "when_to_see_doctor": "- Lékař nebo sestra vás může důvěrně vyslechnout, ošetřit zranění a podpořit vaše zdraví a pohodu. Nemusíte sdělovat víc, než chcete.\n- Linka pomoci pro oběti domácího násilí nebo podpůrná služba pro LGBTQ+ lidi s vámi může probrat vaši situaci bez tlaku.\n- Poradce může pomoci, pokud se cítíte izolovaná, úzkostná nebo skleslá.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Výhrůžky zabitím, škrcení, zbraně nebo stupňující se násilí.\n- Výhrůžky odhalením vaší orientace či genderové identity bez souhlasu, které ohrožují vaše bezpečí, bydlení nebo děti.\n- Odříznutí od přátel a komunity nebo bránění v lékařské péči.\n- Vynucený sex nebo sexuální praktiky, se kterými jste nesouhlasila."
+    },
+    "abuse-in-pregnancy": {
+      "title": "Násilí v těhotenství",
+      "aliases": [
+        "násilí v těhotenství",
+        "domácí násilí v těhotenství",
+        "partner mě bije v těhotenství",
+        "bojím se partnera v těhotenství",
+        "porodní asistentka se ptá na násilí"
+      ],
+      "glance": "Násilí často začíná nebo se zhoršuje během těhotenství. Nikdy to není vaše vina a porodní asistentky vám mohou pomoci důvěrně.",
+      "overview": "Domácí násilí často začíná v těhotenství a tam, kde už probíhá, se může zhoršit. Může být fyzické, sexuální, citové nebo kontrolující, například kontrola vašeho telefonu, ovládání peněz nebo bránění v návštěvách u lékaře.\n\nTěhotenství může přinést nový stres a závislost a ta může být využita k ovládání. Ať se děje cokoli, nic jste neudělala, abyste to způsobila, a není to vaše vina.\n\nNásilí může ovlivnit vaše zdraví i zdraví vašeho dítěte. Souvisí se zraněními, potratem, narozením mrtvého dítěte, předčasným porodem a menším dítětem, stejně jako s úzkostí a nízkou náladou. Strach také ztěžuje péči o sebe. Podpora může tato rizika snížit.",
+      "deep": "- **Porodní asistentky se ptají rutinně.** Mnoho poraden pro těhotné se ptá každé ženy na bezpečí, obvykle o samotě. Můžete odpovědět tolik či tak málo, kolik chcete. To, co řeknete, je obecně důvěrné, s výjimkami, pokud vám nebo dítěti hrozí vážné riziko, a porodní asistentka vám to může vysvětlit.\n- **Důvěrná pomoc.** Pokud je partner stále s vámi, může se porodní asistentka pokusit vidět vás samotnou. Lékař vás také může propojit se specializovanými službami a pomoci vám vytvořit bezpečnostní plán.\n- **Po porodu.** Násilí může pokračovat nebo se zhoršit po příchodu dítěte, proto stojí za to podporu udržet.\n- **Bezpečné čtení.** Pokud by mohl být váš telefon nebo účet sledován, použijte bezpečné zařízení.",
+      "when_to_see_doctor": "- Řekněte porodní asistentce, lékaři nebo sestře, pokud se bojíte partnera, byla jste zraněna nebo se cítíte kontrolována. Nepotřebujete důkazy a můžete mluvit vlastním tempem.\n- Vyhledejte péči při jakémkoli zranění, i když se zdá drobné, a při bolesti, krvácení nebo slabších pohybech dítěte.\n- Linka pomoci pro oběti domácího násilí vás může vyslechnout a pomoci vám promyslet další kroky.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Rány do břicha, škrcení nebo výhrůžky zabitím.\n- Krvácení, unikající tekutina, stálá bolest nebo výrazně slabší pohyby dítěte poté, co vám bylo ublíženo.\n- Násilí se stupňuje nebo byla použita zbraň.\n- Bojíte se vrátit domů nebo myslíte na sebepoškození."
+    },
     "adenomyosis": {
       "title": "Adenomyóza",
       "aliases": [
@@ -21,6 +52,22 @@
       "deep": "Praktický lékař se vás obvykle zeptá na menstruaci a může vám jemně prohmatat břicho; může také navrhnout vnitřní (gynekologické) vyšetření – můžete požádat o lékařku nebo o to, aby u vás někdo byl. Ultrazvuk nebo magnetická rezonance mohou pomoci adenomyózu odhalit nebo vyloučit jiné příčiny.\n\nPříznaky může zmírnit léčba. Mezi možnosti, které s vámi zdravotník může probrat, patří hormonální tělísko (IUS), které ztenčuje děložní sliznici a může menstruaci zeslabit a zmírnit její bolestivost; jiná hormonální antikoncepce, například kombinovaná pilulka, pilulka pouze s gestagenem nebo náplast; nehormonální léky na silné krvácení nebo bolest; a pokud to nepomáhá, operace. Protože hormonální metody mohou menstruaci zeslabit nebo zastavit, některé ženy užívají pilulku s menším počtem pauz nebo úplně bez nich – viz „Užívání pilulky bez pauzy“.\n\nTeplo na břicho, přístroj TENS a běžné léky proti bolesti mohou bolest zmírnit. Jednoduché záznamy o bolesti, krvácení a dalších příznacích v průběhu času pomohou vám i lékaři vidět, jak se vám daří a zda léčba zabírá.",
       "when_to_see_doctor": "Vyplatí se navštívit praktického lékaře, pokud:\n\n- vaše menstruace začne být bolestivější, silnější nebo nepravidelná\n- silná menstruace ovlivňuje váš život nebo trvá už delší dobu\n- máte bolest při sexu\n- se už asi 3 týdny cítíte nafouklá\n- krvácíte mezi menstruacemi nebo po sexu\n\nPožádejte o neodkladné vyšetření nebo kontaktujte lékařskou pohotovostní službu, pokud je bolest v pánvi nebo menstruační bolest silná nebo horší než obvykle a léky proti bolesti nepomohly.",
       "red_flags": "- Vyhledejte **neodkladnou** lékařskou pomoc – kontaktujte lékaře nebo **lékařskou pohotovostní službu**, nebo pokud je to vážné, volejte **{{emergency}}** / jeďte na pohotovost –, pokud **krvácíte tak silně, že vložku nebo víc promočíte každou hodinu několik hodin po sobě**, nebo máte **pocit na omdlení, závrať nebo jste dušná**. Mohou to být známky ztráty příliš velkého množství krve."
+    },
+    "after-sexual-assault": {
+      "title": "Po sexuálním napadení",
+      "aliases": [
+        "po sexuálním napadení",
+        "byla jsem znásilněna",
+        "co dělat po znásilnění",
+        "pomoc po sexuálním napadení",
+        "krizové centrum pro znásilněné",
+        "forenzní vyšetření"
+      ],
+      "glance": "Pokud jste byla sexuálně napadena, není to vaše vina a zdravotní péči i podporu můžete získat hned nebo později, s oznámením i bez něj.",
+      "overview": "To, co se vám stalo, nebyla vaše vina. Ať jste reagovala jakkoli a ať to udělal kdokoli, nic jste si nezasloužila. Mnoho lidí při napadení ztuhne, ztichne nebo se nemůže pohnout. To je normální, automatická reakce těla, ne souhlas.\n\nV prvních hodinách a dnech je prvním krokem dostat se na bezpečné místo a, pokud můžete, k někomu, komu důvěřujete. Neexistuje správný způsob, jak se cítit nebo jednat. Můžete postupovat vlastním tempem a o tom, co bude dál, rozhodujete vy.\n\nNěkteré zdravotní kroky jsou časově omezené, proto je dobré vyhledat péči co nejdřív, pokud můžete. Lékař, sestra, poradna pro sexuální zdraví, nemocniční pohotovost nebo specializovaná služba pro oběti sexuálního napadení mohou zkontrolovat a ošetřit případná zranění, nabídnout nouzovou antikoncepci a testy i preventivní léčbu infekcí. Lék, který snižuje riziko HIV po expozici, účinkuje jen tehdy, pokud se začne užívat rychle, proto se na něj zeptejte co nejdříve. Pokud už tato doba uplynula, péče a podpora stále stojí za vyhledání.",
+      "deep": "- **Důkazy bez rozhodnutí.** Specializovaná služba pro oběti sexuálního napadení často může odebrat forenzní vzorky a uchovat je, zatímco se rozhodujete, zda případ oznámit. Pokud můžete, zkuste se předtím neumývat ani nepřevlékat, ale pomoc můžete získat i tehdy, pokud jste to už udělala.\n- **Podpora.** Krizová centra pro znásilněné a služby pro oběti sexuálního napadení nabízejí bezplatnou a důvěrnou podporu a mohou vás doprovodit na vyšetření. Nemusíte mluvit o každé podrobnosti.\n- **Později.** Potíže se spánkem, flashbacky, úzkost nebo otupělost jsou časté. Pomoc je dostupná i po týdnech, měsících nebo letech.\n- **Bezpečné čtení.** Pokud by vám někdo mohl sledovat telefon nebo účet, použijte zařízení nebo místo, které je bezpečné.",
+      "when_to_see_doctor": "- Vyhledejte péči co nejdříve, ideálně v prvních hodinách či dnech, kvůli nouzové antikoncepci, prevenci HIV, testům na infekce a případným zraněním.\n- Specializovaná služba pro oběti sexuálního napadení to dokáže zařídit na jednom místě a uchovat důkazy, pokud si to přejete, bez nutnosti případ oznamovat.\n- Obraťte se na lékaře nebo sestru i později, pokud máte bolest, krvácení, obavy z infekce či těhotenství, nebo pokud trpí vaše nálada či spánek.\n- Místní podpůrná služba nebo linka pomoci vás může vyslechnout kdykoli, bez jakéhokoli tlaku.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Silné krvácení, silná bolest nebo zranění hlavy, krku či břicha vyžadují naléhavou péči.\n- Byla jste škrcena, omámena drogou nebo jste ztratila vědomí.\n- Cítíte, že nejste schopna zajistit si bezpečí, nebo myslíte na sebepoškození.\n- Osoba, která vás napadla, s vámi bydlí nebo ví, kde jste."
     },
     "alcohol-in-pregnancy": {
       "title": "Alkohol v těhotenství",
@@ -306,6 +353,21 @@
       "when_to_see_doctor": "- Pokud máte obavy o dítě, můžete se důvěrně obrátit o radu na **orgán sociálně-právní ochrany dětí (OSPOD) / sociální odbor**, na specializovanou **linku pro ochranu dětí**, nebo na **praktického lékaře, patronážní sestru či školu dítěte**.\n- Tím, že se zeptáte, „nepřeháníte“. Je lepší to prověřit než čekat.",
       "red_flags": "- Pokud je dítě v **bezprostředním nebezpečí** nebo vážně zraněné, kontaktujte hned tísňové služby: **112** v EU (včetně Itálie), **999** ve Spojeném království, **911** v USA a Kanadě."
     },
+    "children-and-domestic-abuse": {
+      "title": "Děti a domácí násilí",
+      "aliases": [
+        "děti a domácí násilí",
+        "děti vidí násilí doma",
+        "moje dítě bylo svědkem násilí",
+        "ochrana dětí před násilím",
+        "pomoc dítěti po násilí"
+      ],
+      "glance": "Děti jsou násilím doma zasaženy, i když jim není přímo ubližováno. Není to vaše vina a podpora existuje pro vás i pro ně.",
+      "overview": "Děti si často všimnou víc, než dospělí tuší. Život s křikem, strachem nebo násilím může ovlivnit, jak se dítě cítí a chová, i když ho nikdo nebije a i když spí nebo není v místnosti. Některé se stanou tichými nebo úzkostnými. Některé mají potíže se spánkem, jsou rozzlobené nebo mají problémy ve škole. Jiné působí v pořádku. Každé dítě reaguje jinak.\n\nPokud jste rodič žijící s násilím, můžete cítit vinu nebo strach z odsouzení. Buďte prosím na sebe laskavá. Odpovědný je ten, kdo ubližuje, ne vy. Hledání pomoci je způsob, jak chránit své děti, a mnoho služeb má za cíl podporovat rodiny, ne obviňovat matky.\n\nDěti a mladí lidé mohou být také sami týráni a některé jsou do násilí zataženy nebo ohrožovány násilným dospělým. Pokud se bojíte, že je dítěti přímo ubližováno, podívejte se na článek o týrání dětí.",
+      "deep": "Některé věci dětem pomáhají zotavit se.\n\n- **Bezpečný, stálý dospělý:** Jeden pečující člověk, který naslouchá a věří jim, dělá velký rozdíl.\n- **Upřímná, jednoduchá slova:** Řekněte jim, že to, co se děje, není jejich vina a že za jejich bezpečí odpovídají dospělí.\n- **Rutina a klid:** Známé rituály, i malé, přinášejí jistotu.\n- **Podpora pro ně:** V mnoha oblastech existují služby a poradci pro děti zasažené domácím násilím a pomoci může i škola. Dětské linky umožňují dětem mluvit důvěrně.\n\nDávejte pozor, co dětem říkáte o bezpečnostním plánu, protože malé děti ho mohou opakovat. Podpůrná služba může poradit, jak je do něj bezpečně zapojit.",
+      "when_to_see_doctor": "- Navštivte lékaře, sestru nebo zdravotní sestru pro péči o děti, pokud u vašeho dítěte vidíte změny ve spánku, náladě, chování nebo zdraví, které vás znepokojují. Mohou pomoci a odkázat vás dál.\n- Linka pomoci pro oběti domácího násilí s vámi může důvěrně probrat, jak udržet v bezpečí vás i děti.\n- Školní sestra, učitel nebo dětská linka může dítě podpořit přímo.",
+      "red_flags": "- Pokud jste vy nebo vaše děti v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Výhrůžky, že ublíží vašim dětem nebo je vezme, nebo že zabije vás.\n- Dítěti bylo ublíženo, nebo se bojí vrátit domů.\n- Dítě vykazuje známky vážného strádání, sebepoškozování nebo mluví o tom, že by chtělo zmizet.\n- Děti jsou využívány k předávání zpráv, ke špehování vás nebo jim je bráněno být s vámi."
+    },
     "coercive-control": {
       "title": "Donucující kontrola",
       "aliases": [
@@ -501,6 +563,39 @@
       "when_to_see_doctor": "Kontaktujte praktického lékaře co nejdříve, případně lékárníka, pokud je tato služba ve vašem místě dostupná, jestliže:\n\n- si myslíte, že máte cystitidu, a jste těhotná\n- jde o muže, dítě nebo staršího člověka\n- máte cukrovku, oslabený imunitní systém nebo močový katétr\n- ve vaší moči je vidět krev\n- máte bolest v dolní části břicha nebo v zádech\n- se vaše příznaky rychle zhoršují nebo se po několika dnech nelepší\n- se infekce vracejí, například dvakrát během šesti měsíců\n\nV některých zemích může lékárník posoudit jednoduchou infekci u dospělých žen, které nejsou těhotné, a poradit s léčbou. Zeptejte se, co je ve vašem místě dostupné.",
       "red_flags": "- Pokud máte **horečku, třesavku nebo bolest v zádech či v boku** spolu s potížemi při močení, vyhledejte neodkladnou pomoc u lékaře mimo ordinační hodiny nebo na pohotovosti. Mohou to být příznaky infekce ledvin.\n- Volejte **{{emergency}}** nebo jděte na pohotovost, pokud se u vás nebo u někoho, kdo je s vámi, projeví **zmatenost, velká ospalost nebo potíže s mluvením**."
     },
+    "digital-abuse": {
+      "title": "Digitální násilí a sledování telefonu",
+      "aliases": [
+        "někdo sleduje můj telefon",
+        "partner čte moje zprávy",
+        "stalkerware",
+        "skrytý lokátor",
+        "sledování polohy",
+        "spyware v telefonu",
+        "partner kontroluje můj telefon"
+      ],
+      "glance": "Digitální násilí je používání telefonů, účtů a lokátorů k tomu, aby vás někdo sledoval, ovládal nebo děsil. Nikdy to není vaše vina.",
+      "overview": "Digitální násilí znamená, že někdo používá technologie ke sledování nebo ovládání vás. Může to být čtení vašich zpráv, znalost vašich hesel, sledování vaší polohy nebo požadování vašeho telefonu. Může jít také o spyware v zařízení nebo malý lokátor ukrytý v tašce či v autě.\n\nČasto se to děje ve vztahu nebo po jeho skončení. Sledování je forma kontrolujícího chování a může být součástí stalkingu. Nezpůsobila jste to a nepotřebujete důkaz, že je to „dost vážné“, abyste to brala vážně.\n\nZnámky mohou být: násilník ví věci, které jste mu neřekla, telefon se zahřívá nebo rychle ztrácí baterii, nebo sdílené účty a sdílení polohy, které jste si nezvolila. Žádná z těchto věcí sama nic nedokazuje, ale dohromady stojí za povšimnutí.",
+      "deep": "- **Než něco uděláte, myslete na bezpečí.** Pokud vám někdo sleduje telefon, může vidět hledání nebo novou aplikaci. K čtení o tomto tématu použijte zařízení, na které nedosáhne, například telefon kamarádky nebo veřejný počítač.\n- **Odstranění spywaru může osobu upozornit.** Pokud smažete sledovací aplikaci nebo změníte heslo, může si toho všimnout a někteří lidé reagují ještě větším hněvem nebo kontrolou. Linka pomoci pro oběti domácího násilí vám může pomoci rozhodnout, kdy a jak to udělat.\n- **Malé kroky mohou pomoci.** Vypněte sdílení polohy, které jste nezvolila, zkontrolujte, na kterých zařízeních jste přihlášena ke svým účtům, a používejte novou e-mailovou adresu, kterou tato osoba nezná. Dělejte to jen tehdy, když se cítíte v bezpečí.\n- **Skryté lokátory.** Pokud se domníváte, že je něco ukryto ve vašich věcech nebo vozidle, místní podpůrná služba nebo policie vám mohou pomoci to zkontrolovat.\n- **Veďte záznamy.** Data a snímky obrazovky mohou později pomoci. Uložte je na místo, které druhá osoba neuvidí.",
+      "when_to_see_doctor": "- Linka pomoci pro oběti domácího násilí nebo místní podpůrná služba vám může pomoci zkontrolovat zařízení a naplánovat bezpečné kroky, bez nátlaku. Viz článek „Kde hledat pomoc“.\n- Praktický lékař nebo poradce vás může podpořit, pokud vás neustálé sledování zanechalo úzkostnou, bez spánku nebo v napětí.\n- Možná budete chtít věc oznámit policii, vlastním tempem. Nemusíte se rozhodovat dnes.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Výhrůžky, že ublíží vám nebo druhým, nebo že zveřejní soukromé snímky.\n- Někdo se objeví tam, kde jste, ačkoli jste to nikomu neřekla.\n- Hněv nebo násilí poté, co zjistí, že jste změnila heslo nebo smazala aplikaci.\n- Sledování, které se zhoršuje poté, co se pokusíte odejít.\n- Zbraně, škrcení nebo stupňující se násilí, nebo násilí v těhotenství."
+    },
+    "drink-spiking": {
+      "title": "Přidání látky do pití",
+      "aliases": [
+        "přidání látky do pití",
+        "někdo mi dal něco do pití",
+        "omámené pití",
+        "píchnutí jehlou",
+        "droga na znásilnění",
+        "někdo mi něco přisypal do pití"
+      ],
+      "glance": "Přidání látky do pití znamená, že vám někdo bez vašeho vědomí přidá do nápoje alkohol či drogu, nebo vás píchne injekcí. Nikdy to není vaše vina a test je časově citlivý.",
+      "overview": "Při přidání látky do pití se do vašeho nápoje bez vašeho vědomí dostane droga či další alkohol, nebo vás někdo bez vašeho vědomí píchne injekcí. Je to trestný čin a odpovědný je ten, kdo to udělá, nikdy ne ten, komu se to stane.\n\nPoznat to podle vzhledu nebo vůně nápoje nelze. Příznaky mohou vypadat jako velká opilost: náhlá ospalost nebo závratě, potíže s chůzí či mluvením, nevolnost, rozmazané vidění, zmatenost, halucinace nebo výpadky paměti. Pokud se cítíte mnohem hůř, než by odpovídalo vypitému alkoholu, berte to vážně. Malá stopa nebo modřina může naznačovat píchnutí jehlou.\n\nPokud se to stane vám nebo kamarádce, přestaňte pít, řekněte to někomu, komu důvěřujete, nebo zaměstnanci podniku a dostaňte se na bezpečné místo s někým, komu důvěřujete. Neodcházejte sama ani s někým, koho dobře neznáte. Zůstaňte s kamarádkou, které není dobře, a nenechávejte ji samotnou.",
+      "deep": "- **Vyhledejte lékařskou pomoc.** Pokud vy nebo kamarádka jste velmi ospalé, nelze vás probudit, zvracíte, máte potíže s dýcháním nebo halucinace, vyhledejte naléhavou pomoc.\n- **Testy jsou časově citlivé.** Mnoho drog opustí tělo během hodin až několika dnů, proto je třeba odebrat vzorek moči nebo krve co nejdříve. Pohotovosti nemusí testovat rutinně, proto se zeptejte, kdo to může zařídit, například policie nebo služba pro oběti sexuálního napadení.\n- **Pokud si myslíte, že došlo k napadení,** přečtěte si článek o péči po sexuálním napadení. Péči a zajištění důkazů můžete získat i bez oznámení.\n- **Píchnutí jehlou.** Místo omyjte vodou a mýdlem, zakryjte je a rychle vyhledejte lékařskou radu, protože vám může být nabídnuta preventivní léčba.",
+      "when_to_see_doctor": "- Vyhledejte lékařskou radu brzy, pokud si myslíte, že vám někdo něco přidal do pití, i když se cítíte lépe.\n- Zeptejte se na test moči nebo krve co nejdříve a na péči pro případ, že jste mohla být sexuálně napadena.\n- Obraťte se na lékaře nebo sestru, pokud máte výpadky paměti a bojíte se, co se stalo, nebo máte obavy ze zranění, infekce či těhotenství.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Velká ospalost, nemožnost probudit se nebo pomalé či obtížné dýchání vyžadují pohotovostní pomoc.\n- Křeče, bolest na hrudi nebo velmi rychlý tep.\n- Kamarádku, která omdlévá nebo nemůže chodit, nikdy nenechávejte samotnou.\n- Myslíte si, že jste mohla být napadena, když jste byla omámena."
+    },
     "economic-abuse": {
       "title": "Ekonomické násilí",
       "aliases": [
@@ -550,6 +645,22 @@
       "deep": null,
       "when_to_see_doctor": "- Protože záleží na čase, nečekejte – lékárník vám nouzovou pilulku může vydat rychle a v poradně pro sexuální zdraví nebo u praktického lékaře vám mohou zavést nitroděložní tělísko.\n- Nouzová antikoncepce slouží k zabránění otěhotnění, ne infekci. Pokud existuje jakákoli možnost pohlavně přenosné infekce, v poradně pro sexuální zdraví vám poradí ohledně testů.\n- Pokud se vám pak menstruace opozdí o víc než pár dní nebo bude velmi odlišná od obvyklé, vyplatí se udělat si těhotenský test a promluvit si se zdravotníkem.",
       "red_flags": null
+    },
+    "emotional-abuse": {
+      "title": "Citové týrání",
+      "aliases": [
+        "partner mě neustále shazuje",
+        "gaslighting",
+        "mlčení jako trest",
+        "ponižování partnerem",
+        "ve vztahu se cítím bezcenná",
+        "psychické týrání"
+      ],
+      "glance": "Citové týrání jsou neustálé urážky, ponižování a manipulace, které podkopávají vaši sebejistotu. Je to skutečné násilí.",
+      "overview": "Citové týrání je vzorec chování, který ubližuje vašim pocitům, sebehodnotě a smyslu pro realitu. Může vypadat jako neustálé urážky, zesměšňování před ostatními nebo obviňování ze všeho. Dalšími formami jsou mlčení jako trest, výhrůžky odchodem nebo gaslighting, tedy vnucování, že to, co si pamatujete nebo cítíte, je špatně.\n\nMůže vás také izolovat, tím že přátelé a rodina působí jako nepřátelé, nebo tím, že máte pocit, že by vás nikdo jiný nechtěl. Nemusí být žádné stopy, takže je snadné o sobě pochybovat. I tak se to počítá.\n\nDonucující kontrola je související, ale odlišný pojem. Je to širší vzorec ovládání vašeho každodenního života, například peněz, pohybu a kontaktů. Citové týrání může být její součástí, ale může existovat i samostatně.",
+      "deep": "S časem vás citové týrání může zanechat úzkostnou, vyčerpanou, zahanbenou nebo nejistou ve vlastním úsudku. Můžete se neustále omlouvat, chodit jako po špičkách nebo ztratit kontakt s lidmi, které milujete. To jsou normální reakce na těžkou situaci. Nejsou znamením slabosti.\n\nČasto to probíhá v cyklech. Po krutosti může následovat vřelost, omluvy nebo sliby, což ztěžuje rozpoznání vzorce. Doufat, že se věci změní, je lidské.\n\nNemusíte dnes nic rozhodovat. Rozhovor s někým, kdo je v tom vyškolený, vám může pomoci vzorec jasně vidět a promyslet, co chcete, vlastním tempem. Pokud by mohl být váš telefon sledován, použijte zařízení, na které dotyčný nemá přístup.",
+      "when_to_see_doctor": "- Linka pomoci pro oběti domácího násilí nebo místní podpůrná služba vás může vyslechnout bez posuzování a vysvětlit možnosti. Viz „Kde hledat pomoc“.\n- Praktický lékař nebo poradce vás může podpořit při skleslosti, úzkosti, špatném spánku či vyčerpání a nabídnout soukromý prostor k rozhovoru.\n- Pomoci může i kamarádka, které důvěřujete. Nemusíte vysvětlovat všechno najednou.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Výhrůžky, že vás zabije, ublíží vám nebo vám vezme děti.\n- Jakékoli fyzické násilí, škrcení nebo partner, který má zbraně.\n- Násilí, které se zhoršuje nebo je častější, nebo které začalo či zesílilo v těhotenství.\n- Bránění v odchodu, setkávání s ostatními nebo vyhledání pomoci.\n- Myšlenky na sebepoškození. Obraťte se prosím hned na {{emergency}} nebo na někoho, komu důvěřujete."
     },
     "endometriosis": {
       "title": "Endometrióza",
@@ -614,6 +725,23 @@
       "deep": null,
       "when_to_see_doctor": "- Než začnete s novým aerobním cvičebním programem, nebo pokud máte nějaké zdravotní potíže či obavy týkající se těhotenství, poraďte se s **porodní asistentkou**.\n- **Přestaňte a poraďte se**, pokud se při cvičení necítíte dobře, máte závrať nebo jste velmi zadýchaná, nebo pokud máte jakoukoli bolest, krvácení či stahy.",
       "red_flags": null
+    },
+    "female-genital-mutilation": {
+      "title": "Mrzačení ženských pohlavních orgánů (FGM)",
+      "aliases": [
+        "FGM",
+        "řezání ženských pohlavních orgánů",
+        "ženské obřízky",
+        "pořezána v dětství",
+        "infibulace",
+        "deinfibulace",
+        "ochrana dcery před FGM"
+      ],
+      "glance": "FGM je řezání nebo změna ženských pohlavních orgánů z nelékařských důvodů. Nemá žádné zdravotní přínosy a k dispozici je péče a důvěrná podpora.",
+      "overview": "Mrzačení ženských pohlavních orgánů, také nazývané řezání ženských pohlavních orgánů, znamená úmyslné řezání, poškozování nebo změnu ženských pohlavních orgánů z nelékařských důvodů. Světová zdravotnická organizace je dělí do čtyř typů, od odstranění části vnější tkáně pohlavních orgánů přes zúžení vstupu do pochvy až po jiné škodlivé praktiky, například píchání nebo pálení.\n\nMnoho žen po FGM bylo pořezáno v dětství, často rodinou podle tradice. Nezvolila jste si to a nenesete vinu. Můžete k tomu cítit mnoho věcí a všechny jsou oprávněné.\n\nFGM nemá žádné zdravotní přínosy. Některé ženy mají jen málo potíží, jiné žijí s bolestí, jizevnatou tkání, infekcemi močových cest nebo pochvy, bolestivým pohlavním stykem či obtížnou menstruací. Může také ovlivnit duševní zdraví a způsobit úzkost, skleslost nebo trápení.",
+      "deep": "Pokud jste těhotná nebo těhotenství plánujete, řekněte to porodní asistentce nebo lékaři. Mnoho služeb se na FGM ptá laskavě a bez posuzování, aby mohly naplánovat bezpečnou péči pro vás i dítě. FGM může zvýšit riziko potíží při porodu a dobré plánování pomáhá.\n\nMalý zákrok zvaný deinfibulace může otevřít jizevnatou tkáň zužující vstup do pochvy. Neobnoví to, co bylo odstraněno, ale může zmírnit bolest, usnadnit močení a učinit vyšetření i porod bezpečnějšími. Obvykle se provádí v ambulanci, nejlépe před těhotenstvím, i když je možné ho provést i během těhotenství.\n\nPokud se bojíte o dceru nebo jinou dívku, můžete ji ochránit. Promluvte si důvěrně s lékařem, sestrou nebo službou na ochranu dětí. Na mnoha místech je FGM považováno za formu týrání dětí a za trestný čin. Lidé, s nimiž mluvíte, jsou tu proto, aby chránili dívky a podporovali rodiny.",
+      "when_to_see_doctor": "- Navštivte lékaře, sestru nebo porodní asistentku, pokud máte bolest, opakované infekce, potíže s močením, bolestivý pohlavní styk nebo trápení související s FGM. Na mnoha místech existují specializované ambulance.\n- Řekněte porodní asistentce nebo lékaři na začátku těhotenství, aby mohli naplánovat vaši péči.\n- Pokud se bojíte, že dívce hrozí riziko, může vám důvěrně poradit služba na ochranu dětí nebo linka pomoci.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, nebo je dívka těsně před pořezáním, kontaktujte {{emergency}}.\n- Dívka je odvážena do zahraničí na „zvláštní“ obřad nebo rodinnou událost.\n- Silné krvácení, horečka, silná bolest nebo nemožnost se vymočit po jakémkoli řezání.\n- Jste těhotná, prodělala jste FGM a neřekla jste to svému zdravotnickému týmu.\n- Náhlý strach, uzavřenost nebo potíže s chůzí či sezením u dívky, která se právě vrátila z cesty."
     },
     "fertile-window": {
       "title": "Plodné okno",
@@ -728,6 +856,22 @@
       "deep": null,
       "when_to_see_doctor": "- Jde o obecná doporučení, ne o přísnou dietu – pokud máte otázky, co je pro vás bezpečné, nebo máte specifické stravovací potřeby, můžete to probrat s **porodní asistentkou**.\n- Pokud jste snědla něco ze seznamu „vyhnout se“, snažte se nepanikařit; pokud máte obavy nebo se necítíte dobře, zmiňte to porodní asistentce.",
       "red_flags": null
+    },
+    "forced-marriage": {
+      "title": "Nucený sňatek",
+      "aliases": [
+        "nucený sňatek",
+        "donucení ke svatbě",
+        "násilí ve jménu cti",
+        "dohodnutý nebo nucený sňatek",
+        "odvezena do zahraničí na svatbu",
+        "rodina mě nutí vdát se"
+      ],
+      "glance": "Nucený sňatek je takový, s nímž jeden nebo oba lidé svobodně nesouhlasí. Je to násilí a důvěrná pomoc existuje.",
+      "overview": "U dohodnutého sňatku mohou rodiny pomoci dva lidi seznámit, ale oba mají svobodu říct ano nebo ne. U nuceného sňatku jeden nebo oba nesouhlasí, nebo jsou tlačeni, ohrožováni či vedeni k pocitu, že nemají na výběr. Tlak může přicházet od rodiny nebo komunity a může zahrnovat citové vydírání, výhrůžky, násilí nebo odříznutí od přátel.\n\nNucený sňatek často souvisí s násilím ve jménu cti, kdy se újma používá k ovládání někoho ve jménu ochrany pověsti rodiny. Může to zahrnovat sledování, bránění ve škole či práci nebo výhrůžky kvůli tomu, s kým mluvíte nebo koho milujete.\n\nNěkteré lidi odvezou do zahraničí na „dovolenou“ nebo rodinnou událost a pak je donutí k sňatku. Můžete se bát, co se stane vaší rodině, když řeknete ne. Ten strach je skutečný a není to vaše vina. Chtít si zvolit vlastní život není zrada.",
+      "deep": "Nemusíte dnes nic rozhodovat. Specializované linky pro nucené sňatky a násilí ve jménu cti jsou důvěrné a chápou, jak těžké je, když na vás tlačí ti, které milujete.\n\n- **Pokud byste mohla být odvezena do zahraničí:** Řekněte před cestou někomu, komu důvěřujete, například učiteli, lékaři, sestře nebo kamarádce. Požádejte, aby si poznamenal datum a kam jedete.\n- **Uchovejte doklady v bezpečí:** Pas, občanský průkaz a rodný list jsou důležité. Pokud můžete, nechte kopie nebo fotografie u důvěryhodné osoby mimo domov.\n- **Mějte způsob, jak se dovolat pomoci:** Uložte si číslo podpůrné služby na soukromé místo a pamatujte, že telefon nebo účet mohou být sledovány.",
+      "when_to_see_doctor": "- Lékař, sestra nebo porodní asistentka vás může důvěrně vyslechnout a propojit se specializovanými službami. Nebudou vás soudit.\n- Linka pomoci pro nucené sňatky nebo domácí násilí s vámi může probrat možnosti, vaším tempem, a pomoci naplánovat bezpečí.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Vyhrožují vám násilím či smrtí, nebo odvezením do zahraničí, pokud odmítnete.\n- Byl vám odebrán pas nebo doklady, nebo vám brání opustit dům.\n- Je plánována cesta do zahraničí a domníváte se, že budete donucena k sňatku.\n- Je vám méně než 18 let a nutí vás do manželství."
     },
     "fsh": {
       "title": "Folikuly stimulující hormon (FSH)",
@@ -860,6 +1004,22 @@
       "when_to_see_doctor": "- Využijte pozvání na screening děložního hrdla a zeptejte se lékaře, pokud si nejste jistá, zda jste na řadě.\n- Zeptejte se praktického lékaře nebo školní zdravotní služby na očkování proti HPV, pokud jste je nedostala a nejste si jistá, zda na něj máte nárok.\n- Navštivte poradnu pro sexuální zdraví nebo lékaře, pokud si všimnete hrbolků nebo výrůstků kolem genitálií nebo řitního otvoru.\n- Obraťte se na lékaře kvůli krvácení mezi menstruacemi, po styku nebo po menopauze, nebo kvůli neobvyklému výtoku.",
       "red_flags": null
     },
+    "image-based-abuse": {
+      "title": "Zneužití snímků a sextortion",
+      "aliases": [
+        "někdo sdílel moje nahé fotky",
+        "vyhrožuje únikem mých snímků",
+        "pomsta pornem",
+        "deepfake mé osoby",
+        "sexuální vydírání",
+        "intimní fotky bez souhlasu"
+      ],
+      "glance": "Sdílení intimních snímků bez souhlasu nebo vyhrožování jejich sdílením je násilí a vina patří výhradně tomu, kdo to dělá.",
+      "overview": "Zneužití snímků znamená, že intimní fotografie nebo videa jsou sdíleny, nebo se hrozí jejich sdílením, bez vašeho souhlasu. Snímky mohly být zaslány v důvěře, pořízeny bez vašeho vědomí nebo zfalšovány. Upravené a umělou inteligencí vytvořené snímky „deepfake“ mohou vypadat věrohodně, i když jste se na nich nikdy nepodílela.\n\nSextortion je situace, kdy někdo vyhrožuje sdílením snímků, pokud nepošlete další snímky, peníze nebo něco jiného. Může to přijít od partnera, bývalého partnera nebo cizího člověka, kterého jste poznala online.\n\nOdeslání soukromé fotografie nikdy nebylo špatné. Špatné je její sdílení. Nenesete vinu a zasloužíte si podporu. Mnoho lidí cítí stud, paniku nebo strach. Tyto pocity jsou časté a pomoc existuje.",
+      "deep": "- **Neplaťte a neposílejte další.** Placení výhrůžky zřídka ukončí a často vede k dalším požadavkům.\n- **Uchovejte důkazy.** Pořiďte snímky obrazovky zpráv, uživatelských jmen, odkazů a dat dřív, než se cokoli smaže. Uložte je na soukromé místo.\n- **Pokud můžete, ukončete kontakt.** Osobu můžete zablokovat poté, co si uložíte důkazy. Dělejte to jen tehdy, když se cítíte v bezpečí.\n- **Nahlaste to platformě.** Většina služeb má způsob, jak nahlásit intimní snímky sdílené bez souhlasu a požádat o odstranění. Podpůrné služby vám s tím mohou pomoci.\n- **Můžete to někomu říct.** Důvěryhodná kamarádka, linka pomoci nebo policie vám mohou pomoci. Tempo si určujete vy.\n- **Dejte pozor, kdo může vidět váš telefon.** Pokud osoba ovládá nebo sleduje vaše zařízení, čtěte o tom na bezpečném místě.",
+      "when_to_see_doctor": "- Podpůrná služba pro oběti domácího nebo sexuálního násilí vás může zdarma a důvěrně provést odstraněním, důkazy a oznámením.\n- Praktický lékař nebo poradce může pomoci, pokud to ovlivnilo váš spánek, náladu nebo pocit bezpečí.\n- Můžete to oznámit policii. Je to vaše rozhodnutí a můžete nejdřív požádat o podporu.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Výhrůžky, že vám ublíží, nebo že snímky pošle rodině, do práce či do školy.\n- Požadavky na peníze nebo další snímky, které stále rostou.\n- Myšlenky na sebepoškození. Obraťte se prosím hned na {{emergency}} nebo na někoho, komu důvěřujete.\n- Osoba je současný či bývalý partner, který je také násilný, pronásleduje vás nebo vás ovládá.\n- Jste těhotná nebo se snímky týkají osoby mladší 18 let."
+    },
     "iron-deficiency-anaemia": {
       "title": "Anemie z nedostatku železa",
       "aliases": [
@@ -874,6 +1034,22 @@
       "deep": "Lékař se obvykle zeptá na menstruaci, stravu a zdravotní historii a objedná krevní test zvaný krevní obraz, který kontroluje červené krvinky. Pokud není příčina jasná, může vyšetřit skryté krvácení ve vzorku stolice nebo vás odeslat k odborníkovi. Pokud za tím stojí silná menstruace, pomůže její léčba, proto zmiňte, jak je silná.\n\nAnemie neléčená může zatěžovat srdce a v těhotenství může zvyšovat rizika kolem porodu, proto se vyplatí nechat se vyšetřit.",
       "when_to_see_doctor": "Objednejte se k praktickému lékaři na nenaléhavou návštěvu, pokud se často cítíte unavená, bez dechu nebo bledá, zejména pokud máte silnou menstruaci nebo jste těhotná či plánujete těhotenství. Nezačínejte prosím brát doplňky železa na vlastní pěst, dokud nebudete vyšetřena. Lékař může zjistit, co se za vašimi potížemi ve skutečnosti skrývá.",
       "red_flags": "- Vyhledejte okamžitou lékařskou pomoc u lékaře mimo ordinační hodiny nebo na pohotovosti, pokud máte **bolest na hrudi, mdlobu nebo silnou dušnost**. Pokud je to závažné, volejte **{{emergency}}**."
+    },
+    "leaving-an-abusive-relationship": {
+      "title": "Odchod z násilného vztahu",
+      "aliases": [
+        "odchod z násilného vztahu",
+        "jak odejít od partnera",
+        "bezpečný odchod",
+        "plánování odchodu",
+        "po odchodu z násilí",
+        "nejsem připravena odejít"
+      ],
+      "glance": "Odchod je velký krok a je to vaše volba. Plánování se specializovanou službou ho může učinit bezpečnějším a není špatné, když ještě nejste připravena.",
+      "overview": "Mnoho lidí zůstává nebo se vrací z důvodů, které dávají smysl: láska, strach, peníze, děti, bydlení nebo naděje, že se věci změní. Potřebovat čas není slabost a nikdy to není vaše vina. Rozhodujete vy, zda a kdy, a nikdo by vás neměl tlačit.\n\nPomáhá vědět, že doba kolem odchodu a těsně po něm může být nejnebezpečnější. Násilný partner může mít pocit, že ztrácí kontrolu, a začít vyhrožovat víc. To není důvod cítit se v pasti. Je to důvod plánovat s lidmi, kteří to dělají každý den.\n\nSlužby, jako jsou linky pomoci pro oběti domácího násilí, mohou důvěrně probrat vaši situaci, bez tlaku jednat. Dávejte pozor, komu to řeknete, aby se dotyčný nedozvěděl, kam jdete.",
+      "deep": "Pokud se rozhodnete odejít, mohou pomoci malé kroky. Viz také článek o tvorbě bezpečnostního plánu.\n\n- **Doklady:** Pasy, občanské průkazy, rodné listy, bankovní údaje a údaje o dávkách. Nechte kopie nebo fotografie u někoho, komu důvěřujete.\n- **Peníze:** Pokud můžete, odložte trochu hotovosti nebo si založte účet, který dotyčný neuvidí.\n- **Taška:** Mějte nezbytnosti připravené na bezpečném místě: léky, klíče, nabíječku, oblečení a věci pro děti.\n- **Děti:** Promyslete, kam půjdou a co jim řeknete. Podpůrná služba může poradit, jak je udržet v bezpečí.\n- **Telefony a účty:** Obojí může být sledováno. Pokud můžete, použijte bezpečné zařízení a zvažte sdílené polohy a účty.\n\nPokud ještě nejste připravena, můžete přesto vytvořit tichý plán, nebo si jen nechat po ruce číslo pro chvíli, až budete.",
+      "when_to_see_doctor": "- Lékař nebo sestra může zaznamenat zranění, ošetřit vaše zdraví a propojit vás se specializovanými službami.\n- Linka pomoci pro oběti domácího násilí vám může pomoci s plánováním, najít bezpečné bydlení a pochopit možnosti vlastním tempem.\n- Navštivte lékaře nebo poradce, pokud se cítíte skleslá, úzkostná nebo máte potíže se spánkem, během odchodu i po něm.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Výhrůžky, že zabije vás, vaše děti nebo sebe, pokud odejdete.\n- Škrcení, zbraně nebo násilí, které se zhoršuje.\n- Sledování, pozorování nebo opakované kontaktování poté, co odejdete.\n- Jste těhotná nebo jste právě porodila a násilí sílí."
     },
     "lh": {
       "title": "Luteinizační hormon (LH)",
@@ -1049,6 +1225,39 @@
       "deep": null,
       "when_to_see_doctor": "Kontaktujte porodní asistentku, praktického lékaře nebo lékařskou pohotovostní službu, pokud:\n\n- 24 hodin v sobě neudržíte žádné jídlo ani pití\n- máte velmi tmavou moč nebo jste víc než 8 hodin nemočila\n- se cítíte velmi slabá, máte závrať nebo pocit na omdlení, když se postavíte\n- máte bolest břicha, horečku nebo zvracíte krev\n- hubnete",
       "red_flags": "- Pokud v sobě neudržíte tekutiny a máte velmi tmavou moč nebo nemočíte vůbec, může to znamenat, že se dehydratujete (závažná těhotenská nevolnost) – **kontaktujte porodní asistentku, praktického lékaře nebo lékařskou pohotovostní službu ještě týž den**, protože můžete potřebovat léčbu, aby se stav nezhoršil."
+    },
+    "online-dating-safety": {
+      "title": "Bezpečnost při online seznamování",
+      "aliases": [
+        "je moje rande bezpečné",
+        "romantický podvod",
+        "catfishing",
+        "schůzka s někým z seznamky",
+        "varovné signály při online seznamování",
+        "někdo po mně chce online peníze"
+      ],
+      "glance": "Seznamování online může být krásné a několik jednoduchých návyků vám pomůže zůstat v bezpečí a mít vše pod kontrolou.",
+      "overview": "Mnoho dobrých vztahů začíná online. Několik návyků to činí bezpečnějším a nic z toho neznamená, že musíte být podezřívavá ke každému. Máte právo postupovat pomalu, změnit názor a kdykoli odejít.\n\nVarovné signály v chatech mohou být: někdo, kdo jde velmi rychle, napíše „miluju tě“ během několika dnů nebo se vyhýbá videohovorům. Dalšími jsou nesourodé příběhy, tlak na přechod do jiné aplikace a smutné příběhy končící žádostí o peníze. Romantický podvod nejdřív buduje důvěru a pak žádá o pomoc s penězi. Skutečné city nejsou důvodem je posílat.\n\nTlak, vina nebo hněv, když řeknete ne, jsou také známky. Vaše hranice jsou dostatečným důvodem.",
+      "deep": "- **Nespěchejte online.** Videohovor před setkáním může pomoci ukázat, zda je člověk tím, za koho se vydává.\n- **Soukromé údaje nechte soukromé.** Počkejte se sdílením adresy, zaměstnání či denního režimu. Buďte opatrná s intimními fotkami, které lze zneužít.\n- **Scházejte se na veřejnosti.** Zvolte rušné místo a zařiďte si vlastní cestu tam i zpět.\n- **Řekněte kamarádce.** Sdělte, s kým se scházíte, kde a kdy, a domluvte si čas, kdy se ozvete. Pokud chcete, sdílejte s ní svou polohu živě.\n- **Věřte svému instinktu.** Pokud něco nesedí, můžete odejít. Nemusíte nic vysvětlovat.\n- **Hlídejte si pití a věci.** Buďte pozorná a pokud se necítíte dobře nebo jste zvláštně ospalá, požádejte o pomoc.\n- **Nikdy neposílejte peníze** někomu, koho jste osobně nepotkala.",
+      "when_to_see_doctor": "- Linka pomoci nebo místní podpůrná služba vás může vyslechnout, pokud vám rande nebo online kontakt způsobil pocit ohrožení, nátlaku nebo ovládání.\n- Praktický lékař nebo poradna pro sexuální zdraví vás může podpořit po nechtěném zážitku, až budete připravena.\n- Pokud jste se stala obětí podvodu, banka a policie mohou poradit. Není to vaše vina.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Někdo vám vyhrožuje, sleduje vás nebo se objeví nezván.\n- Výhrůžky sdílením vašich fotek nebo požadavky na další.\n- Žádosti o peníze nebo tlak, abyste vztah tajila před přáteli.\n- Hněv, žárlivost nebo kontrolující chování, které rychle roste.\n- Sexuální kontakt, se kterým jste nesouhlasila. Viz články o souhlasu a sexuálním násilí."
+    },
+    "online-harassment": {
+      "title": "Obtěžování na internetu a trolling",
+      "aliases": [
+        "lidé na mě útočí online",
+        "jsem trollována",
+        "doxxing",
+        "online výhrůžky",
+        "hromadný útok na sociálních sítích",
+        "obtěžování na sociálních sítích",
+        "někdo zveřejnil mou adresu"
+      ],
+      "glance": "Obtěžování na internetu je opakovaný, nechtěný nebo výhrůžný kontakt, který nemusíte snášet.",
+      "overview": "Obtěžování na internetu zahrnuje urážky, výhrůžky, trolling a zprávy, které stále přicházejí, i když požádáte, aby přestaly. Může zahrnovat také doxxing, tedy zveřejnění vaší adresy, zaměstnání nebo jiných soukromých údajů. Hromadný útok je situace, kdy na jednoho člověka najednou útočí mnoho lidí.\n\nMůže se to zdát neskutečné, protože se to děje na obrazovce, ale dopady jsou skutečné. Můžete cítit úzkost, stud, hněv nebo ohrožení a hůř spát či se od toho odpoutat. Není to vaše vina a nic jste si nezasloužila.\n\nMáte právo chránit svůj klid. Nemusíte odpovídat, vysvětlovat se ani zůstávat online.",
+      "deep": "- **Nevstupujte do debaty.** Odpovídání to často živí. Ztlumení, zablokování a omezení kontaktu jsou způsoby, jak získat kontrolu zpět.\n- **Nejdřív uložte záznam.** Pořiďte snímky obrazovky s daty a uživatelskými jmény, než zablokujete nebo smažete.\n- **Nahlaste to.** Většina platforem umožňuje nahlásit výhrůžky a obtěžování. Doxxing a výhrůžky lze také oznámit policii.\n- **Zpřísněte soukromí.** Nastavte účty jako soukromé, odstraňte osobní údaje, vypněte označování polohy a zkontrolujte, které aplikace vidí vaše informace. Použijte nové silné heslo a dvoufázové přihlášení.\n- **Pečujte o sebe.** Dělejte si přestávky, požádejte někoho, komu důvěřujete, aby zprávy prošel za vás, a promluvte si o tom. Vaše pohoda je důležitější než jakýkoli účet.\n- **Zamyslete se, kdo to je.** Pokud by to mohl být partner nebo bývalý partner, podívejte se na články o stalkingu a digitálním násilí.",
+      "when_to_see_doctor": "- Praktický lékař nebo poradce může pomoci, pokud obtěžování ovlivňuje váš spánek, náladu, chuť k jídlu nebo pocit bezpečí.\n- Linka pomoci nebo místní podpůrná služba s vámi může probrat možnosti, vaším tempem.\n- Policie může poradit, pokud vám bylo vyhrožováno nebo byla zveřejněna vaše adresa.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Výhrůžky zabitím, ublížením vám či vaší rodině nebo příchodem k vám domů.\n- Byla zveřejněna vaše adresa, zaměstnání nebo škola vašich dětí.\n- Vzorec, který naznačuje známou osobu, například partnera či bývalého partnera.\n- Pocit beznaděje nebo myšlenky na sebepoškození.\n- Sdílené nebo vyhrožované intimní snímky, nebo násilí v těhotenství."
     },
     "ovarian-cysts": {
       "title": "Cysty na vaječnících",
@@ -1410,6 +1619,22 @@
       "when_to_see_doctor": "- Praktický lékař, porodní asistentka nebo patronážní sestra vám mohou pomoci s jakoukoli tělesnou nebo citovou starostí po porodu. Nemusíte čekat na kontrolu.\n- Řekněte jim, pokud máte horečku, krvácení, které sílí nebo má neobvyklý zápach, zhoršující se bolest břicha nebo stupňující se bolest mezi pochvou a řitním otvorem. Mohou to být známky infekce.\n- Řekněte jim, pokud se cítíte sklesle, úzkostně nebo nezvládáte péči, nebo pokud pocity neodezní zhruba po dvou týdnech.\n- Pokud je rozestup ve svalech břicha ještě zřetelný zhruba v osmi týdnech, zeptejte se praktického lékaře, který vás může odeslat k fyzioterapeutovi.",
       "red_flags": "- Náhle velmi silné krvácení nebo pocit mdlob, závratí či bušení srdce: volejte {{emergency}} nebo jděte na pohotovost.\n- Pokud máte myšlenky na ublížení sobě nebo miminku, okamžitě vyhledejte pomoc: volejte {{emergency}} nebo jděte na pohotovost."
     },
+    "reproductive-coercion": {
+      "title": "Reprodukční nátlak",
+      "aliases": [
+        "reprodukční nátlak",
+        "partner sabotuje moji antikoncepci",
+        "nátlak na otěhotnění",
+        "donucení mít dítě",
+        "nucený potrat",
+        "schovávání tabletek"
+      ],
+      "glance": "Reprodukční nátlak je ovládání vašich rozhodnutí o antikoncepci nebo těhotenství nátlakem či lstí. Je to násilí a nikdy to není vaše vina.",
+      "overview": "Reprodukční nátlak znamená, že někdo zasahuje do vašich rozhodnutí o těhotenství a antikoncepci. Může se dít s jiným násilím i bez něj. Rozhodnutí o vašem těle, sexu a o tom, zda a kdy mít dítě, patří vám.\n\nMůže to vypadat jako schovávání nebo vyhazování vašich tabletek, poškozování kondomů, sundávání náplasti, kroužku nebo nitroděložního tělíska, nebo odmítání používat ochranu. Může to být také neustálý tlak, abyste otěhotněla, výhrůžky či sliby, pokud to neuděláte, nebo nátlak či donucení k ukončení těhotenství nebo k jeho donošení. Některým lidem je bráněno v návštěvě lékaře nebo v získání antikoncepce.\n\nMůžete se cítit v pasti, úzkostně nebo si nejste jistá, zda se to „počítá“. Počítá. Je to uznávaná forma donucující kontroly a může vést k nechtěnému těhotenství, infekcím a poškození vašeho zdraví a pohody.",
+      "deep": "- **Promluvte si s lékařem soukromě.** Požádejte o vyšetření o samotě. Můžete říct, že chcete probrat možnosti antikoncepce, kterou je pro ostatní těžké si všimnout nebo s ní manipulovat.\n- **Možnosti, které může lékař probrat.** Metody, které nezávisejí na každodenním úkonu nebo které ostatní nemohou snadno vidět či odstranit, například implantát, injekce nebo nitroděložní tělísko, spolu s nouzovou antikoncepcí, pokud ji potřebujete. Co vám vyhovuje, záleží na vašem zdraví.\n- **Myslete na bezpečí.** Partner, který se to dozví, může zareagovat špatně. Podpůrná služba vám může pomoci naplánovat postup.\n- **Bezpečné čtení.** Telefon, aplikace nebo účet mohou být sledovány, proto pokud můžete, použijte bezpečné zařízení.",
+      "when_to_see_doctor": "- Navštivte lékaře nebo sestru, pokud možno o samotě, a probere antikoncepci, která je soukromá a těžko se s ní manipuluje.\n- Vyhledejte péči brzy, pokud jste měla nechráněný styk a bojíte se těhotenství či infekce, nebo pokud jste těhotná a cítíte nátlak jedním či druhým směrem.\n- Místní podpůrná služba nebo linka pomoci pro oběti domácího násilí to s vámi může probrat bez nátlaku.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Výhrůžky, násilí nebo trest související s těhotenstvím či antikoncepcí.\n- Bránění v péči nebo zamykání.\n- Násilí, které se stupňuje, nebo partner, který vám vyhrožuje ublížením či zabitím.\n- Jste těhotná a bojíte se, co partner udělá."
+    },
     "respect-not-control": {
       "title": "Respekt, ne kontrola",
       "aliases": [
@@ -1525,6 +1750,22 @@
       "deep": null,
       "when_to_see_doctor": "- Navštivte praktického lékaře, pokud vás změna touhy trápí, nebo pokud je doprovázena bolestí, suchostí nebo skleslou náladou.\n- Zmiňte to, pokud si myslíte, že se na tom může podílet lék nebo antikoncepce. Nepřestávejte s lékem sama; lékař vám probere možnosti.\n- Poraďte se, pokud se touha dlouho po porodu nevrátila na obvyklou úroveň.\n- Lékař se může podívat na možné příčiny a může doporučit rozhovorovou terapii s někým, kdo je vyškolen v sexuálních potížích (někdy se nazývá psychosexuální terapie). Čekací doby na specializované služby mohou být dlouhé, proto se vyplatí zeptat se brzy.",
       "red_flags": null
+    },
+    "sexual-harassment": {
+      "title": "Sexuální obtěžování",
+      "aliases": [
+        "sexuální obtěžování",
+        "nechtěné sexuální poznámky",
+        "obtěžování v práci",
+        "obtěžování na ulici",
+        "sexuální obtěžování online",
+        "osahávání"
+      ],
+      "glance": "Sexuální obtěžování je nechtěná sexuální pozornost nebo chování, kvůli kterému se cítíte nepříjemně nebo ohrožena. Nikdy to není vaše vina a můžete vyhledat podporu.",
+      "overview": "Sexuální obtěžování je nevítané sexuální chování. Mohou to být poznámky o vašem těle, vtipy, opakovaná pozvání, nechtěné zprávy či obrázky, zírání, sledování, dotýkání nebo nátlak na sexuální protislužby. O věci nerozhoduje úmysl: pokud je to nechtěné a ovlivňuje vás to, počítá se to.\n\nMůže k tomu dojít v práci, na ulici nebo v dopravě, ve škole či na univerzitě, ve zdravotnictví nebo ve sportu a také online. Může jít o kolegu, nadřízeného, učitele, cizího člověka nebo někoho, koho znáte. Je to chování druhého člověka, nikdy ne něco, co jste způsobila oblečením, tónem hlasu nebo přátelskostí.\n\nObtěžování může vyčerpávat. Můžete cítit úzkost, stud, hněv nebo napětí, nebo se chtít vyhýbat určitým místům či lidem. Tyto reakce jsou normální. Nechtěné sexuální dotýkání je forma sexuálního násilí, proto se podívejte na související článek, pokud se vás týká.",
+      "deep": "- **Veďte záznamy.** Poznamenejte si datum, čas, místo, co bylo řečeno nebo uděláno a kdo to viděl. Zprávy a snímky obrazovky ukládejte na bezpečné místo, mimo telefon nebo účet, které mohou vidět ostatní.\n- **Kam se obrátit.** V práci, ve škole či na univerzitě se můžete často obrátit na nadřízeného, personální oddělení, odbory nebo studentskou službu, nebo na osobu, které důvěřujete. Mimo ně mohou pomoci místní podpůrná služba, právní poradna nebo policie.\n- **Vlastním tempem.** Můžete říct ne, odejít, požádat, aby to přestalo, nebo to někomu říct. Nemusíte nikoho konfrontovat a o podporu žádat nepotřebujete důkazy.",
+      "when_to_see_doctor": "- Promluvte si s lékařem, sestrou nebo poradcem, pokud obtěžování ovlivňuje váš spánek, náladu či zdraví, nebo pokud cítíte úzkost či skleslost.\n- Lékař může ošetřit případná zranění a nasměrovat vás ke specializované podpoře.\n- Linka pomoci nebo místní podpůrná služba s vámi může důvěrně probrat možnosti.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Nechtěné dotýkání, zahnání do kouta, sledování nebo výhrůžky.\n- Chování se stupňuje nebo ta osoba ví, kde bydlíte.\n- V práci či ve škole se necítíte bezpečně, nebo myslíte na sebepoškození.\n- Nátlak na sex výměnou za práci, známku nebo laskavost."
     },
     "sexual-violence": {
       "title": "Sexuální násilí a souhlas",
@@ -1678,6 +1919,22 @@
       "when_to_see_doctor": "- Kontaktujte **porodní asistentku nebo porodnici okamžitě** – kdykoli, ve dne i v noci –, pokud se vaše **miminko hýbe méně než obvykle nebo jsou jeho pohyby jiné.** Nikdy nečekejte, jestli to přejde; nechat se zkontrolovat je přesně to správné a nikdy tím nikoho neobtěžujete.\n- Po ztrátě jsou tu pro vás specializované porodní asistentky a týmy pro podporu pozůstalých – pro rozhodování, praktické kroky i pro smutek. Nemusíte tím procházet sama a podpůrné skupiny pro rodiče po ztrátě miminka jsou k dispozici, jak dlouho je budete potřebovat.",
       "red_flags": null
     },
+    "strangulation": {
+      "title": "Škrcení a dušení partnerem",
+      "aliases": [
+        "škrcení",
+        "partner mě škrtil",
+        "partner mi dal ruce na krk",
+        "škrcení bez smrtelných následků",
+        "ruce na krku",
+        "byla jsem škrcena"
+      ],
+      "glance": "Škrcení nebo dušení partnerem je vážné varovné znamení nebezpečí a vyžaduje naléhavou lékařskou péči, i když se cítíte dobře.",
+      "overview": "Škrcením se rozumí tlak na krk, který brání dýchání nebo průtoku krve. Partneři tomu někdy říkají „dušení“ a může k tomu dojít při hádce nebo při sexu. Pokud se to dělo bez vašeho svobodného souhlasu, je to násilí a nikdy to není vaše vina.\n\nJe to jedno z nejsilnějších varovných znamení budoucí vážné újmy. Výzkumy zjistily, že ženy, které partner škrtil, jsou později ve výrazně vyšším riziku, že je tento partner zabije. Neznamená to, že se to stane vám. Znamená to, že je to chvíle, kterou je třeba brát vážně, někomu o ní říct a vyhledat podporu.\n\nMnoho lidí má potom jen málo stop, nebo žádné, takže to může vypadat nevinně. Zpočátku se můžete cítit dobře a po několika hodinách či dnech se vám udělá hůř, protože otok nebo poškození uvnitř krku se může vyvíjet pomalu.",
+      "deep": "- **Příznaky, kterých si všímat.** Chraplavý nebo změněný hlas, bolest nebo potíže při polykání, potíže s dýcháním, kašel, závratě, zmatenost, bolest hlavy, změny vidění, výpadky paměti, pocit „vidění hvězd“ nebo ztráta kontroly nad močovým měchýřem. Na obličeji nebo krku se mohou objevit stopy, modřiny či červené tečky.\n- **Proč je péče nutná.** Poranění může postihnout cévy, dýchací cesty i mozek, i bez viditelných známek. Lékař vás může vyšetřit; řekněte mu jasně, že jste byla škrcena.\n- **Bezpečí.** Podpůrná služba vám může pomoci promyslet, jak být v bezpečí, vlastním tempem, včetně bezpečnostního plánu. Pokud by mohl být váš telefon nebo účet sledován, použijte bezpečné zařízení.",
+      "when_to_see_doctor": "- Po jakémkoli škrcení vyhledejte naléhavou lékařskou péči, i když se cítíte dobře nebo to trvalo krátce, a i když jste omdlela.\n- Řekněte lékaři přesně, co se stalo. O péči můžete požádat, aniž byste cokoli oznamovala.\n- Vraťte se okamžitě, pokud se příznaky objeví nebo zhorší později.\n- Linka pomoci pro oběti domácího násilí vás může vyslechnout a pomoci naplánovat další kroky.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Potíže s dýcháním nebo polykáním, hlučné dýchání, velmi chraplavý nebo ztracený hlas či otok krku.\n- Zmatenost, silná bolest hlavy, mdloby, křeče, slabost nebo změny vidění.\n- Jste těhotná nebo jste omdlela.\n- Stalo se to víckrát, nebo vám ta osoba vyhrožovala zabitím."
+    },
     "stress-and-your-periods": {
       "title": "Stres, život a vaše menstruace",
       "aliases": [
@@ -1806,6 +2063,23 @@
       "deep": "Na podčinnou štítnou žlázu mohou ukazovat příznaky, které se postupně stupňují: velká únava, pocit chladu, přibírání na váze, zácpa, skleslá nálada, suchá kůže a vlasy, řídnutí vlasů, potíže se soustředěním a chraplavý hlas.\n\nNa nadčinnou štítnou žlázu mohou ukazovat nervozita, úzkost nebo podrážděnost, potíže se spánkem, pocit horka, pocení, třes rukou, rychlý nebo nepravidelný tep a hubnutí bez snahy.\n\nMnohé z těchto příznaků mohou mít jiné příčiny, takže samy o sobě nemohou říct, co se děje. Lékař se může zeptat na potíže a štítnou žlázu zkontrolovat krevním testem. Pokud se zjistí porucha štítné žlázy, lékař s vámi může probrat možnosti léčby. Pokud jste těhotná nebo plánujete těhotenství, je dobré to zvlášť zmínit, protože hladiny štítné žlázy jsou pro těhotenství důležité a může být potřeba je pečlivěji sledovat.\n\nNěkteré poruchy štítné žlázy jsou autoimunitní, což znamená, že obranné mechanismy těla si žlázu omylem vybírají jako cíl. U některých lidí mohou být podobným způsobem ovlivněny vaječníky, a to je jeden z důvodů, proč lékaři hledají obraz celé situace.",
       "when_to_see_doctor": "Vyplatí se navštívit praktického lékaře, pokud:\n\n- se vaše menstruace výrazně zesílila, zeslabila, je nepravidelná nebo ustala a nevíte proč\n- se vám špatně otěhotňuje\n- máte současně několik příznaků typických pro štítnou žlázu, například neobvyklou únavu, pocit chladu nebo horka, změny váhy, skleslou náladu nebo úzkost, nebo rychlý tep\n- si všimnete oteklého místa vpředu na krku\n- máte známou poruchu štítné žlázy a jste těhotná nebo to plánujete",
       "red_flags": "- **Neodkladnou** pomoc vyhledejte — volejte **{{emergency}}** nebo jděte na pohotovost — pokud máte **velmi rychlý nebo nepravidelný tep spojený s bolestí na hrudi nebo potížemi s dýcháním**, nebo se cítíte **extrémně špatně, zmateně nebo ospale**, pokud máte poruchu štítné žlázy."
+    },
+    "trafficking-and-exploitation": {
+      "title": "Obchodování s lidmi a vykořisťování",
+      "aliases": [
+        "obchodování s lidmi",
+        "jsem obětí obchodování s lidmi",
+        "nucená práce",
+        "sexuální vykořisťování",
+        "dluhové otroctví",
+        "zaměstnavatel mi vzal pas",
+        "moderní otroctví"
+      ],
+      "glance": "Obchodování s lidmi je situace, kdy je někdo ovládán a využíván pro zisk silou, výhrůžkami či klamem. Pomoc existuje a nikdy to není vaše vina.",
+      "overview": "Obchodování s lidmi a vykořisťování znamená, že je někdo přemisťován, držen nebo ovládán jinou osobou pro její vlastní zisk. Ženy, děti i muži mohou být předmětem obchodování za účelem sexuálního vykořisťování, nucené práce nebo domácího otroctví. Může to začít slibem práce, vztahu nebo lepšího života a pak se to změní.\n\nZnámky mohou být: odebrání pasu nebo dokladů, tvrzení, že dlužíte dluh, který nikdy nesplatíte, výhrůžky nebo sledování, nemožnost volně odejít nebo kontaktovat rodinu, nebo donucení k práci či sexu proti vaší vůli. Může vám být také řečeno, že budete zatčena nebo vyhoštěna, pokud požádáte o pomoc. To jsou taktiky ovládání.\n\nNenesete vinu, ani když jste na začátku souhlasila nebo nebyla fyzicky zamčena. Ať je váš imigrační status jakýkoli, podpůrné služby vám mohou poradit s možnostmi a právy a nemusíte se hned o ničem rozhodovat.",
+      "deep": "Někteří lidé sami sebe nevidí jako oběti obchodování, protože nebyli uneseni. Důležité je, zda jste nuceni, klamáni nebo ovládáni.\n\n- **Pokud můžete, ozvěte se bezpečně.** Linka pomoci nebo podpůrná služba s vámi může mluvit důvěrně a v mnoha jazycích.\n- **Dávejte pozor na telefon.** Může být sledován.\n- **Zdravotní péče je pro vás.** Lékař, sestra nebo ambulance vás mohou důvěrně ošetřit a propojit s podporou.\n\nPokud se bojíte o někoho jiného, můžete lince pomoci nebo zdravotnickému pracovníkovi říct, čeho jste si všimla.",
+      "when_to_see_doctor": "- Navštivte důvěrně lékaře nebo sestru kvůli zraněním, těhotenství, infekcím nebo pokud se cítíte špatně či velmi vyděšeně. Mohou vás propojit se specializovanými službami.\n- Linka pomoci nebo podpůrná služba vám může vysvětlit vaše práva a možnosti. Podpůrné služby mohou poradit s vaším statusem a bezpečím.\n- Poradenství může pomoci s dopady vykořisťování na duševní zdraví.",
+      "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Byly vám odebrány doklady, nebo nemůžete opustit místo, kde bydlíte či pracujete.\n- Jste nucena pracovat nebo mít sex proti své vůli, nebo splácet dluh, který stále roste.\n- Vyhrožují vám nebo vaší rodině.\n- Násilí, zamčené dveře nebo někdo, kdo ovládá všechny vaše kontakty s ostatními."
     },
     "twin-pregnancy": {
       "title": "Dvojčata a vícečetné těhotenství",

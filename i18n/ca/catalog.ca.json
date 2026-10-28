@@ -6,6 +6,37 @@
     "review": "Translated by Claude from en (no MT service); red flags back-checked — needs native review."
   },
   "atoms": {
+    "abuse-in-lgbtq-relationships": {
+      "title": "Maltractament en relacions LGBTQ+",
+      "aliases": [
+        "maltractament en relacions entre persones del mateix sexe",
+        "violència domèstica LGBTQ",
+        "m'amenacen amb revelar la meva orientació",
+        "la meva núvia em maltracta",
+        "parella queer maltractadora",
+        "maltractament en una relació gai"
+      ],
+      "glance": "El maltractament pot donar-se en qualsevol relació, incloses les del mateix sexe i les queer. Mai és culpa teva, i el suport és per a totes les persones.",
+      "overview": "El maltractament pot donar-se en qualsevol relació, sigui quin sigui el gènere o la sexualitat de les persones. Pot ser físic, sexual, emocional o de control, i té a veure amb el poder, no amb qui és la persona.\n\nEn les relacions entre persones del mateix sexe i en les queer pot haver-hi pressions addicionals que fan més difícil veure-ho o parlar-ne. Pot ser que temis que no et creguin, o que la gent pensi que el maltractament \"no pot donar-se\" entre dues dones o entre persones del mateix sexe. Pot ser que temis que parlar-ne doni mala imatge de la teva comunitat. Res d'això ho fa menys real.\n\nAlgunes tàctiques són específiques. Una parella et pot amenaçar amb revelar la teva orientació sexual o la teva identitat de gènere sense el teu consentiment a la teva família, la feina o les teves amistats. Et pot dir que ningú t'ajudarà pel que ets. Et pot aïllar de la teva comunitat o fer servir la teva identitat de gènere o la teva sexualitat per menysprear-te. Pot controlar la teva atenció mèdica o les teves hormones. Tot això són formes de maltractament i de control.",
+      "deep": "Mereixes respecte i seguretat estimis qui estimis. Algunes línies d'ajuda i serveis estan dirigits per persones LGBTQ+ i pensats per a elles, i molts serveis generals acullen tothom. Pots preguntar si un servei és respectuós amb les persones LGBTQ+ abans de donar detalls.\n\n- **No cal que hagis sortit de l'armari** per demanar ajuda. Un bon servei respectarà la teva privadesa.\n- **Un telèfon o un compte poden estar vigilats.** Fes servir un dispositiu segur quan puguis.\n- **La teva història compta,** encara que dubtis si és \"prou greu\".",
+      "when_to_see_doctor": "- Un metge o una infermera et pot escoltar de manera confidencial, tractar les lesions i donar suport a la teva salut i el teu benestar. No has d'explicar més del que vulguis.\n- Una línia d'ajuda contra la violència domèstica o un servei de suport LGBTQ+ pot parlar de la teva situació sense pressionar-te.\n- Un terapeuta et pot ajudar si et sents aïllada, ansiosa o decaiguda.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- Amenaces de matar-te, estrangulació, armes o una violència que va en augment.\n- Amenaces de revelar la teva orientació o identitat que posen en risc la teva seguretat, el teu habitatge o els teus fills.\n- Que t'aïllin de les teves amistats i la teva comunitat, o t'impedeixin rebre atenció mèdica.\n- Sexe forçat o actes sexuals als quals no vas donar el teu consentiment."
+    },
+    "abuse-in-pregnancy": {
+      "title": "Maltractament durant l'embaràs",
+      "aliases": [
+        "maltractament durant l'embaràs",
+        "violència domèstica estant embarassada",
+        "la meva parella em pega embarassada",
+        "por de la meva parella estant embarassada",
+        "la llevadora em pregunta pel maltractament"
+      ],
+      "glance": "El maltractament sovint comença o s'agreuja durant l'embaràs, mai és culpa teva, i les llevadores et poden ajudar en privat.",
+      "overview": "La violència domèstica sovint comença durant l'embaràs i, si ja existia, pot empitjorar. Pot ser física, sexual, emocional o de control, com revisar el teu telèfon, controlar els diners o impedir-te anar a les visites.\n\nL'embaràs pot portar noves tensions i dependència, i això es pot fer servir per controlar algú. Passi el que passi, no vas fer res per provocar-ho i no és culpa teva.\n\nEl maltractament pot afectar la teva salut i la del teu nadó. S'associa amb lesions, avortament espontani, mort fetal, part prematur i nadons més petits, així com amb ansietat i estat d'ànim baix. A més, viure amb por fa més difícil cuidar-se. El suport pot reduir aquests riscos.",
+      "deep": "- **Les llevadores pregunten de manera rutinària.** Molts serveis d'atenció prenatal pregunten a totes les dones per la seva seguretat, normalment a soles. Pots respondre tant o tan poc com vulguis. El que diguis es manté, en general, confidencial, amb excepcions si tu o un menor patiu un risc greu, i la llevadora t'ho pot explicar.\n- **Ajuda en privat.** Si la teva parella és sempre amb tu, la llevadora pot intentar veure't a soles. Un professional sanitari també et pot posar en contacte amb serveis especialitzats i ajudar-te a fer un pla de seguretat.\n- **Després del part.** El maltractament pot continuar o empitjorar quan arriba el nadó, així que convé mantenir el suport.\n- **Seguretat en llegir això.** Si el teu telèfon o el teu compte poden estar vigilats, fes servir un dispositiu segur.",
+      "when_to_see_doctor": "- Digues a la teva llevadora, al teu metge o a la teva infermera si tens por de la teva parella, si t'han fet mal o si et sents controlada. No cal que tinguis proves i pots parlar al teu ritme.\n- Busca atenció per qualsevol lesió, encara que sembli lleu, i per dolor, sagnat o si notes menys moviments del nadó.\n- Una línia d'ajuda contra la violència domèstica pot escoltar-te i ajudar-te a pensar els passos següents.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- Cops al ventre, estrangulació o amenaces de mort.\n- Sagnat, pèrdua de líquid, dolor constant o que el nadó es mogui molt menys després d'haver rebut un cop.\n- La violència va a pitjor o s'ha fet servir una arma.\n- Tens por de tornar a casa, o penses a fer-te mal."
+    },
     "adenomyosis": {
       "title": "Adenomiosi",
       "aliases": [
@@ -20,6 +51,22 @@
       "deep": "Normalment el metge de capçalera et preguntarà per les regles i potser et palparà la panxa amb suavitat; és possible\nque et proposi una exploració interna, i pots demanar que t'atengui una metgessa o que algú et faci companyia. Una\necografia o una ressonància magnètica poden ajudar a detectar l'adenomiosi o a descartar altres causes.\n\nHi ha tractaments que poden ajudar amb els símptomes. Entre les opcions que un professional sanitari pot comentar\namb tu hi ha el DIU hormonal (SIU), que aprima el revestiment de l'úter i pot fer que les regles siguin més lleugeres\ni menys doloroses; altres anticonceptius hormonals, com la píndola combinada, la píndola només de progestagen o el\npegat; medicaments no hormonals per al sagnat abundant o el dolor; i, si res d'això no ajuda, la cirurgia. Com que\nels mètodes hormonals poden fer les regles més lleugeres o aturar-les, algunes persones prenen la píndola amb menys\ndescansos o sense cap: consulta «Prendre la píndola sense descansos».\n\nLa calor a la panxa, un aparell de TENS i els analgèsics habituals poden alleujar el dolor. Portar un registre\nsenzill del dolor, el sagnat i altres símptomes al llarg del temps t'ajuda a tu i al metge a veure com van les coses\ni si un tractament funciona.",
       "when_to_see_doctor": "Val la pena anar al metge de capçalera si:\n\n- les regles se't tornen més doloroses, més abundants o irregulars\n- les regles abundants t'afecten la vida, o fa temps que les tens\n- tens dolor durant les relacions sexuals\n- fa unes 3 setmanes que et notes inflada\n- sagnes entre regles o després de les relacions sexuals\n\nDemana una visita urgent, o contacta amb un metge de guàrdia, si el dolor pèlvic o de regla és fort o pitjor que de\ncostum i els analgèsics no t'han ajudat.",
       "red_flags": "- Demana ajuda mèdica **urgent** (contacta amb un metge o amb un **servei de guàrdia**, o truca al **{{emergency}}** / ves a urgències si és greu) si **sagnes tant que xopes una compresa o més cada hora durant unes quantes hores seguides**, o et notes **a punt de desmaiar-te, marejada o amb falta d'aire**. Poden ser signes que estàs perdent massa sang."
+    },
+    "after-sexual-assault": {
+      "title": "Després d'una agressió sexual",
+      "aliases": [
+        "després d'una agressió sexual",
+        "m'han violat",
+        "què fer després d'una violació",
+        "ajuda després d'una agressió sexual",
+        "centre de crisi per a víctimes de violació",
+        "exploració forense"
+      ],
+      "glance": "Si has patit una agressió sexual, no va ser culpa teva, i pots rebre atenció mèdica i suport ara o més endavant, denunciïs o no.",
+      "overview": "El que et va passar no va ser culpa teva. Hagis reaccionat com hagis reaccionat, i sigui qui sigui qui ho va fer, no vas fer res per merèixer-ho. Moltes persones es queden paralitzades, en silenci o sense poder moure's durant una agressió. És una resposta normal i automàtica del cos, no un consentiment.\n\nEn les primeres hores i dies, el primer pas és arribar a un lloc segur i, si pots, estar amb algú de confiança. No hi ha una manera correcta de sentir-se ni d'actuar. Pots anar al teu ritme, i ets tu qui decideix què passa després.\n\nAlgunes mesures de salut tenen un termini limitat, així que convé rebre atenció aviat si pots. Un metge, una infermera, un centre de salut sexual, les urgències o un servei especialitzat en agressions sexuals poden revisar i tractar qualsevol lesió, oferir-te anticoncepció d'emergència i proposar-te proves i tractament preventiu d'infeccions. El medicament que redueix el risc de contraure el VIH després de l'exposició només funciona si s'inicia ràpidament, així que pregunta-hi com més aviat millor. Si ja ha passat aquest termini, continua valent la pena buscar atenció i suport.",
+      "deep": "- **Proves sense haver de decidir.** Un servei especialitzat en agressions sexuals sovint pot prendre mostres forenses i conservar-les mentre decideixes si denuncies. Si pots, intenta no rentar-te ni canviar-te de roba abans, però si ja ho has fet també pots rebre ajuda.\n- **Suport.** Els serveis d'atenció a víctimes de violació i agressió sexual ofereixen suport gratuït i privat, i et poden acompanyar a les visites. No has d'explicar tots els detalls.\n- **Més endavant.** Els problemes per dormir, els records intrusius, l'ansietat o la sensació d'adormiment són habituals. Hi ha ajuda disponible setmanes, mesos o anys després.\n- **Seguretat en llegir això.** Si algú pot estar vigilant el teu telèfon o el teu compte, fes servir un dispositiu o un lloc segur.",
+      "when_to_see_doctor": "- Busca atenció tan aviat com puguis, idealment durant les primeres hores o dies, per a l'anticoncepció d'emergència, la prevenció del VIH, les proves d'infeccions i qualsevol lesió.\n- Un servei especialitzat en agressions sexuals pot encarregar-se de tot això en un sol lloc i conservar les proves si ho vols, sense necessitat de denunciar.\n- Contacta també més endavant amb un metge o una infermera si tens dolor, sagnat o por d'una infecció o d'un embaràs, o si el teu estat d'ànim o el teu son se'n ressenten.\n- Un servei de suport local o una línia d'ajuda pot escoltar-te a qualsevol hora, sense pressions.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- Un sagnat abundant, un dolor intens o lesions al cap, al coll o al ventre requereixen atenció urgent.\n- Et van estrangular, et van drogar o vas perdre el coneixement.\n- Sents que no pots mantenir-te a salvo o penses a fer-te mal.\n- La persona que et va agredir viu amb tu o sap on ets."
     },
     "alcohol-in-pregnancy": {
       "title": "Alcohol i embaràs",
@@ -300,6 +347,21 @@
       "when_to_see_doctor": "- Si et preocupa un infant, pots contactar amb els **serveis de protecció de la infància / serveis socials**, amb una **línia d'atenció específica per a la infància** o amb el **metge de capçalera, la infermera de pediatria o l'escola de l'infant** per demanar consell, de manera confidencial.\n- No estàs «exagerant» per preguntar. És millor comprovar-ho que esperar.",
       "red_flags": "- Si un infant està en **perill immediat** o greument ferit, contacta ara mateix amb els serveis d'emergència: **112** a la UE (inclosa Itàlia), **999** al Regne Unit, **911** als Estats Units i el Canadà."
     },
+    "children-and-domestic-abuse": {
+      "title": "Els infants i la violència domèstica",
+      "aliases": [
+        "infants i violència domèstica",
+        "els meus fills veuen violència a casa",
+        "el meu fill ha presenciat maltractament",
+        "protegir els meus fills del maltractament",
+        "ajudar el meu fill després del maltractament"
+      ],
+      "glance": "La violència a casa afecta els infants encara que no els agredeixin directament. No és culpa teva, i existeix suport per a tu i per a ells.",
+      "overview": "Els infants sovint s'adonen de més coses de les que els adults creuen. Viure entre crits, por o violència pot afectar com se senten i com es comporten, encara que mai no els peguin i fins i tot encara que estiguin adormits o fora de l'habitació. Alguns es tornen callats o ansiosos. Altres tenen problemes per dormir, s'enfaden amb facilitat o els costa a l'escola. D'altres semblen estar bé. Cada infant reacciona de manera diferent.\n\nSi ets mare i vius amb maltractament, pot ser que sentis culpa o por que et jutgin. Si us plau, sigues amable amb tu mateixa. La responsable és la persona que causa el mal, no tu. Demanar ajuda és una manera de protegir els teus fills, i molts serveis tenen com a objectiu donar suport a les famílies, no culpar les mares.\n\nEls infants i els joves també poden patir maltractament directe, i alguns són arrossegats o amenaçats per l'adult maltractador. Si t'amoïna que un infant pateixi dany directament, consulta l'article sobre el maltractament infantil.",
+      "deep": "Algunes coses ajuden els infants a recuperar-se.\n\n- **Un adult segur i estable:** Una persona afectuosa que els escolti i els cregui marca una gran diferència.\n- **Paraules sinceres i senzilles:** Digues-los que el que està passant no és culpa seva i que són els adults qui han de mantenir-los a salvo.\n- **Rutina i calma:** Les rutines conegudes, encara que siguin petites, donen seguretat.\n- **Suport per a ells:** En moltes zones hi ha serveis i terapeutes per a infants afectats per la violència domèstica, i les escoles també hi poden ajudar. Les línies d'ajuda infantils permeten als infants parlar de manera confidencial.\n\nVés amb compte amb el que s'explica als infants sobre un pla de seguretat, ja que els més petits ho poden repetir. Un servei de suport et pot assessorar sobre com implicar-los de manera segura.",
+      "when_to_see_doctor": "- Visita un metge, una infermera o un pediatre si el teu fill presenta canvis en el son, l'estat d'ànim, la conducta o la salut que t'amoïnin. T'hi poden ajudar i derivar-te a altres serveis.\n- Una línia d'ajuda contra la violència domèstica pot parlar amb tu de com mantenir a salvo els teus fills i a tu, de manera confidencial.\n- Una infermera escolar, un professor o una línia d'ajuda infantil poden donar suport directament a un infant.",
+      "red_flags": "- Si tu o els teus fills esteu en perill immediat, contacta amb {{emergency}}.\n- Amenaces de fer mal als teus fills o de treure-te'ls, o de matar-te.\n- Un infant ha patit dany o té por de tornar a casa.\n- Un infant mostra senyals d'un malestar greu o d'autolesió, o parla de voler desaparèixer.\n- S'utilitza els infants per passar missatges o espiar-te, o no et deixen estar amb ells."
+    },
     "coercive-control": {
       "title": "Control coercitiu",
       "aliases": [
@@ -499,6 +561,39 @@
       "when_to_see_doctor": "Contacta amb el teu metge de capçalera o amb un metge de seguida, o amb un farmacèutic si aquest servei existeix on vius, si:\n\n- creus que tens cistitis i estàs embarassada\n- ets un home, un nen o una persona gran\n- tens diabetis, el sistema immunitari debilitat o una sonda urinària\n- veus sang en l'orina\n- tens dolor al ventre baix o a l'esquena\n- els símptomes empitjoren ràpidament o no han millorat al cap d'un parell de dies\n- les infeccions tornen, per exemple dues en sis mesos\n\nEn alguns llocs, un farmacèutic pot avaluar i ajudar amb una infecció senzilla en dones adultes que no estan embarassades. Pregunta què hi ha disponible on vius.",
       "red_flags": "- Demana atenció mèdica urgent, a un metge fora d'horari o a urgències, si tens **febre alta, calfreds o dolor a l'esquena o al costat** juntament amb símptomes urinaris. Poden ser signes d'una infecció als ronyons.\n- Truca al **{{emergency}}** o ves a urgències si tu o algú amb qui ets està **confús, molt adormit o té dificultats per parlar**."
     },
+    "digital-abuse": {
+      "title": "Maltractament digital i vigilància del telèfon",
+      "aliases": [
+        "algú rastreja el meu telèfon",
+        "la meva parella llegeix els meus missatges",
+        "programari espia",
+        "rastrejador amagat",
+        "seguiment d'ubicació",
+        "spyware al mòbil",
+        "la meva parella em revisa el telèfon"
+      ],
+      "glance": "El maltractament digital consisteix a fer servir telèfons, comptes i rastrejadors per vigilar-te, controlar-te o espantar-te, i mai és culpa teva.",
+      "overview": "El maltractament digital vol dir que algú utilitza la tecnologia per vigilar-te o controlar-te. Pot consistir a llegir els teus missatges, conèixer les teves contrasenyes, seguir la teva ubicació o exigir veure el teu telèfon. També pot tractar-se d'un programa espia en un dispositiu o d'un petit rastrejador amagat en una bossa o en un cotxe.\n\nSovint passa dins d'una relació, o quan s'acaba. La vigilància és una forma de comportament controlador i pot formar part de l'assetjament persistent (stalking). Tu no el vas provocar, i no necessites proves que sigui \"prou greu\" per prendre-te'l seriosament.\n\nAlguns senyals són que la persona maltractadora sàpiga coses que mai no li has explicat, un telèfon que s'escalfa o perd bateria molt de pressa, o comptes compartits i una ubicació compartida que tu no vas triar. Cap d'aquests senyals demostra res per si sol, però junts val la pena fixar-s'hi.",
+      "deep": "- **Pensa en la teva seguretat abans d'actuar.** Si algú vigila el teu telèfon, pot veure una cerca o una aplicació nova. Per informar-te'n, fes servir un dispositiu al qual no tingui accés, com el telèfon d'una amiga o un ordinador públic.\n- **Eliminar un programa espia pot alertar la persona.** Si esborres una aplicació de vigilància o canvies una contrasenya, se'n pot adonar, i algunes persones reaccionen amb més ràbia o més control. Una línia d'ajuda contra la violència domèstica et pot ajudar a decidir quan i com fer-ho.\n- **Els petits passos poden ajudar.** Desactiva la ubicació compartida que no vas triar donar, revisa quins dispositius tenen la sessió iniciada als teus comptes i fes servir una adreça de correu nova que aquesta persona no conegui. Fes-ho només quan et sembli segur.\n- **Rastrejadors amagats.** Si creus que hi ha alguna cosa amagada entre les teves pertinences o al teu vehicle, un servei de suport local o la policia et poden ajudar a comprovar-ho.\n- **Guarda un registre.** Les dates i les captures de pantalla et poden ajudar més endavant. Desa-les en un lloc que l'altra persona no pugui veure.",
+      "when_to_see_doctor": "- Una línia d'ajuda contra la violència domèstica o un servei de suport local et pot ajudar a revisar els dispositius i a planificar passos segurs, sense pressions. Consulta l'article \"On trobar ajuda\".\n- Un metge de capçalera o un terapeuta et pot donar suport si la vigilància constant t'ha deixat ansiosa, sense dormir o en tensió.\n- Potser vols avisar la policia, al teu ritme. No ho has de decidir avui.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- Amenaces de fer-te mal a tu o a altres persones, o de compartir imatges privades.\n- Algú apareix on ets sense que ho hagis dit a ningú.\n- Ràbia o violència quan descobreix que has canviat una contrasenya o has esborrat una aplicació.\n- Una vigilància que empitjora després d'intentar deixar la relació.\n- Armes, estrangulació o violència que va en augment, o maltractament durant l'embaràs."
+    },
+    "drink-spiking": {
+      "title": "Submissió química en begudes",
+      "aliases": [
+        "submissió química",
+        "m'han posat alguna cosa a la beguda",
+        "beguda drogada",
+        "punxada",
+        "droga de la violació",
+        "algú ha posat alguna cosa al meu got"
+      ],
+      "glance": "Que et posin alcohol o una droga a la beguda, o t'injectin, sense que ho sàpigues, mai és culpa teva, i la prova depèn del temps.",
+      "overview": "Parlem de submissió química quan es posa una droga o alcohol addicional a la teva beguda, o se t'injecta alguna cosa, sense que ho sàpigues. És un delicte, i el responsable és qui ho fa, mai qui ho pateix.\n\nNo es pot saber mirant o ensumant una beguda. Els signes poden semblar els d'una borratxera forta: son o mareig sobtats, dificultat per caminar o parlar, nàusees, visió borrosa, confusió, al·lucinacions o llacunes de memòria. Si et notes molt més afectada del que explicaria l'alcohol que has pres, pren-t'ho seriosament. Una petita marca o un blau podrien indicar una punxada.\n\nSi et passa a tu o a una amiga, deixa de beure, digues-ho a algú de confiança o a un membre del personal, i vés a un lloc segur amb algú en qui confiïs. No te'n vagis sola ni amb algú a qui no coneixes bé. Queda't amb una amiga que es trobi malament i no la deixis sola.",
+      "deep": "- **Busca ajuda mèdica.** Si tu o una amiga esteu molt endormiscades, no es pot despertar, vomiteu, teniu dificultat per respirar o teniu al·lucinacions, busqueu ajuda urgent.\n- **Les proves depenen del temps.** Moltes drogues desapareixen del cos en qüestió d'hores o uns pocs dies, així que convé prendre una mostra d'orina o de sang com més aviat millor. Pot ser que a urgències no les facin de manera rutinària, així que pregunta qui se'n pot encarregar, per exemple la policia o un servei d'atenció a agressions sexuals.\n- **Si creus que et van agredir,** consulta l'article sobre l'atenció després d'una agressió sexual. Pots rebre atenció i conservar les proves sense denunciar.\n- **Punxada.** Renta la zona amb aigua i sabó, cobreix-la i demana consell mèdic ràpidament, ja que és possible que t'ofereixin un tractament preventiu.",
+      "when_to_see_doctor": "- Demana consell mèdic aviat si creus que et van posar alguna cosa, encara que et trobis millor.\n- Pregunta per una prova d'orina o de sang com més aviat millor, i per l'atenció que necessites si és possible que hagis patit una agressió sexual.\n- Visita un metge o una infermera si tens llacunes de memòria i et preocupa què va passar, o si temes lesions, una infecció o un embaràs.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- Estar molt endormiscada, no poder despertar-te o tenir una respiració lenta o difícil requereix ajuda d'emergència.\n- Convulsions, dolor al pit o batecs molt ràpids.\n- Una amiga que es desmaia o no pot caminar mai no s'ha de deixar sola.\n- Creus que et poden haver agredit mentre estaves drogada."
+    },
     "economic-abuse": {
       "title": "Violència econòmica",
       "aliases": [
@@ -547,6 +642,22 @@
       "deep": null,
       "when_to_see_doctor": "- Com que el temps compta, no esperis: a la farmàcia et poden donar la píndola d'emergència ràpidament, i en un centre de salut sexual o el metge de capçalera et poden col·locar el DIU.\n- L'anticoncepció d'emergència serveix per prevenir l'embaràs, no les infeccions. Si hi ha qualsevol possibilitat d'una infecció de transmissió sexual, en un centre de salut sexual t'aconsellaran sobre les proves.\n- Si després la regla se't retarda més d'uns quants dies, o és molt diferent del normal, val la pena fer-te un test d'embaràs i parlar amb un professional sanitari.",
       "red_flags": null
+    },
+    "emotional-abuse": {
+      "title": "Maltractament emocional",
+      "aliases": [
+        "la meva parella em menysprea constantment",
+        "manipulació psicològica",
+        "llei del gel",
+        "humiliada per la meva parella",
+        "em sento inútil en la meva relació",
+        "maltractament psicològic"
+      ],
+      "glance": "El maltractament emocional és un patró d'insults, humiliacions i manipulació que desgasta la teva confiança, i és un maltractament real.",
+      "overview": "El maltractament emocional és un patró de comportament que fa mal als teus sentiments, a la teva autoestima i a la teva percepció de la realitat. Pot manifestar-se com a insults constants, burles davant d'altres persones o culpar-te de tot. Altres formes són la llei del gel, les amenaces d'abandonar-te o la manipulació psicològica (\"gaslighting\" en anglès), és a dir, que et diguin que el que recordes o sents és erroni.\n\nTambé et pot aïllar, fent que les teves amistats i la teva família semblin enemics, o fent-te sentir que ningú més et voldria. Pot ser que no hi hagi marques, per la qual cosa és fàcil dubtar de tu mateixa. Tot i això, compta.\n\nEl control coercitiu és una idea relacionada però diferent. És un patró més ampli de control sobre la teva vida diària, com els diners, els moviments i els contactes. El maltractament emocional en pot formar part, però també pot donar-se per si sol.",
+      "deep": "Amb el temps, el maltractament emocional et pot deixar ansiosa, exhausta, avergonyida o insegura del teu propi criteri. Pot ser que et disculpis constantment, que vagis amb peus de plom o que perdis el contacte amb persones que estimes. Són reaccions normals davant d'una situació difícil. No són senyals de debilitat.\n\nSovint passa en cicles. A la crueltat li poden seguir l'afecte, les disculpes o les promeses, cosa que pot dificultar veure el patró. Esperar que les coses canviïn és humà.\n\nNo has de decidir res avui. Parlar amb algú format en això et pot ajudar a veure el patró amb claredat i a pensar què vols, al teu ritme. Si el teu telèfon pot estar vigilat, fes servir un dispositiu al qual aquesta persona no tingui accés.",
+      "when_to_see_doctor": "- Una línia d'ajuda contra la violència domèstica o un servei de suport local et pot escoltar sense jutjar-te i explicar-te les teves opcions. Consulta \"On trobar ajuda\".\n- Un metge de capçalera o un terapeuta et pot donar suport si tens l'ànim baix, ansietat, mal son o esgotament, i oferir-te un espai privat per parlar.\n- Una amiga de confiança també t'hi pot ajudar. No ho has d'explicar tot d'una vegada.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- Amenaces de matar-te, fer-te mal o treure't els fills.\n- Qualsevol violència física, estrangulació, o una parella que té armes.\n- Un maltractament que va a pitjor o és més freqüent, o que va començar o va augmentar durant l'embaràs.\n- Que t'impedeixin marxar, veure altres persones o rebre ajuda.\n- Pensaments de fer-te mal. Si us plau, contacta ara mateix amb {{emergency}} o amb algú de confiança."
     },
     "endometriosis": {
       "title": "Endometriosi",
@@ -610,6 +721,23 @@
       "deep": null,
       "when_to_see_doctor": "- Consulta la **llevadora** abans de començar un programa nou d'exercici aeròbic, o si tens algun problema de salut o alguna preocupació sobre l'embaràs.\n- **Para i demana consell** si et trobes malament, marejada o molt ofegada, o si tens qualsevol dolor, sagnat o contraccions mentre fas exercici.",
       "red_flags": null
+    },
+    "female-genital-mutilation": {
+      "title": "Mutilació genital femenina (MGF)",
+      "aliases": [
+        "MGF",
+        "ablació genital femenina",
+        "circumcisió femenina",
+        "em van tallar de petita",
+        "infibulació",
+        "desinfibulació",
+        "protegir la meva filla de la MGF"
+      ],
+      "glance": "La MGF és el tall o l'alteració dels genitals femenins per motius no mèdics. No té cap benefici per a la salut, i existeix suport proper i confidencial.",
+      "overview": "La mutilació genital femenina, també anomenada ablació genital femenina, consisteix a tallar, lesionar o alterar deliberadament els genitals femenins per motius que no són mèdics. L'Organització Mundial de la Salut la classifica en quatre tipus, des de l'extirpació d'una part del teixit genital extern fins a l'estrenyiment de l'obertura vaginal, passant per altres pràctiques perjudicials com les punxades o les cremades.\n\nMoltes dones que han patit MGF van ser tallades de petites, sovint per la família seguint una tradició. No és una cosa que tu vas triar i no en tens la culpa. Pot ser que sentis moltes coses al respecte, i totes són legítimes.\n\nLa MGF no té cap benefici per a la salut. Algunes dones tenen pocs problemes, mentre que unes altres conviuen amb dolor, teixit cicatricial, infeccions urinàries o vaginals, relacions sexuals doloroses o regles difícils. També pot afectar la salut mental, amb ansietat, estat d'ànim baix o malestar.",
+      "deep": "Si estàs embarassada o penses estar-ho, digues-ho a la teva llevadora o al teu metge. Molts serveis pregunten per la MGF amb delicadesa i sense jutjar, per poder planificar una atenció segura per a tu i per al teu nadó. La MGF pot augmentar la probabilitat de dificultats durant el part, i una bona planificació ajuda.\n\nUn petit procediment anomenat desinfibulació pot obrir el teixit cicatricial que estreny l'obertura vaginal. No restitueix el que es va extirpar, però pot alleujar el dolor, facilitar la micció i fer més segurs els exàmens i el part. Se sol fer en una clínica, idealment abans de l'embaràs, tot i que també es pot fer durant aquest.\n\nSi t'amoïna una filla o una altra nena, la pots protegir. Parla de manera confidencial amb un metge, una infermera o un servei de protecció de la infància. En molts llocs la MGF es considera una forma de maltractament infantil i un delicte. Les persones amb qui parlis hi són per protegir les nenes i donar suport a les famílies.",
+      "when_to_see_doctor": "- Visita un metge, una infermera o una llevadora si tens dolor, infeccions repetides, dificultat per orinar, relacions sexuals doloroses o malestar relacionat amb la MGF. En molts llocs hi ha clíniques especialitzades.\n- Digues-ho aviat a la teva llevadora o al teu metge al principi de l'embaràs perquè puguin planificar la teva atenció.\n- Si t'amoïna que una nena estigui en risc, un servei de protecció de la infància o una línia d'ajuda et pot assessorar de manera confidencial.",
+      "red_flags": "- Si estàs en perill immediat, o a una nena li van a fer el tall, contacta amb {{emergency}}.\n- Es porta una nena a l'estranger per a una cerimònia \"especial\" o un acte familiar.\n- Sagnat abundant, febre, dolor intens o impossibilitat d'orinar després de qualsevol tall.\n- Estàs embarassada, has patit MGF i no ho has dit al teu equip d'atenció.\n- Por sobtada, retraïment o dificultat per caminar o seure en una nena que acaba de tornar d'un viatge."
     },
     "fertile-window": {
       "title": "La finestra fèrtil",
@@ -719,6 +847,22 @@
       "deep": null,
       "when_to_see_doctor": "- Són indicacions generals, no una dieta estricta: si tens dubtes sobre què és segur per a tu, o una necessitat alimentària concreta, la **llevadora** te'n pot parlar.\n- Si has menjat alguna cosa de la llista d'«evitar», intenta no angoixar-te; comenta-ho a la llevadora si et preocupa o et trobes malament.",
       "red_flags": null
+    },
+    "forced-marriage": {
+      "title": "Matrimoni forçat",
+      "aliases": [
+        "matrimoni forçat",
+        "m'obliguen a casar-me",
+        "violència per honor",
+        "matrimoni concertat o forçat",
+        "em van portar a l'estranger per casar-me",
+        "la meva família m'obliga a casar-me"
+      ],
+      "glance": "Un matrimoni forçat és aquell al qual una de les persones, o les dues, no donen el seu lliure consentiment. És maltractament, i existeix ajuda confidencial.",
+      "overview": "En un matrimoni concertat, les famílies poden ajudar que dues persones es coneguin, però totes dues són lliures de dir que sí o que no. En un matrimoni forçat, una de les persones, o les dues, no hi estan d'acord, o se les pressiona, se les amenaça o se les fa sentir que no tenen elecció. La pressió pot venir de la família o de la comunitat, i pot incloure xantatge emocional, amenaces, violència o l'aïllament de les amistats.\n\nEl matrimoni forçat sovint està relacionat amb el maltractament per motius d'honor, en què es fa servir el mal per controlar algú en nom de la protecció de la reputació familiar. Això pot incloure que et vigilin, que no et deixin anar a l'escola o a la feina, o que t'amenacin per amb qui parles o a qui estimes.\n\nA algunes persones se les porta a l'estranger amb l'excusa d'unes \"vacances\" o d'un acte familiar i allà se les obliga a casar-se. Pot ser que tinguis por del que li passi a la teva família si dius que no. Aquesta por és real, i no és culpa teva. Voler triar la teva pròpia vida no és una traïció.",
+      "deep": "No has de decidir res avui. Les línies d'ajuda especialitzades en matrimoni forçat i maltractament per motius d'honor són confidencials, i entenen com n'és, de difícil, quan les persones que et pressionen són les que estimes.\n\n- **Si et poden portar a l'estranger:** Digues-ho a algú de confiança, com un professor, un metge, una infermera o una amiga, abans de viatjar. Demana-li que anoti la data i on vas.\n- **Guarda bé els teus documents:** El passaport, el document d'identitat i la partida de naixement són importants. Si pots, guarda'n còpies o fotos amb una persona de confiança fora de casa.\n- **Tingues una manera de contactar amb ajuda:** Desa el número d'un servei de suport en un lloc privat, i recorda que un telèfon o un compte poden estar vigilats.",
+      "when_to_see_doctor": "- Un metge, una infermera o una llevadora et pot escoltar de manera confidencial i posar-te en contacte amb serveis especialitzats. No et jutjaran.\n- Una línia d'ajuda sobre matrimoni forçat o violència domèstica pot parlar amb tu de les teves opcions, al teu ritme, i ajudar-te a planificar la teva seguretat.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- T'amenacen amb violència o amb la mort, o amb portar-te a l'estranger, si et neges.\n- T'han pres el passaport o els documents, o no et deixen sortir de casa.\n- Hi ha un viatge a l'estranger planejat i creus que t'obligaran a casar-te.\n- Ets menor de 18 anys i et pressionen perquè et casis."
     },
     "fsh": {
       "title": "Hormona fol·liculoestimulant (FSH)",
@@ -848,6 +992,22 @@
       "when_to_see_doctor": "- Accepta les invitacions al cribratge del coll uterí, i consulta el teu metge si no tens clar si et toca.\n- Pregunta al teu metge o al servei de salut escolar sobre la vacuna del VPH si no te l'has posat i no saps si hi tens dret.\n- Visita una clínica de salut sexual o el teu metge si notes bultes o creixements al voltant dels genitals o de l'anus.\n- Consulta un metge si tens sagnat entre regles, després de tenir relacions sexuals, o després de la menopausa, o secreció inusual.",
       "red_flags": null
     },
+    "image-based-abuse": {
+      "title": "Abús amb imatges i sextorsió",
+      "aliases": [
+        "algú ha compartit les meves fotos nua",
+        "m'amenacen amb filtrar les meves fotos",
+        "porno de venjança",
+        "deepfake meu",
+        "xantatge de sextorsió",
+        "fotos íntimes sense consentiment"
+      ],
+      "glance": "Compartir imatges íntimes sense consentiment, o amenaçar de fer-ho, és maltractament, i la culpa és només de qui ho fa.",
+      "overview": "L'abús amb imatges consisteix en el fet que es comparteixen, o s'amenaça de compartir, imatges o vídeos íntims sense el teu consentiment. Les imatges poden haver-se enviat amb confiança, haver-se pres sense que ho sabessis o ser falses. Les imatges editades o creades amb intel·ligència artificial, els \"deepfakes\", poden semblar reals encara que tu mai no hi hagis participat.\n\nLa sextorsió és quan algú amenaça de compartir imatges tret que li enviïs més imatges, diners o una altra cosa. Pot venir d'una parella, d'una exparella o d'un desconegut que has conegut per internet.\n\nEnviar una foto privada mai no va ser un error. El que està malament és compartir-la. No en tens la culpa i mereixes suport. Moltes persones senten vergonya, pànic o por. Són sentiments habituals, i existeix ajuda.",
+      "deep": "- **No paguis ni enviïs més.** Pagar rarament posa fi a les amenaces i sovint porta a més exigències.\n- **Guarda les proves.** Fes captures de pantalla dels missatges, els noms d'usuari, els enllaços i les dates abans que s'esborri res. Desa-les en un lloc privat.\n- **Talla el contacte si pots.** Pots bloquejar la persona després d'haver desat les proves. Fes-ho només quan et sembli segur.\n- **Denuncia-ho a la plataforma.** La majoria de serveis tenen una manera de denunciar imatges íntimes compartides sense consentiment i de demanar que es retirin. Els serveis de suport t'hi poden ajudar.\n- **Ho pots explicar a algú.** Una amiga de confiança, una línia d'ajuda o la policia et poden ajudar. Tu tries el ritme.\n- **Vés amb compte amb qui pot veure el teu telèfon.** Si la persona controla o vigila els teus dispositius, informa't-en en un lloc segur.",
+      "when_to_see_doctor": "- Un servei de suport contra la violència domèstica o sexual et pot orientar sobre la retirada de les imatges, les proves i la denúncia, de manera gratuïta i confidencial.\n- Un metge de capçalera o un terapeuta t'ajudarà si això ha afectat el teu son, el teu estat d'ànim o la teva sensació de seguretat.\n- Pots denunciar-ho a la policia. És decisió teva, i pots demanar suport abans.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- Amenaces de fer-te mal, o de compartir les imatges amb la teva família, la feina o l'escola.\n- Exigències de diners o de més imatges que no deixen de créixer.\n- Pensaments de fer-te mal. Si us plau, contacta ara mateix amb {{emergency}} o amb algú de confiança.\n- La persona és una parella o exparella que a més és violenta, t'assetja o et controla.\n- Estàs embarassada, o a les imatges hi apareix una persona menor de 18 anys."
+    },
     "iron-deficiency-anaemia": {
       "title": "Anèmia per falta de ferro",
       "aliases": [
@@ -863,6 +1023,22 @@
       "deep": "El metge normalment preguntarà per les regles, la dieta i l'historial de salut, i demanarà un anàlisi de sang anomenat hemograma complet, que mesura els glòbuls vermells. Si la causa no és clara, pot buscar sang oculta en una mostra de femta o derivar-te a un especialista. Si la causa són les regles abundants, tractar-les pot ajudar, per això menciona com d'abundants són.\n\nSense tractar, l'anèmia pot sobrecarregar el cor i, durant l'embaràs, pot augmentar els riscos al voltant del part, per això val la pena fer-se una revisió.",
       "when_to_see_doctor": "Demana cita no urgent amb el teu metge de capçalera si sovint et sents cansada, amb falta d'alè o pàl·lida, sobretot si tens les regles abundants o estàs embarassada o planeges un embaràs. Per favor, no comencis a prendre suplements de ferro pel teu compte abans de fer-te la prova, perquè un metge pot comprovar què hi ha realment darrere dels símptomes.",
       "red_flags": "- Demana atenció mèdica urgent, a un metge fora d'horari o a urgències, si tens **dolor al pit, desmais o falta d'alè severa**. Truca al **{{emergency}}** si és greu."
+    },
+    "leaving-an-abusive-relationship": {
+      "title": "Deixar una relació de maltractament",
+      "aliases": [
+        "deixar una relació de maltractament",
+        "com deixar la meva parella",
+        "marxar amb seguretat",
+        "planificar la meva marxa",
+        "després de deixar el maltractament",
+        "no estic preparada per marxar"
+      ],
+      "glance": "Marxar és un pas important i és decisió teva. Planificar-ho amb un servei especialitzat ho pot fer més segur, i no passa res si encara no estàs preparada.",
+      "overview": "Moltes persones es queden, o tornen, per motius que tenen sentit: l'amor, la por, els diners, els fills, l'habitatge o l'esperança que les coses canviïn. Necessitar temps no és una debilitat, i mai és culpa teva. Ets tu qui decideix si marxes i quan, i ningú t'hauria de pressionar.\n\nConvé saber que el moment en què marxes, i just després, pot ser el més perillós. Una parella maltractadora pot sentir que perd el control i tornar-se més amenaçadora. Això no és un motiu per sentir-te atrapada. És un motiu per planificar-ho amb persones que s'hi dediquen cada dia.\n\nServeis com les línies d'ajuda contra la violència domèstica poden parlar de la teva situació de manera confidencial, sense pressionar-te perquè actuïs. Vés amb compte a qui ho expliques, perquè aquesta persona no s'assabenti d'on vas.",
+      "deep": "Si decideixes marxar, els petits passos poden ajudar. Consulta també l'article sobre com fer un pla de seguretat.\n\n- **Documents:** Passaports, documents d'identitat, partides de naixement, dades bancàries i de prestacions. Guarda'n còpies o fotos amb algú de confiança.\n- **Diners:** Si pots, aparta una mica d'efectiu o obre un compte que aquesta persona no pugui veure.\n- **Una bossa:** Tingues l'essencial preparat en un lloc segur: medicaments, claus, carregador, roba i coses per als nens.\n- **Fills:** Pensa on aniran i què els diràs. Un servei de suport et pot assessorar sobre com mantenir-los a salvo.\n- **Telèfons i comptes:** Tots dos poden estar vigilats. Fes servir un dispositiu segur quan puguis i pensa en les ubicacions i els comptes que compartiu.\n\nSi no estàs preparada, tot i així pots fer un pla discret, o simplement tenir a mà un número per quan ho estiguis.",
+      "when_to_see_doctor": "- Un metge o una infermera pot deixar constància de les lesions, tractar la teva salut i posar-te en contacte amb serveis especialitzats.\n- Una línia d'ajuda contra la violència domèstica et pot ajudar a planificar, a trobar un allotjament segur i a entendre les teves opcions al teu propi ritme.\n- Visita un metge o un terapeuta si et sents decaiguda, ansiosa o et costa dormir, durant la separació o després.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- Amenaces de matar-te, de matar els teus fills o de suïcidar-se si marxes.\n- Estrangulació, armes o una violència que va a pitjor.\n- Que et segueixin, et vigilin o et contactin una vegada i una altra després de marxar.\n- Estàs embarassada, o acabes de tenir un nadó, i el maltractament va en augment."
     },
     "lh": {
       "title": "Hormona luteïnitzant (LH)",
@@ -1034,6 +1210,39 @@
       "deep": null,
       "when_to_see_doctor": "Contacta amb la llevadora, el metge de capçalera o un metge de guàrdia si:\n\n- no pots retenir cap aliment ni beguda (ho vomites tot) durant 24 hores\n- tens l'orina molt fosca, o no fas pipí durant més de 8 hores\n- et notes molt dèbil, marejada o a punt de desmaiar-te quan t'aixeques\n- tens dolor de panxa, febre o vomites sang\n- estàs perdent pes",
       "red_flags": "- No poder retenir els líquids (vomitar tot el que beus), amb l'orina molt fosca o sense orinar, pot voler dir que t'estàs deshidratant (nàusees greus de l'embaràs): **contacta amb la llevadora, el metge de capçalera o un metge de guàrdia el mateix dia**, perquè potser necessites tractament per evitar que empitjori."
+    },
+    "online-dating-safety": {
+      "title": "Seguretat en conèixer gent per internet",
+      "aliases": [
+        "és segura la meva cita",
+        "estafa amorosa",
+        "catfishing",
+        "quedar amb algú d'una aplicació de cites",
+        "senyals d'alerta en lligar per internet",
+        "algú em demana diners per internet"
+      ],
+      "glance": "Conèixer gent per internet pot ser una cosa bonica, i uns quants hàbits senzills et poden ajudar a estar segura i a mantenir el control.",
+      "overview": "Moltes bones relacions comencen per internet. Uns quants hàbits la fan més segura, i res d'això vol dir que hagis de desconfiar de tothom. Tens dret a anar a poc a poc, a canviar d'opinió i a marxar en qualsevol moment.\n\nAlguns senyals d'alerta als xats són algú que va molt de pressa, que diu \"t'estimo\" al cap de pocs dies o que evita les videotrucades. Altres són les històries incoherents, la pressió per passar a una altra aplicació i les històries tristes que acaben en una petició de diners. Una estafa amorosa primer genera confiança i després demana ajuda amb diners. Els sentiments reals no són un motiu per enviar-ne.\n\nLa pressió, la culpa o la ràbia quan dius que no també són senyals. Els teus límits són motiu suficient.",
+      "deep": "- **Pren-te el teu temps en línia.** Una videotrucada abans de quedar pot ajudar a comprovar si la persona és qui diu que és.\n- **Mantén en privat les dades privades.** Espera abans de compartir la teva adreça, el teu lloc de treball o la teva rutina diària. Vés amb compte amb les fotos íntimes, que es poden fer servir indegudament.\n- **Queda en un lloc públic.** Tria un lloc concorregut i organitza tu mateixa com anar-hi i tornar.\n- **Digues-ho a una amiga.** Explica-li amb qui quedes, on i quan, i acordeu una hora per posar-vos en contacte. Si vols, comparteix amb ella la teva ubicació en directe.\n- **Confia en el teu instint.** Si alguna cosa no et quadra, pots marxar. No has de donar explicacions.\n- **Cuida la teva beguda i les teves coses.** Estigues-hi atenta, i si et trobes malament o et notes estranya i amb son, demana ajuda.\n- **No enviïs mai diners** a algú que no has conegut en persona.",
+      "when_to_see_doctor": "- Una línia d'ajuda o un servei de suport local et pot escoltar si una cita o un contacte en línia t'ha fet sentir insegura, pressionada o controlada.\n- Un metge de capçalera o un centre de salut sexual et pot donar suport després d'una experiència no desitjada, quan et sentis preparada.\n- Si t'han estafat, un banc i la policia et poden assessorar. No és culpa teva.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- Algú que t'amenaça, et segueix o apareix sense haver estat convidat.\n- Amenaces de compartir les teves fotos, o exigències de més.\n- Peticions de diners, o pressió per mantenir la relació en secret davant les teves amistats.\n- Ràbia, gelosia o comportament controlador que creixen ràpidament.\n- Contacte sexual al qual no vas donar el teu consentiment. Consulta els articles sobre el consentiment i la violència sexual."
+    },
+    "online-harassment": {
+      "title": "Assetjament en línia i trolls",
+      "aliases": [
+        "m'ataquen a internet",
+        "em fan troleig",
+        "doxxing",
+        "amenaces en línia",
+        "atac massiu a les xarxes socials",
+        "assetjament a les xarxes socials",
+        "algú ha publicat la meva adreça"
+      ],
+      "glance": "L'assetjament en línia és un contacte repetit, no desitjat o amenaçador que no has d'aguantar.",
+      "overview": "L'assetjament en línia inclou insults, amenaces, troleig i missatges que continuen arribant després de demanar que parin. També pot incloure el doxxing, que és publicar la teva adreça, el teu lloc de treball o altres dades privades. Un atac massiu és quan moltes persones ataquen una sola persona alhora.\n\nPot semblar irreal perquè passa en una pantalla, però els efectes són reals. Pot ser que et sentis ansiosa, avergonyida, enutjada o insegura, i que et costi dormir o desconnectar. No és culpa teva, i no vas fer res per merèixer-ho.\n\nTens dret a protegir la teva tranquil·litat. No has de respondre, donar explicacions ni continuar connectada.",
+      "deep": "- **No hi entris.** Respondre sol alimentar-ho. Silenciar, bloquejar i restringir són maneres de recuperar el control.\n- **Guarda primer un registre.** Fes captures de pantalla amb les dates i els noms d'usuari abans de bloquejar o esborrar.\n- **Denuncia-ho.** La majoria de plataformes permeten denunciar amenaces i assetjament. El doxxing i les amenaces també es poden denunciar a la policia.\n- **Reforça la teva privadesa.** Posa els teus comptes en privat, treu dades personals, desactiva les etiquetes d'ubicació i revisa quines aplicacions poden veure la teva informació. Fes servir una contrasenya nova i segura i la verificació en dos passos.\n- **Cuida't.** Fes pauses, demana a algú de confiança que miri els missatges per tu i parleu-ne. El teu benestar importa més que qualsevol compte.\n- **Pensa en qui pot ser.** Si podria ser una parella o exparella, consulta els articles sobre l'assetjament persistent (stalking) i el maltractament digital.",
+      "when_to_see_doctor": "- Un metge de capçalera o un terapeuta et pot ajudar si l'assetjament afecta el teu son, el teu estat d'ànim, la teva gana o la teva sensació de seguretat.\n- Una línia d'ajuda o un servei de suport local pot parlar amb tu de les teves opcions, al teu ritme.\n- La policia et pot assessorar si t'han amenaçat o si s'ha compartit la teva adreça.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- Amenaces de mort, de fer mal a tu o a la teva família, o d'anar a casa teva.\n- S'han compartit la teva adreça, el teu lloc de treball o l'escola dels teus fills.\n- Un patró que suggereix que és algú conegut, com una parella o exparella.\n- Sensació de desesperança o pensaments de fer-te mal.\n- S'han compartit o s'amenaça de compartir imatges íntimes, o hi ha maltractament durant l'embaràs."
     },
     "ovarian-cysts": {
       "title": "Quists d'ovari",
@@ -1387,6 +1596,22 @@
       "when_to_see_doctor": "- El teu metge de capçalera, la llevadora o la infermera comunitària poden ajudar amb qualsevol preocupació física o emocional després del part. No cal que esperis la revisió.\n- Explica'ls si tens febre, sagnat que es fa més abundant o té una olor inusual, dolor al ventre que empitjora, o dolor creixent entre la vagina i l'anus. Poden ser signes d'infecció.\n- Explica'ls si et sents baixa d'ànim, ansiosa o incapaç de fer front, o si els sentiments no milloren al cap d'unes dues setmanes.\n- Si la separació dels músculs del ventre encara es nota clarament cap a les vuit setmanes, pregunta al teu metge de capçalera, que pot derivar-te a un fisioterapeuta.",
       "red_flags": "- Sagnat sobtat i molt abundant, o sensació de desmai, marejos o cor que batega fort: truca al {{emergency}} o ves a urgències.\n- Si tens pensaments de fer-te mal a tu o al teu nadó, demana ajuda de seguida: truca al {{emergency}} o ves a urgències."
     },
+    "reproductive-coercion": {
+      "title": "Coerció reproductiva",
+      "aliases": [
+        "coerció reproductiva",
+        "la meva parella sabota els meus anticonceptius",
+        "pressió perquè em quedi embarassada",
+        "m'obliguen a tenir un nadó",
+        "avortament forçat",
+        "m'amaga les pastilles"
+      ],
+      "glance": "La coerció reproductiva és controlar les teves decisions sobre anticoncepció o embaràs amb pressions o enganys; és maltractament i mai és culpa teva.",
+      "overview": "La coerció reproductiva consisteix en el fet que algú interfereix en les teves decisions sobre l'embaràs i l'anticoncepció. Pot passar amb altres formes de violència o sense. Les decisions sobre el teu cos, el sexe i si vols tenir un fill, i quan, et pertanyen a tu.\n\nPot consistir a amagar o llençar les teves pastilles, manipular els preservatius, treure't un pegat, un anell o un DIU, o negar-se a fer servir protecció. També pot ser una pressió constant perquè et quedis embarassada, amb amenaces o promeses si no ho fas, o pressió o força perquè interrompis un embaràs o el continuïs. A algunes persones se'ls impedeix anar al metge o accedir a l'anticoncepció.\n\nPot ser que et sentis atrapada, angoixada o dubtis que això \"compti\". Compta. És una forma reconeguda de control coercitiu i pot provocar embarassos no desitjats, infeccions i danys per a la teva salut i el teu benestar.",
+      "deep": "- **Parla en privat amb un professional sanitari.** Demana que t'atenguin sola. Pots dir que vols parlar de mètodes anticonceptius que a altres persones els costi detectar o manipular.\n- **Opcions que et pot plantejar un professional.** Mètodes que no depenen d'una acció diària o que altres persones no poden veure ni retirar fàcilment, com un implant, una injecció o un dispositiu intrauterí (de coure o hormonal), juntament amb l'anticoncepció d'emergència si la necessites. Quin et convé depèn de la teva salut.\n- **Pensa en la teva seguretat.** Una parella que ho descobreixi pot reaccionar malament. Un servei de suport et pot ajudar a planificar-ho.\n- **Seguretat en llegir això.** Un telèfon, una aplicació o un compte poden estar vigilats, així que fes servir un dispositiu segur si pots.",
+      "when_to_see_doctor": "- Visita un metge o una infermera, sola si és possible, per parlar d'una anticoncepció privada i difícil de manipular.\n- Busca atenció aviat si has tingut relacions sense protecció i et preocupa un embaràs o una infecció, o si estàs embarassada i et sents pressionada en un sentit o en l'altre.\n- Un servei de suport local o una línia d'ajuda contra la violència domèstica pot parlar-ne amb tu sense pressionar-te.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- Amenaces, violència o càstigs relacionats amb l'embaràs o l'anticoncepció.\n- Que t'impedeixin accedir a l'atenció sanitària o et tanquin.\n- Una violència que va a pitjor, o una parella que amenaça de fer-te mal o matar-te.\n- Estàs embarassada i tens por del que pugui fer la teva parella."
+    },
     "respect-not-control": {
       "title": "Respecte, no control",
       "aliases": [
@@ -1498,6 +1723,22 @@
       "deep": null,
       "when_to_see_doctor": "- Visita el teu metge de capçalera si un canvi en el desig et preocupa, o si ha vingut acompanyat de dolor, sequedat o estat d'ànim baix.\n- Comenta-ho si creus que hi pot tenir a veure un medicament o l'anticonceptiu. No deixis un medicament pel teu compte; un metge pot comentar les opcions.\n- Demana consell si el desig no ha tornat al nivell habitual bastant temps després d'haver tingut un nadó.\n- Un metge pot mirar possibles causes i pot suggerir una teràpia de parla amb algú format en dificultats sexuals (de vegades anomenada teràpia psicosexual). Els terminis d'espera als serveis especialitzats poden ser llargs, per això val la pena demanar-ho aviat.",
       "red_flags": null
+    },
+    "sexual-harassment": {
+      "title": "Assetjament sexual",
+      "aliases": [
+        "assetjament sexual",
+        "comentaris sexuals no desitjats",
+        "assetjament a la feina",
+        "assetjament al carrer",
+        "assetjament sexual en línia",
+        "tocaments"
+      ],
+      "glance": "L'assetjament sexual és una atenció o un comportament sexual no desitjat que et fa sentir incòmoda o insegura; mai és culpa teva i pots buscar suport.",
+      "overview": "L'assetjament sexual és un comportament sexual no desitjat. Poden ser comentaris sobre el teu cos, bromes, invitacions repetides, missatges o imatges no desitjats, mirades fixes, que et segueixin, que et toquin o que et pressionin per obtenir favors sexuals. No depèn de la intenció: si no ho desitges i t'afecta, compta.\n\nPot passar a la feina, al carrer o al transport, a l'escola o a la universitat, en l'àmbit sanitari o esportiu i a internet. La persona pot ser un company, un cap, un professor, un desconegut o algú que coneixes. És un comportament de l'altra persona, mai una cosa que hagis provocat per la teva roba, el teu to o la teva simpatia.\n\nL'assetjament et pot desgastar. Pot ser que et sentis ansiosa, avergonyida, enutjada o en tensió, o que vulguis evitar certs llocs o persones. Aquestes reaccions són normals. Els tocaments sexuals no desitjats són una forma de violència sexual, així que consulta l'article relacionat si és el teu cas.",
+      "deep": "- **Guarda un registre.** Anota la data, l'hora, el lloc, què es va dir o es va fer i qui ho va veure. Desa els missatges i les captures de pantalla en un lloc segur, lluny d'un telèfon o d'un compte que altres puguin veure.\n- **A qui acudir.** A la feina, a l'escola o a la universitat, sovint pots acudir a un responsable, a recursos humans, a un sindicat o a un servei d'estudiants, o a una persona de confiança. Fora d'aquests àmbits, et poden ajudar un servei de suport local, un centre d'assessorament jurídic o la policia.\n- **Al teu ritme.** Pots dir que no, marxar, demanar que parin o explicar-ho a algú. No t'has d'enfrontar a ningú, i no necessites proves per demanar suport.",
+      "when_to_see_doctor": "- Parla amb un metge, una infermera o un psicòleg si l'assetjament afecta el teu son, el teu estat d'ànim o la teva salut, o si et sents ansiosa o decaiguda.\n- Un metge pot tractar qualsevol lesió i orientar-te cap a suport especialitzat.\n- Una línia d'ajuda o un servei de suport local pot parlar amb tu de les opcions de manera confidencial.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- Tocaments no desitjats, que t'arraconin o et segueixin, o amenaces.\n- El comportament va a més o la persona sap on vius.\n- Et sents insegura a la feina o a l'escola, o penses a fer-te mal.\n- Et pressionen per tenir sexe a canvi d'una feina, una nota o un favor."
     },
     "sexual-violence": {
       "title": "Violència sexual i consentiment",
@@ -1648,6 +1889,22 @@
       "when_to_see_doctor": "- Contacta **immediatament amb la llevadora o la unitat de maternitat**, a qualsevol hora, de dia o de nit, si el teu **nadó es mou menys que de costum o notes que els seus moviments són diferents.** No esperis mai a veure si passa; fer-te revisar és exactament el que cal fer, i mai no és cap molèstia.\n- Després d'una pèrdua, les llevadores especialitzades i els equips de suport al dol hi són per a tu: per a les decisions, els passos pràctics i el dol. No has d'afrontar res d'això sola, i hi ha grups de suport per a la pèrdua d'un nadó durant tot el temps que els necessitis.",
       "red_flags": null
     },
+    "strangulation": {
+      "title": "Estrangulació i ofegament per part de la parella",
+      "aliases": [
+        "estrangulació",
+        "ofegament per la parella",
+        "la meva parella em va posar les mans al coll",
+        "estrangulació no mortal",
+        "mans al voltant de la meva gola",
+        "m'han estrangulat"
+      ],
+      "glance": "Que una parella t'estrangui o t'estrenyi el coll és un senyal de perill greu i requereix atenció mèdica urgent encara que et trobis bé.",
+      "overview": "Estrangular vol dir fer pressió sobre el coll de manera que es bloqueja la respiració o el flux de sang. De vegades la parella en diu ofegar, i pot passar durant una discussió o durant el sexe. Si te'l van fer sense el teu consentiment lliure, és violència i mai és culpa teva.\n\nÉs un dels senyals més clars d'un perjudici greu en el futur. Les investigacions han trobat que les dones que han estat estrangulades per la parella tenen un risc molt més alt de ser assassinades per ella més endavant. Això no vol dir que et passarà a tu. Vol dir que és un moment per prendre-s'ho seriosament, explicar-ho a algú i buscar suport.\n\nMoltes persones gairebé no tenen marques després, o no en tenen cap, i per això pot semblar poca cosa. Pot ser que al principi et trobis bé i empitjoris hores o dies més tard, perquè la inflamació o el dany a l'interior del coll poden desenvolupar-se a poc a poc.",
+      "deep": "- **Símptomes als quals cal prestar atenció.** Veu ronca o canviada, dolor o dificultat per empassar, dificultat per respirar, tos, mareig, confusió, mal de cap, canvis en la visió, llacunes de memòria, la sensació de \"veure estrelles\" o perdre el control de la bufeta. Poden aparèixer marques, blaus o punts vermells a la cara o al coll.\n- **Per què necessita atenció.** La lesió pot afectar els vasos sanguinis, les vies respiratòries i el cervell, fins i tot sense signes visibles. Un professional sanitari pot examinar-te; digues-li clarament que et van estrangular.\n- **Seguretat.** Un servei de suport et pot ajudar a pensar com estar més segura, al teu ritme, incloent-hi un pla de seguretat. Si el teu telèfon o el teu compte poden estar vigilats, fes servir un dispositiu segur.",
+      "when_to_see_doctor": "- Busca atenció mèdica urgent després de qualsevol estrangulació, encara que et trobis bé o hagi estat breu, i fins i tot si et vas desmaiar.\n- Explica al metge exactament què va passar. Pots demanar atenció sense denunciar res.\n- Torna-hi de seguida si els símptomes apareixen o empitjoren més tard.\n- Una línia d'ajuda contra la violència domèstica pot escoltar-te i ajudar-te a planificar els passos següents.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- Dificultat per respirar o empassar, respiració sorollosa, veu molt ronca o perduda, o inflor al coll.\n- Confusió, mal de cap intens, desmais, convulsions, debilitat o canvis en la visió.\n- Estàs embarassada o et vas desmaiar.\n- Ha passat més d'una vegada, o la persona t'ha amenaçat de mort."
+    },
     "stress-and-your-periods": {
       "title": "Estrès, vida i regla",
       "aliases": [
@@ -1776,6 +2033,23 @@
       "deep": "Els signes que apunten a una tiroide poc activa solen aparèixer a poc a poc: sentir-se molt cansada, tenir fred, augmentar de pes, restrenyiment, estat d'ànim baix, pell i cabells secs, caiguda del cabell, dificultat per concentrar-se i veu ronca.\n\nEls signes que apunten a una tiroide molt activa inclouen sentir-se nerviosa, ansiosa o irritable, problemes per dormir, sentir calor, suar, tremolor a les mans, batecs ràpids o irregulars, i perdre pes sense proposar-s'ho.\n\nMolts d'aquests símptomes poden tenir altres causes, per la qual cosa no permeten saber per si sols què passa. Un metge pot preguntar pels símptomes i comprovar la tiroide amb una anàlisi de sang. Si es troba una afecció de tiroide, un metge pot parlar amb tu de les opcions de tractament. Si estàs embarassada o planeges un embaràs, val la pena dir-ho especialment, perquè els nivells de tiroide són importants per a l'embaràs i poden necessitar un control més estret.\n\nAlgunes afeccions de tiroide són autoimmunes, cosa que vol dir que les defenses del cos ataquen la glàndula per error. En algunes persones els ovaris poden veure's afectats d'una manera semblant, i és un dels motius pels quals els metges miren el quadre complet.",
       "when_to_see_doctor": "Val la pena anar al metge de capçalera si:\n\n- les regles s'han tornat clarament més abundants, més lleugeres, irregulars, o s'han aturat, i no saps per què\n- et costa quedar-te embarassada\n- tens diversos símptomes de tiroide alhora, com un cansament inusual, sensació de fred o de calor, canvis de pes, estat d'ànim baix o ansietat, o batecs accelerats\n- notes inflor a la part davantera del coll\n- tens una afecció de tiroide coneguda i estàs embarassada o planeges estar-ho",
       "red_flags": "- Demana atenció mèdica **urgent** (truca al **{{emergency}}** o ves a urgències) si tens **batecs molt ràpids o irregulars amb dolor al pit o dificultat per respirar**, o et sents **extremadament malament, confusa o adormida** tenint una afecció de tiroide."
+    },
+    "trafficking-and-exploitation": {
+      "title": "Tràfic i explotació",
+      "aliases": [
+        "tràfic de persones",
+        "víctima de tràfic",
+        "treball forçat",
+        "explotació sexual",
+        "servitud per deutes",
+        "el meu empresari m'ha pres el passaport",
+        "esclavitud moderna"
+      ],
+      "glance": "El tràfic és quan algú és controlat i utilitzat amb afany de lucre mitjançant la força, les amenaces o l'engany. Hi ha ajuda, i mai és culpa teva.",
+      "overview": "El tràfic i l'explotació volen dir que una altra persona trasllada, reté o controla algú en benefici propi. Les dones, els infants i els homes poden ser víctimes de tràfic amb finalitats d'explotació sexual, treball forçat o servitud domèstica. Pot començar amb la promesa d'una feina, d'una relació o d'una vida millor, i després canviar.\n\nAlguns senyals són que et treguin el passaport o els documents, que et diguin que tens un deute que mai podràs pagar, que t'amenacin o et vigilin, no ser lliure de marxar ni de contactar amb la teva família, o que t'obliguin a treballar o a tenir sexe contra la teva voluntat. Pot ser que et diguin que t'arrestaran o t'expulsaran si demanes ajuda. Són tàctiques de control.\n\nNo en tens la culpa, encara que al principi hi accedissis o encara que no et tinguessin tancada físicament. Sigui quina sigui la teva situació migratòria, els serveis de suport et poden assessorar sobre les teves opcions i els teus drets, i no has de decidir res de seguida.",
+      "deep": "Algunes persones no es veuen a si mateixes com a víctimes de tràfic perquè no van ser segrestades. El que importa és si et forcen, t'enganyen o et controlen.\n\n- **Si pots, demana ajuda de manera segura.** Una línia d'ajuda o un servei de suport pot parlar amb tu de manera confidencial i en molts idiomes.\n- **Vés amb compte amb el teu telèfon.** Pot estar vigilat.\n- **L'atenció sanitària és per a tu.** Un metge, una infermera o una clínica et poden atendre de manera confidencial i posar-te en contacte amb suport.\n\nSi t'amoïna una altra persona, pots explicar a una línia d'ajuda o a un professional sanitari el que has observat.",
+      "when_to_see_doctor": "- Visita de manera confidencial un metge o una infermera si tens lesions, un embaràs, infeccions, o si et trobes malament o molt espantada. Et poden posar en contacte amb serveis especialitzats.\n- Una línia d'ajuda o un servei de suport et pot explicar els teus drets i les teves opcions. Els serveis de suport et poden assessorar sobre la teva situació legal i la teva seguretat.\n- El suport psicològic pot ajudar amb els efectes de l'explotació en la salut mental.",
+      "red_flags": "- Si estàs en perill immediat, contacta amb {{emergency}}.\n- T'han pres els documents, o no pots sortir del lloc on vius o treballes.\n- T'obliguen a treballar o a tenir sexe contra la teva voluntat, o a pagar un deute que no deixa de créixer.\n- T'amenacen a tu o amenacen la teva família.\n- Violència, portes tancades amb clau o algú que controla tots els teus contactes amb altres persones."
     },
     "twin-pregnancy": {
       "title": "Embaràs de bessons i múltiple",

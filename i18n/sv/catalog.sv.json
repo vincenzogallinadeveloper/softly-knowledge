@@ -7,6 +7,37 @@
     "partial": false
   },
   "atoms": {
+    "abuse-in-lgbtq-relationships": {
+      "title": "Våld i hbtq+-relationer",
+      "aliases": [
+        "våld i samkönade relationer",
+        "hbtq våld i nära relation",
+        "hotad med att bli outad",
+        "våldsam flickvän",
+        "våldsam queer partner",
+        "våld i en homosexuell relation"
+      ],
+      "glance": "Våld kan förekomma i alla relationer, även samkönade och queera. Det är aldrig ditt fel, och stöd finns för alla.",
+      "overview": "Våld kan förekomma i alla relationer, oavsett kön eller sexuell läggning hos dem som ingår i dem. Det kan vara fysiskt, sexuellt, psykiskt eller kontrollerande, och det handlar om makt, inte om vem någon är.\n\nI samkönade och queera relationer kan det finnas extra påfrestningar som gör det svårare att se eller prata om. Du kanske oroar dig för att inte bli trodd, eller för att folk ska tro att våld \"inte kan hända\" mellan två kvinnor eller mellan personer av samma kön. Du kanske fruktar att det kastar dåligt ljus på din gemenskap. Inget av detta gör det mindre verkligt.\n\nVissa metoder är specifika. En partner kan hota att \"outa\" dig för familj, arbetsplats eller vänner. Hen kan säga att ingen kommer att hjälpa dig på grund av vem du är. Hen kan skära av dig från din gemenskap eller använda din könsidentitet eller sexuella läggning för att förnedra dig. Hen kan kontrollera din sjukvård eller dina hormoner. Detta är former av våld och kontroll.",
+      "deep": "Du förtjänar respekt och trygghet oavsett vem du älskar. Vissa hjälplinjer och tjänster drivs av och för hbtq+-personer, och många allmänna tjänster välkomnar alla. Du kan fråga om en tjänst är hbtq+-vänlig innan du delar detaljer.\n\n- **Du behöver inte vara öppen** för att be om hjälp. En bra tjänst respekterar din integritet.\n- **En telefon eller ett konto kan vara övervakade.** Använd en trygg enhet där du kan.\n- **Din berättelse räknas,** även om du är osäker på om den är \"tillräckligt allvarlig\".",
+      "when_to_see_doctor": "- En läkare eller sjuksköterska kan lyssna konfidentiellt, behandla skador och stödja din hälsa och ditt välmående. Du behöver inte berätta mer än du vill.\n- En hjälplinje för våld i nära relationer eller en hbtq+-stödtjänst kan prata igenom din situation utan krav.\n- En kurator kan hjälpa om du känner dig isolerad, orolig eller nedstämd.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Hot om att döda dig, strypning, vapen eller eskalerande våld.\n- Hot om att outa dig som äventyrar din trygghet, ditt boende eller dina barn.\n- Att skäras av från vänner och gemenskap, eller hindras från sjukvård.\n- Påtvingat sex eller sexuella handlingar som du inte samtyckt till."
+    },
+    "abuse-in-pregnancy": {
+      "title": "Våld under graviditet",
+      "aliases": [
+        "våld under graviditet",
+        "våld i nära relation när jag är gravid",
+        "partnern slår mig gravid",
+        "rädd för min partner gravid",
+        "barnmorskan frågar om våld"
+      ],
+      "glance": "Våld börjar eller förvärras ofta under graviditeten, det är aldrig ditt fel, och barnmorskor kan hjälpa dig i enrum.",
+      "overview": "Våld i nära relationer börjar ofta under graviditeten, och om det redan pågår kan det bli värre. Det kan vara fysiskt, sexuellt, psykiskt eller kontrollerande, till exempel att någon kollar din telefon, styr över pengarna eller hindrar dig från att gå på besök.\n\nGraviditeten kan medföra ny stress och nytt beroende, och det kan användas för att kontrollera någon. Vad som än händer har du inte gjort något för att orsaka det, och det är inte ditt fel.\n\nVåld kan påverka din hälsa och ditt barns. Det är kopplat till skador, missfall, dödfödsel, förtidsbörd och ett mindre barn, liksom till ångest och nedstämdhet. Att vara rädd gör det också svårare att ta hand om sig själv. Stöd kan minska dessa risker.",
+      "deep": "- **Barnmorskor frågar rutinmässigt.** Många mödravårdscentraler frågar alla kvinnor om trygghet, oftast när du är ensam. Du kan svara så mycket eller så lite du vill. Det du säger är i regel konfidentiellt, med undantag om du eller ett barn är i allvarlig risk, och barnmorskan kan förklara detta.\n- **Hjälp i enrum.** Om en partner alltid är med dig kan en barnmorska försöka träffa dig ensam. En läkare kan också koppla dig till specialiserade tjänster och hjälpa dig att göra en trygghetsplan.\n- **Efter förlossningen.** Våld kan fortsätta eller förvärras när barnet har kommit, så det är värt att behålla stödet.\n- **Trygghet när du läser.** Om din telefon eller ditt konto kan övervakas, använd en trygg enhet.",
+      "when_to_see_doctor": "- Berätta för din barnmorska, läkare eller sjuksköterska om du är rädd för en partner, har blivit skadad eller känner dig kontrollerad. Du behöver inga bevis, och du kan berätta i din egen takt.\n- Sök vård för alla skador, även om de verkar små, och för smärta, blödning eller minskade fosterrörelser.\n- En hjälplinje för våld i nära relationer kan lyssna och hjälpa dig fundera på nästa steg.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Slag mot magen, strypning eller hot om att döda.\n- Blödning, läckage av vätska, ihållande smärta eller att barnet rör sig mycket mindre efter att du blivit skadad.\n- Våldet blir värre eller ett vapen har använts.\n- Du är rädd för att gå hem, eller funderar på att skada dig själv."
+    },
     "adenomyosis": {
       "title": "Adenomyos",
       "aliases": [
@@ -22,6 +53,22 @@
       "deep": "En läkare brukar fråga om din mens och kan försiktigt känna på magen; en gynekologisk undersökning kan\nföreslås, och du kan be om en kvinnlig läkare eller om att ha någon med dig. En ultraljudsundersökning\neller en magnetkameraundersökning (MR) kan hjälpa till att hitta adenomyos eller utesluta andra orsaker.\n\nDet finns behandlingar som kan lindra symtomen. Alternativ som en läkare kan ta upp är hormonspiralen\n(IUS), som gör livmoderslemhinnan tunnare och kan göra mensen lättare och mindre smärtsam; andra\nhormonella preventivmedel, till exempel kombinationsp-piller, minipiller eller p-plåster;\nicke-hormonella läkemedel mot kraftig blödning eller smärta; och, om detta inte hjälper, en operation.\nEftersom hormonella metoder kan göra mensen lättare eller få den att upphöra tar vissa p-piller med\nfärre uppehåll eller utan uppehåll – se ”Att ta p-piller utan uppehåll”.\n\nVärme på magen, en TENS-apparat och vanliga smärtstillande medel kan lindra det värsta. Att enkelt\nanteckna smärta, blödning och andra symtom över tid hjälper dig och din läkare att se hur det går och om\nen behandling fungerar.",
       "when_to_see_doctor": "Det är värt att uppsöka en allmänläkare om:\n\n- din mens blir mer smärtsam, kraftigare eller oregelbunden\n- kraftiga menstruationer påverkar ditt liv, eller har pågått en tid\n- du har smärta vid samlag\n- du har känt dig uppblåst i ungefär 3 veckor\n- du blöder mellan menstruationerna eller efter samlag\n\nBe om en akut tid, eller kontakta en jourmottagning, om smärtan i bäckenet eller mensvärken är svår eller\nvärre än vanligt och smärtstillande inte har hjälpt.",
       "red_flags": "- Sök **akut** medicinsk hjälp – kontakta en läkare eller en **jourmottagning**, eller ring **{{emergency}}** / åk till akuten om det är allvarligt – om du\n  **blöder så kraftigt att du blöder igenom en binda eller flera varje timme under flera timmar i rad**, eller om du\n  känner dig **svimfärdig, yr eller andfådd**. Detta kan vara tecken på att du förlorar för mycket blod."
+    },
+    "after-sexual-assault": {
+      "title": "Efter ett sexuellt övergrepp",
+      "aliases": [
+        "efter sexuellt övergrepp",
+        "jag har blivit våldtagen",
+        "vad göra efter våldtäkt",
+        "hjälp efter sexuellt övergrepp",
+        "våldtäktsjour",
+        "rättsmedicinsk undersökning"
+      ],
+      "glance": "Om du har blivit utsatt för ett sexuellt övergrepp är det inte ditt fel, och du kan få vård och stöd nu eller senare, med eller utan anmälan.",
+      "overview": "Det som hände dig är inte ditt fel. Hur du än reagerade, och vem det än var som gjorde det, har du inte gjort något för att förtjäna det. Många människor stelnar till, blir tysta eller kan inte röra sig under ett övergrepp. Det är en normal, automatisk reaktion i kroppen, och det är inte samtycke.\n\nDe första timmarna och dagarna är första steget att ta sig till en trygg plats och, om du kan, till någon du litar på. Det finns inget rätt sätt att känna eller agera på. Du kan gå i din egen takt, och du bestämmer vad som händer härnäst.\n\nVissa hälsosteg är tidskänsliga, så det hjälper att få vård snart om du kan. En läkare, sjuksköterska, ungdomsmottagning eller sexualmottagning, akutmottagning eller en specialiserad mottagning för sexuella övergrepp kan undersöka och behandla eventuella skador, erbjuda akut preventivmedel samt tester och förebyggande behandling mot infektioner. Läkemedel som minskar risken för hiv efter exponering fungerar bara om de påbörjas snabbt, så fråga om det tidigt. Har det redan gått längre tid är det ändå värt att söka vård och stöd.",
+      "deep": "- **Bevis utan beslut.** En specialiserad mottagning för sexuella övergrepp kan ofta ta rättsmedicinska prover och spara dem medan du bestämmer dig för om du vill anmäla. Om du kan, försök att inte tvätta dig eller byta kläder först, men du kan ändå få hjälp om du redan har gjort det.\n- **Stöd.** Våldtäktsjourer och mottagningar för sexuella övergrepp erbjuder gratis, privat stöd och kan följa med dig på besök. Du behöver inte berätta om varje detalj.\n- **Längre fram.** Sömnproblem, flashbacks, ångest eller en känsla av att vara avstängd är vanligt. Hjälp finns att få veckor, månader eller år efteråt.\n- **Trygghet när du läser.** Om någon kan ha insyn i din telefon eller ditt konto, använd en enhet eller en plats som är trygg.",
+      "when_to_see_doctor": "- Sök vård så snart du kan, helst under de första timmarna eller dagarna, för akut preventivmedel, hivprevention, infektionstester och eventuella skador.\n- En specialiserad mottagning för sexuella övergrepp kan ordna allt detta på ett ställe och spara bevis om du vill, utan att du behöver anmäla.\n- Kontakta en läkare eller sjuksköterska också senare om du har smärta, blödning eller oro för infektion eller graviditet, eller om ditt humör eller din sömn påverkas.\n- En lokal stödtjänst eller hjälplinje kan lyssna när som helst på dygnet, utan krav.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Kraftig blödning, svår smärta eller skador på huvud, hals eller buk kräver akut vård.\n- Du blev strypt, drogad eller förlorade medvetandet.\n- Du känner att du inte kan skydda dig själv eller funderar på att skada dig själv.\n- Personen som utsatte dig bor tillsammans med dig eller vet var du finns."
     },
     "alcohol-in-pregnancy": {
       "title": "Alkohol under graviditeten",
@@ -285,6 +332,21 @@
       "when_to_see_doctor": "- Om du är orolig för ett barn kan du kontakta **barnskyddet/socialtjänsten**, en särskild **hjälplinje för barnskydd** eller en **allmänläkare, hälsovårdare eller barnets skola** för råd – i förtroende.\n- Du ”överreagerar” inte genom att fråga. Det är bättre att kolla än att vänta.",
       "red_flags": "- Om ett barn befinner sig i **omedelbar fara** eller är allvarligt skadat, kontakta larmtjänsten omedelbart: **112** inom EU (inklusive Italien), **999** i Storbritannien, **911** i USA och Kanada."
     },
+    "children-and-domestic-abuse": {
+      "title": "Barn och våld i nära relationer",
+      "aliases": [
+        "barn och våld i hemmet",
+        "barn som ser våld hemma",
+        "mitt barn har bevittnat våld",
+        "skydda mina barn från våld",
+        "hjälpa mitt barn efter våld"
+      ],
+      "glance": "Barn påverkas av våld i hemmet även när de inte själva skadas. Det är inte ditt fel, och stöd finns för dig och för dem.",
+      "overview": "Barn märker ofta mer än vuxna tror. Att leva med skrik, rädsla eller våld kan påverka hur ett barn mår och beter sig, även om det aldrig blir slaget och även om det sover eller är ur rummet. Vissa blir tysta eller oroliga. Vissa har svårt att sova, är arga eller har svårt i skolan. Andra verkar må bra. Varje barn reagerar olika.\n\nOm du är förälder och lever med våld kan du känna skuld eller rädsla för att bli dömd. Var snäll mot dig själv. Den som skadar är ansvarig, inte du. Att söka hjälp är ett sätt att skydda dina barn, och många tjänster vill stödja familjer, inte skuldbelägga mammor.\n\nBarn och unga kan också själva utsättas för våld, och vissa dras in i eller hotas av den våldsamma vuxna. Om du oroar dig för att ett barn skadas direkt, läs artikeln om barnmisshandel.",
+      "deep": "Vissa saker hjälper barn att återhämta sig.\n\n- **En trygg, stabil vuxen:** En omtänksam person som lyssnar och tror på dem gör stor skillnad.\n- **Ärliga, enkla ord:** Berätta att det som händer inte är deras fel och att vuxna ansvarar för att hålla dem trygga.\n- **Rutiner och lugn:** Välbekanta rutiner, även små, ger trygghet.\n- **Stöd till dem:** På många håll finns tjänster och samtalsstöd för barn som påverkats av våld i nära relationer, och skolan kan också hjälpa. Barnlinjer låter barn prata konfidentiellt.\n\nVar försiktig med vad barn får veta om en trygghetsplan, eftersom små barn kan upprepa den. En stödtjänst kan ge råd om hur du kan involvera dem på ett tryggt sätt.",
+      "when_to_see_doctor": "- Träffa en läkare, sjuksköterska eller barnhälsovårdens personal om ditt barn har förändringar i sömn, humör, beteende eller hälsa som oroar dig. De kan hjälpa och remittera vidare.\n- En hjälplinje för våld i nära relationer kan konfidentiellt prata igenom hur du kan hålla dig och dina barn trygga.\n- En skolsköterska, lärare eller barnlinje kan stödja ett barn direkt.",
+      "red_flags": "- Om du eller dina barn är i omedelbar fara, kontakta {{emergency}}.\n- Hot om att skada eller ta dina barn, eller om att döda dig.\n- Ett barn har skadats, eller är rädd för att gå hem.\n- Ett barn visar tecken på allvarligt lidande, självskadebeteende eller säger att det vill försvinna.\n- Barn som används för att föra vidare meddelanden, spionera på dig eller hålls borta från dig."
+    },
     "coercive-control": {
       "title": "Tvångskontroll",
       "aliases": [
@@ -470,6 +532,39 @@
       "when_to_see_doctor": "Kontakta din allmänläkare eller en läkare snabbt, eller en apotekare där den tjänsten finns för dig, om:\n\n- du tror att du har cystit och är gravid\n- du är man, ett barn eller en äldre person\n- du har diabetes, nedsatt immunförsvar eller urinkateter\n- du ser blod i urinen\n- du har smärta i nedre delen av magen eller ryggen\n- besvären blir snabbt värre eller inte har blivit bättre efter ett par dagar\n- du får infektioner hela tiden, till exempel två inom sex månader\n\nPå vissa ställen kan en apotekare bedöma och hjälpa till vid en enkel infektion hos vuxna kvinnor som inte är gravida. Fråga vad som finns där du bor.",
       "red_flags": "- Sök akut medicinsk hjälp, från jourläkare utanför ordinarie tid eller från akuten, om du har **hög feber, skakningar eller smärta i ryggen eller sidan** tillsammans med urinbesvär. Det kan vara tecken på en njurinfektion.\n- Ring **{{emergency}}** eller gå till akuten om du eller någon du är med är **förvirrad, mycket dåsig eller har svårt att tala**."
     },
+    "digital-abuse": {
+      "title": "Digitalt våld och övervakning av telefonen",
+      "aliases": [
+        "någon spårar min telefon",
+        "partnern läser mina meddelanden",
+        "stalkerware",
+        "dold spårare",
+        "platsspårning",
+        "spionprogram i telefonen",
+        "partnern kollar min telefon"
+      ],
+      "glance": "Digitalt våld innebär att telefoner, konton och spårare används för att bevaka, kontrollera eller skrämma dig, och det är aldrig ditt fel.",
+      "overview": "Digitalt våld betyder att någon använder teknik för att övervaka eller kontrollera dig. Det kan handla om att läsa dina meddelanden, känna till dina lösenord, följa din position eller kräva att få se din telefon. Det kan också vara spionprogram på en enhet, eller en liten spårare gömd i en väska eller en bil.\n\nDet sker ofta i en relation, eller efter att en relation tagit slut. Övervakning är en form av kontrollerande beteende och kan ingå i stalkning. Du har inte orsakat det, och du behöver inte bevis för att det är \"tillräckligt allvarligt\" för att ta det på allvar.\n\nTecken kan vara att den som utsätter dig vet saker som du aldrig berättat, att telefonen blir varm eller tappar batteri snabbt, eller att det finns delade konton och platsdelning som du inte själv valt. Inget av detta bevisar något ensamt, men tillsammans är de värda att lägga märke till.",
+      "deep": "- **Tänk på tryggheten innan du agerar.** Om någon bevakar din telefon kan de se en sökning eller en ny app. Använd en enhet som personen inte kommer åt, till exempel en väns telefon eller en offentlig dator, för att läsa om detta.\n- **Att ta bort spionprogram kan uppmärksamma personen.** Om du tar bort en övervakningsapp eller byter lösenord kan de märka det, och vissa reagerar med mer ilska eller kontroll. En hjälplinje för våld i nära relationer kan hjälpa dig att avgöra när och hur du gör det.\n- **Små steg kan hjälpa.** Stäng av platsdelning som du inte själv valt, gå igenom vilka enheter som är inloggade på dina konton och använd en ny e-postadress som personen inte känner till. Gör detta bara när det känns tryggt.\n- **Dolda spårare.** Om du tror att något är gömt bland dina saker eller i ditt fordon kan en lokal stödtjänst eller polisen hjälpa dig att undersöka det.\n- **För anteckningar.** Datum och skärmdumpar kan hjälpa senare. Förvara dem där den andra personen inte kan se dem.",
+      "when_to_see_doctor": "- En hjälplinje för våld i nära relationer eller en lokal stödtjänst kan hjälpa dig att kontrollera enheter och planera trygga steg, utan krav. Se artikeln \"Var kan man få hjälp\".\n- En allmänläkare eller kurator kan stödja dig om den ständiga övervakningen har gjort dig orolig, sömnlös eller uppvarvad.\n- Du kanske vill berätta för polisen, i din egen takt. Du behöver inte bestämma dig idag.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Hot om att skada dig eller andra, eller om att sprida privata bilder.\n- Någon dyker upp där du befinner dig när du inte har berättat det för någon.\n- Ilska eller våld efter att personen upptäckt att du bytt lösenord eller tagit bort en app.\n- Övervakning som blir värre när du försöker lämna.\n- Vapen, strypning eller eskalerande våld, eller våld under graviditet."
+    },
+    "drink-spiking": {
+      "title": "Drogad dryck",
+      "aliases": [
+        "drogad dryck",
+        "min dryck blev drogad",
+        "någon la något i drinken",
+        "spiking med spruta",
+        "våldtäktsdrog",
+        "drogad på krogen"
+      ],
+      "glance": "Spiking betyder att någon tillsätter alkohol eller ett preparat i din dryck, eller ger dig en spruta, utan att du vet om det. Det är aldrig ditt fel, och ett prov är tidskänsligt.",
+      "overview": "Spiking innebär att ett preparat eller extra alkohol tillsätts i din dryck, eller att du får en injektion, utan att du vet om det. Det är ett brott, och den som gör det bär ansvaret, aldrig den som drabbas.\n\nDet går inte att se eller lukta sig till om en dryck har drogats. Tecknen kan likna att vara mycket berusad: plötslig sömnighet eller yrsel, svårt att gå eller tala, illamående, dimsyn, förvirring, hallucinationer eller minnesluckor. Om du känner dig mycket mer påverkad än den alkohol du drack förklarar, ta det på allvar. Ett litet märke eller blåmärke kan tyda på spiking med spruta.\n\nOm det händer dig eller en kompis: sluta dricka, berätta för någon du litar på eller för personal och ta dig till en trygg plats tillsammans med någon du litar på. Gå inte därifrån ensam eller med någon du inte känner väl. Stanna hos en kompis som verkar må dåligt och lämna henne inte ensam.",
+      "deep": "- **Sök vård.** Om du eller en kompis är mycket sömnig, inte går att väcka, kräks, har svårt att andas eller hallucinerar, sök akut hjälp.\n- **Prover är tidskänsliga.** Många preparat lämnar kroppen inom några timmar till några dagar, så ett urin- eller blodprov bör tas så snart som möjligt. Akutmottagningar tar kanske inte alltid sådana prover rutinmässigt, så fråga vem som kan ordna det, till exempel polisen eller en mottagning för sexuella övergrepp.\n- **Om du tror att du blev utsatt för övergrepp,** läs artikeln om vård efter ett sexuellt övergrepp. Du kan få vård och spara bevis utan att anmäla.\n- **Spiking med spruta.** Tvätta stället med tvål och vatten, täck över det och sök snabbt medicinsk rådgivning, eftersom förebyggande behandling kan erbjudas.",
+      "when_to_see_doctor": "- Sök medicinsk rådgivning snart om du tror att du blev drogad, även om du mår bättre.\n- Fråga om ett urin- eller blodprov så tidigt som möjligt, och om vård om du kan ha blivit utsatt för ett sexuellt övergrepp.\n- Kontakta en läkare eller sjuksköterska om du har minnesluckor och oroar dig för vad som hände, eller för skador, infektion eller graviditet.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Att vara mycket dåsig, inte gå att väcka eller ha långsam eller ansträngd andning kräver akut hjälp.\n- Kramper, bröstsmärta eller mycket snabba hjärtslag.\n- En kompis som håller på att svimma eller inte kan gå ska aldrig lämnas ensam.\n- Du tror att du kan ha blivit utsatt för övergrepp medan du var drogad."
+    },
     "economic-abuse": {
       "title": "Ekonomiskt våld",
       "aliases": [
@@ -514,6 +609,22 @@
       "deep": null,
       "when_to_see_doctor": "- Eftersom det är tidsbegränsat ska du inte vänta – en apotekare kan snabbt ge dig akuta p-piller, och\n  en sexualhälsoklinik eller en allmänläkare kan sätta in en spiral (IUD).\n- Akut preventivmedel handlar om att förhindra graviditet, inte infektioner. Om det finns någon risk för en\n  sexuellt överförbar infektion kan en sexualhälsoklinik ge råd om testning.\n- Om din mens sedan är mer än några dagar försenad, eller ser väldigt annorlunda ut än vanligt, är det värt att göra\n  ett graviditetstest och prata med en vårdgivare.",
       "red_flags": null
+    },
+    "emotional-abuse": {
+      "title": "Psykiskt våld",
+      "aliases": [
+        "partnern sätter ner mig hela tiden",
+        "gaslighting",
+        "tystnad som bestraffning",
+        "förnedrad av min partner",
+        "känner mig värdelös i relationen",
+        "psykisk misshandel"
+      ],
+      "glance": "Psykiskt våld är ett mönster av förolämpningar, förnedring och manipulation som bryter ner ditt självförtroende, och det är verkligt våld.",
+      "overview": "Psykiskt våld är ett mönster av beteenden som skadar dina känslor, ditt självvärde och din verklighetsuppfattning. Det kan visa sig som ständiga förolämpningar, att någon gör narr av dig inför andra eller skyller allt på dig. Andra former är tystnad som bestraffning, hot om att lämna eller gaslighting, alltså att få höra att det du minns eller känner är fel.\n\nDet kan också isolera dig, genom att få vänner och familj att verka som fiender eller få dig att känna att ingen annan skulle vilja ha dig. Det kanske inte finns några märken, så det är lätt att tvivla på sig själv. Det räknas ändå.\n\nTvångskontroll är en besläktad men annan företeelse. Det är ett bredare mönster av kontroll över ditt dagliga liv, till exempel pengar, rörelser och kontakter. Psykiskt våld kan ingå i det, men kan också förekomma ensamt.",
+      "deep": "Med tiden kan psykiskt våld göra dig orolig, utmattad, skamsen eller osäker på ditt eget omdöme. Du kanske ber om ursäkt hela tiden, går på äggskal eller tappar kontakten med människor du älskar. Det är normala reaktioner på en svår situation. De är inte tecken på svaghet.\n\nDet går ofta i cykler. Grymhet kan följas av värme, ursäkter eller löften, vilket kan göra det svårare att se mönstret. Att hoppas att saker ska ändras är mänskligt.\n\nDu behöver inte bestämma något idag. Att prata med någon som är utbildad i detta kan hjälpa dig att se mönstret tydligt och fundera på vad du vill, i din egen takt. Om din telefon kan vara övervakad, använd en enhet som personen inte kommer åt.",
+      "when_to_see_doctor": "- En hjälplinje för våld i nära relationer eller en lokal stödtjänst kan lyssna utan att döma och förklara dina alternativ. Se \"Var kan man få hjälp\".\n- En allmänläkare eller kurator kan stödja dig vid nedstämdhet, ångest, dålig sömn eller utmattning, och erbjuda ett privat samtal.\n- En vän du litar på kan också hjälpa. Du behöver inte förklara allt på en gång.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Hot om att döda dig, skada dig eller ta dina barn.\n- Allt fysiskt våld, strypning eller en partner som har vapen.\n- Våld som blir värre eller vanligare, eller som började eller ökade under graviditeten.\n- Att hindras från att lämna, träffa andra eller få hjälp.\n- Tankar på att skada dig själv. Hör av dig till {{emergency}} eller någon du litar på nu."
     },
     "endometriosis": {
       "title": "Endometrios",
@@ -566,6 +677,22 @@
       "deep": null,
       "when_to_see_doctor": "- Rådgör med din **barnmorska** innan du påbörjar ett nytt aerobiskt träningsprogram, eller om du har ett\n  hälsoproblem eller är orolig för din graviditet.\n- **Avbryt träningen och sök råd** om du mår dåligt, känner dig yr eller blir mycket andfådd, eller om du upplever smärta,\n  blödning eller sammandragningar under träningen.",
       "red_flags": null
+    },
+    "female-genital-mutilation": {
+      "title": "Kvinnlig könsstympning",
+      "aliases": [
+        "könsstympning",
+        "kvinnlig omskärelse",
+        "skuren som barn",
+        "infibulation",
+        "deinfibulation",
+        "skydda min dotter från könsstympning"
+      ],
+      "glance": "Kvinnlig könsstympning är att skära i eller förändra de kvinnliga könsorganen av icke-medicinska skäl. Det har inga hälsofördelar, och omtänksamt, konfidentiellt stöd finns.",
+      "overview": "Kvinnlig könsstympning, också kallad kvinnlig omskärelse, innebär att man medvetet skär, skadar eller förändrar de kvinnliga könsorganen av skäl som inte är medicinska. Världshälsoorganisationen delar in det i fyra typer, från att en del av den yttre genitalvävnaden tas bort, till att slidöppningen görs trängre, till andra skadliga ingrepp som att sticka eller bränna.\n\nMånga kvinnor som utsatts för könsstympning skars som barn, ofta av familjen som följde en tradition. Det är inget du valde, och du har ingen skuld. Du kan känna många saker kring det, och alla är giltiga.\n\nKönsstympning har inga hälsofördelar. Vissa kvinnor har få problem, medan andra lever med smärta, ärrvävnad, urin- eller slidinfektioner, smärtsamt sex eller svåra menstruationer. Det kan också påverka den psykiska hälsan, med ångest, nedstämdhet eller lidande.",
+      "deep": "Om du är gravid eller planerar att bli det, berätta för din barnmorska eller läkare. Många mottagningar frågar om könsstympning vänligt och utan att döma, så att de kan planera en trygg vård för dig och ditt barn. Könsstympning kan öka risken för komplikationer under förlossningen, och en bra planering hjälper.\n\nEtt litet ingrepp som kallas deinfibulation kan öppna ärrvävnad som gör slidöppningen trång. Det återställer inte det som tagits bort, men det kan lindra smärta, göra det lättare att kissa och göra undersökningar och förlossning tryggare. Det görs oftast på en mottagning, helst före en graviditet, men kan också göras under graviditeten.\n\nOm du oroar dig för en dotter eller en annan flicka kan du skydda henne. Prata konfidentiellt med en läkare, sjuksköterska eller en barnskyddstjänst. På många platser betraktas könsstympning som en form av barnmisshandel och som ett brott. De du pratar med är där för att skydda flickor och stödja familjer.",
+      "when_to_see_doctor": "- Träffa en läkare, sjuksköterska eller barnmorska om du har smärta, återkommande infektioner, svårt att kissa, smärtsamt sex eller lidande kopplat till könsstympning. Specialiserade mottagningar finns på många platser.\n- Berätta för din barnmorska eller läkare tidigt i graviditeten så att de kan planera din vård.\n- Om du oroar dig för att en flicka är i riskzonen kan en barnskyddstjänst eller hjälplinje ge dig konfidentiella råd.",
+      "red_flags": "- Om du är i omedelbar fara, eller en flicka håller på att skäras, kontakta {{emergency}}.\n- En flicka tas utomlands för en \"speciell\" ceremoni eller familjehögtid.\n- Kraftig blödning, feber, svår smärta eller oförmåga att kissa efter något ingrepp.\n- Du är gravid, har utsatts för könsstympning och har inte berättat det för din vårdpersonal.\n- Plötslig rädsla, tillbakadragenhet eller svårt att gå eller sitta hos en flicka som just kommit hem från en resa."
     },
     "fertile-window": {
       "title": "Den fertila perioden",
@@ -666,6 +793,22 @@
       "deep": null,
       "when_to_see_doctor": "- Detta är allmänna riktlinjer, inte en strikt diet – om du har frågor om vad som är säkert för dig, eller\n  om du har särskilda kostbehov, kan din **barnmorska** hjälpa dig att reda ut det.\n- Om du har ätit något som står på listan över vad du bör undvika, försök att inte få panik; nämn det för din barnmorska om\n  du är orolig eller mår dåligt.",
       "red_flags": null
+    },
+    "forced-marriage": {
+      "title": "Tvångsäktenskap",
+      "aliases": [
+        "tvångsäktenskap",
+        "tvingas gifta sig",
+        "hedersrelaterat våld",
+        "arrangerat eller påtvingat äktenskap",
+        "tagen utomlands för att gifta mig",
+        "familjen tvingar mig att gifta mig"
+      ],
+      "glance": "Ett tvångsäktenskap är ett äktenskap som en eller båda parter inte fritt går med på. Det är övergrepp, och konfidentiell hjälp finns.",
+      "overview": "I ett arrangerat äktenskap kan familjer hjälpa till att presentera två personer för varandra, men båda är fria att säga ja eller nej. I ett tvångsäktenskap går en eller båda inte med på det, eller pressas, hotas eller får känna att de inte har något val. Trycket kan komma från familj eller omgivning och kan innefatta känslomässig utpressning, hot, våld eller att man hålls borta från vänner.\n\nTvångsäktenskap hänger ofta ihop med hedersrelaterat våld, där skada används för att kontrollera någon i namn av att skydda familjens rykte. Det kan innebära att man bevakas, hindras från skola eller arbete eller hotas för vem man pratar med eller vem man älskar.\n\nVissa tas utomlands på en \"semester\" eller till en familjehögtid och tvingas sedan gifta sig. Du kan vara rädd för vad som ska hända din familj om du säger nej. Den rädslan är verklig, och det är inte ditt fel. Att vilja välja sitt eget liv är inget svek.",
+      "deep": "Du behöver inte bestämma något idag. Specialiserade hjälplinjer för tvångsäktenskap och hedersrelaterat våld är konfidentiella, och de förstår hur svårt det är när de som pressar dig är de du älskar.\n\n- **Om du kan komma att tas utomlands:** Berätta för någon du litar på, till exempel en lärare, läkare, sjuksköterska eller vän, innan du reser. Be dem anteckna datumet och vart du är på väg.\n- **Håll handlingar säkra:** Pass, id-handlingar och födelsebevis är viktiga. Om du kan, förvara kopior eller foton hos en person du litar på utanför hemmet.\n- **Behåll ett sätt att nå hjälp:** Spara numret till en stödtjänst på ett privat ställe, och kom ihåg att en telefon eller ett konto kan vara övervakade.",
+      "when_to_see_doctor": "- En läkare, sjuksköterska eller barnmorska kan lyssna konfidentiellt och koppla dig till specialiserade tjänster. De kommer inte att döma dig.\n- En hjälplinje för tvångsäktenskap eller våld i nära relationer kan prata igenom dina alternativ, i din egen takt, och hjälpa dig planera för din trygghet.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Du hotas med våld eller död, eller med att tas utomlands, om du vägrar.\n- Ditt pass eller dina handlingar har tagits ifrån dig, eller du hindras från att lämna huset.\n- En resa utomlands är planerad och du tror att du kommer att tvingas gifta dig.\n- Du är under 18 år och pressas till äktenskap."
     },
     "fsh": {
       "title": "Follikelstimulerande hormon (FSH)",
@@ -787,6 +930,22 @@
       "when_to_see_doctor": "- Ta emot kallelsen till screening av livmoderhalsen, och fråga din läkare om du inte är säker på om det är din tur.\n- Fråga din läkare eller skolhälsovården om HPV-vaccinet om du inte har fått det och är osäker på om du är berättigad.\n- Sök en mottagning för sexuell hälsa eller din läkare om du märker knölar eller utväxter runt könsorganen eller anus.\n- Kontakta en läkare om du får blödning mellan mensen, efter sex eller efter klimakteriet, eller ovanlig flytning.",
       "red_flags": null
     },
+    "image-based-abuse": {
+      "title": "Bildbaserat övergrepp och sextortion",
+      "aliases": [
+        "någon spred mina nakenbilder",
+        "hotad att få bilder läckta",
+        "hämndporr",
+        "deepfake av mig",
+        "sextortion utpressning",
+        "intima bilder utan samtycke"
+      ],
+      "glance": "Att sprida eller hota att sprida intima bilder utan samtycke är övergrepp, och skulden ligger bara hos den som gör det.",
+      "overview": "Bildbaserat övergrepp betyder att intima bilder eller filmer sprids, eller att någon hotar att sprida dem, utan ditt samtycke. Bilderna kan ha skickats i förtroende, tagits utan att du visste om det eller vara förfalskade. Redigerade och AI-skapade \"deepfake\"-bilder kan se äkta ut trots att du aldrig medverkat.\n\nSextortion är när någon hotar att sprida bilder om du inte skickar fler bilder, pengar eller något annat. Det kan komma från en partner, en ex-partner eller en främling som du träffat på nätet.\n\nAtt skicka en privat bild var aldrig fel. Att sprida den är det. Du har ingen skuld, och du förtjänar stöd. Många känner skam, panik eller rädsla. Dessa känslor är vanliga, och hjälp finns.",
+      "deep": "- **Betala inte och skicka inte mer.** Att betala får sällan hoten att upphöra och leder ofta till fler krav.\n- **Spara bevis.** Ta skärmdumpar av meddelanden, användarnamn, länkar och datum innan något raderas. Spara dem på ett privat ställe.\n- **Bryt kontakten om du kan.** Du kan blockera personen efter att du sparat bevisen. Gör detta bara när det känns tryggt.\n- **Anmäl till plattformen.** De flesta tjänster har ett sätt att rapportera intima bilder som delats utan samtycke och att begära borttagning. Stödtjänster kan hjälpa dig med detta.\n- **Du kan berätta för någon.** En vän du litar på, en hjälplinje eller polisen kan hjälpa. Du bestämmer takten.\n- **Var försiktig med vem som kan se din telefon.** Om personen styr eller bevakar dina enheter, läs om detta på en trygg plats.",
+      "when_to_see_doctor": "- En stödtjänst för våld i nära relationer eller sexuellt våld kan vägleda dig om borttagning, bevis och anmälan, gratis och konfidentiellt.\n- En allmänläkare eller kurator kan hjälpa om detta har påverkat din sömn, ditt humör eller din känsla av trygghet.\n- Du kan anmäla till polisen. Det är ditt val, och du kan be om stöd först.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Hot om att skada dig, eller om att dela bilder med familj, arbetsplats eller skola.\n- Krav på pengar eller fler bilder som bara växer.\n- Tankar på att skada dig själv. Hör av dig till {{emergency}} eller någon du litar på just nu.\n- Personen är en nuvarande eller tidigare partner som också är våldsam, förföljer dig eller kontrollerar dig.\n- Du är gravid, eller bilderna föreställer någon under 18 år."
+    },
     "iron-deficiency-anaemia": {
       "title": "Järnbristanemi",
       "aliases": [
@@ -801,6 +960,22 @@
       "deep": "Din läkare frågar vanligtvis om dina mensar, kost och hälsohistoria och beställer ett blodprov som kallas blodstatus, som mäter de röda blodkropparna. Om orsaken inte är tydlig kan de kontrollera om det finns dold blod i ett avföringsprov, eller hänvisa dig till en specialist. Om kraftiga mensar ligger bakom kan behandling av dem hjälpa, så nämn hur kraftiga dina är.\n\nObehandlad anemi kan belasta hjärtat, och under graviditeten kan den öka riskerna kring förlossningen. Det är därför värt att låta kontrollera det.",
       "when_to_see_doctor": "Boka en tid hos din allmänläkare eller läkare, som inte är akut, om du ofta känner dig trött, andfådd eller blek, särskilt om dina mensar är kraftiga eller om du är gravid eller planerar en graviditet. Börja inte med järntillskott på egen hand innan du har blivit testad, eftersom en läkare kan ta reda på vad som verkligen ligger bakom dina besvär.",
       "red_flags": "- Sök akut medicinsk hjälp, från jourläkare utanför ordinarie tid eller från akuten, om du har **bröstsmärta, svimning eller svår andfåddhet**. Ring **{{emergency}}** om det är allvarligt."
+    },
+    "leaving-an-abusive-relationship": {
+      "title": "Att lämna en våldsam relation",
+      "aliases": [
+        "lämna en våldsam relation",
+        "hur lämnar jag min partner",
+        "lämna tryggt",
+        "planera att lämna",
+        "efter att ha lämnat våld",
+        "jag är inte redo att lämna"
+      ],
+      "glance": "Att lämna är ett stort steg och ditt eget val. Att planera med en specialiserad tjänst kan göra det tryggare, och det är okej att inte vara redo.",
+      "overview": "Många stannar, eller går tillbaka, av skäl som är begripliga: kärlek, rädsla, pengar, barn, boende eller hopp om att saker ska ändras. Att behöva tid är inte svaghet, och det är aldrig ditt fel. Du bestämmer om och när, och ingen ska pressa dig.\n\nDet är bra att veta att tiden runt och strax efter att man lämnar kan vara den farligaste. En våldsam partner kan känna att hen förlorar kontrollen och bli mer hotfull. Det är ingen anledning att känna sig fången. Det är en anledning att planera, tillsammans med människor som gör detta varje dag.\n\nTjänster som hjälplinjer för våld i nära relationer kan prata igenom din situation konfidentiellt, utan krav på att du ska agera. Var försiktig med vem du berättar för, så att personen inte får veta vart du ska.",
+      "deep": "Om du bestämmer dig för att lämna kan små steg hjälpa. Se också artikeln om att göra en trygghetsplan.\n\n- **Handlingar:** Pass, id-handlingar, födelsebevis, bank- och bidragsuppgifter. Förvara kopior eller foton hos någon du litar på.\n- **Pengar:** Om du kan, lägg undan lite kontanter eller öppna ett konto som personen inte kan se.\n- **En väska:** Ha det viktigaste redo på ett säkert ställe: läkemedel, nycklar, laddare, kläder och saker till barnen.\n- **Barn:** Fundera på vart de ska ta vägen och vad du ska säga. En stödtjänst kan ge råd om hur du skyddar dem.\n- **Telefoner och konton:** Båda kan vara övervakade. Använd en trygg enhet där du kan, och tänk på delade platser och konton.\n\nOm du inte är redo kan du ändå göra en tyst plan, eller helt enkelt ha ett nummer nära till hands för när du är det.",
+      "when_to_see_doctor": "- En läkare eller sjuksköterska kan dokumentera skador, ta hand om din hälsa och sätta dig i kontakt med specialiserade tjänster.\n- En hjälplinje för våld i nära relationer kan hjälpa dig att planera, hitta tryggt boende och förstå dina alternativ i din egen takt.\n- Träffa en läkare eller kurator om du känner dig nedstämd, orolig eller har svårt att sova, under eller efter att du lämnat.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Hot om att döda dig, dina barn eller sig själv om du lämnar.\n- Strypning, vapen eller våld som blir värre.\n- Att bli förföljd, bevakad eller kontaktad gång på gång efter att du lämnat.\n- Du är gravid, eller har just fått barn, och våldet ökar."
     },
     "lh": {
       "title": "Luteiniserande hormon (LH)",
@@ -956,6 +1131,39 @@
       "deep": null,
       "when_to_see_doctor": "Kontakta din barnmorska, din husläkare eller en jourläkare om du:\n\n- inte kan behålla mat eller dryck i magen under 24 timmar\n- har mycket mörk urin eller inte kissar på mer än 8 timmar\n- känner dig mycket svag, yr eller svimfärdig när du reser dig upp\n- har magsmärtor, hög feber eller kräks blod\n- går ner i vikt",
       "red_flags": "- Om du inte kan behålla vätska i magen och har mycket mörk urin eller ingen urin alls kan det tyda på att du håller på att bli uttorkad\n  (svårt graviditetsillamående) — **kontakta din barnmorska, husläkare eller en jourläkare samma dag**, eftersom du kan\n  behöva behandling för att förhindra att tillståndet förvärras."
+    },
+    "online-dating-safety": {
+      "title": "Trygghet vid dejting på nätet",
+      "aliases": [
+        "är min dejt säker",
+        "romansbedrägeri",
+        "catfishing",
+        "träffa någon från en dejtingapp",
+        "varningstecken vid nätdejting",
+        "någon ber om pengar på nätet"
+      ],
+      "glance": "Att träffa människor på nätet kan vara fint, och några enkla vanor kan hjälpa dig att vara trygg och ha kontrollen.",
+      "overview": "Många bra relationer börjar på nätet. Några vanor gör det tryggare, och inget här betyder att du måste vara misstänksam mot alla. Du får ta det långsamt, ändra dig och gå när som helst.\n\nVarningstecken i chattar kan vara någon som går väldigt fort fram, säger \"jag älskar dig\" inom några dagar eller undviker videosamtal. Andra är motstridiga historier, press att flytta till en annan app och sorgliga berättelser som slutar i en begäran om pengar. Ett romansbedrägeri bygger först upp förtroende och ber sedan om hjälp med pengar. Äkta känslor är ingen anledning att skicka dem.\n\nPress, skuldbeläggning eller ilska när du säger nej är också tecken. Dina gränser är en tillräcklig anledning.",
+      "deep": "- **Ta det lugnt på nätet.** Ett videosamtal innan ni ses kan visa om personen är den hen utger sig för att vara.\n- **Håll privata uppgifter privata.** Vänta med att dela din adress, arbetsplats eller dagliga rutiner. Var försiktig med intima bilder, som kan missbrukas.\n- **Träffas på offentlig plats.** Välj ett ställe med mycket folk och ordna din egen väg dit och hem.\n- **Berätta för en vän.** Dela vem du träffar, var och när, och kom överens om en tid då du hör av dig. Dela din live-plats med henne om du vill.\n- **Lita på din magkänsla.** Om något känns fel kan du gå. Du är inte skyldig någon en förklaring.\n- **Ta hand om din dryck och dina saker.** Var uppmärksam på dem, och om du mår illa eller blir konstigt sömnig, be om hjälp.\n- **Skicka aldrig pengar** till någon du inte har träffat i verkligheten.",
+      "when_to_see_doctor": "- En hjälplinje eller lokal stödtjänst kan lyssna om en dejt eller en kontakt på nätet har fått dig att känna dig otrygg, pressad eller kontrollerad.\n- En allmänläkare eller sexualmottagning kan stödja dig efter en oönskad upplevelse, när du känner dig redo.\n- Om du har blivit lurad kan en bank och polisen ge råd. Det är inte ditt fel.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Någon som hotar dig, följer efter dig eller dyker upp oinbjuden.\n- Hot om att dela dina bilder, eller krav på fler.\n- Begäran om pengar, eller press att hålla relationen hemlig för vänner.\n- Ilska, svartsjuka eller kontrollerande beteende som ökar snabbt.\n- Sexuell kontakt som du inte samtyckt till. Se artiklarna om samtycke och sexuellt våld."
+    },
+    "online-harassment": {
+      "title": "Trakasserier och näthat på nätet",
+      "aliases": [
+        "människor angriper mig på nätet",
+        "utsatt för näthat",
+        "doxxing",
+        "hot på nätet",
+        "drev på sociala medier",
+        "trakasserad på sociala medier",
+        "någon la ut min adress"
+      ],
+      "glance": "Trakasserier på nätet är upprepad, oönskad eller hotfull kontakt som du inte behöver stå ut med.",
+      "overview": "Trakasserier på nätet omfattar förolämpningar, hot, näthat och meddelanden som fortsätter komma efter att du bett dem sluta. Det kan också handla om doxxing, alltså att din adress, arbetsplats eller andra privata uppgifter sprids. Ett drev är när många angriper en enda person på en gång.\n\nDet kan kännas overkligt eftersom det sker på en skärm, men effekterna är verkliga. Du kan känna dig orolig, skamsen, arg eller otrygg, och ha svårt att sova eller koppla av. Det är inte ditt fel, och du har inte gjort något för att förtjäna det.\n\nDu har rätt att skydda din sinnesro. Du behöver inte svara, förklara dig eller stanna kvar på nätet.",
+      "deep": "- **Gå inte in i diskussionen.** Att svara ger ofta bränsle åt det. Att tysta, blockera och begränsa är sätt att ta tillbaka kontrollen.\n- **För anteckningar först.** Ta skärmdumpar med datum och användarnamn innan du blockerar eller raderar.\n- **Anmäl det.** De flesta plattformar låter dig rapportera hot och trakasserier. Doxxing och hot kan också anmälas till polisen.\n- **Stärk sekretessen.** Gör konton privata, ta bort personuppgifter, stäng av platstaggar och kontrollera vilka appar som kan se din information. Använd ett nytt starkt lösenord och tvåstegsverifiering.\n- **Ta hand om dig.** Ta pauser, be någon du litar på att titta på meddelandena åt dig och prata om det. Ditt välmående är viktigare än något konto.\n- **Fundera på vem det är.** Om det kan vara en partner eller ex-partner, läs artiklarna om stalkning och digitalt våld.",
+      "when_to_see_doctor": "- En allmänläkare eller kurator kan hjälpa om trakasserierna påverkar din sömn, ditt humör, din aptit eller din känsla av trygghet.\n- En hjälplinje eller lokal stödtjänst kan prata igenom dina alternativ i din egen takt.\n- Polisen kan ge råd om du har blivit hotad eller om din adress har spridits.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Hot om att döda, om att skada dig eller din familj, eller om att komma till ditt hem.\n- Din adress, arbetsplats eller dina barns skola har spridits.\n- Ett mönster som tyder på en person du känner, till exempel en partner eller ex-partner.\n- Du känner dig hopplös eller har tankar på att skada dig själv.\n- Intima bilder har delats eller hotas delas, eller våld under graviditet."
     },
     "ovarian-cysts": {
       "title": "Äggstockscystor",
@@ -1291,6 +1499,22 @@
       "when_to_see_doctor": "- Din allmänläkare, barnmorska eller barnavårdssköterska kan hjälpa till med alla fysiska eller känslomässiga bekymmer efter förlossningen. Du behöver inte vänta på din kontroll.\n- Berätta för dem om du har feber, blödning som blir kraftigare eller luktar ovanligt, tilltagande ont i magen eller ökande smärta mellan slidan och bakdelen. Dessa kan vara tecken på infektion.\n- Berätta för dem om du känner dig nedstämd, orolig eller inte klarar av det, eller om känslorna inte lättar efter ungefär två veckor.\n- Om springan i magmusklerna fortfarande känns tydlig vid ungefär åtta veckor, fråga din allmänläkare, som kan hänvisa dig till en sjukgymnast.",
       "red_flags": "- Plötslig, mycket kraftig blödning, eller att du känner dig svimfärdig, yr eller att hjärtat bultar: ring {{emergency}} eller gå till akuten.\n- Om du har tankar på att skada dig själv eller ditt barn, sök hjälp direkt: ring {{emergency}} eller gå till akuten."
     },
+    "reproductive-coercion": {
+      "title": "Reproduktivt tvång",
+      "aliases": [
+        "reproduktivt tvång",
+        "partnern saboterar mitt preventivmedel",
+        "press att bli gravid",
+        "tvingad att skaffa barn",
+        "tvingad till abort",
+        "han gömmer mina p-piller"
+      ],
+      "glance": "Reproduktivt tvång innebär att någon styr dina val om preventivmedel eller graviditet genom påtryckningar eller list. Det är övergrepp och aldrig ditt fel.",
+      "overview": "Reproduktivt tvång innebär att någon lägger sig i dina val om graviditet och preventivmedel. Det kan förekomma med eller utan annat våld. Besluten om din kropp, om sex och om huruvida och när du vill få barn är dina.\n\nDet kan handla om att någon gömmer eller kastar dina p-piller, manipulerar kondomer, tar bort ett plåster, en ring eller en spiral, eller vägrar använda skydd. Det kan också vara ständiga påtryckningar att bli gravid, hot eller löften om du inte blir det, eller press eller tvång att avbryta en graviditet eller att fullfölja den. Vissa hindras från att träffa en läkare eller få preventivmedel.\n\nDu kan känna dig fången, orolig eller osäker på om detta \"räknas\". Det gör det. Det är en erkänd form av tvångskontroll, och det kan leda till oplanerad graviditet, infektioner och skador på din hälsa och ditt välmående.",
+      "deep": "- **Prata med en läkare i enrum.** Be att få komma ensam. Du kan säga att du vill diskutera preventivmetoder som är svåra för andra att upptäcka eller manipulera.\n- **Alternativ som en läkare kan ta upp.** Metoder som inte kräver daglig åtgärd eller som andra inte lätt ser eller kan ta bort, till exempel implantat, spruta eller spiral (kopparspiral eller hormonspiral), samt akut preventivmedel om du behöver det. Vad som passar dig beror på din hälsa.\n- **Tänk på tryggheten.** En partner som får reda på det kan reagera illa. En stödtjänst kan hjälpa dig att planera.\n- **Trygghet när du läser.** En telefon, app eller ett konto kan vara övervakade, så använd en trygg enhet om du kan.",
+      "when_to_see_doctor": "- Träffa en läkare eller sjuksköterska, helst ensam, för att prata om preventivmedel som är privata och svåra att manipulera.\n- Sök vård snart om du haft oskyddat sex och oroar dig för graviditet eller infektion, eller om du är gravid och känner dig pressad åt endera hållet.\n- En lokal stödtjänst eller en hjälplinje för våld i nära relationer kan prata igenom detta utan krav.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Hot, våld eller bestraffning kopplat till graviditet eller preventivmedel.\n- Att hindras från vård eller bli inlåst.\n- Våld som blir värre, eller en partner som hotar att skada eller döda dig.\n- Du är gravid och rädd för hur en partner kommer att reagera."
+    },
     "respect-not-control": {
       "title": "Respekt, inte kontroll",
       "aliases": [
@@ -1403,6 +1627,22 @@
       "deep": null,
       "when_to_see_doctor": "- Kontakta din allmänläkare eller läkare om en förändring i lusten oroar dig, eller om den har kommit med smärta, torrhet eller nedstämdhet.\n- Nämn det om du tror att ett läkemedel eller ditt preventivmedel kan ha betydelse. Sluta inte med ett läkemedel på egen hand; en läkare kan gå igenom alternativen.\n- Fråga om råd om lusten inte har återvänt till din vanliga nivå en bra tid efter att du fått barn.\n- En läkare kan undersöka möjliga orsaker och kan föreslå samtalsterapi med någon som är utbildad i sexuella svårigheter (ibland kallad psykosexuell terapi). Väntetiderna för specialistvård kan vara långa, så det är värt att fråga tidigt.",
       "red_flags": null
+    },
+    "sexual-harassment": {
+      "title": "Sexuella trakasserier",
+      "aliases": [
+        "sexuella trakasserier",
+        "oönskade sexuella kommentarer",
+        "trakasserad på jobbet",
+        "ofredande på gatan",
+        "sexuella trakasserier på nätet",
+        "tafsning"
+      ],
+      "glance": "Sexuella trakasserier är oönskad sexuell uppmärksamhet eller oönskat beteende som får dig att känna dig obekväm eller otrygg. Det är aldrig ditt fel och du kan söka stöd.",
+      "overview": "Sexuella trakasserier är oönskat sexuellt beteende. Det kan vara kommentarer om din kropp, skämt, upprepade inviter, oönskade meddelanden eller bilder, stirrande, förföljelse, beröring eller press på sexuella tjänster. Avsikten avgör inte: om det är oönskat och påverkar dig räknas det.\n\nDet kan hända på jobbet, på gatan eller i kollektivtrafiken, i skolan eller på universitetet, inom vården eller idrotten, och på nätet. Personen kan vara en kollega, en chef, en lärare, en främling eller någon du känner. Det är den andra personens beteende, aldrig något du orsakat genom dina kläder, din ton eller din vänlighet.\n\nTrakasserier kan slita ner dig. Du kan känna dig orolig, skamsen, arg eller på helspänn, eller vilja undvika vissa platser eller personer. Dessa reaktioner är normala. Oönskad sexuell beröring är en form av sexuellt våld, så läs den relaterade artikeln om det gäller dig.",
+      "deep": "- **För anteckningar.** Skriv ner datum, tid, plats, vad som sades eller gjordes och vem som såg det. Spara meddelanden och skärmdumpar på ett säkert ställe, utanför en telefon eller ett konto som andra kan se.\n- **Vart du kan vända dig.** På jobbet, i skolan eller på universitetet kan du ofta vända dig till en chef, personalavdelningen, facket, en studentservice eller en person du litar på. Utanför dessa miljöer kan en lokal stödtjänst, en juridisk rådgivning eller polisen hjälpa.\n- **I din takt.** Du kan säga nej, gå därifrån, be att det ska upphöra eller berätta för någon. Du behöver inte konfrontera någon, och du behöver inga bevis för att be om stöd.",
+      "when_to_see_doctor": "- Prata med en läkare, sjuksköterska eller kurator om trakasserierna påverkar din sömn, ditt humör eller din hälsa, eller om du känner dig orolig eller nedstämd.\n- En läkare kan behandla eventuella skador och hänvisa dig till specialiserat stöd.\n- En hjälplinje eller lokal stödtjänst kan prata igenom alternativen konfidentiellt.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Oönskad beröring, att bli inringad eller förföljd, eller hot.\n- Beteendet eskalerar eller personen vet var du bor.\n- Du känner dig otrygg på jobbet eller i skolan, eller funderar på att skada dig själv.\n- Press att ha sex i utbyte mot ett jobb, ett betyg eller en tjänst."
     },
     "sexual-violence": {
       "title": "Sexuellt våld och samtycke",
@@ -1545,6 +1785,22 @@
       "when_to_see_doctor": "- Kontakta din **barnmorska eller förlossningsavdelning omedelbart** – när som helst, dag som natt – om ditt **barn\n  rör sig mindre än vanligt eller om rörelserna känns annorlunda.** Vänta aldrig för att se om det går över; att\n  låta sig undersökas är precis det rätta att göra, och det är aldrig till besvär.\n- Efter en förlust finns specialiserade barnmorskor och sorgteam där för dig – för besluten,\n  de praktiska åtgärderna och sorgen. Du behöver inte gå igenom något av detta ensam, och stödgrupper\n  för förlust av barn finns tillgängliga så länge du behöver dem.",
       "red_flags": null
     },
+    "strangulation": {
+      "title": "Strypning och kvävning av en partner",
+      "aliases": [
+        "strypning",
+        "strypt av partner",
+        "partnern tog tag i min hals",
+        "strypning utan dödlig utgång",
+        "händer runt halsen",
+        "blev strypt"
+      ],
+      "glance": "Att bli strypt av en partner är en allvarlig varningssignal om fara och kräver akut vård även om du mår bra.",
+      "overview": "Strypning innebär tryck mot halsen som blockerar andningen eller blodflödet. Partner kallar det ibland för kvävning, och det kan ske under ett gräl eller under sex. Om det gjordes mot dig utan att du fritt gick med på det är det våld, och aldrig ditt fel.\n\nDet är en av de starkaste varningssignalerna för allvarlig skada i framtiden. Forskning har visat att kvinnor som har blivit strypta av en partner löper mycket högre risk att senare bli dödade av samma partner. Det betyder inte att det kommer att hända dig. Det betyder att detta är ett ögonblick att ta på allvar, att berätta för någon och att söka stöd.\n\nMånga har få eller inga märken efteråt, så det kan se ut som något ringa. Du kan må bra i början och sedan bli sämre efter några timmar eller dagar, eftersom svullnad eller skador inuti halsen kan utvecklas långsamt.",
+      "deep": "- **Symtom att vara uppmärksam på.** Hes eller förändrad röst, smärta eller svårt att svälja, andningssvårigheter, hosta, yrsel, förvirring, huvudvärk, synförändringar, minnesluckor, känslan av att \"se stjärnor\" eller att tappa kontrollen över urinblåsan. Märken, blåmärken eller röda prickar i ansiktet eller på halsen kan uppstå.\n- **Varför det kräver vård.** Skadan kan påverka blodkärl, luftvägar och hjärna, även utan synliga tecken. En läkare kan undersöka dig, och säg tydligt att du blev strypt.\n- **Trygghet.** En stödtjänst kan hjälpa dig att fundera på hur du kan bli tryggare, i din egen takt, bland annat med en trygghetsplan. Om din telefon eller ditt konto kan övervakas, använd en trygg enhet.",
+      "when_to_see_doctor": "- Sök akut vård efter all strypning, även om du mår bra eller om det var kortvarigt, och även om du svimmade.\n- Berätta exakt vad som hände för läkaren. Du kan be om vård utan att anmäla något.\n- Sök vård igen direkt om symtom uppstår eller förvärras senare.\n- En hjälplinje för våld i nära relationer kan lyssna och hjälpa dig planera nästa steg.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Svårt att andas eller svälja, ljudlig andning, mycket hes röst eller förlorad röst, eller svullnad på halsen.\n- Förvirring, svår huvudvärk, svimning, kramper, svaghet eller synförändringar.\n- Du är gravid, eller du svimmade.\n- Det har hänt mer än en gång, eller personen har hotat att döda dig."
+    },
     "stress-and-your-periods": {
       "title": "Stress, livet och mensen",
       "aliases": [
@@ -1669,6 +1925,23 @@
       "deep": "Tecken som pekar på en underaktiv sköldkörtel tenderar att byggas upp långsamt: att vara mycket trött, att frysa, att gå upp i vikt, förstoppning, nedstämdhet, torr hud och hår, tunnare hår, svårt att koncentrera sig och en hes röst.\n\nTecken som pekar på en överaktiv sköldkörtel är att känna sig nervös, orolig eller irriterad, sömnsvårigheter, att känna sig varm, svettas, skakiga händer, ett snabbt eller oregelbundet hjärtslag och att gå ner i vikt utan att försöka.\n\nMånga av dessa symtom kan ha andra orsaker, så de kan inte ensamma visa vad som pågår. En läkare kan fråga om dina symtom och kontrollera din sköldkörtel med ett blodprov. Om ett sköldkörtelproblem upptäcks kan en läkare diskutera behandlingsalternativ med dig. Om du är gravid eller planerar att bli det är det särskilt viktigt att berätta det, eftersom sköldkörtelvärdena spelar roll för graviditeten och kan behöva kontrolleras noggrannare.\n\nVissa sköldkörtelsjukdomar är autoimmuna, vilket innebär att kroppens försvar av misstag riktar sig mot körteln. Hos vissa personer kan äggstockarna påverkas på ett liknande sätt, och det är en av anledningarna till att läkare tittar på hela bilden.",
       "when_to_see_doctor": "Det är värt att kontakta din allmänläkare eller läkare om:\n\n- din mens har blivit märkbart kraftigare, lättare eller oregelbunden, eller har upphört, och du inte vet varför\n- du har svårt att bli gravid\n- du har flera sköldkörtelliknande symtom samtidigt, till exempel ovanlig trötthet, att du fryser eller känner dig varm, viktförändringar, nedstämdhet eller ångest, eller ett rusande hjärta\n- du märker en svullnad framtill på halsen\n- du har en känd sköldkörtelsjukdom och är gravid eller planerar att bli det",
       "red_flags": "- Sök **akut** medicinsk hjälp – ring **{{emergency}}** eller gå till akuten – om du har ett **mycket snabbt eller oregelbundet hjärtslag med bröstsmärta eller svårighet att andas**, eller känner dig **extremt sjuk, förvirrad eller dåsig** och har en sköldkörtelsjukdom."
+    },
+    "trafficking-and-exploitation": {
+      "title": "Människohandel och exploatering",
+      "aliases": [
+        "människohandel",
+        "utsatt för människohandel",
+        "tvångsarbete",
+        "sexuell exploatering",
+        "skuldslaveri",
+        "arbetsgivaren tog mitt pass",
+        "modernt slaveri"
+      ],
+      "glance": "Människohandel är när någon kontrolleras och utnyttjas för vinning genom våld, hot eller bedrägeri. Hjälp finns, och det är aldrig ditt fel.",
+      "overview": "Människohandel och exploatering betyder att någon förflyttas, hålls kvar eller kontrolleras av en annan person för dennes egen vinning. Kvinnor, barn och män kan utsättas för människohandel för sexuell exploatering, tvångsarbete eller tvångstjänst i hemmet. Det kan börja med ett löfte om ett jobb, en relation eller ett bättre liv, och sedan förändras.\n\nTecken kan vara att ditt pass eller dina handlingar tas ifrån dig, att du får höra att du har en skuld som du aldrig kan betala av, att du hotas eller bevakas, att du inte är fri att lämna eller kontakta din familj, eller att du tvingas arbeta eller ha sex mot din vilja. Du kan få höra att du kommer att gripas eller skickas bort om du ber om hjälp. Det är kontrolltaktik.\n\nDu har ingen skuld, även om du följde med i början eller inte var fysiskt inlåst. Oavsett din migrationsstatus kan stödtjänster ge råd om dina möjligheter och rättigheter, och du behöver inte bestämma något direkt.",
+      "deep": "Vissa ser inte sig själva som utsatta för människohandel, eftersom de inte blev kidnappade. Det som spelar roll är om du tvingas, bedras eller kontrolleras.\n\n- **Om du kan, sök hjälp på ett tryggt sätt.** En hjälplinje eller stödtjänst kan prata med dig konfidentiellt och på många språk.\n- **Var försiktig med din telefon.** Den kan vara övervakad.\n- **Sjukvården är till för dig.** En läkare, sjuksköterska eller mottagning kan behandla dig konfidentiellt och koppla dig till stöd.\n\nOm du oroar dig för någon annan kan du berätta för en hjälplinje eller sjukvårdspersonal vad du har lagt märke till.",
+      "when_to_see_doctor": "- Träffa en läkare eller sjuksköterska konfidentiellt för skador, graviditet, infektioner eller om du mår dåligt eller är mycket rädd. De kan koppla dig till specialiserade tjänster.\n- En hjälplinje eller stödtjänst kan förklara dina rättigheter och alternativ. Stödtjänster kan ge råd om din status och trygghet.\n- Samtalsstöd kan hjälpa med exploateringens effekter på den psykiska hälsan.",
+      "red_flags": "- Om du är i omedelbar fara, kontakta {{emergency}}.\n- Dina handlingar har tagits ifrån dig, eller du kan inte lämna platsen där du bor eller arbetar.\n- Du tvingas arbeta eller ha sex mot din vilja, eller betala en skuld som bara växer.\n- Du hotas, eller din familj hotas.\n- Våld, låsta dörrar eller någon som styr all din kontakt med andra."
     },
     "twin-pregnancy": {
       "title": "Tvilling- och flerlingsgraviditet",

@@ -6,6 +6,37 @@
     "review": "Translated by Claude from en (no MT service); red flags back-checked — needs native review."
   },
   "atoms": {
+    "abuse-in-lgbtq-relationships": {
+      "title": "Bántalmazás LMBTQ+ kapcsolatokban",
+      "aliases": [
+        "bántalmazás azonos nemű kapcsolatban",
+        "lmbtq családon belüli erőszak",
+        "kiléptetéssel fenyegetnek",
+        "bántalmazó barátnő",
+        "bántalmazó queer partner",
+        "bántalmazás meleg kapcsolatban"
+      ],
+      "glance": "Bántalmazás bármilyen kapcsolatban előfordulhat, azonos neműekben és queer kapcsolatokban is. Soha nem a te hibád, és a támogatás mindenkinek szól.",
+      "overview": "A bántalmazás bármilyen kapcsolatban előfordulhat, függetlenül az abban részt vevők nemétől vagy szexuális irányultságától. Lehet fizikai, szexuális, érzelmi vagy irányító, és a hatalomról szól, nem arról, hogy ki kicsoda.\n\nAz azonos nemű és a queer kapcsolatokban további nyomások is lehetnek, amelyek megnehezítik a felismerést vagy a beszédet. Aggódhatsz, hogy nem hisznek neked, vagy hogy az emberek azt gondolják, két nő között, vagy azonos neműek között „nem lehet” bántalmazás. Félhetsz, hogy a megszólalás rossz fényt vet a közösségedre. Ezek egyike sem teszi kevésbé valóssá.\n\nVannak sajátos módszerek. A partner megfenyegethet, hogy a családod, a munkahelyed vagy a barátaid előtt „leleplez” (felfedi a szexuális irányultságodat vagy nemi identitásodat a beleegyezésed nélkül). Mondhatja, hogy senki nem fog segíteni neked azért, aki vagy. Elszigetelhet a közösségedtől, vagy a nemi identitásodat vagy a szexuális irányultságodat használhatja arra, hogy lealázzon. Irányíthatja az orvosi ellátásodat vagy a hormonjaidat. Ezek a bántalmazás és az irányítás formái.",
+      "deep": "Tiszteletet és biztonságot érdemelsz, bárkit is szeretsz. Néhány segélyvonalat és szolgálatot LMBTQ+ emberek működtetnek LMBTQ+ emberek számára, és sok általános szolgálat mindenkit szívesen lát. Megkérdezheted, hogy egy szolgálat LMBTQ+ barát-e, mielőtt részleteket osztanál meg.\n\n- **Nem kell felvállalnod magad** ahhoz, hogy segítséget kérj. Egy jó szolgálat tiszteletben tartja a magánéletedet.\n- **A telefonodat vagy a fiókodat figyelhetik.** Ahol tudsz, biztonságos eszközt használj.\n- **A történeted számít,** akkor is, ha nem vagy biztos benne, hogy „elég súlyos”.",
+      "when_to_see_doctor": "- Az orvos vagy az ápoló bizalmasan meghallgat, kezeli a sérüléseket, és támogatja az egészségedet és a jóléted. Nem kell többet megosztanod, mint amennyit szeretnél.\n- A családon belüli erőszak elleni segélyvonal vagy egy LMBTQ+ támogató szolgálat nyomásgyakorlás nélkül átbeszéli a helyzetedet.\n- Egy tanácsadó segíthet, ha elszigeteltnek, szorongónak vagy lehangoltnak érzed magad.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Halállal fenyegetés, fojtogatás, fegyverek vagy eszkalálódó erőszak.\n- A leleplezéssel való fenyegetés, amely veszélybe sodorja a biztonságodat, a lakhatásodat vagy a gyermekeidet.\n- Elszigetelnek a barátoktól és a közösségtől, vagy megakadályozzák az orvosi ellátást.\n- Kényszerített szex vagy olyan szexuális cselekmények, amelyekbe nem egyeztél bele."
+    },
+    "abuse-in-pregnancy": {
+      "title": "Bántalmazás a terhesség alatt",
+      "aliases": [
+        "bántalmazás terhesség alatt",
+        "családon belüli erőszak terhesen",
+        "a párom megüt terhesen",
+        "félek a páromtól terhesen",
+        "a védőnő rákérdez a bántalmazásra"
+      ],
+      "glance": "A bántalmazás gyakran a terhesség alatt kezdődik vagy erősödik, soha nem a te hibád, és a szülésznők négyszemközt segíthetnek.",
+      "overview": "A családon belüli erőszak gyakran a terhesség alatt kezdődik, és ahol már jelen van, súlyosbodhat. Lehet fizikai, szexuális, érzelmi vagy irányító, például a telefonod ellenőrzése, a pénz feletti kontroll, vagy az, hogy megakadályoznak abban, hogy vizsgálatokra menj.\n\nA terhesség új stresszt és függőséget hozhat, és ezt fel lehet használni az irányításra. Bármi is történik, te nem tettél semmit, ami ezt kiváltotta, és nem a te hibád.\n\nA bántalmazás hatással lehet a te és a babád egészségére. Összefügg a sérülésekkel, vetéléssel, halvaszüléssel, koraszüléssel és a kisebb születési súllyal, valamint a szorongással és a lehangoltsággal. A félelem azt is megnehezíti, hogy vigyázz magadra. A támogatás csökkentheti ezeket a kockázatokat.",
+      "deep": "- **A szülésznők rutinszerűen rákérdeznek.** Sok terhesgondozás minden nőtől megkérdezi, biztonságban van-e, általában négyszemközt. Annyit válaszolhatsz, amennyit szeretnél. Amit mondasz, általában bizalmas marad, kivéve ha te vagy egy gyermek súlyos veszélyben vagytok, és ezt a szülésznő el tudja magyarázni.\n- **Privát segítség.** Ha a párod mindig veled van, a szülésznő megpróbálhat egyedül találkozni veled. Az orvos szakszolgálatokhoz is összekötheti, és segíthet a biztonsági terv elkészítésében.\n- **A szülés után.** A bántalmazás a baba érkezése után folytatódhat vagy súlyosbodhat, ezért érdemes megtartani a támogatást.\n- **Biztonságos olvasás.** Ha lehet, hogy a telefonodat vagy a fiókodat figyelik, biztonságos eszközt használj.",
+      "when_to_see_doctor": "- Mondd el a szülésznődnek, az orvosodnak vagy az ápolódnak, ha félsz a párodtól, bántottak, vagy irányítva érzed magad. Nincs szükséged bizonyítékra, és a saját tempódban beszélhetsz.\n- Kérj ellátást bármilyen sérülés miatt, akkor is, ha csekélynek tűnik, valamint fájdalom, vérzés vagy a baba kevesebb mozgása esetén.\n- A családon belüli erőszak elleni segélyvonal meghallgat, és segít átgondolni a következő lépéseket.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Hasra mért ütések, fojtogatás vagy halállal fenyegetés.\n- Vérzés, magzatvíz-szivárgás, állandó fájdalom, vagy a baba sokkal kevesebbet mozog, miután bántottak.\n- Az erőszak egyre súlyosabb, vagy fegyvert használtak.\n- Félsz hazamenni, vagy arra gondolsz, hogy ártasz magadnak."
+    },
     "adenomyosis": {
       "title": "Adenomiózis",
       "aliases": [
@@ -20,6 +51,22 @@
       "deep": "A háziorvos általában megkérdez a menstruációdról, és óvatosan megtapinthatja a hasadat; belső (nőgyógyászati) vizsgálatot is javasolhat, és kérheted, hogy női orvos vizsgáljon meg, vagy hogy valaki veled legyen. Ultrahang vagy MR-vizsgálat segíthet kimutatni az adenomiózist vagy kizárni más okokat.\n\nA kezelések enyhíthetik a tüneteket. Azok között a lehetőségek között, amelyekről egy orvos beszélhet veled, ott van a hormonális spirál (IUS), amely elvékonyítja a méh nyálkahártyáját, és gyengébbé, kevésbé fájdalmassá teheti a menstruációt; más hormonális fogamzásgátlók, például a kombinált fogamzásgátló tabletta, a csak progesztogént tartalmazó tabletta vagy a fogamzásgátló tapasz; nem hormonális gyógyszerek az erős vérzésre vagy a fájdalomra; és ha ezek nem segítenek, a műtét. Mivel a hormonális módszerek gyengébbé tehetik vagy megszüntethetik a menstruációt, van, aki kevesebb szünettel vagy szünet nélkül szedi a tablettát – lásd: „A tabletta szedése szünet nélkül”.\n\nA hasra tett meleg, egy TENS-készülék és a szokásos fájdalomcsillapítók enyhíthetik a fájdalmat. Ha egyszerűen feljegyzed a fájdalmat, a vérzést és a többi tünetet az idő során, neked és az orvosodnak is könnyebb látni, hogyan alakulnak a dolgok, és hogy hat-e egy kezelés.",
       "when_to_see_doctor": "Érdemes háziorvoshoz fordulnod, ha:\n\n- a menstruációd fájdalmasabbá, erősebbé vagy rendszertelenné válik\n- az erős menstruáció hatással van az életedre, vagy már egy ideje tart\n- szex közben fájdalmat érzel\n- körülbelül 3 hete puffadtnak érzed magad\n- a menstruációid között vagy szex után vérzel\n\nKérj sürgős időpontot, vagy fordulj az ügyeleti szolgálathoz, ha a kismedencei vagy menstruációs fájdalmad erős vagy rosszabb a szokásosnál, és a fájdalomcsillapítók nem segítettek.",
       "red_flags": "- Kérj **sürgős** orvosi segítséget – fordulj orvoshoz vagy egy **ügyeleti szolgálathoz**, súlyos esetben pedig hívd a **{{emergency}}** segélyhívó számot / menj a sürgősségi osztályra –, ha **olyan erősen vérzel, hogy több órán át óránként egy vagy több betétet átáztatsz**, vagy **ájulásérzésed van, szédülsz, vagy kifulladsz**. Ezek a túl nagy vérveszteség jelei lehetnek."
+    },
+    "after-sexual-assault": {
+      "title": "Szexuális erőszak után",
+      "aliases": [
+        "szexuális erőszak után",
+        "megerőszakoltak",
+        "mit tegyek nemi erőszak után",
+        "szexuális bántalmazás segítség",
+        "krízisközpont",
+        "igazságügyi vizsgálat"
+      ],
+      "glance": "Ha szexuális erőszak áldozata lettél, nem a te hibád, és orvosi ellátást és támogatást most vagy később is kaphatsz, feljelentéssel vagy anélkül.",
+      "overview": "Ami veled történt, nem a te hibád. Bárhogyan reagáltál, és bárki tette is, semmivel nem érdemelted meg. Sokan lefagynak, elnémulnak vagy nem tudnak megmozdulni az erőszak alatt. Ez a test természetes, automatikus válasza, nem beleegyezés.\n\nAz első órákban és napokban az első lépés az, hogy biztonságos helyre kerülj, és ha tudsz, olyasvalaki mellé, akiben megbízol. Nincs helyes érzés vagy helyes viselkedés. A saját tempódban haladhatsz, és te döntesz arról, mi legyen a következő lépés.\n\nNéhány egészségügyi lépésnek van határideje, ezért segít, ha minél előbb ellátást kérsz, amennyiben tudsz. Egy orvos, ápoló, nőgyógyászati vagy szexuális egészségügyi rendelő, sürgősségi osztály vagy a szexuális erőszakkal foglalkozó szakszolgálat megvizsgálhatja és kezelheti az esetleges sérüléseket, felajánlhat sürgősségi fogamzásgátlást, valamint fertőzések kimutatására szolgáló vizsgálatokat és megelőző kezelést. A HIV kockázatát az expozíció után csökkentő gyógyszer csak akkor hat, ha gyorsan elkezdik, ezért kérdezz rá időben. Ha ezen a ponton már túl vagy, akkor is érdemes ellátást és támogatást kérni.",
+      "deep": "- **Bizonyíték döntés nélkül.** A szexuális erőszakkal foglalkozó szakszolgálat gyakran tud igazságügyi mintákat venni, és megőrzi őket, amíg eldöntöd, hogy feljelentesz-e. Ha tudsz, próbálj meg előtte nem tisztálkodni és ruhát nem váltani, de ha már megtetted, akkor is kaphatsz segítséget.\n- **Támogatás.** A krízisközpontok és a szexuális erőszakkal foglalkozó szolgálatok ingyenes, bizalmas támogatást nyújtanak, és elkísérhetnek a vizsgálatokra. Nem kell minden részletről beszélned.\n- **Később.** Gyakori az alvászavar, a visszaemlékezés, a szorongás vagy az érzelmi tompaság. Segítség hetekkel, hónapokkal vagy évekkel később is kérhető.\n- **Biztonságos olvasás.** Ha lehet, hogy valaki figyeli a telefonodat vagy a fiókodat, olyan eszközt vagy helyet használj, amely biztonságos.",
+      "when_to_see_doctor": "- Kérj ellátást minél előbb, lehetőleg az első órákban vagy napokban: sürgősségi fogamzásgátlás, HIV-megelőzés, fertőzésvizsgálatok és az esetleges sérülések ellátása miatt.\n- A szexuális erőszakkal foglalkozó szakszolgálat mindezt egy helyen el tudja intézni, és ha szeretnéd, megőrzi a bizonyítékokat, feljelentés nélkül is.\n- Később is fordulj orvoshoz vagy ápolóhoz, ha fájdalmad vagy vérzésed van, ha félsz a fertőzéstől vagy a terhességtől, vagy ha a hangulatod vagy az alvásod megsínyli.\n- Egy helyi támogató szolgálat vagy segélyvonal bármikor meghallgat, nyomásgyakorlás nélkül.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Erős vérzés, súlyos fájdalom, valamint a fejet, a nyakat vagy a hasat ért sérülések sürgős ellátást igényelnek.\n- Megfojtottak, bódító szert kaptál, vagy elvesztetted az eszméletedet.\n- Úgy érzed, nem tudod megőrizni a saját biztonságodat, vagy arra gondolsz, hogy ártasz magadnak.\n- Aki bántalmazott, veled él, vagy tudja, hol vagy."
     },
     "alcohol-in-pregnancy": {
       "title": "Alkohol a terhesség alatt",
@@ -304,6 +351,21 @@
       "when_to_see_doctor": "- Ha egy gyerek miatt aggódsz, tanácsért bizalmasan fordulhatsz a **gyermekvédelemhez / szociális szolgálathoz**, egy erre szakosodott **gyermekvédelmi segélyvonalhoz**, vagy egy **háziorvoshoz, védőnőhöz vagy a gyerek iskolájához**.\n- Nem „reagálod túl”, ha kérdezel. Jobb rákérdezni, mint várni.",
       "red_flags": "- Ha egy gyerek **közvetlen veszélyben van**, vagy súlyosan megsérült, most azonnal hívd a segélyhívó szolgálatot – az EU-ban (Olaszországot is beleértve) a **112**, az Egyesült Királyságban a **999**, az Egyesült Államokban és Kanadában a **911** a szám."
     },
+    "children-and-domestic-abuse": {
+      "title": "Gyermekek és a családon belüli erőszak",
+      "aliases": [
+        "gyermekek és családon belüli erőszak",
+        "a gyerekek látják az otthoni erőszakot",
+        "a gyerekem szemtanúja volt a bántalmazásnak",
+        "gyerekeim védelme a bántalmazástól",
+        "a gyerekem megsegítése a bántalmazás után"
+      ],
+      "glance": "A gyerekeket az otthoni bántalmazás akkor is érinti, ha őket közvetlenül nem bántják. Nem a te hibád, és támogatás van számodra és számukra is.",
+      "overview": "A gyerekek gyakran többet észrevesznek, mint a felnőttek gondolnák. A kiabálás, a félelem vagy az erőszak közepette élés hatással lehet arra, hogyan érez és viselkedik a gyerek, akkor is, ha soha nem ütik meg, és akkor is, ha alszik vagy nincs a szobában. Van, aki csendessé vagy szorongóvá válik. Van, aki rosszul alszik, dühös, vagy nehezen boldogul az iskolában. Mások jól tűnnek. Minden gyerek másképp reagál.\n\nHa szülőként bántalmazással élsz együtt, érezhetsz bűntudatot vagy félelmet attól, hogy megítélnek. Kérlek, légy kedves magadhoz. Az ártó személy a felelős, nem te. A segítségkérés a gyerekeid védelmének egyik módja, és sok szolgálat a családok támogatására törekszik, nem az anyák hibáztatására.\n\nA gyerekeket és fiatalokat maguk is bántalmazhatják, és van, akit a bántalmazó felnőtt belevon vagy megfenyeget. Ha attól tartasz, hogy egy gyereket közvetlenül bántanak, olvasd el a gyermekbántalmazásról szóló cikket.",
+      "deep": "Néhány dolog segít a gyerekeknek a felépülésben.\n\n- **Egy biztonságos, állandó felnőtt:** Egyetlen gondoskodó ember, aki meghallgatja és hisz nekik, nagy különbséget jelent.\n- **Őszinte, egyszerű szavak:** Mondd el nekik, hogy ami történik, nem az ő hibájuk, és hogy a felnőttek felelősek azért, hogy biztonságban legyenek.\n- **Rutin és nyugalom:** Az ismerős napi rutin, akár kicsi is, biztonságot ad.\n- **Támogatás nekik:** Sok helyen vannak szolgálatok és tanácsadók a családon belüli erőszak által érintett gyerekeknek, és az iskolák is segíthetnek. A gyerekeknek szóló segélyvonalak lehetővé teszik, hogy bizalmasan beszéljenek.\n\nVigyázz azzal, mit mondasz a gyerekeknek a biztonsági tervről, mert a kisebbek továbbmondhatják. Egy támogató szolgálat tanácsot adhat, hogyan vonhatod be őket biztonságosan.",
+      "when_to_see_doctor": "- Fordulj orvoshoz, ápolóhoz vagy védőnőhöz, ha a gyermeked alvásában, hangulatában, viselkedésében vagy egészségében olyan változásokat látsz, amelyek aggasztanak. Segíthetnek, és továbbküldhetnek.\n- A családon belüli erőszak elleni segélyvonal bizalmasan átbeszéli, hogyan őrizheted meg a magad és a gyerekeid biztonságát.\n- Az iskolai ápoló, egy tanár vagy egy gyerekeknek szóló segélyvonal közvetlenül támogathatja a gyereket.",
+      "red_flags": "- Ha **te vagy a gyerekeid közvetlen veszélyben vagytok**, hívd a **{{emergency}}** segélyhívó számot.\n- Fenyegetés, hogy bántják vagy elviszik a gyerekeidet, vagy hogy megölnek téged.\n- Egy gyereket bántottak, vagy fél hazamenni.\n- Egy gyereken súlyos szenvedés, önsértés jelei látszanak, vagy arról beszél, hogy el akar tűnni.\n- A gyerekeket üzenetvivésre, a megfigyelésedre használják, vagy távol tartják tőled."
+    },
     "coercive-control": {
       "title": "Kényszerítő kontroll",
       "aliases": [
@@ -502,6 +564,39 @@
       "when_to_see_doctor": "Fordulj gyorsan a háziorvosodhoz vagy orvosodhoz, illetve ahol ez elérhető, a gyógyszerészedhez, ha:\n\n- terhes vagy, és cystitisre gyanakszol\n- férfi vagy, gyermek vagy idős ember\n- cukorbeteg vagy, legyengült az immunrendszered, vagy húgyhólyag-katéter van nálad\n- vér van a vizeletedben\n- az alsó hasadban vagy a hátadban fájdalmat érzel\n- a tüneteid gyorsan rosszabbodnak, vagy néhány nap után sem javulnak\n- a fertőzések folyamatosan visszatérnek, például fél éven belül kettő is volt\n\nEgyes helyeken a gyógyszerész fel tudja mérni, és segíthet egyszerű fertőzés esetén a nem terhes felnőtt nőknek. Kérdezd meg, mi érhető el ott, ahol élsz.",
       "red_flags": "- Sürgős orvosi segítséget kérj ügyeleti orvostól vagy a sürgősségi osztályon, ha **magas lázad, remegésed vagy fájdalmad van a hátadban vagy oldaladon** a húgyúti tünetekkel együtt. Ezek vesegyulladás jelei lehetnek.\n- Hívd a **{{emergency}}** számot, vagy menj a sürgősségi osztályra, ha te vagy valaki, akivel vagy, **zavart, nagyon álmos, vagy nehezen beszél**."
     },
+    "digital-abuse": {
+      "title": "Digitális bántalmazás és a telefon megfigyelése",
+      "aliases": [
+        "valaki követi a telefonomat",
+        "a párom olvassa az üzeneteimet",
+        "stalkerware",
+        "rejtett nyomkövető",
+        "helymeghatározás követése",
+        "kémprogram a telefonon",
+        "a párom átnézi a telefonomat"
+      ],
+      "glance": "A digitális bántalmazás azt jelenti, hogy telefonokat, fiókokat és nyomkövetőket használnak arra, hogy megfigyeljenek, irányítsanak vagy megfélemlítsenek, és soha nem a te hibád.",
+      "overview": "A digitális bántalmazás azt jelenti, hogy valaki technológiával figyel meg vagy irányít téged. Lehet az üzeneteid olvasása, a jelszavaid ismerete, a tartózkodási helyed követése, vagy az, hogy követeli a telefonod átnézését. Jelentheti azt is, hogy kémprogram van egy eszközön, vagy egy apró nyomkövető rejtőzik egy táskában vagy az autóban.\n\nGyakran egy kapcsolaton belül történik, vagy akkor, amikor az véget ért. A megfigyelés az irányító viselkedés egyik formája, és a zaklatás része lehet. Nem te okoztad, és nem kell bizonyítanod, hogy „elég súlyos”, hogy komolyan vedd.\n\nJelei lehetnek: a bántalmazó olyan dolgokat tud, amiket sosem mondtál el neki, a telefon felforrósodik vagy gyorsan merül az akkumulátora, vagy olyan közös fiókok és helymegosztás vannak, amelyeket nem te választottál. Ezek egyike sem bizonyít önmagában semmit, de együtt érdemes észrevenni őket.",
+      "deep": "- **Gondolj a biztonságodra, mielőtt cselekszel.** Ha valaki figyeli a telefonodat, láthat egy keresést vagy egy új alkalmazást. Erről olyan eszközön olvass, amelyhez nem fér hozzá, például egy barát telefonján vagy egy nyilvános számítógépen.\n- **A kémprogram eltávolítása riaszthatja az illetőt.** Ha letörölsz egy megfigyelő alkalmazást, vagy megváltoztatsz egy jelszót, észrevehetik, és egyesek még dühösebben vagy irányítóbban reagálnak. A családon belüli erőszak elleni segélyvonal segíthet eldönteni, mikor és hogyan tedd.\n- **Kis lépések segíthetnek.** Kapcsold ki a helymegosztást, amelyet nem te adtál meg, nézd át, mely eszközök vannak bejelentkezve a fiókjaidba, és használj új e-mail-címet, amelyet nem ismernek. Ezt csak akkor tedd, ha biztonságosnak érzed.\n- **Rejtett nyomkövetők.** Ha úgy gondolod, hogy valami el van rejtve a holmid között vagy a járművedben, egy helyi támogató szolgálat vagy a rendőrség segíthet ellenőrizni.\n- **Vezess feljegyzést.** A dátumok és a képernyőképek később segíthetnek. Olyan helyen őrizd őket, ahol a másik nem látja.",
+      "when_to_see_doctor": "- A családon belüli erőszak elleni segélyvonal vagy egy helyi támogató szolgálat nyomásgyakorlás nélkül segít az eszközök ellenőrzésében és a biztonságos lépések megtervezésében. Lásd a „Hol kérhetsz segítséget” cikket.\n- A háziorvos vagy egy tanácsadó támogathat, ha az állandó megfigyelés szorongóvá, álmatlanná vagy feszültté tett.\n- Lehet, hogy szeretnéd bejelenteni a rendőrségen, a saját tempódban. Ma nem kell döntened.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Fenyegetés, hogy bántanak téged vagy másokat, vagy hogy megosztják a privát képeidet.\n- Valaki felbukkan ott, ahol vagy, pedig senkinek nem mondtad el.\n- Düh vagy erőszak azután, hogy rájön, hogy jelszót változtattál vagy letöröltél egy alkalmazást.\n- A megfigyelés rosszabbodik, miután megpróbálsz elhagyni.\n- Fegyverek, fojtogatás vagy eszkalálódó erőszak, illetve bántalmazás terhesség alatt."
+    },
+    "drink-spiking": {
+      "title": "Italba kevert szer",
+      "aliases": [
+        "italba kevert szer",
+        "belekevertek az italomba",
+        "megkábított ital",
+        "tűs támadás",
+        "randidrog",
+        "valaki tett valamit az italomba"
+      ],
+      "glance": "Az italba kevert szer azt jelenti, hogy valaki a tudtod nélkül alkoholt vagy kábítószert tesz az italodba, vagy beinjekciózza neked; soha nem a te hibád, és a vizsgálat időkritikus.",
+      "overview": "Az italba keverés azt jelenti, hogy a tudtod nélkül kábítószert vagy plusz alkoholt tesznek az italodba, vagy beinjekcióznak. Bűncselekmény, és a felelősség azt terheli, aki elköveti, soha nem azt, akivel megtörténik.\n\nAz italon nem látszik és nem érezni rajta. A jelek hasonlíthatnak a nagyon részeg állapotra: hirtelen álmosság vagy szédülés, nehézkes járás vagy beszéd, rosszullét, homályos látás, zavartság, hallucinációk vagy emlékezetkiesés. Ha sokkal jobban érzed magad hatás alatt, mint amennyit az elfogyasztott alkohol megmagyarázna, vedd komolyan. Egy apró szúrásnyom vagy véraláfutás tűs támadásra utalhat.\n\nHa veled vagy egy barátoddal ez történik, hagyd abba az ivást, szólj valakinek, akiben megbízol, vagy a személyzetnek, és menj biztonságos helyre valakivel, akiben megbízol. Ne távozz egyedül, sem olyannal, akit nem ismersz jól. Maradj azzal a barátoddal, aki rosszul néz ki, és ne hagyd egyedül.",
+      "deep": "- **Kérj orvosi segítséget.** Ha te vagy egy barátod nagyon álmos, nem lehet felébreszteni, hány, nehezen lélegzik vagy hallucinál, kérj sürgős segítséget.\n- **A vizsgálatok időkritikusak.** Sok szer órákon belül vagy néhány nap alatt kiürül a szervezetből, ezért a vizelet- vagy vérmintát minél előbb le kell venni. A sürgősségi osztályok nem feltétlenül végeznek ilyen vizsgálatot rutinszerűen, ezért kérdezd meg, ki tudja intézni, például a rendőrség vagy egy szexuális erőszakkal foglalkozó szolgálat.\n- **Ha úgy gondolod, hogy erőszak ért,** olvasd el a szexuális erőszak utáni ellátásról szóló cikket. Ellátást kaphatsz és a bizonyítékokat is megőrizheted feljelentés nélkül.\n- **Tűs támadás.** Mosd le a területet szappanos vízzel, fedd le, és gyorsan kérj orvosi tanácsot, mert megelőző kezelést ajánlhatnak.",
+      "when_to_see_doctor": "- Hamarosan kérj orvosi tanácsot, ha úgy gondolod, hogy beleinjekcióztak vagy belekevertek az italodba, akkor is, ha már jobban vagy.\n- Kérdezz rá a vizelet- vagy vérvizsgálatra minél előbb, és az ellátásra arra az esetre, ha szexuális erőszak érhetett.\n- Fordulj orvoshoz vagy ápolóhoz, ha emlékezetkiesésed van és aggódsz amiatt, mi történt, vagy sérülések, fertőzés vagy terhesség miatt.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Ha nagyon álmos vagy, nem lehet felébreszteni, vagy lassú, nehéz a légzésed, azonnali segítség kell.\n- Görcsroham, mellkasi fájdalom vagy nagyon gyors szívverés.\n- Aki elájul vagy nem tud járni, azt soha nem szabad egyedül hagyni.\n- Úgy gondolod, hogy bódult állapotban erőszak érhetett."
+    },
     "economic-abuse": {
       "title": "Anyagi bántalmazás",
       "aliases": [
@@ -552,6 +647,22 @@
       "deep": null,
       "when_to_see_doctor": "- Mivel az idő fontos, ne várj – a gyógyszerész gyorsan kiadhatja az esemény utáni tablettát, a spirált pedig szexuális egészségügyi rendelőben vagy a háziorvosnál helyezhetik fel.\n- A sürgősségi fogamzásgátlás a terhesség megelőzésére szolgál, nem a fertőzésekére. Ha van bármi esély nemi úton terjedő fertőzésre, egy szexuális egészségügyi rendelő tanácsot adhat a szűrővizsgálatokról.\n- Ha ezután a menstruációd néhány napnál többet késik, vagy nagyon eltér a szokásostól, érdemes terhességi tesztet csinálnod, és beszélned egy egészségügyi szakemberrel.",
       "red_flags": null
+    },
+    "emotional-abuse": {
+      "title": "Érzelmi bántalmazás",
+      "aliases": [
+        "a párom állandóan megaláz",
+        "gaslighting",
+        "megvonja a szót",
+        "a párom lealáz",
+        "értéktelennek érzem magam a kapcsolatomban",
+        "lelki bántalmazás"
+      ],
+      "glance": "Az érzelmi bántalmazás sértegetések, megalázás és manipuláció mintázata, amely felőrli az önbizalmadat, és valódi bántalmazás.",
+      "overview": "Az érzelmi bántalmazás olyan viselkedési mintázat, amely árt az érzéseidnek, az önértékelésednek és a valóságérzékelésednek. Kinézhet úgy, mint az állandó sértegetés, mások előtti gúnyolódás, vagy hogy mindenért téged hibáztatnak. További formái: a megvonja a szót, az elhagyással való fenyegetés, vagy a gaslighting, amikor azt mondják neked, hogy amire emlékszel vagy amit érzel, az hibás.\n\nIzolálhat is, azzal, hogy a barátokat és a családot ellenségnek tüntetik fel, vagy azt éreztetik veled, hogy senki más nem akarna téged. Lehet, hogy nincsenek nyomok, ezért könnyű kételkedni magadban. Ettől még bántalmazás.\n\nA kényszerítő kontroll rokon, de eltérő fogalom. Ez az életed mindennapjai feletti irányítás tágabb mintázata, például a pénz, a mozgás és a kapcsolatok terén. Az érzelmi bántalmazás része lehet, de önmagában is létezhet.",
+      "deep": "Idővel az érzelmi bántalmazás szorongóvá, kimerültté, szégyenkezővé tehet, vagy elbizonytalaníthat a saját ítélőképességedben. Lehet, hogy folyton bocsánatot kérsz, tojáshéjon jársz, vagy elveszíted a kapcsolatot azokkal, akiket szeretsz. Ezek természetes reakciók egy nehéz helyzetre. Nem a gyengeség jelei.\n\nGyakran körökben zajlik. A kegyetlenséget melegség, bocsánatkérés vagy ígéretek követhetik, ami nehezebbé teszi a mintázat felismerését. Az emberi dolog, hogy reméled, a dolgok megváltoznak.\n\nMa semmit sem kell eldöntened. Ha beszélsz valakivel, aki képzett ebben, az segíthet tisztán látni a mintázatot, és a saját tempódban átgondolni, mit szeretnél. Ha lehet, hogy a telefonodat figyelik, olyan eszközt használj, amelyhez nem férnek hozzá.",
+      "when_to_see_doctor": "- A családon belüli erőszak elleni segélyvonal vagy egy helyi támogató szolgálat ítélkezés nélkül meghallgat, és elmagyarázza a lehetőségeidet. Lásd a „Hol kérhetsz segítséget” cikket.\n- A háziorvos vagy egy tanácsadó támogathat a lehangoltságban, a szorongásban, a rossz alvásban vagy a kimerültségben, és privát teret kínálhat a beszélgetéshez.\n- Egy megbízható barát is segíthet. Nem kell mindent egyszerre elmagyaráznod.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Fenyegetés, hogy megölnek, bántanak, vagy elveszik a gyermekeidet.\n- Bármilyen fizikai erőszak, fojtogatás, vagy olyan párod, akinek fegyverei vannak.\n- A bántalmazás egyre súlyosabb vagy gyakoribb, illetve terhesség alatt kezdődött vagy erősödött.\n- Megakadályoznak abban, hogy elhagyd, másokkal találkozz vagy segítséget kérj.\n- Arra gondolsz, hogy ártasz magadnak. Kérlek, most fordulj a **{{emergency}}** számhoz vagy valakihez, akiben megbízol."
     },
     "endometriosis": {
       "title": "Endometriózis",
@@ -615,6 +726,23 @@
       "deep": null,
       "when_to_see_doctor": "- Egyeztess a **szülésznőddel**, mielőtt új aerob edzésprogramba kezdesz, vagy ha valamilyen egészségügyi problémád vagy a terhességgel kapcsolatos aggodalmad van.\n- **Hagyd abba, és kérj tanácsot**, ha mozgás közben rosszul érzed magad, szédülsz vagy nagyon kifulladsz, illetve ha bármilyen fájdalmat, vérzést vagy méhösszehúzódásokat tapasztalsz.",
       "red_flags": null
+    },
+    "female-genital-mutilation": {
+      "title": "Női nemi szerv megcsonkítása (FGM)",
+      "aliases": [
+        "FGM",
+        "női nemi szerv megcsonkítása",
+        "női körülmetélés",
+        "gyerekkorban megcsonkítottak",
+        "infibuláció",
+        "deinfibuláció",
+        "a lányom védelme az FGM-től"
+      ],
+      "glance": "Az FGM a női nemi szervek orvosi ok nélküli elvágása vagy megváltoztatása. Semmilyen egészségügyi előnye nincs, és gondoskodó, bizalmas támogatás elérhető.",
+      "overview": "A női nemi szerv megcsonkítása, más néven a női nemi szerv elvágása azt jelenti, hogy szándékosan elvágják, megsértik vagy megváltoztatják a női nemi szerveket nem orvosi okokból. Az Egészségügyi Világszervezet négy típusba sorolja, a külső nemi szövet egy részének eltávolításától a hüvelynyílás szűkítésén át az egyéb káros eljárásokig, például szúrásig vagy égetésig.\n\nSok nőt, akin FGM-et végeztek, gyerekkorában vágtak meg, gyakran a család egy hagyományt követve. Nem te választottad, és nem vagy hibás. Sokféle érzés kavaroghat benned ezzel kapcsolatban, és mindegyik jogos.\n\nAz FGM-nek nincs egészségügyi előnye. Néhány nőnek kevés a panasza, mások fájdalommal, hegszövettel, húgyúti vagy hüvelyi fertőzésekkel, fájdalmas szexszel vagy nehéz menstruációval élnek. Hatással lehet a lelki egészségre is, szorongással, lehangoltsággal vagy szenvedéssel.",
+      "deep": "Ha terhes vagy, vagy tervezed, mondd el a szülésznődnek vagy az orvosodnak. Sok szolgáltatás kedvesen és ítélkezés nélkül kérdez az FGM-ről, hogy biztonságos ellátást tervezhessen neked és a babádnak. Az FGM növelheti a szülés közbeni nehézségek esélyét, és a jó tervezés segít.\n\nA deinfibuláció nevű kis beavatkozással ki lehet nyitni a hüvelynyílást szűkítő hegszövetet. Nem állítja vissza azt, ami eltávolításra került, de enyhítheti a fájdalmat, megkönnyítheti a vizelést, és biztonságosabbá teheti a vizsgálatokat és a szülést. Általában rendelőben végzik, lehetőleg terhesség előtt, bár terhesség alatt is lehetséges.\n\nHa egy lányod vagy más lány miatt aggódsz, megvédheted őt. Beszélj bizalmasan egy orvossal, ápolóval vagy gyermekvédelmi szolgálattal. Sok helyen az FGM a gyermekbántalmazás egyik formájának és bűncselekménynek számít. Azok, akikkel beszélsz, azért vannak, hogy megvédjék a lányokat és támogassák a családokat.",
+      "when_to_see_doctor": "- Fordulj orvoshoz, ápolóhoz vagy szülésznőhöz, ha fájdalmad, ismétlődő fertőzéseid, vizelési nehézséged, fájdalmas szexed vagy az FGM-mel összefüggő lelki szenvedésed van. Sok helyen vannak szakrendelések.\n- Mondd el a szülésznődnek vagy az orvosodnak már a terhesség korai szakaszában, hogy megtervezhessék az ellátásodat.\n- Ha attól tartasz, hogy egy lányt veszély fenyeget, egy gyermekvédelmi szolgálat vagy segélyvonal bizalmasan tanácsot adhat.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, vagy egy lányt mindjárt megcsonkítanak, hívd a **{{emergency}}** segélyhívó számot.\n- Egy lányt külföldre visznek egy „különleges” szertartásra vagy családi eseményre.\n- Erős vérzés, láz, súlyos fájdalom, vagy az, hogy nem tudsz vizelni bármilyen vágás után.\n- Terhes vagy, rajtad FGM-et végeztek, és nem mondtad el az ellátó csapatodnak.\n- Hirtelen félelem, visszahúzódás, illetve járási vagy ülési nehézség egy olyan lánynál, aki éppen most tért vissza egy utazásról."
     },
     "fertile-window": {
       "title": "A termékeny időszak",
@@ -727,6 +855,22 @@
       "deep": null,
       "when_to_see_doctor": "- Ez általános útmutató, nem szigorú diéta – ha kérdésed van arról, mi biztonságos számodra, vagy különleges étrendi igényed van, a **szülésznőddel** átbeszélheted.\n- Ha ettél valamit a „kerülendő” listáról, próbálj meg nem pánikba esni; szólj a szülésznődnek, ha aggódsz, vagy rosszul érzed magad.",
       "red_flags": null
+    },
+    "forced-marriage": {
+      "title": "Kényszerházasság",
+      "aliases": [
+        "kényszerházasság",
+        "házasságra kényszerítenek",
+        "becsületalapú bántalmazás",
+        "megbeszélt vagy kényszerített házasság",
+        "külföldre visznek férjhez",
+        "a család férjhez kényszerít"
+      ],
+      "glance": "A kényszerházasság olyan házasság, amelybe az egyik vagy mindkét fél nem szabad akaratából egyezik bele. Bántalmazás, és bizalmas segítség elérhető.",
+      "overview": "A megbeszélt házasságban a családok segíthetnek összehozni két embert, de mindketten szabadon mondhatnak igent vagy nemet. A kényszerházasságban az egyik vagy mindkét fél nem ért egyet, vagy nyomást gyakorolnak rá, megfenyegetik, vagy úgy érzi, nincs választása. A nyomás jöhet a családtól vagy a közösségtől, és magában foglalhat érzelmi zsarolást, fenyegetést, erőszakot, vagy a barátoktól való elszigetelést.\n\nA kényszerházasság gyakran a becsületalapú bántalmazással függ össze, amikor a család jó hírének védelme nevében ártalommal irányítanak valakit. Ez jelentheti a megfigyelést, azt, hogy nem engedik iskolába vagy munkába, vagy hogy megfenyegetik azért, kivel beszélsz vagy kit szeretsz.\n\nVannak, akiket „nyaralásra” vagy családi eseményre visznek külföldre, és ott házasítják ki őket. Lehet, hogy félsz, mi lesz a családoddal, ha nemet mondasz. Ez a félelem valóságos, és nem a te hibád. Az, hogy a saját életedet akarod megválasztani, nem árulás.",
+      "deep": "Ma semmit sem kell eldöntened. A kényszerházassággal és a becsületalapú bántalmazással foglalkozó szakosodott segélyvonalak bizalmasak, és értik, milyen nehéz, amikor azok gyakorolnak rád nyomást, akiket szeretsz.\n\n- **Ha lehet, hogy külföldre visznek:** Utazás előtt mondd el valakinek, akiben megbízol, például egy tanárnak, orvosnak, ápolónak vagy barátnak. Kérd meg, hogy jegyezze fel a dátumot és azt, hová mész.\n- **Őrizd biztonságban az iratokat:** Az útlevél, a személyi igazolvány és a születési anyakönyvi kivonat fontos. Ha tudod, tarts másolatot vagy fényképet egy megbízható személynél az otthonodon kívül.\n- **Legyen módod segítséget hívni:** Mentsd el egy támogató szolgálat számát valahol privát helyen, és ne feledd, hogy a telefonodat vagy a fiókodat figyelhetik.",
+      "when_to_see_doctor": "- Az orvos, az ápoló vagy a szülésznő bizalmasan meghallgat, és szakszolgálatokhoz kapcsol. Nem ítélkeznek feletted.\n- A kényszerházassággal vagy családon belüli erőszakkal foglalkozó segélyvonal a saját tempódban átbeszéli a lehetőségeidet, és segít a biztonságod megtervezésében.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Erőszakkal vagy halállal fenyegetnek, vagy azzal, hogy külföldre visznek, ha elutasítod.\n- Elvették az útleveledet vagy az iratokat, vagy nem engednek elhagyni a házat.\n- Külföldi utazás van tervben, és úgy gondolod, hogy férjhez fognak kényszeríteni.\n- 18 év alatti vagy, és házasságra nyomást gyakorolnak rád."
     },
     "fsh": {
       "title": "Tüszőstimuláló hormon (FSH)",
@@ -858,6 +1002,22 @@
       "when_to_see_doctor": "- Fogadd el a méhnyakszűrésre szóló meghívásokat, és kérdezd meg az orvosodat, ha nem vagy biztos benne, hogy esedékes-e.\n- Kérdezd meg az orvosodat vagy az iskolaorvosi szolgálatot a HPV-oltásról, ha még nem kaptad meg, és nem vagy biztos benne, hogy jogosult vagy rá.\n- Keresd fel a szexuális egészségügyi klinikát vagy az orvosodat, ha csomókat vagy kinövéseket veszel észre a nemi szervek vagy a végbélnyílás körül.\n- Kérj orvosi vizsgálatot a menstruációk közötti vérzés, a szex utáni vérzés vagy a menopauza utáni vérzés, illetve szokatlan folyás esetén.",
       "red_flags": null
     },
+    "image-based-abuse": {
+      "title": "Képalapú bántalmazás és szexuális zsarolás",
+      "aliases": [
+        "valaki megosztotta a meztelen képeimet",
+        "megfenyegettek a képeim kiszivárogtatásával",
+        "bosszúpornó",
+        "deepfake rólam",
+        "szexuális zsarolás",
+        "intim fotók beleegyezés nélkül"
+      ],
+      "glance": "Intim képek beleegyezés nélküli megosztása vagy az azzal való fenyegetés bántalmazás, és a felelősség kizárólag azt terheli, aki ezt teszi.",
+      "overview": "A képalapú bántalmazás azt jelenti, hogy intim képeket vagy videókat osztanak meg, vagy azzal fenyegetnek, hogy megosztják őket, a beleegyezésed nélkül. A képeket elküldhetted bizalomból, elkészíthették a tudtod nélkül, vagy meg is hamisíthatták. A szerkesztett és mesterséges intelligenciával készült „deepfake” képek valódinak tűnhetnek, pedig te nem vettél részt bennük.\n\nA szexuális zsarolás (sextortion) az, amikor valaki azzal fenyeget, hogy megosztja a képeket, hacsak nem küldesz még több képet, pénzt vagy mást. Jöhet párodtól, volt párodtól, vagy egy online megismert idegentől.\n\nEgy privát kép elküldése soha nem volt hiba. A megosztása az. Nem te vagy a hibás, és támogatást érdemelsz. Sokan szégyent, pánikot vagy félelmet éreznek. Ezek az érzések gyakoriak, és van segítség.",
+      "deep": "- **Ne fizess, és ne küldj többet.** A fizetés ritkán vet véget a fenyegetésnek, és gyakran újabb követelésekhez vezet.\n- **Őrizd meg a bizonyítékokat.** Készíts képernyőképeket az üzenetekről, a felhasználónevekről, a linkekről és a dátumokról, mielőtt bármit törölnének. Mentsd el egy privát helyre.\n- **Szakítsd meg a kapcsolatot, ha tudod.** Letilthatod az illetőt, miután elmentetted a bizonyítékokat. Ezt csak akkor tedd, ha biztonságosnak érzed.\n- **Jelentsd a platformnak.** A legtöbb szolgáltatásnak van módja arra, hogy bejelentsd a beleegyezés nélkül megosztott intim képeket, és kérd az eltávolításukat. A támogató szolgálatok segíthetnek ebben.\n- **Elmondhatod valakinek.** Egy megbízható barát, egy segélyvonal vagy a rendőrség segíthet. A tempót te választod meg.\n- **Vigyázz arra, ki láthatja a telefonodat.** Ha az illető irányítja vagy figyeli az eszközeidet, erről olvass valahol biztonságos helyen.",
+      "when_to_see_doctor": "- Egy családon belüli erőszakkal vagy szexuális erőszakkal foglalkozó támogató szolgálat ingyen és bizalmasan eligazít az eltávolításról, a bizonyítékokról és a feljelentésről.\n- A háziorvos vagy egy tanácsadó segíthet, ha ez hatással volt az alvásodra, a hangulatodra vagy a biztonságérzetedre.\n- Feljelentést tehetsz a rendőrségen. Ez a te döntésed, és előbb kérhetsz támogatást is.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Fenyegetés, hogy bántanak, vagy hogy megosztják a képeket a családoddal, a munkahelyeddel vagy az iskoláddal.\n- Egyre növekvő pénz- vagy további képkövetelések.\n- Arra gondolsz, hogy ártasz magadnak. Kérlek, most fordulj a **{{emergency}}** számhoz vagy valakihez, akiben megbízol.\n- Az illető jelenlegi vagy volt párod, aki erőszakos, zaklat vagy irányít is.\n- Terhes vagy, vagy a képeken 18 év alatti személy szerepel."
+    },
     "iron-deficiency-anaemia": {
       "title": "Vashiányos vérszegénység",
       "aliases": [
@@ -873,6 +1033,22 @@
       "deep": "Az orvos általában kérdezni fog a menstruációdról, az étkezésedről és az egészségügyi előzményeidről, és teljes vérképvizsgálatot rendel el, amely a vörösvérsejtjeidet ellenőrzi. Ha az ok nem egyértelmű, rejtett vérzést keresve székletmintát kérhet, vagy szakorvoshoz küldhet. Ha az erős menstruáció áll a háttérben, annak kezelése segíthet, ezért említsd meg, mennyire erős a vérzésed.\n\nKezeletlenül a vérszegénység megterhelheti a szívet, terhesség alatt pedig növelheti a szülés körüli kockázatokat, ezért érdemes kivizsgáltatni.",
       "when_to_see_doctor": "Nem sürgős esetben időpontot kérhetsz a háziorvosodnál vagy orvosodnál, ha gyakran vagy fáradt, légszomjas vagy sápadt, különösen ha erős a menstruációd, vagy terhes vagy, illetve terhességet tervezel. Ne kezdj el vaskészítményt szedni egyedül, a vizsgálat előtt, mert az orvos meg tudja nézni, mi áll valójában a tüneteid mögött.",
       "red_flags": "- Sürgős orvosi segítségre van szükséged ügyeleti orvostól vagy a sürgősségi osztályon, ha **mellkasi fájdalmad, ájulásod vagy súlyos légszomjad van**. Ha súlyos, hívd a **{{emergency}}** számot."
+    },
+    "leaving-an-abusive-relationship": {
+      "title": "Kilépés egy bántalmazó kapcsolatból",
+      "aliases": [
+        "kilépés bántalmazó kapcsolatból",
+        "hogyan hagyjam el a páromat",
+        "biztonságos távozás",
+        "távozás tervezése",
+        "a bántalmazás után",
+        "még nem állok készen elmenni"
+      ],
+      "glance": "A távozás nagy lépés, és a te döntésed. Egy szakszolgálattal közösen tervezve biztonságosabb lehet, és az is rendben van, ha még nem állsz készen.",
+      "overview": "Sokan maradnak, vagy mennek vissza olyan okokból, amelyek érthetőek: szerelem, félelem, pénz, gyerekek, lakás, vagy a remény, hogy a dolgok megváltoznak. Az, hogy időre van szükséged, nem gyengeség, és soha nem a te hibád. Te döntöd el, hogy elmész-e, és mikor, és senki nem szoríthat rá.\n\nFontos tudni, hogy a távozás körüli és az azt követő időszak lehet a legveszélyesebb. A bántalmazó partner úgy érezheti, hogy elveszíti az irányítást, és fenyegetőbbé válhat. Ez nem ok arra, hogy csapdában érezd magad. Ok arra, hogy tervezz, olyan emberekkel, akik ezt mindennap csinálják.\n\nOlyan szolgálatok, mint a családon belüli erőszak elleni segélyvonalak, bizalmasan átbeszélhetik a helyzetedet, anélkül hogy cselekvésre szorítanának. Légy óvatos azzal, kinek mondod el, hogy az illető ne tudja meg, hová mész.",
+      "deep": "Ha úgy döntesz, hogy elmész, kis lépések segíthetnek. Lásd még a biztonsági terv készítéséről szóló cikket.\n\n- **Iratok:** Útlevél, személyi igazolvány, születési anyakönyvi kivonat, bank- és ellátási adatok. Tarts másolatot vagy fényképet valakinél, akiben megbízol.\n- **Pénz:** Ha tudsz, tegyél félre egy kis készpénzt, vagy nyiss olyan számlát, amelyet a másik nem lát.\n- **Egy táska:** Tarts a legszükségesebbeket kéznél egy biztonságos helyen: gyógyszerek, kulcsok, töltő, ruhák és a gyerekek holmija.\n- **Gyerekek:** Gondold végig, hová mennek, és mit mondasz majd nekik. Egy támogató szolgálat tanácsot adhat a biztonságuk megőrzéséhez.\n- **Telefonok és fiókok:** Mindkettőt figyelhetik. Ahol tudsz, biztonságos eszközt használj, és gondold át a közös helymegosztásokat és fiókokat.\n\nHa még nem állsz készen, akkor is készíthetsz csendes tervet, vagy egyszerűen tarts kéznél egy számot arra az időre, amikor készen állsz.",
+      "when_to_see_doctor": "- Az orvos vagy az ápoló dokumentálhatja a sérüléseidet, kezelheti az egészségedet, és összekapcsolhat szakszolgálatokkal.\n- A családon belüli erőszak elleni segélyvonal segíthet a tervezésben, biztonságos lakás keresésében, és abban, hogy a saját tempódban megértsd a lehetőségeidet.\n- Fordulj orvoshoz vagy tanácsadóhoz, ha lehangolt, szorongó vagy, vagy nehezen alszol, a távozás alatt vagy után.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Fenyegetés, hogy megölnek téged, a gyermekeidet vagy önmagukat, ha elmész.\n- Fojtogatás, fegyverek, vagy egyre súlyosabb erőszak.\n- Követnek, megfigyelnek, vagy újra meg újra felkeresnek, miután elmentél.\n- Terhes vagy, vagy éppen most szültél, és a bántalmazás fokozódik."
     },
     "lh": {
       "title": "Luteinizáló hormon (LH)",
@@ -1050,6 +1226,39 @@
       "deep": null,
       "when_to_see_doctor": "Keresd meg a szülésznődet, a háziorvosodat vagy egy ügyeletes orvost, ha:\n\n- 24 órán át semmilyen étel vagy ital nem marad meg benned (mindent kihánysz)\n- nagyon sötét a vizeleted, vagy több mint 8 órája nem pisiltél\n- nagyon gyengének érzed magad, szédülsz, vagy ájulásérzésed van, amikor felállsz\n- hasi fájdalmad vagy lázad van, vagy vért hánysz\n- fogysz",
       "red_flags": "- Ha még a folyadékot is kihányod, és nagyon sötét a vizeleted, vagy egyáltalán nincs, az kiszáradást jelenthet (súlyos terhességi hányás) – **még aznap keresd meg a szülésznődet, a háziorvosodat vagy egy ügyeletes orvost**, mert kezelésre lehet szükséged, hogy ne romoljon tovább az állapotod."
+    },
+    "online-dating-safety": {
+      "title": "Biztonság az online randevúzásban",
+      "aliases": [
+        "biztonságos a randim",
+        "románcos csalás",
+        "catfishing",
+        "randialkalmazásban megismert emberrel találkozás",
+        "figyelmeztető jelek online randizáskor",
+        "pénzt kér online valaki"
+      ],
+      "glance": "Az emberekkel való online ismerkedés szép lehet, és néhány egyszerű szokás segít biztonságban és irányításban maradni.",
+      "overview": "Sok jó kapcsolat kezdődik online. Néhány szokás biztonságosabbá teszi, és semmi sem jelenti azt, hogy mindenkivel gyanakodnod kell. Jogod van lassan haladni, meggondolni magad, és bármikor elmenni.\n\nA csevegésben figyelmeztető jel lehet, ha valaki nagyon gyorsan halad, pár nap után azt mondja, „szeretlek”, vagy kerüli a videóhívást. További jelek: következetlen történetek, nyomás, hogy váltsatok másik alkalmazásra, és szomorú történetek, amelyek pénzkéréssel végződnek. A románcos csalás először bizalmat épít, aztán pénzbeli segítséget kér. A valódi érzések nem ok arra, hogy pénzt küldj.\n\nNyomás, bűntudatkeltés vagy düh, amikor nemet mondasz, szintén jelek. A határaid önmagukban elég okot adnak.",
+      "deep": "- **Ne siess online.** A találkozó előtti videóhívás segíthet kiderülni, hogy az illető az-e, akinek mondja magát.\n- **A privát adatok maradjanak privátok.** Várj a címed, a munkahelyed vagy a napi rutinod megosztásával. Légy óvatos az intim fotókkal, mert vissza lehet élni velük.\n- **Találkozz nyilvános helyen.** Válassz forgalmas helyet, és szervezd meg a saját utadat oda és vissza.\n- **Szólj egy barátodnak.** Told meg, kivel, hol és mikor találkozol, és beszélj meg egy időpontot, amikor jelentkezel. Ha szeretnéd, oszd meg vele az élő helyzetedet.\n- **Bízz az érzéseidben.** Ha valami nem stimmel, elmehetsz. Nem tartozol magyarázattal.\n- **Figyelj az italodra és a holmidra.** Maradj tudatában, és ha rosszul érzed magad vagy furcsán álmos vagy, kérj segítséget.\n- **Soha ne küldj pénzt** olyannak, akivel személyesen nem találkoztál.",
+      "when_to_see_doctor": "- Egy segélyvonal vagy helyi támogató szolgálat meghallgat, ha egy randi vagy online ismeretség miatt nem érezted magad biztonságban, nyomás alatt voltál, vagy irányítottak.\n- A háziorvos vagy egy szexuális egészségügyi rendelő támogathat egy nem kívánt élmény után, amikor készen állsz.\n- Ha megcsaltak, a bank és a rendőrség tud tanácsot adni. Nem a te hibád.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Valaki megfenyeget, követ, vagy meghívás nélkül megjelenik.\n- Fenyegetés, hogy megosztják a fotóidat, vagy további fotók követelése.\n- Pénzkérés, vagy nyomás, hogy a kapcsolatot titkold a barátaid előtt.\n- Gyorsan fokozódó düh, féltékenység vagy irányító viselkedés.\n- Olyan szexuális érintkezés, amelybe nem egyeztél bele. Lásd a beleegyezésről és a szexuális erőszakról szóló cikkeket."
+    },
+    "online-harassment": {
+      "title": "Online zaklatás és trollkodás",
+      "aliases": [
+        "online támadnak",
+        "trollkodnak velem",
+        "doxxing",
+        "online fenyegetések",
+        "megrohamoztak a közösségi médiában",
+        "zaklatnak a közösségi médiában",
+        "valaki kitette a címemet"
+      ],
+      "glance": "Az online zaklatás ismétlődő, nem kívánt vagy fenyegető kapcsolatfelvétel, amelyet nem kell eltűrnöd.",
+      "overview": "Az online zaklatás magában foglalja a sértegetést, a fenyegetést, a trollkodást és az olyan üzeneteket, amelyek azután is jönnek, hogy kérted, hagyják abba. Jelentheti a doxxingot is, vagyis a címed, a munkahelyed vagy más privát adataid nyilvánosságra hozatalát. A megrohamozás az, amikor sokan támadnak meg egyszerre egyetlen embert.\n\nIrreálisnak tűnhet, mert egy képernyőn történik, de a hatásai valóságosak. Szorongást, szégyent, haragot vagy bizonytalanságot érezhetsz, és nehéz lehet aludnod vagy kikapcsolnod. Nem a te hibád, és semmit sem tettél, amivel ezt kiérdemelted.\n\nJogod van megvédeni a nyugalmadat. Nem kell válaszolnod, magyarázkodnod, és nem kell online maradnod.",
+      "deep": "- **Ne reagálj.** A válaszolás gyakran csak táplálja. A némítás, a letiltás és a korlátozás a kontroll visszaszerzésének módjai.\n- **Előbb vezess feljegyzést.** Készíts képernyőképeket dátumokkal és felhasználónevekkel, mielőtt letiltasz vagy törölsz.\n- **Jelentsd.** A legtöbb platformon jelentheted a fenyegetéseket és a zaklatást. A doxxingot és a fenyegetéseket a rendőrségnek is bejelentheted.\n- **Szigorítsd az adatvédelmet.** Állítsd privátra a fiókokat, töröld a személyes adatokat, kapcsold ki a helycímkéket, és nézd át, mely alkalmazások láthatják az adataidat. Használj új, erős jelszót és kétlépcsős bejelentkezést.\n- **Vigyázz magadra.** Tarts szüneteket, kérj meg valakit, akiben megbízol, hogy nézze át helyetted az üzeneteket, és beszéld meg valakivel. A jóléted fontosabb bármelyik fióknál.\n- **Gondolj arra, ki lehet az.** Ha lehet, hogy a párod vagy a volt párod, olvasd el a zaklatásról és a digitális bántalmazásról szóló cikkeket.",
+      "when_to_see_doctor": "- A háziorvos vagy egy tanácsadó segíthet, ha a zaklatás hatással van az alvásodra, a hangulatodra, az étvágyadra vagy a biztonságérzetedre.\n- Egy segélyvonal vagy helyi támogató szolgálat a saját tempódban átbeszéli a lehetőségeidet.\n- A rendőrség tanácsot adhat, ha megfenyegettek, vagy a címedet megosztották.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Halállal, téged vagy a családodat érő bántalmazással fenyegetés, vagy azzal, hogy eljönnek az otthonodba.\n- A címedet, a munkahelyedet vagy a gyermekeid iskoláját megosztották.\n- Olyan mintázat, amely ismerős személyre utal, például a párodra vagy a volt párodra.\n- Reménytelenséget érzel, vagy arra gondolsz, hogy ártasz magadnak.\n- Intim képeket osztottak meg vagy azzal fenyegetnek, illetve bántalmazás terhesség alatt."
     },
     "ovarian-cysts": {
       "title": "Petefészek-ciszta",
@@ -1417,6 +1626,22 @@
       "when_to_see_doctor": "- A háziorvosod, a szülésznőd vagy a védőnőd segíthet bármilyen fizikai vagy érzelmi aggodalommal szülés után. Nem kell megvárnod a vizsgálatot.\n- Szólj nekik, ha lázad van, a vérzés erősebbé válik vagy szokatlan szagú, fokozódik a hasi fájdalom, vagy egyre erősebb a fájdalom a hüvely és a fenék között. Ezek fertőzés jelei lehetnek.\n- Szólj nekik, ha lehangoltnak, szorongónak vagy megterheltnek érzed magad, vagy ha az érzések körülbelül két hét után sem múlnak el.\n- Ha a hasizmaid közötti rés nyolc hét körül is szembetűnő, kérdezd meg a háziorvosodat, aki fizioterapeutához irányíthat.",
       "red_flags": "- Hirtelen, nagyon erős vérzés, vagy ha elgyengülsz, szédülsz, vagy hevesen dobog a szíved: hívd a {{emergency}} számot, vagy menj a sürgősségi osztályra.\n- Ha arra gondolsz, hogy ártanál magadnak vagy a babádnak, azonnal kérj segítséget: hívd a {{emergency}} számot, vagy menj a sürgősségi osztályra."
     },
+    "reproductive-coercion": {
+      "title": "Reproduktív kényszerítés",
+      "aliases": [
+        "reproduktív kényszerítés",
+        "a párom elrontja a fogamzásgátlásomat",
+        "nyomás a teherbeesésre",
+        "gyerekvállalásra kényszerítenek",
+        "kényszerített abortusz",
+        "elrejtik a tablettáimat"
+      ],
+      "glance": "A reproduktív kényszerítés azt jelenti, hogy nyomással vagy megtévesztéssel irányítják a fogamzásgátlásodat vagy a terhességgel kapcsolatos döntéseidet; bántalmazás, és soha nem a te hibád.",
+      "overview": "A reproduktív kényszerítés azt jelenti, hogy valaki beleavatkozik a terhességgel és a fogamzásgátlással kapcsolatos döntéseidbe. Előfordulhat más erőszakkal együtt vagy anélkül is. A testedről, a szexről, és arról, hogy szülsz-e gyereket, és mikor, te döntesz.\n\nÚgy nézhet ki, hogy elrejtik vagy kidobják a tablettáidat, kilyukasztják az óvszert, leveszik a tapaszodat, a gyűrűdet vagy a méhen belüli eszközödet (spirálodat), vagy nem hajlandók védekezni. Jelenthet állandó nyomást a teherbeesésre, fenyegetést vagy ígéreteket, ha nem esel teherbe, illetve nyomást vagy kényszert a terhesség megszakítására vagy megtartására. Van, akit megakadályoznak abban, hogy orvoshoz menjen vagy fogamzásgátlót kapjon.\n\nLehet, hogy csapdában érzed magad, szorongsz, vagy nem vagy biztos benne, hogy ez „számít-e”. Számít. A kényszerítő kontroll elismert formája, és nem kívánt terhességhez, fertőzésekhez, valamint az egészséged és a jóléted károsodásához vezethet.",
+      "deep": "- **Beszélj négyszemközt egy orvossal.** Kérd, hogy egyedül vizsgáljanak meg. Mondhatod, hogy olyan fogamzásgátlási lehetőségekről szeretnél beszélni, amelyeket mások nehezen vesznek észre vagy rontanak el.\n- **Lehetőségek, amelyekről az orvos beszélhet.** Olyan módszerek, amelyek nem függnek napi teendőtől, vagy amelyeket mások nem könnyen látnak meg vagy távolítanak el: például implantátum, injekció vagy méhen belüli eszköz (spirál, réz- vagy hormontartalmú), valamint szükség esetén sürgősségi fogamzásgátlás. Hogy melyik illik hozzád, az az egészségi állapotodtól függ.\n- **Gondolj a biztonságodra.** Ha a párod rájön, rosszul reagálhat. Egy támogató szolgálat segíthet megtervezni a lépéseket.\n- **Biztonságos olvasás.** Lehet, hogy a telefonodat, egy alkalmazást vagy a fiókodat figyelik, ezért ha tudsz, biztonságos eszközt használj.",
+      "when_to_see_doctor": "- Menj orvoshoz vagy ápolóhoz, ha lehet, egyedül, hogy olyan fogamzásgátlásról beszélj, amely privát, és nehéz beleavatkozni.\n- Hamarosan kérj ellátást, ha védekezés nélküli szex volt, és aggódsz a terhesség vagy a fertőzés miatt, vagy ha terhes vagy, és bármelyik irányba nyomást érzel.\n- Egy helyi támogató szolgálat vagy a családon belüli erőszak elleni segélyvonal nyomásgyakorlás nélkül átbeszéli ezt veled.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Fenyegetés, erőszak vagy büntetés a terhességgel vagy a fogamzásgátlással kapcsolatban.\n- Megakadályoznak abban, hogy egészségügyi ellátást kapj, vagy bezárnak.\n- Az erőszak egyre súlyosabb, vagy a párod azzal fenyeget, hogy bánt vagy megöl.\n- Terhes vagy, és félsz attól, mit tesz a párod."
+    },
     "respect-not-control": {
       "title": "Tisztelet, nem kontroll",
       "aliases": [
@@ -1530,6 +1755,22 @@
       "deep": null,
       "when_to_see_doctor": "- Fordulj háziorvoshoz vagy orvoshoz, ha a vágy megváltozása zavar, vagy ha fájdalommal, szárazsággal vagy rossz hangulattal jár együtt.\n- Említsd meg, ha úgy gondolod, hogy valamelyik gyógyszered vagy a fogamzásgátlód is közrejátszhat. Ne hagyd abba egyedül a gyógyszert; az orvos végigbeszéli veled a lehetőségeket.\n- Kérj tanácsot, ha a vágyad egy baba születése után jó ideig nem tér vissza a szokásos szintre.\n- Az orvos megvizsgálhatja a lehetséges okokat, és javasolhat beszélgetős terápiát a szexuális nehézségekre kiképzett szakemberrel (ezt néha pszichoszexuális terápiának hívják). A szakellátásra hosszú lehet a várakozás, ezért érdemes időben rákérdezni.",
       "red_flags": null
+    },
+    "sexual-harassment": {
+      "title": "Szexuális zaklatás",
+      "aliases": [
+        "szexuális zaklatás",
+        "nem kívánt szexuális megjegyzések",
+        "zaklatás a munkahelyen",
+        "zaklatás az utcán",
+        "online szexuális zaklatás",
+        "megfogdosás"
+      ],
+      "glance": "A szexuális zaklatás nem kívánt szexuális figyelem vagy viselkedés, amely kényelmetlenné vagy bizonytalanná tesz; soha nem a te hibád, és kérhetsz támogatást.",
+      "overview": "A szexuális zaklatás nem kívánt szexuális jellegű viselkedés. Lehet megjegyzés a testedről, vicc, ismételt meghívás, nem kívánt üzenet vagy kép, bámulás, követés, érintés, vagy szexuális szívességre irányuló nyomás. A szándék nem számít: ha nem kívánt, és hatással van rád, zaklatásnak számít.\n\nElőfordulhat a munkahelyen, az utcán vagy tömegközlekedésen, iskolában vagy egyetemen, az egészségügyben vagy a sportban, és online. Az elkövető lehet munkatárs, főnök, tanár, idegen vagy valaki, akit ismersz. Ez a másik ember viselkedése, soha nem az, amit te okoztál a ruháddal, a hangnemeddel vagy a barátságosságoddal.\n\nA zaklatás kimerítő lehet. Szorongást, szégyent, haragot vagy feszültséget érezhetsz, vagy kerülni szeretnéd bizonyos helyeket vagy embereket. Ezek a reakciók természetesek. A nem kívánt szexuális érintés a szexuális erőszak egy formája, ezért ha ez érvényes rád, olvasd el a kapcsolódó cikket.",
+      "deep": "- **Vezess feljegyzést.** Írd le a dátumot, az időpontot, a helyet, hogy mit mondtak vagy tettek, és ki látta. Az üzeneteket és a képernyőképeket olyan helyen őrizd, ahol biztonságban vannak, és nem fér hozzá olyan telefon vagy fiók, amelyet mások láthatnak.\n- **Kihez fordulhatsz.** A munkahelyen, iskolában vagy egyetemen gyakran fordulhatsz a főnökhöz, a személyzeti osztályhoz, a szakszervezethez, a hallgatói szolgálathoz vagy egy megbízható személyhez. Azon kívül egy helyi támogató szolgálat, jogi tanácsadó központ vagy a rendőrség segíthet.\n- **A saját tempódban.** Nemet mondhatsz, elmehetsz, kérheted, hogy hagyják abba, vagy elmondhatod valakinek. Nem kell szembeszállnod senkivel, és bizonyíték nélkül is kérhetsz támogatást.",
+      "when_to_see_doctor": "- Beszélj orvossal, ápolóval vagy tanácsadóval, ha a zaklatás az alvásodra, a hangulatodra vagy az egészségedre hat, vagy szorongást, lehangoltságot érzel.\n- Az orvos ellátja az esetleges sérüléseket, és szakszerű támogatáshoz irányíthat.\n- Egy segélyvonal vagy helyi támogató szolgálat bizalmasan átbeszéli a lehetőségeidet.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Nem kívánt érintés, sarokba szorítás, követés vagy fenyegetés.\n- A viselkedés eszkalálódik, vagy az illető tudja, hol laksz.\n- Nem érzed magad biztonságban a munkahelyen vagy az iskolában, vagy arra gondolsz, hogy ártasz magadnak.\n- Nyomás szexre állásért, jegyért vagy szívességért cserébe."
     },
     "sexual-violence": {
       "title": "Szexuális erőszak és beleegyezés",
@@ -1685,6 +1926,22 @@
       "when_to_see_doctor": "- **Azonnal keresd meg a szülésznődet vagy a szülészeti osztályt** – bármikor, éjjel vagy nappal –, ha **a babád a szokásosnál kevesebbet mozog, vagy a mozgása másnak tűnik.** Soha ne várd meg, hátha elmúlik; a kivizsgálás pontosan a helyes lépés, és soha nem teher senkinek.\n- Egy veszteség után szakképzett szülésznők és gyászt kísérő csapatok állnak melletted – a döntésekben, a gyakorlati teendőkben és a gyászban. Egyiket sem kell egyedül végigcsinálnod, és a baba elvesztését átélők támogató csoportjai addig állnak rendelkezésedre, ameddig szükséged van rájuk.",
       "red_flags": null
     },
+    "strangulation": {
+      "title": "Fojtogatás a párod részéről",
+      "aliases": [
+        "fojtogatás",
+        "a párom fojtogatott",
+        "a párom a nyakamra tette a kezét",
+        "nem halálos fojtogatás",
+        "kéz a torkomon",
+        "megfojtottak"
+      ],
+      "glance": "Ha a párod fojtogat, az komoly veszélyjel, és akkor is sürgős orvosi ellátást igényel, ha jól érzed magad.",
+      "overview": "A fojtogatás a nyakra gyakorolt nyomás, amely elzárja a légzést vagy a vérkeringést. A partnerek néha fojtásnak hívják, és előfordulhat vita közben vagy szex közben is. Ha a te szabad beleegyezésed nélkül történt, az erőszak, és soha nem a te hibád.\n\nEz az egyik legerősebb figyelmeztető jel a későbbi súlyos bántalmazásra. A kutatások szerint azok a nők, akiket a párjuk megfojtott, sokkal nagyobb eséllyel válnak később ugyanannak a személynek az áldozatává, és meg is ölhetik őket. Ez nem azt jelenti, hogy veled is ez fog történni. Azt jelenti, hogy ezt a pillanatot komolyan kell venni, el kell mondanod valakinek, és támogatást kell kérned.\n\nSokaknál utána alig vagy egyáltalán nincs látható nyom, ezért csekélynek tűnhet. Eleinte jól érezheted magad, majd órákkal vagy napokkal később rosszabbodhat az állapotod, mert a nyak belsejében a duzzanat vagy a sérülés lassan alakulhat ki.",
+      "deep": "- **Figyelendő tünetek.** Rekedt vagy megváltozott hang, fájdalom vagy nyelési nehézség, légzési nehézség, köhögés, szédülés, zavartság, fejfájás, látászavar, emlékezetkiesés, „csillagok látása”, vagy a hólyag feletti uralom elvesztése. Nyomok, véraláfutások vagy vörös pontok jelenhetnek meg az arcon vagy a nyakon.\n- **Miért kell ellátás.** A sérülés érintheti az ereket, a légutakat és az agyat, látható jelek nélkül is. Az orvos meg tudja vizsgálni, és mondd el neki egyértelműen, hogy megfojtottak.\n- **Biztonság.** Egy támogató szolgálat segíthet végiggondolni, hogyan lehetsz biztonságosabb helyzetben, a saját tempódban, a biztonsági terv elkészítésével is. Ha lehet, hogy a telefonodat vagy a fiókodat figyelik, biztonságos eszközt használj.",
+      "when_to_see_doctor": "- Fojtogatás után mindig kérj sürgős orvosi ellátást, akkor is, ha jól érzed magad, ha rövid ideig tartott, és ha elvesztetted az eszméletedet.\n- Mondd el az orvosnak pontosan, mi történt. Ellátást feljelentés nélkül is kérhetsz.\n- Azonnal menj vissza, ha később tünetek jelennek meg vagy rosszabbodnak.\n- A családon belüli erőszak elleni segélyvonal meghallgat, és segít átgondolni a következő lépéseket.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Légzési vagy nyelési nehézség, zörejes légzés, nagyon rekedt vagy elveszett hang, illetve a nyak duzzanata.\n- Zavartság, erős fejfájás, ájulás, görcsroham, gyengeség vagy látászavar.\n- Terhes vagy, vagy elvesztetted az eszméletedet.\n- Többször megtörtént, vagy a másik megfenyegetett, hogy megöl."
+    },
     "stress-and-your-periods": {
       "title": "Stressz, életmód és a menstruáció",
       "aliases": [
@@ -1815,6 +2072,23 @@
       "deep": "Az alulműködő pajzsmirigyre utaló jelek lassan alakulnak ki: nagyfokú fáradtság, hidegérzés, súlygyarapodás, székrekedés, lehangoltság, száraz bőr és haj, hajritkulás, koncentrációs zavar és rekedtség.\n\nA túlműködő pajzsmirigyre utaló jelek közé tartozik az idegesség, a szorongás vagy az ingerlékenység, az alvászavar, a melegségérzet, az izzadás, a remegő kéz, a gyors vagy szabálytalan szívverés, és az akaratlan fogyás.\n\nSok ilyen tünetnek más oka is lehet, ezért önmagukban nem mondják meg, mi zajlik. Az orvos megkérdezheti a tüneteidről, és vérvizsgálattal ellenőrizheti a pajzsmirigyedet. Ha pajzsmirigy-betegséget találnak, az orvos végigbeszélheti veled a kezelési lehetőségeket. Ha terhes vagy, vagy terhességet tervezel, különösen érdemes ezt elmondani, mert a pajzsmirigy-szint fontos a terhesség szempontjából, és szorosabb ellenőrzést igényelhet.\n\nEgyes pajzsmirigy-betegségek autoimmunek, ami azt jelenti, hogy a szervezet védekező rendszere tévedésből a mirigyet támadja. Egyeseknél a petefészkeket is hasonló módon érintheti, ezért az orvosok az egész képet nézik.",
       "when_to_see_doctor": "Érdemes háziorvoshoz vagy orvoshoz menned, ha:\n\n- a menstruációd észrevehetően erősebbé, gyengébbé vagy szabálytalanná vált, vagy elmaradt, és nem tudod, miért\n- nehezen esel teherbe\n- egyszerre több pajzsmirigyre utaló tünetet tapasztalsz, például szokatlan fáradtságot, hideg- vagy melegérzést, súlyváltozást, lehangoltságot vagy szorongást, vagy hevesen dobog a szíved\n- a nyakad elülső részén duzzanatot veszel észre\n- ismert pajzsmirigy-betegséged van, és terhes vagy, vagy terhességet tervezel",
       "red_flags": "- Kérj **sürgős** orvosi segítséget, hívd a **{{emergency}}** számot vagy menj a sürgősségi osztályra, ha **nagyon gyors vagy szabálytalan szívverésed van, és mellkasi fájdalmad vagy légzési nehézséged van**, vagy ha **rendkívül rosszul érzed magad, zavart vagy vagy nagyon álmos** pajzsmirigy-betegség mellett."
+    },
+    "trafficking-and-exploitation": {
+      "title": "Emberkereskedelem és kizsákmányolás",
+      "aliases": [
+        "emberkereskedelem",
+        "emberkereskedelem áldozata",
+        "kényszermunka",
+        "szexuális kizsákmányolás",
+        "adósrabszolgaság",
+        "a munkáltató elvette az útlevelem",
+        "modern rabszolgaság"
+      ],
+      "glance": "Az emberkereskedelem az, amikor valakit erőszakkal, fenyegetéssel vagy megtévesztéssel irányítanak és haszonszerzésre használnak. Segítség elérhető, és soha nem a te hibád.",
+      "overview": "Az emberkereskedelem és a kizsákmányolás azt jelenti, hogy valakit egy másik személy a saját haszna érdekében mozgat, tart fogva vagy irányít. Nőket, gyerekeket és férfiakat lehet szexuális kizsákmányolás, kényszermunka vagy háztartási szolgaság céljából kereskedni. Kezdődhet egy állás, egy kapcsolat vagy egy jobb élet ígéretével, aztán megváltozhat.\n\nJelei lehetnek: elvették az útleveledet vagy az iratokat, azt mondják, tartozol egy adóssággal, amelyet soha nem tudsz lefizetni, megfenyegetnek vagy figyelnek, nem hagyhatod el szabadon a helyet, és nem léphetsz kapcsolatba a családoddal, vagy akaratod ellenére dolgoztatnak vagy szexre kényszerítenek. Azt mondhatják neked, hogy letartóztatnak vagy kitoloncolnak, ha segítséget kérsz. Ezek az irányítás módszerei.\n\nNem te vagy a hibás, akkor sem, ha az elején belementél, vagy ha nem zártak be fizikailag. Bármi is a bevándorlási státuszod, a támogató szolgálatok tanácsot adhatnak a lehetőségeidről és a jogaidról, és semmit sem kell azonnal eldöntened.",
+      "deep": "Vannak, akik nem tekintik magukat az emberkereskedelem áldozatának, mert nem rabolták el őket. Az számít, hogy kényszerítenek, megtévesztenek vagy irányítanak-e.\n\n- **Ha tudsz, biztonságosan kérj segítséget.** Egy segélyvonal vagy támogató szolgálat bizalmasan és sok nyelven beszélhet veled.\n- **Vigyázz a telefonoddal.** Lehet, hogy figyelik.\n- **Az egészségügyi ellátás neked szól.** Orvos, ápoló vagy rendelő bizalmasan kezelhet, és összekapcsolhat a támogatással.\n\nHa valaki más miatt aggódsz, elmondhatod egy segélyvonalnak vagy egy egészségügyi szakembernek, amit észrevettél.",
+      "when_to_see_doctor": "- Bizalmasan fordulj orvoshoz vagy ápolóhoz sérülések, terhesség, fertőzések miatt, vagy ha rosszul érzed magad, illetve nagyon félsz. Összekapcsolhatnak szakszolgálatokkal.\n- Egy segélyvonal vagy támogató szolgálat elmagyarázhatja a jogaidat és a lehetőségeidet. A támogató szolgálatok tanácsot adhatnak a státuszoddal és a biztonságoddal kapcsolatban.\n- A tanácsadás segíthet a kizsákmányolás lelki egészségre gyakorolt hatásaival.",
+      "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Elvették az iratokat, vagy nem hagyhatod el a lakóhelyedet vagy a munkahelyedet.\n- Akaratod ellenére dolgoztatnak vagy szexre kényszerítenek, vagy egyre növekvő adósságot kell fizetned.\n- Megfenyegetnek téged vagy a családodat.\n- Erőszak, zárt ajtók, vagy valaki irányítja az összes kapcsolatodat másokkal."
     },
     "twin-pregnancy": {
       "title": "Iker- és többes terhesség",

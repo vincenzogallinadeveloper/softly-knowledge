@@ -6,6 +6,37 @@
     "review": "Translated by Claude from en (no MT service); red flags back-checked — needs native review."
   },
   "atoms": {
+    "abuse-in-lgbtq-relationships": {
+      "title": "Mishandeling in LGBTQ+-verhoudings",
+      "aliases": [
+        "mishandeling in gelykgeslagverhoudings",
+        "LGBTQ-gesinsgeweld",
+        "gedreig om uit die kas gesleep te word",
+        "mishandelende vriendin",
+        "mishandelende queer-maat",
+        "mishandeling in 'n gay verhouding"
+      ],
+      "glance": "Mishandeling kan in enige verhouding voorkom, ook in gelykgeslag- en queer-verhoudings. Dit is nooit jou skuld nie, en ondersteuning bestaan vir almal.",
+      "overview": "Mishandeling kan in enige verhouding voorkom, ongeag die geslag of seksualiteit van die mense daarin. Dit kan fisiek, seksueel, emosioneel óf beherend wees, en dit gaan oor mag, nie oor wie iemand is nie.\n\nIn gelykgeslag- en queer-verhoudings kan daar ekstra druk wees wat dit moeiliker maak om te sien óf oor te praat. Jy vrees dalk dat jy nie geglo sal word nie, óf dat mense sal dink mishandeling “kan nie gebeur nie” tussen twee vroue, óf tussen mense van dieselfde geslag. Jy vrees dalk dat praat jou gemeenskap in 'n slegte lig sal stel. Niks hiervan maak dit minder werklik nie.\n\nSommige taktieke is spesifiek. 'n Maat kan dreig om jou by familie, werk óf vriende “uit die kas te sleep” (om jou seksualiteit of geslagsidentiteit sonder jou toestemming bekend te maak). Hulle kan sê niemand sal jou help nie weens wie jy is. Hulle kan jou van jou gemeenskap afsny, óf jou geslagsidentiteit óf seksualiteit gebruik om jou af te kraak. Hulle kan mediese sorg óf hormone beheer. Dit is vorme van mishandeling en beheer.",
+      "deep": "Jy verdien respek en veiligheid, ongeag vir wie jy lief is. Sommige hulplyne en dienste word deur en vir LGBTQ+-mense bedryf, en baie algemene dienste verwelkom almal. Jy kan vra of 'n diens LGBTQ+-vriendelik is voordat jy besonderhede deel.\n\n- **Jy hoef nie uit die kas te wees nie** om hulp te vra. 'n Goeie diens sal jou privaatheid respekteer.\n- **'n Foon óf rekening word dalk dopgehou.** Gebruik waar jy kan 'n veilige toestel.\n- **Jou storie tel,** selfs as jy onseker is of dit “ernstig genoeg” is.",
+      "when_to_see_doctor": "- 'n Dokter of verpleegkundige kan in vertroue luister, beserings behandel en jou gesondheid en welstand ondersteun. Jy hoef nie meer te deel as wat jy wil nie.\n- 'n Hulplyn vir gesinsgeweld óf LGBTQ+-ondersteuningsdiens kan jou situasie sonder druk deurpraat.\n- 'n Berader kan help as jy geïsoleerd, angstig óf neerslagtig voel.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Dreigemente om jou dood te maak, wurging of versmoring, wapens, óf toenemende geweld.\n- Dreigemente om jou uit die kas te sleep wat jou veiligheid, behuising óf kinders in gevaar stel.\n- Van vriende en gemeenskap afgesny word, óf van mediese sorg weggehou word.\n- Gedwonge seks óf seksuele handelinge waarmee jy nie ingestem het nie."
+    },
+    "abuse-in-pregnancy": {
+      "title": "Mishandeling tydens swangerskap",
+      "aliases": [
+        "mishandeling tydens swangerskap",
+        "gesinsgeweld terwyl swanger",
+        "maat slaan my swanger",
+        "bang vir maat swanger",
+        "vroedvrou vra oor mishandeling"
+      ],
+      "glance": "Mishandeling begin of vererger dikwels tydens swangerskap, dit is nooit jou skuld nie, en vroedvroue kan jou privaat help.",
+      "overview": "Gesinsgeweld begin dikwels tydens swangerskap, en waar dit reeds aan die gang is, kan dit vererger. Dit kan fisiek, seksueel, emosioneel of beherend wees, soos om jou foon na te gaan, geld te beheer of te verhoed dat jy na afsprake gaan.\n\nSwangerskap kan nuwe spanning en afhanklikheid bring, en dit kan gebruik word om iemand te beheer. Wat ook al gebeur, jy het niks gedoen om dit te veroorsaak nie, en dit is nie jou skuld nie.\n\nMishandeling kan jou gesondheid en jou baba s'n raak. Dit word verbind met beserings, miskraam, doodgeboorte, vroeë geboorte en 'n kleiner baba, asook angs en neerslagtigheid. Om bang te wees maak dit ook moeiliker om vir jouself te sorg. Ondersteuning kan hierdie risiko's verminder.",
+      "deep": "- **Vroedvroue vra roetineweg.** Baie voorgeboortelike dienste vra elke vrou oor veiligheid, gewoonlik alleen. Jy kan soveel of sowinig antwoord as wat jy wil. Wat jy sê, word oor die algemeen vertroulik gehou, met uitsonderings as jy of 'n kind in ernstige gevaar is, en die vroedvrou kan dit verduidelik.\n- **Private hulp.** As 'n maat altyd by jou is, kan 'n vroedvrou probeer om jou alleen te sien. 'n Klinikus kan jou ook met gespesialiseerde dienste skakel en jou help om 'n veiligheidsplan te maak.\n- **Ná die geboorte.** Mishandeling kan voortduur of vererger nadat die baba gebore is, so dit is die moeite werd om ondersteuning te behou.\n- **Veilig lees.** As jou foon of rekening dalk dopgehou word, gebruik 'n veilige toestel.",
+      "when_to_see_doctor": "- Vertel jou vroedvrou, dokter of verpleegkundige as jy bang is vir 'n maat, seergemaak is of beheer voel. Jy het nie bewys nodig nie, en jy kan teen jou eie pas praat.\n- Soek sorg vir enige besering, selfs al lyk dit gering, en vir pyn, bloeding of minder bababewegings.\n- 'n Hulplyn vir gesinsgeweld kan luister en jou help dink oor volgende stappe.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Houe op die maag, wurging of dreigemente om jou dood te maak.\n- Bloeding, vloeistof wat lek, aanhoudende pyn, of die baba wat baie minder beweeg nadat jy seergemaak is.\n- Die geweld word erger of 'n wapen is gebruik.\n- Jy is bang om huis toe te gaan, of dink daaraan om jouself seer te maak."
+    },
     "adenomyosis": {
       "title": "Adenomiose",
       "aliases": [
@@ -21,6 +52,22 @@
       "deep": "'n Huisdokter sal gewoonlik oor jou maandstondes vra en dalk saggies aan jou maag voel; 'n inwendige ondersoek kan voorgestel word, en jy kan vra dat 'n vroulike dokter jou ondersoek of dat iemand by jou bly. 'n Ultraklank- of MRI-skandering kan help om adenomiose op te spoor of ander oorsake uit te sluit.\n\nBehandelings kan met die simptome help. Opsies wat 'n klinikus met jou kan bespreek, sluit in die hormonale lussie (IUS), wat die baarmoedervoering dunner maak en maandstondes ligter en minder pynlik kan maak; ander hormonale voorbehoeding, soos die gekombineerde pil, die pil met net progestogeen of die pleister; nie-hormonale medisyne vir swaar bloeding of pyn; en, as dit nie help nie, chirurgie. Omdat hormonale metodes maandstondes ligter kan maak of kan stop, neem sommige mense die pil met minder pouses of glad sonder pouses: sien “Die pil sonder pouses neem”.\n\nHitte op die maag, 'n TENS-masjien en gewone pynpille kan die ergste van die pyn wegneem. Om 'n eenvoudige rekord van jou pyn, bloeding en ander simptome oor tyd te hou, help jou en jou dokter om te sien hoe dit gaan en of 'n behandeling werk.",
       "when_to_see_doctor": "Dit is die moeite werd om 'n huisdokter te sien as:\n\n- jou maandstondes pynliker, swaarder of onreëlmatig word\n- swaar maandstondes jou lewe raak, of al 'n geruime tyd aanhou\n- jy pyn tydens seks het\n- jy al ongeveer 3 weke opgeblase voel\n- jy tussen maandstondes of ná seks bloei\n\nVra vir 'n dringende afspraak, of kontak 'n na-uurse dokter, as jou bekken- of menstruasiepyn erg of erger as gewoonlik is en pynpille nie gehelp het nie.",
       "red_flags": "- Kry **dringend** mediese hulp (kontak 'n dokter of 'n **na-uurse diens**, of bel **{{emergency}}** / gaan na die hospitaal se noodafdeling as dit ernstig is) as jy **so swaar bloei dat jy elke uur 'n maandverband of meer heeltemal deurweek, 'n paar uur agtereenvolgens**, of as jy **voel jy gaan flou word, duiselig voel of kortasem is**. Dit kan tekens wees dat jy te veel bloed verloor."
+    },
+    "after-sexual-assault": {
+      "title": "Ná seksuele aanranding",
+      "aliases": [
+        "ná seksuele aanranding",
+        "ek is verkrag",
+        "wat om te doen ná verkragting",
+        "hulp by seksuele aanranding",
+        "verkragtingskrisis",
+        "forensiese ondersoek"
+      ],
+      "glance": "Jy kan nou of later mediese sorg en ondersteuning kry, met óf sonder 'n klag; aanranding was nooit jou skuld nie.",
+      "overview": "Wat met jou gebeur het, was nie jou skuld nie. Hoe jy ook al reageer het, en wie dit ook al gedoen het, jy het niks gedoen om dit te verdien nie. Baie mense verstar, raak stil of kan nie beweeg tydens 'n aanranding nie. Dit is 'n normale, outomatiese reaksie van die liggaam, nie toestemming nie.\n\nIn die eerste ure en dae is die eerste stap om op 'n veilige plek uit te kom en, indien jy kan, by iemand vir wie jy vertrou. Daar is geen regte manier om te voel of op te tree nie. Jy kan teen jou eie pas gaan, en jy besluit wat volgende gebeur.\n\nSommige gesondheidstappe is tydgebonde, so dit help om gou sorg te kry as jy kan. 'n Dokter, verpleegkundige, seksuelegesondheidskliniek, noodafdeling of 'n gespesialiseerde diens vir seksuele aanranding kan enige beserings nagaan en behandel, noodvoorbehoeding aanbied, en toetse en voorkomende behandeling vir infeksies aanbied. Medikasie wat die kans op MIV ná blootstelling verlaag, werk net as dit vinnig begin word, so vra vroeg daaroor. As daardie tyd verby is, is dit steeds die moeite werd om sorg en ondersteuning te soek.",
+      "deep": "- **Bewyse sonder 'n besluit.** 'n Gespesialiseerde diens vir seksuele aanranding kan dikwels forensiese monsters neem en bewaar terwyl jy besluit of jy 'n klag wil lê. As jy kan, probeer om nie eers te was of klere te verruil nie, maar jy kan steeds hulp kry as jy dit reeds gedoen het.\n- **Ondersteuning.** Verkragtingskrisis- en seksuele-aanrandingsdienste bied gratis, private ondersteuning en kan saam met jou na afsprake gaan. Jy hoef nie oor elke detail te praat nie.\n- **Later.** Slaapprobleme, terugflitse, angs of gevoelloosheid is algemeen. Hulp is weke, maande of jare daarna beskikbaar.\n- **Veilig lees.** As iemand dalk jou foon of rekening dophou, gebruik 'n toestel of plek wat veilig is.",
+      "when_to_see_doctor": "- Soek sorg so gou as jy kan, verkieslik binne die eerste ure of dae, vir noodvoorbehoeding, MIV-voorkoming, infeksietoetse en enige beserings.\n- 'n Gespesialiseerde diens vir seksuele aanranding kan dit alles op een plek reël en bewyse bewaar as jy wil, sonder dat jy 'n klag hoef te lê.\n- Kontak later ook 'n dokter of verpleegkundige as jy pyn, bloeding of vrese oor infeksie of swangerskap het, of as jou gemoed of slaap daaronder ly.\n- 'n Plaaslike ondersteuningsdiens of hulplyn kan enige tyd luister, sonder druk.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Swaar bloeding, erge pyn of beserings aan jou kop, nek of maag het dringende sorg nodig.\n- Jy is gewurg, gedwelm of het bewussyn verloor.\n- Jy voel jy kan jouself nie veilig hou nie of dink daaraan om jouself seer te maak.\n- Die persoon wat jou aangerand het, woon by jou of weet waar jy is."
     },
     "alcohol-in-pregnancy": {
       "title": "Alkohol tydens swangerskap",
@@ -300,6 +347,21 @@
       "when_to_see_doctor": "- As jy bekommerd voel oor 'n kind, kan jy **kinderbeskerming / maatskaplike dienste**, 'n spesiale **kinderbeskermingshulplyn**, of 'n **huisdokter, gesondheidsbesoeker (kliniekverpleegster) of die kind se skool** vertroulik vir raad kontak.\n- Jy “oorreageer” nie deur te vra nie. Dit is beter om navraag te doen as om te wag.",
       "red_flags": "- As 'n kind in **onmiddellike gevaar** verkeer of ernstig beseer is, kontak nou die nooddienste: **112** in die EU (insluitend Italië), **999** in die VK, **911** in die VSA en Kanada."
     },
+    "children-and-domestic-abuse": {
+      "title": "Kinders en gesinsgeweld",
+      "aliases": [
+        "kinders en gesinsgeweld",
+        "kinders sien geweld tuis",
+        "my kind het mishandeling gesien",
+        "my kinders teen mishandeling beskerm",
+        "my kind help ná mishandeling"
+      ],
+      "glance": "Kinders word geraak deur mishandeling tuis, selfs wanneer hulle nie direk seergemaak word nie. Dit is nie jou skuld nie, en ondersteuning bestaan vir jou en vir hulle.",
+      "overview": "Kinders merk dikwels meer op as wat grootmense besef. Om met geskreeu, vrees óf geweld te leef, kan raak hoe 'n kind voel en optree, selfs as hulle nooit geslaan word nie en selfs as hulle slaap óf uit die vertrek is. Sommige word stil óf angstig. Sommige kry moeilik slaap, is kwaad óf sukkel op skool. Ander lyk of alles reg is. Elke kind reageer anders.\n\nAs jy 'n ouer is wat met mishandeling leef, voel jy dalk skuldig óf bang om veroordeel te word. Wees asseblief sag met jouself. Die persoon wat skade doen, is verantwoordelik, nie jy nie. Om hulp te soek is 'n manier om jou kinders te beskerm, en baie dienste mik daarop om gesinne te ondersteun, nie om moeders te blameer nie.\n\nKinders en jongmense kan ook self mishandel word, en sommige word ingetrek in of bedreig deur die mishandelende volwassene. As jy bekommerd is dat 'n kind direk seergemaak word, lees die artikel oor kindermishandeling.",
+      "deep": "Sommige dinge help kinders herstel.\n\n- **'n Veilige, bestendige volwassene:** Een meelewende persoon wat luister en hulle glo, maak 'n groot verskil.\n- **Eerlike, eenvoudige woorde:** Vertel hulle dat wat gebeur nie hulle skuld is nie, en dat volwassenes verantwoordelik is om hulle veilig te hou.\n- **Roetine en kalmte:** Bekende roetines, selfs klein een, bring sekuriteit.\n- **Ondersteuning vir hulle:** Baie gebiede het dienste en beraders vir kinders wat deur gesinsgeweld geraak is, en skole kan ook help. Kinderhulplyne laat kinders in vertroue praat.\n\nWees versigtig oor wat kinders oor 'n veiligheidsplan vertel word, want jong kinders kan dit herhaal. 'n Ondersteuningsdiens kan adviseer oor hoe om hulle veilig te betrek.",
+      "when_to_see_doctor": "- Gaan na 'n dokter, verpleegkundige óf gesondheidsbesoeker as jou kind veranderinge in slaap, gemoed, gedrag óf gesondheid toon wat jou bekommer. Hulle kan help en jou verder verwys.\n- 'n Hulplyn vir gesinsgeweld kan in vertroue deurpraat hoe om jou en jou kinders veilig te hou.\n- 'n Skoolverpleegkundige, onderwyser óf kinderhulplyn kan 'n kind direk ondersteun.",
+      "red_flags": "- As jy óf jou kinders in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Dreigemente om jou kinders seer te maak óf weg te neem, óf om jou dood te maak.\n- 'n Kind is seergemaak, óf is bang om huis toe te gaan.\n- 'n Kind toon tekens van ernstige nood, selfbesering, óf praat daarvan dat hy of sy wil verdwyn.\n- Kinders word gebruik om boodskappe oor te dra, om jou te bespied, óf word van jou weggehou."
+    },
     "coercive-control": {
       "title": "Dwingende beheer",
       "aliases": [
@@ -496,6 +558,39 @@
       "when_to_see_doctor": "Kontak jou huisdokter gou, of 'n apteker waar daardie diens vir jou bestaan, as:\n\n- jy dink jy het sistitis en jy is swanger\n- jy 'n man, 'n kind of 'n ouer persoon is\n- jy diabetes, 'n verswakte immuunstelsel of 'n urinekateter het\n- jy bloed in jou piepie kan sien\n- jy pyn in jou onderbuik of rug het\n- jou simptome vinnig erger word of ná 'n paar dae nie beter is nie\n- jy gedurig infeksies kry, byvoorbeeld twee binne ses maande\n\nOp sommige plekke kan 'n apteker 'n eenvoudige infeksie by volwasse vroue wat nie swanger is nie, beoordeel en help. Vra wat beskikbaar is waar jy woon.",
       "red_flags": "- Kry dringende mediese hulp, by 'n na-ure-dokter of die noodafdeling, as jy **hoë koors, rilling of pyn in jou rug of sy** saam met urinêre simptome het. Dit kan tekens van 'n nierinfeksie wees.\n- Bel **{{emergency}}** of gaan na die noodafdeling as jy of iemand saam met jou **verward, baie slaperig is of moeite het om te praat**."
     },
+    "digital-abuse": {
+      "title": "Digitale mishandeling en foon-dophouding",
+      "aliases": [
+        "iemand volg my foon",
+        "maat lees my boodskappe",
+        "stalkerware",
+        "versteekte opspoorder",
+        "ligginghouding",
+        "spioenasiesagteware op foon",
+        "maat kyk in my foon"
+      ],
+      "glance": "Digitale mishandeling beteken foonne, rekeninge en opspoorders word gebruik om jou dop te hou, te beheer óf bang te maak, en dit bly nooit jou skuld nie.",
+      "overview": "Digitale mishandeling beteken iemand gebruik tegnologie om jou dop te hou of te beheer. Dit kan wees dat jou boodskappe gelees word, dat iemand jou wagwoorde ken, jou ligging volg, of eis om jou foon te sien. Dit kan ook spioenasiesagteware op 'n toestel wees, of 'n klein opspoorder wat in 'n handsak of kar versteek is.\n\nDit gebeur dikwels in 'n verhouding, of nadat een eindig. Dophouding is 'n vorm van beherende gedrag, en dit kan deel van agtervolging wees. Jy het dit nie veroorsaak nie, en jy het nie bewys nodig dat dit “ernstig genoeg” is om dit ernstig op te neem nie.\n\nTekens kan insluit 'n mishandelaar wat dinge weet wat jy hom nooit vertel het nie, 'n foon wat warm word en vinnig batterykrag verloor, of gedeelde rekeninge en ligginguitdeling wat jy nie gekies het nie. Geen een hiervan bewys alleen iets nie, maar saam is dit die moeite werd om op te let.",
+      "deep": "- **Dink aan veiligheid voordat jy optree.** As iemand jou foon dophou, sien hy dalk 'n soektog óf 'n nuwe toepassing. Gebruik 'n toestel waar hy nie by kan kom nie, soos 'n vriendin se foon of 'n openbare rekenaar, om hieroor te lees.\n- **Om spioenasiesagteware te verwyder, kan die persoon waarsku.** As jy 'n dophou-toepassing uitvee óf 'n wagwoord verander, merk hy dit dalk op, en sommige mense reageer met meer woede óf beheer. 'n Hulplyn vir gesinsgeweld kan jou help besluit wanneer en hoe om dit te doen.\n- **Klein stappe kan help.** Skakel ligginguitdeling af wat jy nie gekies het om te gee nie, gaan na watter toestelle by jou rekeninge aangemeld is, en gebruik 'n nuwe e-posadres wat hy nie ken nie. Doen dit net wanneer dit veilig voel.\n- **Versteekte opspoorders.** As jy dink iets is in jou besittings óf voertuig versteek, kan 'n plaaslike ondersteuningsdiens of die polisie help om dit na te gaan.\n- **Hou 'n rekord.** Datums en skermskote kan later help. Stoor dit êrens waar die ander persoon dit nie kan sien nie.",
+      "when_to_see_doctor": "- 'n Hulplyn vir gesinsgeweld óf 'n plaaslike ondersteuningsdiens kan jou help om toestelle na te gaan en veilige stappe te beplan, sonder druk. Sien die artikel “Waar om hulp te kry”.\n- 'n Huisdokter óf berader kan jou ondersteun as voortdurende dophouding jou angstig, slapeloos óf op die kantlyn gelaat het.\n- Jy wil dalk die polisie vertel, teen jou eie pas. Jy hoef nie vandag te besluit nie.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Dreigemente om jou of ander seer te maak, óf om private beelde te deel.\n- Iemand daag op waar jy is terwyl jy niemand vertel het nie.\n- Woede óf geweld nadat hy ontdek het dat jy 'n wagwoord verander óf 'n toepassing uitgevee het.\n- Dophouding wat erger word nadat jy probeer weggaan het.\n- Wapens, wurging óf toenemende geweld, óf mishandeling tydens swangerskap."
+    },
+    "drink-spiking": {
+      "title": "Iets in jou drankie (drink spiking)",
+      "aliases": [
+        "drank vergiftig",
+        "my drankie is gedwelm",
+        "gedwelmde drankie",
+        "naaldvergiftiging",
+        "date-verkragtingsdwelm",
+        "iemand het iets in my drankie gesit"
+      ],
+      "glance": "Drink spiking beteken iemand voeg sonder jou medewete alkohol óf 'n dwelm by jou drankie, óf spuit jou in; dit bly nooit jou skuld nie, en 'n toets moet so gou moontlik gedoen word.",
+      "overview": "Drank-spiking is wanneer 'n dwelm of ekstra alkohol sonder jou medewete in jou drankie gesit word, of jy word ingespuit. Dit is 'n misdaad, en die persoon wat dit doen, is verantwoordelik, nooit die persoon met wie dit gebeur nie.\n\nJy kan nie aan 'n drankie sien of ruik nie. Tekens kan lyk soos om baie dronk te wees: skielike slaperigheid of duiseligheid, moeite om te loop of te praat, naarheid, dowwe sig, verwarring, hallusinasies of geheueleemtes. As jy baie meer geaffekteer voel as wat die alkohol wat jy gehad het, sou verklaar, neem dit ernstig op. 'n Klein merkie of kneusplek kan op naald-spiking dui.\n\nAs dit met jou of 'n vriendin gebeur, hou op drink, vertel iemand wat jy vertrou of 'n personeellid, en gaan na 'n veilige plek saam met iemand wat jy vertrou. Moenie alleen of saam met iemand wat jy nie goed ken nie, weggaan nie. Bly by 'n vriendin wat siek lyk en laat haar nie alleen nie.",
+      "deep": "- **Kry mediese hulp.** As jy of 'n vriendin baie slaperig is, nie wakker gemaak kan word nie, opgooi, sukkel om asem te haal of hallusinasies het, kry dringende hulp.\n- **Toetse is tydsensitief.** Baie dwelms verlaat die liggaam binne ure tot 'n paar dae, so 'n urine- of bloedmonster moet so gou moontlik geneem word. Noodafdelings toets dalk nie roetineweg nie, so vra wie dit kan reël, soos die polisie of 'n diens vir seksuele aanranding.\n- **As jy dink jy is aangerand,** lees die artikel oor sorg ná seksuele aanranding. Jy kan sorg kry en bewyse bewaar sonder om 'n klag te lê.\n- **Naald-spiking.** Was die plek met seep en water, bedek dit, en kry vinnig mediese advies, want voorkomende behandeling word dalk aangebied.",
+      "when_to_see_doctor": "- Soek gou mediese advies as jy dink jy is gedwelm, selfs al voel jy beter.\n- Vra so vroeg as moontlik oor 'n urine- óf bloedtoets, en oor sorg as jy dalk seksueel aangerand kan wees.\n- Gaan na 'n dokter óf verpleegkundige as jy geheueleemtes het en bekommerd voel oor wat gebeur het, óf oor beserings, infeksie óf swangerskap.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Om baie slaperig te wees, nie wakker gemaak te kan word nie, of stadige of moeilike asemhaling het noodhulp nodig.\n- Stuiptrekkings, borspyn of 'n baie vinnige hartklop.\n- 'n Vriendin wat flou word of nie kan loop nie, moet nooit alleen gelaat word nie.\n- Jy dink jy is dalk aangerand terwyl jy gedwelm was."
+    },
     "economic-abuse": {
       "title": "Ekonomiese mishandeling",
       "aliases": [
@@ -544,6 +639,22 @@
       "deep": null,
       "when_to_see_doctor": "- Omdat tyd saak maak, moenie wag nie: 'n apteker kan die noodpil vinnig verskaf, en 'n kliniek vir seksuele gesondheid of huisdokter kan die IUT insit.\n- Noodvoorbehoeding voorkom swangerskap, nie infeksie nie. As daar enige kans op 'n seksueel oordraagbare infeksie bestaan, kan 'n kliniek vir seksuele gesondheid jou oor toetse adviseer.\n- As jou maandstonde daarna meer as 'n paar dae laat kom, of baie anders as gewoonlik lyk, loon dit om 'n swangerskaptoets te doen en met 'n klinikus te praat.",
       "red_flags": null
+    },
+    "emotional-abuse": {
+      "title": "Emosionele mishandeling",
+      "aliases": [
+        "maat maak my voortdurend af",
+        "gaslighting",
+        "stilbehandeling",
+        "deur my maat verneder",
+        "voel waardeloos in my verhouding",
+        "sielkundige mishandeling"
+      ],
+      "glance": "Emosionele mishandeling is 'n patroon van beledigings, vernedering en manipulasie wat jou selfvertroue afbreek, en dit is werklike mishandeling.",
+      "overview": "Emosionele mishandeling is 'n patroon van gedrag wat jou gevoelens, selfwaarde en sin vir werklikheid skaad. Dit kan lyk soos voortdurende beledigings, jou voor ander bespot, óf jou vir alles blameer. Ander vorme is die stilbehandeling, dreigemente om te verlaat, óf “gaslighting”, wat beteken jy word vertel dat wat jy onthou óf voel verkeerd is.\n\nDit kan jou ook isoleer, deur vriende en familie soos vyande te laat lyk, óf deur jou te laat voel dat niemand anders jou sal wil hê nie. Daar mag geen merke wees nie, so dit is maklik om jouself te betwyfel. Dit tel steeds.\n\nDwingende beheer is 'n verwante maar ander idee. Dit is 'n wyer patroon van beheer oor jou daaglikse lewe, soos geld, beweging en kontak. Emosionele mishandeling kan deel daarvan wees, maar dit kan ook alleen bestaan.",
+      "deep": "Mettertyd kan emosionele mishandeling jou angstig, uitgeput, skaam óf onseker oor jou eie oordeel laat. Jy mag voortdurend jammer sê, op eiers loop, óf kontak verloor met mense vir wie jy lief is. Dit is normale reaksies op 'n moeilike situasie. Dit is nie tekens van swakheid nie.\n\nDit gaan dikwels in siklusse. Wreedheid kan gevolg word deur warmte, verskonings óf beloftes, wat dit moeiliker maak om die patroon te sien. Om te hoop dinge sal verander, is menslik.\n\nJy hoef niks vandag te besluit nie. Om met iemand te praat wat hiervoor opgelei is, kan jou help om die patroon duidelik te sien en te dink oor wat jy wil hê, teen jou eie pas. As jou foon dalk dopgehou word, gebruik 'n toestel waar hy nie by kan kom nie.",
+      "when_to_see_doctor": "- 'n Hulplyn vir gesinsgeweld óf plaaslike ondersteuningsdiens kan sonder oordeel luister en jou opsies verduidelik. Sien “Waar om hulp te kry”.\n- 'n Huisdokter óf berader kan jou ondersteun met neerslagtigheid, angs, swak slaap óf uitputting, en kan 'n private ruimte bied om te praat.\n- 'n Vertroude vriend kan ook help. Jy hoef nie alles op een slag te verduidelik nie.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Dreigemente om jou dood te maak, seer te maak óf jou kinders af te neem.\n- Enige fisiese geweld, wurging, óf 'n maat wat wapens het.\n- Mishandeling wat erger word óf meer gereeld voorkom, óf wat tydens swangerskap begin óf toegeneem het.\n- Verhoed word om te vertrek, ander te sien óf hulp te kry.\n- Gedagtes daaraan om jouself seer te maak. Reik asseblief nou uit na {{emergency}} óf iemand vir wie jy vertrou."
     },
     "endometriosis": {
       "title": "Endometriose",
@@ -608,6 +719,23 @@
       "deep": null,
       "when_to_see_doctor": "- Raadpleeg jou **vroedvrou** voordat jy 'n nuwe aërobiese oefenprogram begin, of as jy 'n gesondheidstoestand of 'n kommer oor jou swangerskap het.\n- **Hou op en kry raad** as jy onwel, duiselig of baie uitasem voel, of as jy enige pyn, bloeding of kontraksies kry terwyl jy oefen.",
       "red_flags": null
+    },
+    "female-genital-mutilation": {
+      "title": "Vroulike genitale verminking (VGV)",
+      "aliases": [
+        "VGV",
+        "vroulike genitale sny",
+        "vroulike besnydenis",
+        "as kind gesny",
+        "infibulasie",
+        "deinfibulasie",
+        "my dogter teen VGV beskerm"
+      ],
+      "glance": "VGV is die sny óf verandering van die vroulike geslagsdele om nie-mediese redes. Dit het geen gesondheidsvoordele nie, en meelewende, vertroulike ondersteuning is beskikbaar.",
+      "overview": "Vroulike genitale verminking, ook vroulike genitale sny genoem, beteken om die vroulike geslagsdele doelbewus te sny, seer te maak óf te verander om redes wat nie mediese redes is nie. Die Wêreldgesondheidsorganisasie groepeer dit in vier tipes, van die verwydering van deel van die buitenste genitale weefsel, tot die vernouing van die vaginale opening, tot ander skadelike praktyke soos steek óf brand.\n\nBaie vroue wat VGV ondergaan het, is as kinders gesny, dikwels deur familie wat 'n tradisie volg. Dit is nie iets wat jy gekies het nie, en jy is nie te blameer nie. Jy kan baie dinge daaroor voel, en almal is geldig.\n\nVGV het geen gesondheidsvoordele nie. Sommige vroue het min probleme, terwyl ander met pyn, littekenweefsel, urien- óf vaginale infeksies, pynlike seks óf moeilike menstruasies leef. Dit kan ook geestesgesondheid raak, met angs, neerslagtigheid óf nood.",
+      "deep": "As jy swanger is óf beplan om swanger te raak, vertel jou vroedvrou óf dokter. Baie dienste vra vriendelik en sonder oordeel oor VGV, sodat hulle veilige sorg vir jou en jou baba kan beplan. VGV kan die kans op probleme tydens kraam en geboorte verhoog, en goeie beplanning help.\n\n'n Klein prosedure genaamd deinfibulasie kan littekenweefsel oopmaak wat die vaginale opening vernou. Dit herstel nie wat verwyder is nie, maar dit kan pyn verlig, urinering makliker maak, en ondersoeke en kinderbaring veiliger maak. Dit word gewoonlik in 'n kliniek gedoen, verkieslik voor swangerskap, hoewel dit ook tydens swangerskap gedoen kan word.\n\nAs jy bekommerd is oor 'n dogter óf 'n ander meisie, kan jy haar beskerm. Praat in vertroue met 'n dokter, verpleegkundige óf kinderbeskermingsdiens. Baie plekke behandel VGV as 'n vorm van kindermishandeling en 'n misdaad. Die mense met wie jy praat, is daar om meisies veilig te hou en gesinne te ondersteun.",
+      "when_to_see_doctor": "- Gaan na 'n dokter, verpleegkundige óf vroedvrou as jy pyn, herhaalde infeksies, moeite om te urineer, pynlike seks óf nood wat met VGV verband hou, ervaar. Gespesialiseerde klinieke bestaan op baie plekke.\n- Vertel jou vroedvrou óf dokter vroeg in swangerskap sodat hulle jou sorg kan beplan.\n- As jy bekommerd is dat 'n meisie gevaar loop, kan 'n kinderbeskermingsdiens óf hulplyn jou vertroulik adviseer.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, óf 'n meisie op die punt staan om gesny te word, kontak {{emergency}}.\n- 'n Meisie word oorsee geneem vir 'n “spesiale” seremonie óf familiegeleentheid.\n- Swaar bloeding, koors, erge pyn, óf onvermoë om te urineer ná enige sny.\n- Jy is swanger, het VGV ondergaan en het dit nie vir jou sorgspan vertel nie.\n- Skielike vrees, onttrekking, óf moeite om te loop óf te sit by 'n meisie wat pas van 'n reis teruggekeer het."
     },
     "fertile-window": {
       "title": "Die vrugbare venster",
@@ -718,6 +846,22 @@
       "deep": null,
       "when_to_see_doctor": "- Dit is algemene riglyne, nie 'n streng dieet nie: as jy vrae het oor wat vir jou veilig is, of 'n spesifieke dieetbehoefte het, kan jou **vroedvrou** dit met jou deurpraat.\n- As jy iets van die “vermy”-lys geëet het, probeer om nie paniekerig te raak nie; noem dit aan jou vroedvrou as jy bekommerd is of onwel voel.",
       "red_flags": null
+    },
+    "forced-marriage": {
+      "title": "Gedwonge huwelik",
+      "aliases": [
+        "gedwonge huwelik",
+        "gedwing om te trou",
+        "eergebaseerde mishandeling",
+        "gereëlde óf gedwonge huwelik",
+        "oorsee geneem om te trou",
+        "familie dwing my om te trou"
+      ],
+      "glance": "'n Gedwonge huwelik is een waarmee een óf albei persone nie vrywillig instem nie. Dit is mishandeling, en vertroulike hulp bestaan.",
+      "overview": "In 'n gereëlde huwelik kan families help om twee mense bymekaar uit te bring, maar albei is vry om ja of nee te sê. In 'n gedwonge huwelik stem een óf albei persone nie in nie, óf word onder druk gesit, gedreig, óf laat voel dat hulle geen keuse het nie. Die druk kan van familie of gemeenskap kom, en kan emosionele afpersing, dreigemente, geweld óf afsny van vriende insluit.\n\nGedwonge huwelike hou dikwels verband met eergebaseerde mishandeling, waar skade gebruik word om iemand te beheer in die naam van die beskerming van die gesin se reputasie. Dit kan insluit dat jy dopgehou word, van skool óf werk weggehou word, óf gedreig word oor met wie jy praat of vir wie jy lief is.\n\nSommige mense word oorsee geneem vir 'n “vakansie” óf 'n familiegeleentheid en dan gedwing om te trou. Jy is dalk bang vir wat met jou familie sal gebeur as jy nee sê. Daardie vrees is werklik, en dit is nie jou skuld nie. Om jou eie lewe te wil kies, is nie 'n verraad nie.",
+      "deep": "Jy hoef niks vandag te besluit nie. Gespesialiseerde hulplyne vir gedwonge huwelike en eergebaseerde mishandeling is vertroulik, en hulle verstaan hoe moeilik dit is wanneer die mense wat jou onder druk plaas, die mense is vir wie jy lief is.\n\n- **As jy dalk oorsee geneem word:** Vertel iemand vir wie jy vertrou, soos 'n onderwyser, dokter, verpleegkundige of vriendin, voordat jy reis. Vra hulle om aantekening te hou van die datum en waarheen jy gaan.\n- **Hou dokumente veilig:** Paspoort, ID en geboortesertifikaat is belangrik. As jy kan, hou afskrifte óf foto's by 'n vertroude persoon buite die huis.\n- **Hou 'n manier om hulp te bereik:** Stoor 'n ondersteuningsdiens se nommer êrens privaat, en onthou dat 'n foon óf rekening dalk dopgehou word.",
+      "when_to_see_doctor": "- 'n Dokter, verpleegkundige of vroedvrou kan in vertroue luister en jou met gespesialiseerde dienste verbind. Hulle sal jou nie oordeel nie.\n- 'n Hulplyn vir gedwonge huwelike óf gesinsgeweld kan jou opsies teen jou eie pas deurpraat en jou help om vir veiligheid te beplan.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Jy word met geweld óf die dood gedreig, óf daarmee dat jy oorsee geneem sal word, as jy weier.\n- Jou paspoort óf dokumente is weggeneem, óf jy word verhoed om die huis te verlaat.\n- 'n Reis oorsee is beplan en jy dink jy sal gedwing word om te trou.\n- Jy is onder 18 en word onder druk gesit om te trou."
     },
     "fsh": {
       "title": "Follikelstimulerende hormoon (FSH)",
@@ -847,6 +991,22 @@
       "when_to_see_doctor": "- Neem uitnodigings vir servikale sifting aan, en vra jou dokter wanneer jy aan die beurt kom as jy onseker voel.\n- Vra jou dokter of skoolgesondheidsdiens na die MPV-entstof as jy dit nie gehad het nie en onseker oor jou geskiktheid voel.\n- Besoek 'n seksuelegesondheidskliniek of jou dokter as jy knoppe of uitgroeisels om die geslagsdele of anus opmerk.\n- Sien 'n dokter oor bloeding tussen maandstonde, ná seks of ná menopouse, of oor ongewone afskeiding.",
       "red_flags": null
     },
+    "image-based-abuse": {
+      "title": "Beeldgebaseerde mishandeling en seksuele afpersing",
+      "aliases": [
+        "iemand het my kaal foto's gedeel",
+        "gedreig om my foto's te lek",
+        "wraakpornografie",
+        "deepfake van my",
+        "seksuele afpersing",
+        "intieme foto's sonder toestemming"
+      ],
+      "glance": "Om intieme beelde sonder toestemming te deel, óf te dreig om dit te deel, is mishandeling, en die blaam lê by niemand anders nie as die persoon wat dit doen.",
+      "overview": "Beeldgebaseerde mishandeling beteken intieme foto's óf video's word sonder jou toestemming gedeel, óf daar word gedreig om dit te deel. Die beelde kan in vertroue gestuur, sonder jou medewete geneem, óf vervals wees. Geredigeerde en KI-gemaakte “deepfake”-beelde kan eg lyk al het jy nooit deelgeneem nie.\n\nSeksuele afpersing is wanneer iemand dreig om beelde te deel tensy jy meer beelde, geld óf iets anders stuur. Dit kan van 'n maat, 'n gewese maat óf 'n vreemdeling wat jy aanlyn ontmoet het, kom.\n\nOm 'n private foto te stuur was nooit verkeerd nie. Om dit te deel, is. Jy is nie te blameer nie, en jy verdien ondersteuning. Baie mense voel skaamte, paniek óf vrees. Hierdie gevoelens is algemeen, en hulp bestaan.",
+      "deep": "- **Moenie betaal of meer stuur nie.** Betaling beëindig selde die dreigemente, en lei dikwels tot meer eise.\n- **Bewaar bewyse.** Neem skermskote van boodskappe, gebruikersname, skakels en datums voordat enigiets uitgevee word. Stoor dit êrens privaat.\n- **Staak kontak as jy kan.** Jy kan die persoon blokkeer nadat jy die bewyse gestoor het. Doen dit net wanneer dit veilig voel.\n- **Meld dit by die platform.** Die meeste dienste het 'n manier om intieme beelde wat sonder toestemming gedeel is aan te meld en om verwydering te vra. Ondersteuningsdienste kan jou help om dit te doen.\n- **Jy kan iemand vertel.** 'n Vertroude vriend, 'n hulplyn óf die polisie kan help. Jy kies die pas.\n- **Wees versigtig oor wie jou foon kan sien.** As die persoon jou toestelle beheer óf dophou, lees hieroor êrens veilig.",
+      "when_to_see_doctor": "- 'n Ondersteuningsdiens vir gesinsgeweld óf seksuele geweld kan jou lei oor verwydering, bewyse en aanmelding, gratis en in vertroue.\n- 'n Huisdokter óf berader kan help as dit jou slaap, gemoed óf gevoel van veiligheid geraak het.\n- Jy kan by die polisie aanmeld. Dit is jou keuse, en jy kan eers om ondersteuning vra.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Dreigemente om jou seer te maak, óf om beelde met familie, werk óf skool te deel.\n- Eise vir geld óf meer beelde wat aanhou groei.\n- Gedagtes daaraan om jouself seer te maak. Reik asseblief nou uit na {{emergency}} óf iemand vir wie jy vertrou.\n- Die persoon is 'n huidige óf gewese maat wat ook gewelddadig is, jou agtervolg óf jou beheer.\n- Jy is swanger, óf die beelde betrek iemand onder 18."
+    },
     "iron-deficiency-anaemia": {
       "title": "Ystertekort-bloedarmoede",
       "aliases": [
@@ -862,6 +1022,22 @@
       "deep": "Jou dokter sal gewoonlik na jou maandstonde, dieet en gesondheidsgeskiedenis vra, en 'n bloedtoets reël wat 'n volledige bloedtelling genoem word en jou rooibloedselle nagaan. As die oorsaak nie duidelik is nie, kan hulle vir verborge bloed in 'n stoelgangmonster toets of jou na 'n spesialis verwys. As swaar maandstonde die oorsaak is, kan dit help om dit te behandel, so noem hoe swaar joune is.\n\nAs dit onbehandeld gelaat word, kan bloedarmoede die hart belas, en in swangerskap kan dit die risiko's rondom die geboorte verhoog, so dit is die moeite werd om jouself te laat kontroleer.",
       "when_to_see_doctor": "Maak 'n nie-dringende afspraak met jou huisdokter wanneer jy dikwels moeg, kortasem of bleek voel, veral wanneer jou maandstonde swaar is, jy swanger is of beplan om swanger te raak. Begin asseblief nie self ystersupplemente drink voordat jy getoets is nie, want 'n dokter kan nagaan wat werklik agter jou simptome sit.",
       "red_flags": "- Soek dringende mediese hulp, by 'n na-ure-dokter of die noodafdeling, as jy **borspyn, floutes of erge kortasem** het. Bel **{{emergency}}** as dit erg is."
+    },
+    "leaving-an-abusive-relationship": {
+      "title": "'n Mishandelende verhouding verlaat",
+      "aliases": [
+        "mishandelende verhouding verlaat",
+        "hoe om my maat te verlaat",
+        "veilig weggaan",
+        "beplan om te vertrek",
+        "ná die verlaat van mishandeling",
+        "ek is nog nie gereed om te gaan nie"
+      ],
+      "glance": "Om te vertrek is 'n groot stap en dit is jou keuse. Beplanning met 'n gespesialiseerde diens kan dit veiliger maak, en dit is reg om nog nie gereed te wees nie.",
+      "overview": "Baie mense bly, óf gaan terug, om redes wat sin maak: liefde, vrees, geld, kinders, behuising, óf hoop dat dinge sal verander. Om tyd nodig te hê is nie swakheid nie, en dit is nooit jou skuld nie. Jy besluit of en wanneer, en niemand moet jou dryf nie.\n\nDit help om te weet dat die tyd rondom vertrek, en net daarna, die gevaarlikste kan wees. 'n Mishandelende maat voel dalk hy verloor beheer en raak meer dreigend. Dit is nie 'n rede om vasgevang te voel nie. Dit is 'n rede om te beplan, saam met mense wat dit elke dag doen.\n\nDienste soos hulplyne vir gesinsgeweld kan jou situasie in vertroue deurpraat, sonder druk om op te tree. Wees versigtig vir wie jy vertel, sodat die persoon nie leer waarheen jy gaan nie.",
+      "deep": "As jy besluit om te vertrek, kan klein stappe help. Sien ook die artikel oor die maak van 'n veiligheidsplan.\n\n- **Dokumente:** Paspoorte, ID's, geboortesertifikate, bank- en voordeelbesonderhede. Hou afskrifte óf foto's by iemand vir wie jy vertrou.\n- **Geld:** As jy kan, sit 'n bietjie kontant opsy óf maak 'n rekening oop wat die persoon nie kan sien nie.\n- **'n Tas:** Hou noodsaaklikhede gereed op 'n veilige plek: medisyne, sleutels, laaier, klere, en items vir kinders.\n- **Kinders:** Dink aan waarheen hulle sal gaan en wat jy sal sê. 'n Ondersteuningsdiens kan adviseer oor hoe om hulle veilig te hou.\n- **Foonne en rekeninge:** Albei word dalk dopgehou. Gebruik waar jy kan 'n veilige toestel, en oorweeg jou gedeelde liggings en rekeninge.\n\nAs jy nog nie gereed is nie, kan jy steeds 'n stil plan maak, of net 'n nommer byderhand hou vir wanneer jy gereed is.",
+      "when_to_see_doctor": "- 'n Dokter of verpleegkundige kan beserings aanteken, jou gesondheid behandel en jou met gespesialiseerde dienste in verbinding stel.\n- 'n Hulplyn vir gesinsgeweld kan jou help om te beplan, veilige behuising te vind en jou opsies teen jou eie pas te verstaan.\n- Gaan na 'n dokter óf berader as jy neerslagtig, angstig voel óf sukkel om te slaap, tydens óf ná die vertrek.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Dreigemente om jou, jou kinders óf hulself dood te maak as jy vertrek.\n- Wurging of versmoring, wapens, óf geweld wat erger word.\n- Gevolg, dopgehou, óf herhaaldelik gekontak word nadat jy vertrek het.\n- Jy is swanger, óf het pas 'n baba gehad, en die mishandeling neem toe."
     },
     "lh": {
       "title": "Luteïniserende hormoon (LH)",
@@ -1036,6 +1212,39 @@
       "deep": null,
       "when_to_see_doctor": "Kontak jou vroedvrou, huisdokter of 'n na-uurse dokter as jy:\n\n- vir 24 uur glad geen kos of drinkgoed kan binnehou nie (jy gooi alles weer op)\n- baie donker urine het, of vir meer as 8 uur nie piepie nie\n- baie swak of duiselig voel, of voel jy gaan flou word wanneer jy opstaan\n- maagpyn of koors het, of bloed opgooi\n- gewig verloor",
       "red_flags": "- As jy geen vloeistof kan binnehou nie (jy gooi alles weer op), met baie donker of geen urine, kan dit beteken dat jy ontwater raak (erge swangerskapsnaarheid): **kontak jou vroedvrou, huisdokter of 'n na-uurse dokter dieselfde dag**, want jy het dalk behandeling nodig om te keer dat dit erger word."
+    },
+    "online-dating-safety": {
+      "title": "Veiligheid by aanlyn-afsprake",
+      "aliases": [
+        "kan ek my afspraak vertrou",
+        "romanseswendel",
+        "catfishing",
+        "iemand van 'n afspraak-toepassing ontmoet",
+        "waarskuwingstekens by aanlyn-afsprake",
+        "iemand vra aanlyn vir geld"
+      ],
+      "glance": "Om mense aanlyn te ontmoet kan heerlik wees, en 'n paar eenvoudige gewoontes kan help om veilig en in beheer te bly.",
+      "overview": "Baie goeie verhoudings begin aanlyn. 'n Paar gewoontes maak dit veiliger, en niks hier beteken jy moet almal wantrou nie. Jy mag stadig gaan, van plan verander en enige tyd weggaan.\n\nWaarskuwingstekens in gesprekke kan insluit iemand wat baie vinnig beweeg, binne dae “ek is lief vir jou” sê, óf videogesprekke vermy. Ander is teenstrydige stories, druk om na 'n ander toepassing te skuif, en hartseer stories wat eindig in 'n versoek om geld. 'n Romanseswendel bou eers vertroue op en vra dan hulp met geld. Ware gevoelens is nie 'n rede om dit te stuur nie.\n\nDruk, skuldgevoelens óf woede wanneer jy nee sê, is ook tekens. Jou grense is rede genoeg.",
+      "deep": "- **Neem jou tyd aanlyn.** 'n Videogesprek voor julle ontmoet, kan wys of 'n persoon werklik is wie hy of sy sê hy of sy is.\n- **Hou private besonderhede privaat.** Wag voordat jy jou adres, werkplek óf daaglikse roetine deel. Wees versigtig met intieme foto's, wat misbruik kan word.\n- **Ontmoet in die openbaar.** Kies 'n besige plek, en reël jou eie manier soontoe en terug.\n- **Vertel 'n vriendin.** Deel met wie jy ontmoet, waar en wanneer, en spreek 'n tyd af om in te sê. Deel jou regstreekse ligging met haar as jy wil.\n- **Vertrou jou binnegevoel.** As iets nie reg voel nie, kan jy weggaan. Jy skuld nie 'n verduideliking nie.\n- **Pas jou drankie en jou goed op.** Bly daarvan bewus, en as jy siek óf vreemd slaperig voel, vra om hulp.\n- **Stuur nooit geld** aan iemand wat jy nie in persoon ontmoet het nie.",
+      "when_to_see_doctor": "- 'n Hulplyn óf plaaslike ondersteuningsdiens kan luister as 'n afspraak óf aanlyn-kontak jou onveilig, gedruk óf beheer laat voel het.\n- 'n Huisdokter óf seksuelegesondheidskliniek kan jou ondersteun ná 'n ongewenste ervaring, wanneer jy ook al gereed voel.\n- As jy opgelig is, kan 'n bank en die polisie adviseer. Dit is nie jou skuld nie.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Iemand wat jou dreig, jou volg óf ongenooid opdaag.\n- Dreigemente om jou foto's te deel, óf eise vir meer.\n- Versoeke vir geld, óf druk om die verhouding geheim te hou vir vriende.\n- Woede, jaloesie óf beherende gedrag wat vinnig toeneem.\n- Seksuele kontak waarmee jy nie ingestem het nie. Lees die artikels oor toestemming en seksuele geweld."
+    },
+    "online-harassment": {
+      "title": "Aanlyn-teistering en trolling",
+      "aliases": [
+        "mense val my aanlyn aan",
+        "getrol word",
+        "doxxing",
+        "aanlyn dreigemente",
+        "aanval op sosiale media",
+        "teister op sosiale media",
+        "iemand het my adres gepos"
+      ],
+      "glance": "Aanlyn-teistering is herhaalde, ongewenste óf dreigende kontak wat jy nie hoef te verdra nie.",
+      "overview": "Aanlyn-teistering sluit beledigings, dreigemente, trolling en boodskappe in wat bly kom nadat jy gevra het hulle moet ophou. Dit kan ook doxxing insluit, wat beteken jou adres, werkplek óf ander private besonderhede word gedeel. 'n Massa-aanval is wanneer baie mense terselfdertyd een persoon aanval.\n\nDit kan onwerklik voel omdat dit op 'n skerm gebeur, maar die uitwerking daarvan skep werklike gevolge. Jy voel dalk angstig, skaam, kwaad óf onveilig, en vind dit moeilik om te slaap óf af te skakel. Dit is nie jou skuld nie, en jy het niks gedoen om dit te verdien nie.\n\nJy mag jou rus beskerm. Jy hoef nie te antwoord, jouself te verduidelik óf aanlyn te bly nie.",
+      "deep": "- **Moenie betrokke raak nie.** Antwoord voed dit dikwels. Om stil te maak, te blokkeer en te beperk is maniere om beheer terug te neem.\n- **Hou eers 'n rekord.** Neem skermskote met datums en gebruikersname voordat jy blokkeer óf uitvee.\n- **Meld dit aan.** Die meeste platforms laat jou toe om dreigemente en teistering aan te meld. Doxxing en dreigemente kan ook by die polisie aangemeld word.\n- **Maak privaatheid strenger.** Maak rekeninge privaat, verwyder persoonlike besonderhede, skakel liggingsmerkers af en gaan na watter toepassings jou inligting kan sien. Gebruik 'n nuwe sterk wagwoord en tweestap-aanmelding.\n- **Sorg vir jouself.** Neem breke, vra iemand wat jy vertrou om na boodskappe vir jou te kyk, en praat daaroor. Jou welstand tel meer as enige rekening.\n- **Dink aan wie dit is.** As dit 'n maat óf gewese maat kan wees, lees die artikels oor agtervolging en digitale mishandeling.",
+      "when_to_see_doctor": "- 'n Huisdokter óf berader kan help as teistering jou slaap, gemoed, eetlus óf gevoel van veiligheid raak.\n- 'n Hulplyn óf plaaslike ondersteuningsdiens kan jou opsies deurpraat, teen jou eie pas.\n- Die polisie kan adviseer as jy gedreig is óf jou adres gedeel is.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Dreigemente om jou dood te maak, om jou óf jou gesin seer te maak, óf om by jou huis te kom.\n- Jou adres, werkplek óf kinders se skool is gedeel.\n- 'n Patroon wat dui op iemand wat jy ken, soos 'n maat óf gewese maat.\n- Jy voel hopeloos, óf dink daaraan om jouself seer te maak.\n- Intieme beelde gedeel óf mee gedreig, óf mishandeling tydens swangerskap."
     },
     "ovarian-cysts": {
       "title": "Eierstokkiste",
@@ -1396,6 +1605,22 @@
       "when_to_see_doctor": "- Jou huisdokter, vroedvrou of gesondheidsbesoeker kan met enige liggaamlike of emosionele kommer ná die geboorte help. Jy hoef nie vir jou ondersoek te wag nie.\n- Sê vir hulle as jy koors het, bloeding wat swaarder word of ongewoon ruik, buikpyn wat erger word, of pyn wat toeneem tussen jou vagina en jou agterent. Dit kan tekens van infeksie wees.\n- Sê vir hulle as jy neerslagtig, angstig of nie in staat om reg te kom nie voel, of as gevoelens nie na omtrent twee weke lig word nie.\n- As die gaping in jou buikspiere teen omtrent agt weke nog duidelik voel, vra jou huisdokter, wat jou na 'n fisioterapeut kan verwys.",
       "red_flags": "- Skielike, baie swaar bloeding, of jy voel flou, duiselig of jou hart klop wild: bel {{emergency}} en gaan na die noodafdeling.\n- As jy gedagtes het om jouself of jou baba seer te maak, kry dadelik hulp: bel {{emergency}} en gaan na die noodafdeling."
     },
+    "reproductive-coercion": {
+      "title": "Voortplantingsdwang",
+      "aliases": [
+        "voortplantingsdwang",
+        "maat saboteer my voorbehoeding",
+        "druk om swanger te raak",
+        "gedwing om 'n baba te hê",
+        "gedwonge aborsie",
+        "my pille wegsteek"
+      ],
+      "glance": "Voortplantingsdwang beteken dat jou keuses oor voorbehoeding óf swangerskap deur druk óf bedrog beheer word; dit bly mishandeling en nooit jou skuld nie.",
+      "overview": "Voortplantingsdwang beteken iemand bemoei hom met jou keuses oor swangerskap en voorbehoeding. Dit kan met of sonder ander geweld gebeur. Besluite oor jou liggaam, seks en of en wanneer om 'n kind te hê, behoort aan jou.\n\nDit kan lyk soos om jou pille weg te steek of weg te gooi, met kondome te peuter, 'n pleister, ring of binnebaarmoederlike toestel (die “coil”) te verwyder, of te weier om beskerming te gebruik. Dit kan ook aanhoudende druk wees om swanger te raak, dreigemente of beloftes as jy nie wil nie, of druk of dwang om 'n swangerskap te beëindig of voort te sit. Sommige mense word verhoed om 'n klinikus te sien of voorbehoeding te kry.\n\nJy voel dalk vasgevang, angstig of onseker of dit “tel”. Dit tel. Dit is 'n erkende vorm van dwingende beheer, en dit kan lei tot onbeplande swangerskap, infeksies en skade aan jou gesondheid en welstand.",
+      "deep": "- **Praat privaat met 'n klinikus.** Vra om alleen gesien te word. Jy kan sê jy wil voorbehoedopsies bespreek wat moeilik is vir ander om op te let of mee te peuter.\n- **Opsies wat 'n klinikus dalk bespreek.** Metodes wat nie van daaglikse optrede afhang nie of wat ander nie maklik kan sien of verwyder nie, soos 'n inplanting, 'n inspuiting of 'n binnebaarmoederlike toestel (koper of hormonaal), saam met noodvoorbehoeding as jy dit nodig het. Wat by jou pas, hang van jou gesondheid af.\n- **Dink aan veiligheid.** 'n Maat wat uitvind, reageer dalk sleg. 'n Ondersteuningsdiens kan jou help beplan.\n- **Veilig lees.** 'n Foon, toepassing of rekening word dalk dopgehou, so gebruik 'n veilige toestel as jy kan.",
+      "when_to_see_doctor": "- Gaan na 'n dokter óf verpleegkundige, indien moontlik alleen, om te praat oor voorbehoeding wat privaat en moeilik om mee te peuter sal wees.\n- Soek gou sorg as jy onbeskermde seks gehad het en bekommerd voel oor swangerskap óf infeksie, óf as jy 'n swangerskap het en op een of ander manier gedruk voel.\n- 'n Plaaslike ondersteuningsdiens óf hulplyn vir gesinsgeweld kan dit sonder druk deurpraat.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Dreigemente, geweld of straf wat met swangerskap of voorbehoeding verband hou.\n- Om van gesondheidsorg weggehou of toegesluit te word.\n- Geweld wat erger word, of 'n maat wat dreig om jou seer te maak of dood te maak.\n- Jy is swanger en bang vir wat 'n maat sal doen."
+    },
     "respect-not-control": {
       "title": "Respek, nie beheer nie",
       "aliases": [
@@ -1507,6 +1732,22 @@
       "deep": null,
       "when_to_see_doctor": "- Sien jou huisdokter as 'n verandering in begeerte jou pla, of met pyn, droogheid of neerslagtigheid gepaardgegaan het.\n- Noem dit as jy dink 'n medisyne of jou voorbehoeding mag betrokke wees. Moenie self 'n medisyne stop nie; 'n dokter kan opsies deurpraat.\n- Vra raad as begeerte nie na 'n goeie tyd ná 'n baba na jou gewone vlak teruggekeer het nie.\n- 'n Dokter kan moontlike oorsake ondersoek en kan gesprekterapie voorstel by iemand wat in seksuele probleme opgelei is (soms psigoseksuele terapie genoem). Wagtye vir spesialisdienste kan lank wees, so dit loon die moeite om vroeg te vra.",
       "red_flags": null
+    },
+    "sexual-harassment": {
+      "title": "Seksuele teistering",
+      "aliases": [
+        "seksuele teistering",
+        "ongewenste seksuele opmerkings",
+        "by die werk geteister",
+        "straatteistering",
+        "aanlyn seksuele teistering",
+        "betasting"
+      ],
+      "glance": "Seksuele teistering beteken ongewenste seksuele aandag óf gedrag wat jou ongemaklik óf onveilig laat voel; dit bly nooit jou skuld nie, en jy kan ondersteuning soek.",
+      "overview": "Seksuele teistering is ongewenste seksuele gedrag. Dit kan opmerkings oor jou liggaam wees, grappe, herhaalde uitnodigings, ongewenste boodskappe of beelde, staar, volg, aanraking of druk vir seksuele guns. Die bedoeling bepaal dit nie: as dit ongewens is en jou raak, tel dit.\n\nDit kan by die werk gebeur, op straat of in vervoer, by die skool of universiteit, in gesondheidsorg of sport, en aanlyn. Die persoon kan 'n kollega, 'n bestuurder, 'n onderwyser, 'n vreemdeling of iemand wat jy ken, wees. Dit is die ander persoon se gedrag, nooit iets wat jy veroorsaak het deur jou klere, toon of vriendelikheid nie.\n\nTeistering kan jou uitput. Jy voel dalk angstig, skaam, kwaad of op die kantlyn, of wil sekere plekke of mense vermy. Hierdie reaksies is normaal. Ongewenste seksuele aanraking is 'n vorm van seksuele geweld, so lees die verwante artikel as dit geld.",
+      "deep": "- **Hou 'n rekord.** Skryf die datum, tyd, plek, wat gesê of gedoen is en wie dit gesien het, neer. Stoor boodskappe en skermskote êrens veilig, weg van 'n foon of rekening wat ander kan sien.\n- **Waarheen om te gaan.** By die werk, skool of universiteit kan jy dikwels na 'n bestuurder, menslike hulpbronne, 'n vakbond of studentediens, of 'n persoon vir wie jy vertrou, gaan. Daarbuite kan 'n plaaslike ondersteuningsdiens, regsadvieskantoor of die polisie help.\n- **Teen jou eie pas.** Jy kan nee sê, wegstap, vra dat dit ophou, of iemand vertel. Jy hoef niemand te konfronteer nie, en jy het nie bewys nodig om ondersteuning te vra nie.",
+      "when_to_see_doctor": "- Praat met 'n dokter, verpleegkundige of berader as teistering jou slaap, gemoed of gesondheid raak, of jy angstig of neerslagtig voel.\n- 'n Dokter kan enige beserings behandel en jou na gespesialiseerde ondersteuning verwys.\n- 'n Hulplyn of plaaslike ondersteuningsdiens kan opsies in vertroue deurpraat.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Ongewenste aanraking, vasgekeer of gevolg word, of dreigemente.\n- Die gedrag word erger of die persoon weet waar jy woon.\n- Jy voel onveilig by die werk of skool, of dink daaraan om jouself seer te maak.\n- Druk vir seks in ruil vir 'n werk, punt of guns."
     },
     "sexual-violence": {
       "title": "Seksuele geweld en toestemming",
@@ -1660,6 +1901,22 @@
       "when_to_see_doctor": "- Kontak **onmiddellik jou vroedvrou of kraamafdeling**, enige tyd, dag of nag, as jou **baba minder as gewoonlik beweeg of die bewegings anders voel.** Moet nooit wag om te sien of dit oorgaan nie; om dit te laat nagaan, is presies die regte ding om te doen, en dit is nooit 'n las nie.\n- Ná 'n verlies is gespesialiseerde vroedvroue en rouspanne daar vir jou: vir die besluite, die praktiese stappe en die rou. Jy hoef niks daarvan alleen die hoof te bied nie, en ondersteuningsgroepe vir babaverlies is beskikbaar vir so lank as wat jy hulle nodig het.",
       "red_flags": null
     },
+    "strangulation": {
+      "title": "Wurging en versmoring deur 'n maat",
+      "aliases": [
+        "wurging",
+        "maat wurg my",
+        "maat het sy hande om my nek gesit",
+        "nie-dodelike wurging",
+        "hande om my keel",
+        "gewurg"
+      ],
+      "glance": "Om deur 'n maat gewurg te word, is 'n ernstige waarskuwingsteken van gevaar, en dit het dringende mediese sorg nodig, selfs al voel jy goed.",
+      "overview": "Wurging beteken druk op die nek wat asemhaling of bloedvloei blokkeer. Maats noem dit soms versmoring, en dit kan tydens 'n rusie of tydens seks gebeur. As dit sonder jou vrye instemming aan jou gedoen is, is dit geweld en nooit jou skuld nie.\n\nDit is een van die sterkste waarskuwingstekens vir ernstige skade in die toekoms. Navorsing het bevind dat vroue wat deur 'n maat gewurg is, 'n baie groter risiko loop om later deur daardie maat doodgemaak te word. Dit beteken nie dit sal met jou gebeur nie. Dit beteken dit is 'n oomblik om ernstig op te neem, om iemand te vertel en om ondersteuning te kry.\n\nBaie mense het daarna min of geen merke, so dit kan onbenullig lyk. Jy voel dalk eers goed en word ure of dae later slegter, omdat swelling of skade binne in die nek stadig kan ontwikkel.",
+      "deep": "- **Simptome om op te let.** 'n Hees of veranderde stem, pyn of moeite met sluk, moeite om asem te haal, 'n hoes, duiseligheid, verwarring, hoofpyn, veranderinge in sig, geheueleemtes, 'n gevoel van “sterretjies sien”, of dat jy beheer oor jou blaas verloor. Merke, kneusplekke of rooi kolletjies op die gesig of nek kan verskyn.\n- **Hoekom dit sorg nodig het.** Die besering kan bloedvate, die lugweg en die brein affekteer, selfs sonder sigbare tekens. 'n Klinikus kan jou ondersoek; sê duidelik dat jy gewurg is.\n- **Veiligheid.** 'n Ondersteuningsdiens kan jou help om te dink oor hoe om veiliger te bly, teen jou eie pas, insluitend 'n veiligheidsplan. As jou foon of rekening dalk dopgehou word, gebruik 'n veilige toestel.",
+      "when_to_see_doctor": "- Kry dringende mediese sorg ná enige wurging, selfs al voel jy goed of dit kort was, en selfs al het jy flou geword.\n- Vertel die dokter presies wat gebeur het. Jy kan om sorg vra sonder om enigiets aan te meld.\n- Gaan dadelik terug as simptome later verskyn of vererger.\n- 'n Hulplyn vir gesinsgeweld kan luister en jou help om volgende stappe te beplan.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Moeite om asem te haal of te sluk, raserige asemhaling, 'n baie hees of verlore stem, of swelling van die nek.\n- Verwarring, erge hoofpyn, floutes, stuiptrekkings, swakheid of veranderinge in sig.\n- Jy is swanger, of jy het flou geword.\n- Dit het al meer as een keer gebeur, of die persoon het gedreig om jou dood te maak."
+    },
     "stress-and-your-periods": {
       "title": "Stres, die lewe en jou maandstondes",
       "aliases": [
@@ -1790,6 +2047,23 @@
       "deep": "Tekens van 'n onderaktiewe skildklier bou gewoonlik stadig op: baie moeg voel, koud kry, gewig optel, hardlywigheid, neerslagtigheid, droë vel en hare, dunner hare, moeite om te konsentreer, en 'n hees stem.\n\nTekens van 'n oormatig aktiewe skildklier sluit in senuweeagtig, angstig of prikkelbaar voel, slaapprobleme, warm kry, sweet, bewerige hande, 'n vinnige of onreëlmatige hartklop, en gewigsverlies sonder dat jy dit probeer.\n\nBaie van hierdie simptome het ander oorsake, so hulle kan nie op hul eie sê wat aangaan nie. 'n Dokter kan jou oor jou simptome uitvra en jou skildklier met 'n bloedtoets nagaan. As 'n skildkliertoestand gevind word, kan 'n dokter die behandelingsopsies met jou bespreek. As jy swanger is of beplan om swanger te raak, loon dit veral die moeite om hulle te sê, want skildklierpeile maak saak vir swangerskap en moet dalk nouer dopgehou word.\n\nSommige skildkliertoestande is outo-immuun, wat beteken dat die liggaam se verdediging die klier per ongeluk aanval. By sommige mense kan die eierstokke op 'n soortgelyke manier geraak word, en dit verklaar waarom dokters na die volle prentjie kyk.",
       "when_to_see_doctor": "Dit loon die moeite om 'n huisdokter te sien as:\n\n- jou maandstonde merkbaar swaarder, ligter of onreëlmatig geword het, of opgehou het, en jy nie weet hoekom nie\n- jy dit moeilik vind om swanger te raak\n- jy verskeie skildklier-tipe simptome saam het, soos ongewone moegheid, koud of warm kry, gewigsveranderinge, neerslagtigheid, angs of 'n jaende hart\n- jy swelling voor in jou nek opmerk\n- jy 'n bekende skildkliertoestand het en swanger is, of beplan om swanger te raak",
       "red_flags": "- Kry **dringende** mediese hulp: bel **{{emergency}}** en gaan na die noodafdeling as jy 'n **baie vinnige of onreëlmatige hartklop met borspyn of asemhalingsmoeilikheid** het, of jy voel **uiters siek, deurmekaar of lomerig** met 'n skildkliertoestand."
+    },
+    "trafficking-and-exploitation": {
+      "title": "Menshandel en uitbuiting",
+      "aliases": [
+        "menshandel",
+        "verhandel word",
+        "gedwonge arbeid",
+        "seksuele uitbuiting",
+        "skuldslawerny",
+        "paspoort deur werkewer weggeneem",
+        "moderne slawerny"
+      ],
+      "glance": "Menshandel is wanneer iemand deur dwang, dreigemente óf bedrog beheer en vir wins gebruik word. Hulp is beskikbaar, en dit is nooit jou skuld nie.",
+      "overview": "Menshandel en uitbuiting beteken dat iemand deur 'n ander persoon vir sy eie gewin verskuif, vasgehou óf beheer word. Vroue, kinders en mans kan verhandel word vir seksuele uitbuiting, vir gedwonge werk, óf vir huishoudelike slawerny. Dit kan begin met 'n belofte van werk, 'n verhouding óf 'n beter lewe, en dan verander.\n\nTekens kan insluit dat jou paspoort óf dokumente weggeneem word, dat jy vertel word jy skuld 'n skuld wat jy nooit kan afbetaal nie, dat jy gedreig óf dopgehou word, dat jy nie vry is om te vertrek óf familie te kontak nie, óf dat jy teen jou wil gedwing word om te werk óf seks te hê. Daar word jou dalk vertel dat jy gearresteer óf weggestuur sal word as jy om hulp vra. Dit is taktieke van beheer.\n\nJy is nie te blameer nie, selfs al het jy aan die begin saamgegaan óf was jy nie fisiek toegesluit nie. Ongeag jou immigrasiestatus, kan ondersteuningsdienste jou oor jou opsies en regte adviseer, en jy hoef niks dadelik te besluit nie.",
+      "deep": "Sommige mense sien hulself nie as verhandel nie, omdat hulle nie ontvoer is nie. Wat saak maak, is of jy gedwing, mislei óf beheer word.\n\n- **As jy kan, reik veilig uit.** 'n Hulplyn óf ondersteuningsdiens kan in vertroue en in baie tale met jou praat.\n- **Wees versigtig met jou foon.** Dit word dalk dopgehou.\n- **Gesondheidsorg is vir jou.** 'n Dokter, verpleegkundige óf kliniek kan jou in vertroue behandel en jou met ondersteuning verbind.\n\nAs jy oor iemand anders bekommerd is, kan jy 'n hulplyn óf gesondheidsprofessionele vertel wat jy opgemerk het.",
+      "when_to_see_doctor": "- Gaan in vertroue na 'n dokter óf verpleegkundige vir beserings, swangerskap, infeksies, óf as jy sleg voel óf baie bang is. Hulle kan jou met gespesialiseerde dienste verbind.\n- 'n Hulplyn óf ondersteuningsdiens kan jou regte en opsies verduidelik. Ondersteuningsdienste kan jou oor jou status en veiligheid adviseer.\n- Berading kan help met die uitwerking van uitbuiting op geestesgesondheid.",
+      "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Jou dokumente is weggeneem, óf jy kan nie die plek waar jy woon of werk verlaat nie.\n- Jy word teen jou wil gedwing om te werk óf seks te hê, óf om 'n skuld te betaal wat aanhou groei.\n- Jy word gedreig, óf jou familie word gedreig.\n- Geweld, geslote deure, óf iemand wat al jou kontak met ander beheer."
     },
     "twin-pregnancy": {
       "title": "Tweeling- en meervoudige swangerskap",

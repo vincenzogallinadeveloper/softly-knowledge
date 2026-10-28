@@ -6,6 +6,37 @@
     "review": "Translated by Claude from en (no MT service); red flags back-checked — needs native review."
   },
   "atoms": {
+    "abuse-in-lgbtq-relationships": {
+      "title": "Nasilje v zvezah LGBTQ+",
+      "aliases": [
+        "nasilje v istospolnih zvezah",
+        "nasilje v družini lgbtq",
+        "grozi z razkritjem",
+        "nasilna prijateljica",
+        "nasilna queer partnerka",
+        "nasilje v gejevski zvezi"
+      ],
+      "glance": "Nasilje se lahko zgodi v vsaki zvezi, tudi v istospolnih in queer zvezah. Nikoli ni vaša krivda in podpora je za vse.",
+      "overview": "Nasilje se lahko zgodi v vsaki zvezi, ne glede na spol ali spolnost ljudi v njej. Lahko je telesno, spolno, čustveno ali nadzorovalno in gre za moč, ne za to, kdo je kdo.\n\nV istospolnih in queer zvezah so lahko dodatni pritiski, ki otežijo prepoznavanje ali govorjenje o tem. Morda se bojite, da vam ne bodo verjeli, ali da bodo ljudje mislili, da se nasilje »ne more zgoditi« med dvema ženskama ali med osebama istega spola. Morda se bojite, da bo govorjenje o tem vrglo slabo luč na vašo skupnost. Nič od tega ne naredi nasilja manj resničnega.\n\nNekatere taktike so specifične. Partner vam lahko grozi, da vas bo »razkril« družini, v službi ali prijateljem, torej da bo brez vaše privolitve izdal vašo spolno usmerjenost ali spolno identiteto. Lahko reče, da vam zaradi tega, kdo ste, nihče ne bo pomagal. Lahko vas odreže od vaše skupnosti ali uporablja vašo spolno identiteto ali spolnost za poniževanje. Lahko nadzoruje zdravstveno oskrbo ali hormone. To so oblike zlorabe in nadzora.",
+      "deep": "Zaslužite si spoštovanje in varnost, ne glede na to, koga ljubite. Nekatere telefonske linije za pomoč in službe vodijo ljudje iz skupnosti LGBTQ+ zanjo, mnoge splošne službe pa sprejmejo vsakogar. Lahko vprašate, ali je služba prijazna do LGBTQ+, preden delite podrobnosti.\n\n- **Za prošnjo za pomoč vam ni treba biti razkriti.** Dobra služba bo spoštovala vašo zasebnost.\n- **Telefon ali račun je morda nadzorovan.** Kjer lahko, uporabite varno napravo.\n- **Vaša zgodba šteje,** tudi če niste prepričani, ali je »dovolj resna«.",
+      "when_to_see_doctor": "- Zdravnik ali medicinska sestra vas lahko zaupno posluša, oskrbi poškodbe in podpre vaše zdravje in dobro počutje. Ni vam treba deliti več, kot želite.\n- Telefonska linija za pomoč ob nasilju v družini ali podporna služba za LGBTQ+ se lahko z vami pogovori o vaši situaciji brez pritiska.\n- Svetovalec vam lahko pomaga, če se počutite osamljeno, tesnobno ali potrto.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Grožnje s smrtjo, davljenje ali zadušitev, orožje ali stopnjevanje nasilja.\n- Grožnje z razkritjem, ki ogrožajo vašo varnost, stanovanje ali otroke.\n- Odrezanost od prijateljev in skupnosti ali preprečevanje zdravstvene oskrbe.\n- Prisilni spolni odnos ali spolna dejanja, s katerimi se niste strinjali."
+    },
+    "abuse-in-pregnancy": {
+      "title": "Zloraba v nosečnosti",
+      "aliases": [
+        "zloraba v nosečnosti",
+        "nasilje v družini med nosečnostjo",
+        "partner me tepe, ko sem noseča",
+        "bojim se partnerja v nosečnosti",
+        "babica sprašuje o nasilju"
+      ],
+      "glance": "Zloraba se v nosečnosti pogosto začne ali poslabša, nikoli ni vaša krivda, babice pa vam lahko zasebno pomagajo.",
+      "overview": "Nasilje v družini se pogosto začne med nosečnostjo, kjer že poteka, pa se lahko poslabša. Lahko je telesno, spolno, čustveno ali nadzorovalno, na primer pregledovanje vašega telefona, nadzor nad denarjem ali preprečevanje obiskov pri zdravniku.\n\nNosečnost lahko prinese nov stres in odvisnost, kar je mogoče izkoristiti za nadzor nad osebo. Karkoli se dogaja, vi niste ničesar povzročili in to ni vaša krivda.\n\nZloraba lahko vpliva na vaše zdravje in zdravje vašega otroka. Povezana je s poškodbami, spontanim splavom, mrtvorojenostjo, prezgodnjim porodom in manjšim otrokom ter s tesnobo in slabim razpoloženjem. Strah tudi oteži skrb zase. Podpora lahko ta tveganja zmanjša.",
+      "deep": "- **Babice sprašujejo rutinsko.** Mnoge prenatalne službe vsako žensko vprašajo o varnosti, običajno na samem. Odgovorite lahko toliko ali tako malo, kot želite. Kar povete, se na splošno hrani zaupno, z izjemami, če ste vi ali otrok v resni nevarnosti, in babica vam to lahko pojasni.\n- **Zasebna pomoč.** Če je partner vedno z vami, vas lahko babica poskusi videti samo. Zdravnik vas lahko poveže tudi s specializiranimi službami in pomaga pri varnostnem načrtu.\n- **Po porodu.** Zloraba se lahko nadaljuje ali poslabša po prihodu otroka, zato je podpora vredna ohranitve.\n- **Varnost pri branju.** Če bi lahko kdo nadzoroval vaš telefon ali račun, uporabite varno napravo.",
+      "when_to_see_doctor": "- Povejte babici, zdravniku ali medicinski sestri, če se bojite partnerja, če ste bili poškodovani ali se počutite nadzorovani. Dokazov ne potrebujete in lahko govorite v svojem tempu.\n- Poiščite oskrbo ob vsaki poškodbi, tudi če se zdi majhna, ter ob bolečini, krvavitvi ali manj gibih otroka.\n- Telefonska linija za pomoč ob nasilju v družini vas lahko posluša in pomaga premisliti naslednje korake.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Udarci v trebuh, davljenje ali grožnje s smrtjo.\n- Krvavitev, iztekanje tekočine, stalna bolečina ali precej manj gibov otroka po poškodbi.\n- Nasilje se stopnjuje ali je bilo uporabljeno orožje.\n- Bojite se iti domov ali razmišljate o samopoškodovanju."
+    },
     "adenomyosis": {
       "title": "Adenomioza",
       "aliases": [
@@ -21,6 +52,22 @@
       "deep": "Osebni zdravnik vas bo običajno vprašal o menstruaciji in vam morda nežno pretipal trebuh; lahko vam predlaga tudi notranji (ginekološki) pregled – prosite lahko, da vas pregleda zdravnica ali da je ob vas še kdo. Ultrazvok ali magnetna resonanca lahko pomagata odkriti adenomiozo ali izključiti druge vzroke.\n\nZdravljenje lahko olajša simptome. Med možnostmi, o katerih se lahko z vami pogovori zdravnik, so hormonska spirala (IUS), ki stanjša maternično sluznico in lahko menstruacije naredi šibkejše in manj boleče; druga hormonska kontracepcija, na primer kombinirana tabletka, tabletka s samim progestagenom ali obliž; nehormonska zdravila za močne krvavitve ali bolečine; in, če to ne pomaga, operacija. Ker lahko hormonske metode menstruacije oslabijo ali ustavijo, nekatere ženske jemljejo tabletko z manj premori ali brez njih – glejte »Jemanje tabletke brez premorov«.\n\nToplota na trebuhu, naprava TENS in običajna zdravila proti bolečinam lahko omilijo bolečino. Preprosto beleženje bolečin, krvavitev in drugih simptomov skozi čas pomaga vam in zdravniku videti, kako se stanje razvija in ali zdravljenje deluje.",
       "when_to_see_doctor": "Vredno je obiskati osebnega zdravnika, če:\n\n- vaše menstruacije postanejo bolj boleče, močnejše ali neredne\n- močne menstruacije vplivajo na vaše življenje ali trajajo že nekaj časa\n- imate bolečine med spolnim odnosom\n- se že približno 3 tedne počutite napihnjeni\n- krvavite med menstruacijama ali po spolnem odnosu\n\nProsite za nujen pregled ali se obrnite na dežurno službo, če so bolečine v medenici ali menstrualne bolečine hude ali hujše kot običajno in zdravila proti bolečinam niso pomagala.",
       "red_flags": "- Poiščite **nujno** zdravniško pomoč – obrnite se na zdravnika ali **dežurno službo**, v hujših primerih pa pokličite **{{emergency}}** ali pojdite v urgentni center –, če **krvavite tako močno, da vsako uro popolnoma prepojite vložek ali več, in to nekaj ur zapored**, ali če **imate občutek, da boste omedleli, se vam vrti ali ste zadihani**. To so lahko znaki, da izgubljate preveč krvi."
+    },
+    "after-sexual-assault": {
+      "title": "Po spolnem napadu",
+      "aliases": [
+        "po spolnem napadu",
+        "bila sem posiljena",
+        "kaj storiti po posilstvu",
+        "pomoč ob spolnem nasilju",
+        "krizni center za žrtve posilstva",
+        "forenzični pregled"
+      ],
+      "glance": "Če ste bili spolno napadeni, to ni bila vaša krivda, zdravstveno oskrbo in podporo pa lahko dobite zdaj ali pozneje, s prijavo ali brez nje.",
+      "overview": "To, kar se vam je zgodilo, ni bila vaša krivda. Ne glede na to, kako ste se odzvali in kdo je to storil, ničesar niste zaslužili. Mnogi ob napadu otrdijo, onemijo ali se ne morejo premakniti. To je običajen, samodejen odziv telesa in ni privolitev.\n\nV prvih urah in dneh je prvi korak, da pridete na varno in, če lahko, k osebi, ki ji zaupate. Ni pravega načina, kako se počutiti ali ravnati. Lahko greste v svojem tempu in sami odločate, kaj sledi.\n\nNekateri zdravstveni ukrepi so časovno omejeni, zato je dobro, da oskrbo poiščete čim prej, če se da. Zdravnik, medicinska sestra, ambulanta za spolno zdravje, urgentni oddelek ali specializirana služba za žrtve spolnega nasilja lahko pregleda in oskrbi morebitne poškodbe, ponudi nujno kontracepcijo ter teste in preventivno zdravljenje okužb. Zdravilo, ki po izpostavljenosti zmanjša možnost okužbe s HIV, deluje le, če ga začnete jemati hitro, zato se o njem pozanimajte čim prej. Če je ta čas že mimo, je oskrbo in podporo vseeno vredno poiskati.",
+      "deep": "- **Dokazi brez odločitve.** Specializirana služba za žrtve spolnega nasilja lahko pogosto odvzame forenzične vzorce in jih hrani, medtem ko se odločate, ali boste napad prijavili. Če lahko, se poskusite prej ne umivati in ne preoblačiti, vendar lahko pomoč dobite tudi, če ste to že storili.\n- **Podpora.** Krizni centri za žrtve posilstva in spolnega nasilja nudijo brezplačno in zaupno podporo ter vas lahko spremljajo na preglede. Vsake podrobnosti vam ni treba razkriti.\n- **Pozneje.** Težave s spanjem, obujanje spominov, tesnoba ali otopelost so pogoste. Pomoč je na voljo tudi čez tedne, mesece ali leta.\n- **Varnost pri branju.** Če bi lahko kdo nadzoroval vaš telefon ali račun, uporabite napravo ali kraj, ki je varen.",
+      "when_to_see_doctor": "- Oskrbo poiščite čim prej, najbolje v prvih urah ali dneh, zaradi nujne kontracepcije, preprečevanja okužbe s HIV, testov na okužbe in morebitnih poškodb.\n- Specializirana služba za žrtve spolnega nasilja lahko uredi vse to na enem mestu in po želji hrani dokaze, brez obveznosti prijave.\n- Zdravnika ali medicinsko sestro obiščite tudi pozneje, če imate bolečine, krvavitev ali strah pred okužbo ali nosečnostjo ali če trpita vaše razpoloženje ali spanje.\n- Lokalna podporna služba ali telefonska linija za pomoč vas lahko posluša ob vsaki uri, brez pritiska.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Močna krvavitev, hude bolečine ali poškodbe glave, vratu ali trebuha zahtevajo nujno oskrbo.\n- Bili ste zadavljeni, omamljeni z drogo ali ste izgubili zavest.\n- Počutite se nezmožni poskrbeti za svojo varnost ali razmišljate o samopoškodovanju.\n- Oseba, ki vas je napadla, živi z vami ali ve, kje ste."
     },
     "alcohol-in-pregnancy": {
       "title": "Alkohol med nosečnostjo",
@@ -299,6 +346,21 @@
       "when_to_see_doctor": "- Če vas skrbi za otroka, se lahko za nasvet – zaupno – obrnete na **službo za zaščito otrok oziroma center za socialno delo**, posebno **telefonsko linijo za zaščito otrok** ali na **osebnega zdravnika, patronažno medicinsko sestro ali otrokovo šolo**.\n- S tem, ko vprašate, »ne pretiravate«. Bolje je preveriti kot čakati.",
       "red_flags": "- Če je otrok v **neposredni nevarnosti** ali resno poškodovan, takoj pokličite nujno pomoč: **112** v EU (tudi v Italiji), **999** v Združenem kraljestvu, **911** v ZDA in Kanadi."
     },
+    "children-and-domestic-abuse": {
+      "title": "Otroci in nasilje v družini",
+      "aliases": [
+        "otroci in nasilje v družini",
+        "otroci vidijo nasilje doma",
+        "moj otrok je bil priča nasilju",
+        "zaščita otrok pred nasiljem",
+        "pomoč otroku po nasilju"
+      ],
+      "glance": "Nasilje doma prizadene otroke, tudi če jih nihče neposredno ne poškoduje. To ni vaša krivda in podpora obstaja za vas in zanje.",
+      "overview": "Otroci pogosto opazijo več, kot odrasli mislijo. Življenje s kričanjem, strahom ali nasiljem lahko vpliva na to, kako se otrok počuti in vede, tudi če ga nikoli ne udarijo in tudi če spi ali je izven sobe. Nekateri postanejo tihi ali tesnobni. Nekateri imajo težave s spanjem, so jezni ali se težko znajdejo v šoli. Drugi so videti v redu. Vsak otrok se odziva drugače.\n\nČe ste starš, ki živi z nasiljem, lahko čutite krivdo ali strah pred obsojanjem. Prosimo, bodite nežni do sebe. Odgovoren je tisti, ki povzroča škodo, ne vi. Iskanje pomoči je način zaščite vaših otrok, mnoge službe pa želijo podpirati družine, ne obtoževati mater.\n\nTudi otroci in mladi so lahko sami žrtve zlorabe, nekatere pa nasilen odrasli vleče vase ali jim grozi. Če vas skrbi, da je otrok neposredno poškodovan, si oglejte članek o zlorabi otrok.",
+      "deep": "Nekatere stvari otrokom pomagajo okrevati.\n\n- **Varen, stalen odrasel:** Ena skrbna oseba, ki jih posluša in jim verjame, naredi veliko razliko.\n- **Iskrene, preproste besede:** Povejte jim, da to, kar se dogaja, ni njihova krivda in da so odrasli odgovorni za njihovo varnost.\n- **Rutina in mir:** Znane rutine, tudi majhne, prinašajo varnost.\n- **Podpora zanje:** V mnogih krajih obstajajo službe in svetovalci za otroke, ki jih je prizadelo nasilje v družini, pomagajo pa lahko tudi šole. Otroške telefonske linije otrokom omogočajo zaupen pogovor.\n\nBodite previdni glede tega, kaj se otrokom pove o varnostnem načrtu, saj ga lahko majhni otroci ponovijo. Podporna služba vam lahko svetuje, kako jih varno vključiti.",
+      "when_to_see_doctor": "- Obiščite zdravnika, medicinsko sestro ali patronažno sestro, če ima vaš otrok spremembe v spanju, razpoloženju, vedenju ali zdravju, ki vas skrbijo. Lahko pomagajo in vas napotijo naprej.\n- Telefonska linija za pomoč ob nasilju v družini se lahko zaupno pogovori z vami, kako ohraniti varnost vas in vaših otrok.\n- Šolska medicinska sestra, učitelj ali otroška telefonska linija lahko otroka podpre neposredno.",
+      "red_flags": "- Če ste vi ali vaši otroci v neposredni nevarnosti, pokličite {{emergency}}.\n- Grožnje, da bodo poškodovali ali vzeli vaše otroke ali da vas bodo ubili.\n- Otrok je bil poškodovan ali se boji iti domov.\n- Otrok kaže znake hude stiske, samopoškodovanja ali govori, da bi izginil.\n- Otroke uporabljajo za prenašanje sporočil, vohunjenje za vami ali jim preprečujejo stik z vami."
+    },
     "coercive-control": {
       "title": "Prisilni nadzor",
       "aliases": [
@@ -494,6 +556,39 @@
       "when_to_see_doctor": "Hitro se obrni na osebnega zdravnika ali, kjer taka storitev obstaja, na farmacevta, če:\n\n- misliš, da imaš cistitis, in si noseča\n- si moški, otrok ali starejša oseba\n- imaš sladkorno bolezen, oslabljen imunski sistem ali urinski kateter\n- v urinu vidiš kri\n- imaš bolečine v spodnjem delu trebuha ali v hrbtu\n- se ti simptomi hitro slabšajo ali se po nekaj dneh niso izboljšali\n- imaš okužbe vedno znova, na primer dve v šestih mesecih\n\nNekje lahko farmacevt oceni in pomaga pri preprosti okužbi pri odraslih ženskah, ki niso noseče. Vprašaj, kaj je na voljo tam, kjer živiš.",
       "red_flags": "- Poišči nujno zdravniško pomoč, pri dežurnem zdravniku ali na urgenci, če imaš skupaj z urinskimi simptomi **visoko vročino, tresenje ali bolečino v hrbtu ali boku**. To so lahko znaki okužbe ledvic.\n- Pokliči **{{emergency}}** ali pojdi na urgenco, če si ti ali oseba ob tebi **zmedena, zelo zaspana ali ima težave z govorom**."
     },
+    "digital-abuse": {
+      "title": "Digitalna zloraba in nadzor telefona",
+      "aliases": [
+        "nekdo spremlja moj telefon",
+        "partner bere moja sporočila",
+        "stalkerware",
+        "skrit sledilnik",
+        "sledenje lokaciji",
+        "vohunska programska oprema v telefonu",
+        "partner preverja moj telefon"
+      ],
+      "glance": "Digitalna zloraba je uporaba telefonov, računov in sledilnikov za opazovanje, nadzor ali strahovanje, in nikoli ni vaša krivda.",
+      "overview": "Digitalna zloraba pomeni, da nekdo uporablja tehnologijo za nadzor ali nadzorovanje vas. Lahko gre za branje vaših sporočil, poznavanje vaših gesel, spremljanje vaše lokacije ali zahtevanje, da pokažete telefon. Lahko gre tudi za vohunsko programsko opremo v napravi ali majhen sledilnik, skrit v torbi ali avtu.\n\nPogosto se zgodi v zvezi ali po njenem koncu. Nadzor je oblika nadzorovalnega vedenja in je lahko del zasledovanja. Tega niste povzročili in ne potrebujete dokaza, da je »dovolj resno«, da bi to vzeli resno.\n\nZnaki so lahko povzročitelj, ki ve stvari, ki mu jih niste povedali, telefon, ki se pregreva ali hitro prazni baterijo, ali skupni računi in deljenje lokacije, ki ju niste izbrali. Nobeden od njih sam ničesar ne dokazuje, skupaj pa so vredni pozornosti.",
+      "deep": "- **Pred ukrepanjem pomislite na varnost.** Če nekdo nadzoruje vaš telefon, lahko vidi iskanje ali novo aplikacijo. Za branje o tem uporabite napravo, do katere nima dostopa, na primer prijateljičin telefon ali javni računalnik.\n- **Odstranitev vohunske programske opreme lahko osebo opozori.** Če izbrišete nadzorno aplikacijo ali spremenite geslo, lahko to opazi, nekateri pa se odzovejo z več jeze ali nadzora. Telefonska linija za pomoč ob nasilju v družini vam lahko pomaga odločiti, kdaj in kako to storiti.\n- **Majhni koraki lahko pomagajo.** Izklopite deljenje lokacije, ki ga niste izbrali, preverite, katere naprave so prijavljene v vaše račune, in uporabite nov e-poštni naslov, ki ga ne pozna. To storite le, ko se zdi varno.\n- **Skriti sledilniki.** Če menite, da je nekaj skrito v vaših stvareh ali vozilu, vam lahko lokalna podporna služba ali policija pomaga preveriti.\n- **Vodite zapis.** Datumi in posnetki zaslona lahko pozneje pomagajo. Shranite jih na mesto, ki ga druga oseba ne vidi.",
+      "when_to_see_doctor": "- Telefonska linija za pomoč ob nasilju v družini ali lokalna podporna služba vam lahko pomaga preveriti naprave in načrtovati varne korake, brez pritiska. Oglejte si članek »Kje lahko poiščete pomoč«.\n- Zdravnik splošne prakse ali svetovalec vam lahko pomaga, če vas je nenehni nadzor pustil tesnobne, brez spanja ali napete.\n- Morda želite to prijaviti policiji, v svojem tempu. Danes se vam ni treba odločiti.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Grožnje, da bodo poškodovali vas ali druge, ali da bodo delili zasebne slike.\n- Nekdo se pojavi tam, kjer ste, čeprav tega niste nikomur povedali.\n- Jeza ali nasilje, potem ko ugotovi, da ste spremenili geslo ali izbrisali aplikacijo.\n- Nadzor se poslabša, ko poskusite oditi.\n- Orožje, davljenje ali stopnjevanje nasilja ali zloraba v nosečnosti."
+    },
+    "drink-spiking": {
+      "title": "Primešanje snovi v pijačo",
+      "aliases": [
+        "primešanje v pijačo",
+        "v pijačo so mi nekaj dali",
+        "omamljena pijača",
+        "napad z iglo",
+        "droga za posilstvo",
+        "nekdo mi je nekaj dal v kozarec"
+      ],
+      "glance": "Primešanje snovi v pijačo pomeni, da vam nekdo brez vašega védenja v pijačo doda alkohol ali drogo ali vas zbode z iglo; nikoli ni vaša krivda, test pa je časovno občutljiv.",
+      "overview": "Pri primešanju se v vašo pijačo brez vašega védenja da droga ali dodaten alkohol ali vas nekdo zbode z iglo. To je kaznivo dejanje in odgovornost nosi tisti, ki to stori, nikoli oseba, ki se ji to zgodi.\n\nPo videzu ali vonju pijače tega ne morete ugotoviti. Znaki so lahko podobni hudi pijanosti: nenadna zaspanost ali omotica, težave s hojo ali govorom, slabost, zamegljen vid, zmedenost, halucinacije ali luknje v spominu. Če se počutite precej bolj omamljeni, kot bi pojasnil alkohol, ki ste ga popili, to vzemite resno. Majhna sled ali modrica lahko kaže na napad z iglo.\n\nČe se to zgodi vam ali prijateljici, nehajte piti, povejte to osebi, ki ji zaupate, ali članu osebja in pridite na varno z osebo, ki ji zaupate. Ne odhajajte sami ali z nekom, ki ga ne poznate dobro. Ostanite s prijateljico, ki se zdi bolna, in je ne puščajte same.",
+      "deep": "- **Poiščite zdravniško pomoč.** Če ste vi ali prijateljica zelo zaspani, vas ni mogoče zbuditi, bruhate, težko dihate ali imate halucinacije, poiščite nujno pomoč.\n- **Testi so časovno občutljivi.** Mnoge droge zapustijo telo v nekaj urah do nekaj dneh, zato je treba vzorec urina ali krvi odvzeti čim prej. Urgentni oddelki morda ne testirajo rutinsko, zato vprašajte, kdo to lahko uredi, na primer policija ali služba za žrtve spolnega nasilja.\n- **Če menite, da ste bili napadeni,** preberite članek o oskrbi po spolnem napadu. Oskrbo lahko dobite in dokaze hranite brez prijave.\n- **Napad z iglo.** Mesto umijte z milom in vodo, ga pokrijte in hitro poiščite zdravniški nasvet, saj vam bodo morda ponudili preventivno zdravljenje.",
+      "when_to_see_doctor": "- Kmalu poiščite zdravniški nasvet, če menite, da so vam nekaj primešali, tudi če se počutite bolje.\n- Čim prej vprašajte po testu urina ali krvi in po oskrbi za primer, da ste bili morda spolno napadeni.\n- Obiščite zdravnika ali medicinsko sestro, če imate luknje v spominu in vas skrbi, kaj se je zgodilo, ali zaradi poškodb, okužbe ali nosečnosti.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Huda zaspanost, nezmožnost zbuditve ali počasno ali težko dihanje zahtevajo nujno pomoč.\n- Krči, bolečina v prsih ali zelo hiter srčni utrip.\n- Prijateljice, ki omedleva ali ne more hoditi, nikoli ne pustite same.\n- Menite, da ste bili napadeni, ko ste bili omamljeni."
+    },
     "economic-abuse": {
       "title": "Ekonomsko nasilje",
       "aliases": [
@@ -542,6 +637,22 @@
       "deep": null,
       "when_to_see_doctor": "- Ker je čas pomemben, ne odlašajte – farmacevt vam lahko hitro izda tabletko za nujno kontracepcijo, ginekolog ali osebni zdravnik pa vam lahko vstavi bakreni maternični vložek.\n- Nujna kontracepcija preprečuje nosečnost, ne pa okužb. Če obstaja kakršna koli možnost spolno prenosljive okužbe, vam ginekolog ali ambulanta za spolno prenosljive okužbe svetuje glede testiranja.\n- Če menstruacija nato zamuja več kot nekaj dni ali je zelo drugačna kot običajno, je vredno narediti test nosečnosti in se posvetovati z zdravnikom.",
       "red_flags": null
+    },
+    "emotional-abuse": {
+      "title": "Čustvena zloraba",
+      "aliases": [
+        "partner me nenehno poniža",
+        "gaslighting",
+        "molk kot kazen",
+        "ponižana s strani partnerja",
+        "v zvezi se počutim ničvredno",
+        "psihična zloraba"
+      ],
+      "glance": "Čustvena zloraba je vzorec žalitev, ponižanja in manipulacije, ki izpodjeda vaše samozavest, in je prava zloraba.",
+      "overview": "Čustvena zloraba je vzorec vedenja, ki škoduje vašim občutkom, samovrednosti in občutku za resničnost. Lahko izgleda kot nenehne žalitve, norčevanje pred drugimi ali obtoževanje za vse. Druge oblike so molk kot kazen, grožnje z odhodom ali gaslighting, kar pomeni, da vam rečejo, da je to, kar se spomnite ali čutite, narobe.\n\nLahko vas tudi izolira, tako da so prijatelji in družina videti kot sovražniki ali da vam vlije občutek, da vas nihče drug ne bi hotel. Sledi morda ni, zato je lahko dvomiti vase. Še vedno šteje.\n\nPrisilni nadzor je sorodna, a drugačna zamisel. Gre za širši vzorec nadzora nad vašim vsakdanjim življenjem, kot so denar, gibanje in stiki. Čustvena zloraba je lahko del tega, lahko pa obstaja tudi sama.",
+      "deep": "Sčasoma vas lahko čustvena zloraba pusti tesnobne, izčrpane, osramočene ali negotove v lastni presoji. Morda se nenehno opravičujete, hodite po prstih ali izgubljate stik z ljudmi, ki jih imate radi. To so običajni odzivi na težko situacijo. Niso znak šibkosti.\n\nPogosto poteka v ciklih. Okrutnosti lahko sledijo toplina, opravičila ali obljube, kar lahko oteži videti vzorec. Upati, da se bodo stvari spremenile, je človeško.\n\nDanes se vam ni treba ničesar odločiti. Pogovor z nekom, usposobljenim za to, vam lahko pomaga jasno videti vzorec in premisliti, kaj želite, v svojem tempu. Če bi lahko kdo nadzoroval vaš telefon, uporabite napravo, do katere nima dostopa.",
+      "when_to_see_doctor": "- Telefonska linija za pomoč ob nasilju v družini ali lokalna podporna služba vas lahko posluša brez obsojanja in razloži vaše možnosti. Oglejte si »Kje lahko poiščete pomoč«.\n- Zdravnik splošne prakse ali svetovalec vam lahko pomaga pri slabem razpoloženju, tesnobi, slabem spanju ali izčrpanosti ter ponudi zasebni prostor za pogovor.\n- Pomaga lahko tudi zaupanja vredna prijateljica. Vsega vam ni treba razložiti naenkrat.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Grožnje, da vas bodo ubili, poškodovali ali vam vzeli otroke.\n- Kakršno koli telesno nasilje, davljenje ali partner, ki ima orožje.\n- Zloraba, ki se poslabšuje ali je pogostejša ali ki se je začela ali okrepila med nosečnostjo.\n- Preprečevanje odhoda, srečevanja z drugimi ali iskanja pomoči.\n- Misli na samopoškodovanje. Prosimo, takoj se obrnite na {{emergency}} ali osebo, ki ji zaupate."
     },
     "endometriosis": {
       "title": "Endometrioza",
@@ -601,6 +712,23 @@
       "deep": null,
       "when_to_see_doctor": "- Preden začnete z novim programom aerobnih vaj ali če imate kakršno koli zdravstveno težavo ali pomisleke v zvezi z nosečnostjo, se posvetujte s svojo **babico**.\n- **Ustavite se in poiščite nasvet**, če se ne počutite dobro, če vas omoti ali če ste zelo zadihani, ali če med vadbo občutite bolečine, krvavite ali imate kontrakcije.",
       "red_flags": null
+    },
+    "female-genital-mutilation": {
+      "title": "Pohabljanje ženskih spolovil (FGM)",
+      "aliases": [
+        "FGM",
+        "obrezovanje žensk",
+        "ženska obrezba",
+        "izvedeno v otroštvu",
+        "infibulacija",
+        "deinfibulacija",
+        "zaščita hčerke pred FGM"
+      ],
+      "glance": "FGM je rezanje ali spreminjanje ženskih spolovil iz nezdravstvenih razlogov. Nima zdravstvenih koristi, na voljo pa je skrbna in zaupna podpora.",
+      "overview": "Pohabljanje ženskih spolovil, imenovano tudi rezanje ženskih spolovil, pomeni namerno rezanje, poškodovanje ali spreminjanje ženskih spolovil iz razlogov, ki niso zdravstveni. Svetovna zdravstvena organizacija ga razvršča v štiri vrste, od odstranitve dela zunanjega genitalnega tkiva prek zožitve nožničnega vhoda do drugih škodljivih praks, kot sta zbadanje ali opekanje.\n\nMnoge ženske, ki so prestale FGM, so bile obrezane v otroštvu, pogosto s strani družine po tradiciji. To ni nekaj, kar ste izbrali, in niste krivi. O tem lahko čutite marsikaj in vsa ta občutja so upravičena.\n\nFGM nima zdravstvenih koristi. Nekatere ženske imajo malo težav, druge živijo z bolečino, brazgotinskim tkivom, okužbami sečil ali nožnice, bolečo spolnost ali težkimi menstruacijami. Lahko vpliva tudi na duševno zdravje, s tesnobo, slabim razpoloženjem ali stisko.",
+      "deep": "Če ste noseči ali to načrtujete, to povejte babici ali zdravniku. Mnoge službe o FGM vprašajo prijazno in brez obsojanja, da lahko načrtujejo varno oskrbo za vas in vašega otroka. FGM lahko poveča možnost težav pri porodu, dobro načrtovanje pa pomaga.\n\nMajhen poseg, imenovan deinfibulacija, lahko odpre brazgotinsko tkivo, ki zožuje nožnični vhod. Ne povrne tistega, kar je bilo odstranjeno, lahko pa olajša bolečino, uriniranje in naredi preglede in porod varnejše. Običajno se opravi v kliniki, najbolje pred nosečnostjo, lahko pa tudi med njo.\n\nČe vas skrbi hči ali drugo dekle, jo lahko zaščitite. Zaupno se pogovorite z zdravnikom, medicinsko sestro ali službo za zaščito otrok. Marsikje FGM štejejo za obliko zlorabe otrok in kaznivo dejanje. Ljudje, s katerimi se pogovorite, so tu, da varujejo dekleta in podpirajo družine.",
+      "when_to_see_doctor": "- Obiščite zdravnika, medicinsko sestro ali babico, če imate bolečine, ponavljajoče se okužbe, težave z uriniranjem, boleče spolne odnose ali stisko, povezano s FGM. Specializirane klinike obstajajo na marsikaterem kraju.\n- Povejte babici ali zdravniku zgodaj v nosečnosti, da lahko načrtujeta vašo oskrbo.\n- Če vas skrbi, da je dekle ogroženo, vam lahko služba za zaščito otrok ali telefonska linija za pomoč zaupno svetuje.",
+      "red_flags": "- Če ste v neposredni nevarnosti ali bo dekle takoj obrezano, pokličite {{emergency}}.\n- Dekle odpeljejo v tujino na »poseben« obred ali družinski dogodek.\n- Močna krvavitev, vročina, huda bolečina ali nezmožnost uriniranja po kakršnem koli rezanju.\n- Ste noseči, ste prestali FGM in niste povedali svoji zdravstveni ekipi.\n- Nenaden strah, zaprtost vase ali težave pri hoji ali sedenju pri dekletu, ki se je pravkar vrnilo s potovanja."
     },
     "fertile-window": {
       "title": "Plodno obdobje",
@@ -703,6 +831,22 @@
       "deep": null,
       "when_to_see_doctor": "- To so splošna navodila, ne stroga dieta – če imate vprašanja o tem, kaj je varno za vas, ali posebne prehranske potrebe, se o tem lahko pogovorite z **babico**.\n- Če ste pojedli kaj s seznama živil, ki se jim je bolje izogibati, poskusite ne paničariti; če vas skrbi ali se ne počutite dobro, to povejte babici.",
       "red_flags": null
+    },
+    "forced-marriage": {
+      "title": "Prisilna poroka",
+      "aliases": [
+        "prisilna poroka",
+        "silijo me v poroko",
+        "nasilje v imenu časti",
+        "dogovorjena ali prisilna poroka",
+        "odpeljali so me v tujino na poroko",
+        "družina me sili v poroko"
+      ],
+      "glance": "Prisilna poroka je poroka, s katero se ena ali obe osebi ne strinjata svobodno. Je zloraba in zaupna pomoč obstaja.",
+      "overview": "Pri dogovorjeni poroki lahko družini pomagata dvema osebama, da se spoznata, a sta oba svobodna reči da ali ne. Pri prisilni poroki se ena ali obe osebi ne strinjata ali pa sta pod pritiskom, grožnjami ali imata občutek, da nimata izbire. Pritisk lahko prihaja od družine ali skupnosti in lahko vključuje čustveno izsiljevanje, grožnje, nasilje ali odrezanje od prijateljev.\n\nPrisilna poroka je pogosto povezana z nasiljem v imenu časti, kjer se škoda uporablja za nadzor nad osebo v imenu zaščite ugleda družine. To lahko vključuje opazovanje, preprečevanje šolanja ali dela ali grožnje zaradi tega, s kom se pogovarjate ali koga imate radi.\n\nNekatere odpeljejo v tujino na »počitnice« ali družinski dogodek in jih nato prisilijo v poroko. Morda se bojite, kaj se bo zgodilo vaši družini, če rečete ne. Ta strah je resničen in ni vaša krivda. Želja po izbiri lastnega življenja ni izdaja.",
+      "deep": "Danes se vam ni treba ničesar odločiti. Specializirane telefonske linije za pomoč ob prisilni poroki in nasilju v imenu časti so zaupne in razumejo, kako težko je, ko vas pritiskajo ljudje, ki jih imate radi.\n\n- **Če bi vas lahko odpeljali v tujino:** Pred potovanjem to povejte osebi, ki ji zaupate, na primer učitelju, zdravniku, medicinski sestri ali prijateljici. Prosite jo, naj si zapiše datum in kam greste.\n- **Dokumente hranite na varnem:** Potni list, osebna izkaznica in rojstni list so pomembni. Če lahko, hranite kopije ali fotografije pri zaupanja vredni osebi zunaj doma.\n- **Ohranite način, kako dosežete pomoč:** Številko podporne službe shranite na zasebno mesto in ne pozabite, da je telefon ali račun morda nadzorovan.",
+      "when_to_see_doctor": "- Zdravnik, medicinska sestra ali babica vas lahko zaupno posluša in poveže s specializiranimi službami. Ne bodo vas obsojali.\n- Telefonska linija za pomoč ob prisilni poroki ali nasilju v družini se lahko z vami pogovori o možnostih, v vašem tempu, in vam pomaga načrtovati varnost.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Grozijo vam z nasiljem ali smrtjo ali z odvedbo v tujino, če odklonite.\n- Vzeli so vam potni list ali dokumente ali vam preprečujejo, da bi zapustili hišo.\n- Načrtovano je potovanje v tujino in menite, da vas bodo prisilili v poroko.\n- Mlajši ste od 18 let in vas silijo v poroko."
     },
     "fsh": {
       "title": "Folikle stimulirajoči hormon (FSH)",
@@ -828,6 +972,22 @@
       "when_to_see_doctor": "- Odzovite se na vabila na presejanje materničnega vratu in vprašajte zdravnika, če niste prepričani, ali ste na vrsti.\n- Vprašajte zdravnika ali šolsko zdravstveno službo o cepivu proti HPV, če ga niste prejeli in niste prepričani, ali ste upravičeni.\n- Obiščite ambulanto za spolno zdravje ali zdravnika, če opazite bulice ali izrastke okoli spolovila ali zadnjika.\n- Obiščite zdravnika zaradi krvavitve med menstruacijama, po spolnem odnosu ali po menopavzi ali zaradi nenavadnega izcedka.",
       "red_flags": null
     },
+    "image-based-abuse": {
+      "title": "Zloraba posnetkov in sekstorzija",
+      "aliases": [
+        "nekdo je delil moje gole fotografije",
+        "grozi, da bo objavil moje slike",
+        "maščevalna pornografija",
+        "deepfake mene",
+        "izsiljevanje z intimnimi posnetki",
+        "intimne fotografije brez privolitve"
+      ],
+      "glance": "Deljenje intimnih posnetkov ali grožnja z deljenjem brez privolitve je zloraba, krivda pa je samo na tistem, ki to stori.",
+      "overview": "Zloraba posnetkov pomeni, da se intimne slike ali videoposnetki delijo ali se z deljenjem grozi brez vaše privolitve. Posnetki so bili morda poslani v zaupanju, posneti brez vašega védenja ali ponarejeni. Urejene in z umetno inteligenco ustvarjene slike »deepfake« so lahko videti resnične, čeprav pri njih nikoli niste sodelovali.\n\nSekstorzija je, ko vam nekdo grozi z deljenjem posnetkov, če mu ne pošljete več posnetkov, denarja ali česa drugega. Lahko prihaja od partnerja, bivšega ali tujca, ki ste ga spoznali na spletu.\n\nPošiljanje zasebne fotografije nikoli ni bilo narobe. Narobe je njeno deljenje. Niste krivi in si zaslužite podporo. Mnogi čutijo sram, paniko ali strah. Ta občutja so pogosta in pomoč obstaja.",
+      "deep": "- **Ne plačajte in ne pošiljajte več.** Plačilo redko konča grožnje in pogosto vodi v nove zahteve.\n- **Ohranite dokaze.** Naredite posnetke zaslona sporočil, uporabniških imen, povezav in datumov, preden se kaj izbriše. Shranite jih na zasebno mesto.\n- **Prekinite stik, če lahko.** Osebo lahko blokirate, ko ste shranili dokaze. To storite le, ko se zdi varno.\n- **Prijavite platformi.** Večina storitev ima način za prijavo intimnih posnetkov, deljenih brez privolitve, in za zahtevo za odstranitev. Podporne službe vam lahko pri tem pomagajo.\n- **Lahko komu poveste.** Zaupanja vredna prijateljica, telefonska linija za pomoč ali policija lahko pomagajo. Tempo izberete vi.\n- **Pazite, kdo vidi vaš telefon.** Če oseba nadzoruje ali spremlja vaše naprave, o tem berite na varnem mestu.",
+      "when_to_see_doctor": "- Podporna služba za žrtve nasilja v družini ali spolnega nasilja vam lahko svetuje glede odstranitve, dokazov in prijave, brezplačno in zaupno.\n- Zdravnik splošne prakse ali svetovalec vam lahko pomaga, če je to vplivalo na vaš spanec, razpoloženje ali občutek varnosti.\n- Lahko prijavite policiji. To je vaša izbira in najprej lahko zaprosite za podporo.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Grožnje, da vas bodo poškodovali ali da bodo posnetke delili z družino, službo ali šolo.\n- Zahteve po denarju ali več posnetkih, ki nenehno rastejo.\n- Misli na samopoškodovanje. Prosimo, takoj se obrnite na {{emergency}} ali osebo, ki ji zaupate.\n- Oseba je sedanji ali nekdanji partner, ki je tudi nasilen, vas zalezuje ali nadzoruje.\n- Ste noseči ali gre pri posnetkih za osebo, mlajšo od 18 let."
+    },
     "iron-deficiency-anaemia": {
       "title": "Slabokrvnost zaradi pomanjkanja železa",
       "aliases": [
@@ -843,6 +1003,22 @@
       "deep": "Zdravnik te bo običajno vprašal o menstruacijah, prehrani in zdravstveni zgodovini ter te napotil na krvno preiskavo, imenovano celotna krvna slika, ki preveri rdeče krvničke. Če vzrok ni jasen, lahko preveri prikrito kri v vzorcu blata ali te napoti k specialistu. Če so vzrok obilne menstruacije, lahko pomaga njihovo zdravljenje, zato povej, kako obilne so tvoje.\n\nNezdravljena slabokrvnost lahko obremeni srce, v nosečnosti pa lahko poveča tveganja ob porodu, zato se je vredno pregledati.",
       "when_to_see_doctor": "Dogovori se za nenujen pregled pri osebnem zdravniku, če si pogosto utrujena, ti zmanjkuje sapo ali si bleda, še posebej, če imaš obilne menstruacije ali si noseča oziroma nosečnost načrtuješ. Prosimo, da železovih pripravkov ne začneš jemati sama pred preiskavo, saj lahko zdravnik preveri, kaj je dejanski vzrok tvojih težav.",
       "red_flags": "- Poišči nujno zdravniško pomoč, pri dežurnem zdravniku ali na urgenci, če imaš **bolečine v prsnem košu, omedlevico ali hudo težko dihanje**. Če je stanje hudo, pokliči **{{emergency}}**."
+    },
+    "leaving-an-abusive-relationship": {
+      "title": "Odhod iz nasilne zveze",
+      "aliases": [
+        "odhod iz nasilne zveze",
+        "kako zapustiti partnerja",
+        "varen odhod",
+        "načrtujem odhod",
+        "po odhodu od nasilneža",
+        "še nisem pripravljena oditi"
+      ],
+      "glance": "Odhod je velik korak in je vaša izbira. Načrtovanje s specializirano službo ga lahko naredi varnejšega in v redu je, da še niste pripravljeni.",
+      "overview": "Mnogi ostanejo ali se vrnejo iz razlogov, ki imajo smisel: ljubezen, strah, denar, otroci, stanovanje ali upanje, da se bodo stvari spremenile. Potrebovati čas ni šibkost in nikoli ni vaša krivda. Vi odločate, ali in kdaj, in nihče vas ne sme siliti.\n\nPomaga vedeti, da je obdobje okoli odhoda in tik po njem lahko najnevarnejše. Nasilen partner lahko začuti, da izgublja nadzor, in postane bolj grozeč. To ni razlog, da bi se počutili ujete. Je razlog za načrtovanje z ljudmi, ki to počnejo vsak dan.\n\nSlužbe, kot so telefonske linije za pomoč ob nasilju v družini, se lahko zaupno pogovorijo o vaši situaciji, brez pritiska k ukrepanju. Pazite, komu poveste, da oseba ne izve, kam greste.",
+      "deep": "Če se odločite oditi, lahko pomagajo majhni koraki. Oglejte si tudi članek o pripravi varnostnega načrta.\n\n- **Dokumenti:** Potni listi, osebne izkaznice, rojstni listi, podatki o banki in prejemkih. Kopije ali fotografije hranite pri osebi, ki ji zaupate.\n- **Denar:** Če lahko, odložite nekaj gotovine ali odprite račun, ki ga oseba ne vidi.\n- **Torba:** Najnujnejše imejte pripravljeno na varnem mestu: zdravila, ključe, polnilec, oblačila in stvari za otroke.\n- **Otroci:** Premislite, kam bodo šli in kaj jim boste povedali. Podporna služba vam lahko svetuje, kako jih ohraniti varne.\n- **Telefoni in računi:** Oboje je morda nadzorovano. Kjer lahko, uporabite varno napravo in razmislite o skupnih lokacijah in računih.\n\nČe še niste pripravljeni, lahko vseeno naredite tih načrt ali preprosto imate pri roki številko za trenutek, ko boste.",
+      "when_to_see_doctor": "- Zdravnik ali medicinska sestra lahko zabeleži poškodbe, oskrbi vaše zdravje in vas poveže s specializiranimi službami.\n- Telefonska linija za pomoč ob nasilju v družini vam lahko pomaga pri načrtovanju, iskanju varnega bivališča in razumevanju možnosti v vašem tempu.\n- Obiščite zdravnika ali svetovalca, če se počutite potrto, tesnobno ali težko spite, med odhodom ali po njem.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Grožnje, da bo ubil vas, vaše otroke ali sebe, če odidete.\n- Davljenje ali zadušitev, orožje ali nasilje, ki se poslabšuje.\n- Zasledovanje, opazovanje ali večkratno kontaktiranje po vašem odhodu.\n- Ste noseči ali ste pravkar rodili in se zloraba stopnjuje."
     },
     "lh": {
       "title": "Luteinizirajoči hormon (LH)",
@@ -1008,6 +1184,39 @@
       "deep": null,
       "when_to_see_doctor": "Obrnite se na babico, osebnega zdravnika ali dežurnega zdravnika, če:\n\n- 24 ur ne morete obdržati nobene hrane ali pijače (vse izbruhate)\n- imate zelo temen urin ali več kot 8 ur ne urinirate\n- se počutite zelo šibki, se vam vrti ali imate občutek, da boste omedleli, ko vstanete\n- imate bolečine v trebuhu, vročino ali bruhate kri\n- izgubljate težo",
       "red_flags": "- Če vsako tekočino izbruhate in je urin zelo temen ali ga sploh ni, to lahko pomeni, da ste dehidrirani (huda nosečniška slabost) – **še isti dan se obrnite na babico, osebnega zdravnika ali dežurnega zdravnika**, saj boste morda potrebovali zdravljenje, da se stanje ne poslabša."
+    },
+    "online-dating-safety": {
+      "title": "Varnost pri spletnem zmenkarjenju",
+      "aliases": [
+        "je moj zmenek varen",
+        "romantična prevara",
+        "catfishing",
+        "srečanje z nekom iz aplikacije za zmenke",
+        "opozorilni znaki pri spletnem zmenkarjenju",
+        "nekdo na spletu prosi za denar"
+      ],
+      "glance": "Spoznavanje ljudi na spletu je lahko čudovito, nekaj preprostih navad pa vam pomaga ostati varni in imeti stvari v svojih rokah.",
+      "overview": "Mnogo dobrih zvez se začne na spletu. Nekaj navad to naredi varnejše in nič od tega ne pomeni, da morate biti sumničavi do vseh. Imate pravico iti počasi, premisliti si in kadar koli oditi.\n\nOpozorilni znaki v klepetih so lahko oseba, ki gre zelo hitro, v nekaj dneh reče »ljubim te« ali se izogiba videoklicem. Drugi so nedosledne zgodbe, pritisk na prehod v drugo aplikacijo in žalostne zgodbe, ki se končajo s prošnjo za denar. Romantična prevara najprej gradi zaupanje, nato pa prosi za pomoč z denarjem. Resnična čustva niso razlog, da ga pošljete.\n\nPritisk, krivda ali jeza, ko rečete ne, so prav tako znaki. Vaše meje so dovolj velik razlog.",
+      "deep": "- **Na spletu si vzemite čas.** Videoklic pred srečanjem lahko pokaže, ali je oseba tista, za katero se izdaja.\n- **Zasebne podatke obdržite zase.** Počakajte z deljenjem naslova, delovnega mesta ali dnevne rutine. Bodite previdni z intimnimi fotografijami, ki jih je mogoče zlorabiti.\n- **Srečajte se na javnem mestu.** Izberite prometen kraj in si sami uredite pot tja in nazaj.\n- **Povejte prijateljici.** Delite, s kom se srečujete, kje in kdaj, in se dogovorite za uro, ko se javite. Po želji z njo delite svojo lokacijo v živo.\n- **Zaupajte svojemu občutku.** Če se vam nekaj zdi narobe, lahko odidete. Pojasnila ne dolgujete.\n- **Pazite na pijačo in stvari.** Bodite pozorni nanju, in če se počutite slabo ali nenavadno zaspano, prosite za pomoč.\n- **Nikoli ne pošiljajte denarja** nekomu, ki ga niste srečali osebno.",
+      "when_to_see_doctor": "- Telefonska linija za pomoč ali lokalna podporna služba vas lahko posluša, če se ob zmenku ali spletnem stiku počutite ogroženo, pod pritiskom ali nadzorovano.\n- Zdravnik splošne prakse ali ambulanta za spolno zdravje vam lahko pomaga po neželeni izkušnji, kadar koli boste pripravljeni.\n- Če so vas prevarali, vam lahko svetujeta banka in policija. To ni vaša krivda.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Nekdo, ki vam grozi, vas zasleduje ali se pojavi nepovabljen.\n- Grožnje z deljenjem vaših fotografij ali zahteve po novih.\n- Prošnje za denar ali pritisk, naj zvezo skrivate pred prijatelji.\n- Jeza, ljubosumje ali nadzorovalno vedenje, ki hitro raste.\n- Spolni stik, s katerim se niste strinjali. Oglejte si članka o privolitvi in spolnem nasilju."
+    },
+    "online-harassment": {
+      "title": "Spletno nadlegovanje in trolanje",
+      "aliases": [
+        "ljudje me napadajo na spletu",
+        "trolanje",
+        "doxxing",
+        "spletne grožnje",
+        "množični napad na družbenih omrežjih",
+        "nadlegovanje na družbenih omrežjih",
+        "nekdo je objavil moj naslov"
+      ],
+      "glance": "Spletno nadlegovanje je ponavljajoč se, neželen ali grozeč stik, ki ga vam ni treba prenašati.",
+      "overview": "Spletno nadlegovanje vključuje žalitve, grožnje, trolanje in sporočila, ki prihajajo naprej, tudi ko prosite, naj prenehajo. Vključuje lahko tudi doxxing, kar je objava vašega naslova, delovnega mesta ali drugih zasebnih podatkov. Množični napad je, ko naenkrat napade eno osebo veliko ljudi.\n\nMorda se zdi nerealno, ker se dogaja na zaslonu, a posledice so resnične. Lahko se počutite tesnobno, osramočeno, jezno ali ogroženo ter težko spite ali se odklopite. To ni vaša krivda in ničesar niste zaslužili.\n\nImate pravico zaščititi svoj mir. Odgovarjati, se pojasnjevati ali ostati na spletu vam ni treba.",
+      "deep": "- **Ne odzivajte se.** Odgovarjanje to pogosto podpihuje. Utišanje, blokiranje in omejitev so načini, kako si povrniti nadzor.\n- **Najprej vodite zapis.** Naredite posnetke zaslona z datumi in uporabniškimi imeni, preden blokirate ali izbrišete.\n- **Prijavite.** Večina platform omogoča prijavo groženj in nadlegovanja. Doxxing in grožnje lahko prijavite tudi policiji.\n- **Zaostrite zasebnost.** Račune nastavite kot zasebne, odstranite osebne podatke, izklopite oznake lokacije in preverite, katere aplikacije vidijo vaše podatke. Uporabite novo močno geslo in dvostopenjsko prijavo.\n- **Poskrbite zase.** Delajte odmore, prosite osebo, ki ji zaupate, da namesto vas pregleda sporočila, in se pogovorite. Vaše dobro počutje je pomembnejše od katerega koli računa.\n- **Pomislite, kdo je to.** Če bi lahko bil partner ali bivši, si oglejte članka o zasledovanju in digitalni zlorabi.",
+      "when_to_see_doctor": "- Zdravnik splošne prakse ali svetovalec vam lahko pomaga, če nadlegovanje vpliva na vaš spanec, razpoloženje, apetit ali občutek varnosti.\n- Telefonska linija za pomoč ali lokalna podporna služba se lahko z vami pogovori o možnostih, v vašem tempu.\n- Policija vam lahko svetuje, če so vam grozili ali je bil vaš naslov objavljen.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Grožnje s smrtjo, s škodo vam ali vaši družini ali da bodo prišli na vaš dom.\n- Objavljen je bil vaš naslov, delovno mesto ali šola vaših otrok.\n- Vzorec, ki kaže na znano osebo, na primer partnerja ali bivšega.\n- Občutek brezupa ali misli na samopoškodovanje.\n- Intimni posnetki so deljeni ali se z deljenjem grozi ali zloraba v nosečnosti."
     },
     "ovarian-cysts": {
       "title": "Ciste na jajčnikih",
@@ -1357,6 +1566,22 @@
       "when_to_see_doctor": "- Osebni zdravnik, babica ali patronažna medicinska sestra vam lahko pomagajo pri vsaki telesni ali čustveni skrbi po porodu. Na pregled vam ni treba čakati.\n- Povejte jim, če imate vročino, krvavitev, ki postaja močnejša ali nenavadno diši, trebušno bolečino, ki se slabša, ali naraščajočo bolečino med nožnico in danko. To so lahko znaki okužbe.\n- Povejte jim, če se počutite potrto, tesnobno ali ne zmorete, ali če občutki ne popustijo po približno dveh tednih.\n- Če se vrzel v trebušnih mišicah pri približno osmih tednih še vedno očitno pozna, vprašajte osebnega zdravnika, ki vas lahko napoti k fizioterapevtu.",
       "red_flags": "- Nenadna, zelo huda krvavitev ali občutek slabosti, vrtoglavice ali razbijanje srca: pokličite {{emergency}} ali pojdite v urgentni center.\n- Če imate misli, da bi poškodovali sebe ali otroka, takoj poiščite pomoč: pokličite {{emergency}} ali pojdite v urgentni center."
     },
+    "reproductive-coercion": {
+      "title": "Reproduktivna prisila",
+      "aliases": [
+        "reproduktivna prisila",
+        "partner sabotira mojo kontracepcijo",
+        "pritisk, da zanosim",
+        "prisiljena imeti otroka",
+        "prisilna splavitev",
+        "skriva mi tablete"
+      ],
+      "glance": "Reproduktivna prisila je nadzor nad vašo kontracepcijo ali odločitvami o nosečnosti s pritiskom ali zvijačo; je zloraba in nikoli ni vaša krivda.",
+      "overview": "Reproduktivna prisila pomeni, da nekdo posega v vaše odločitve o nosečnosti in kontracepciji. Lahko se zgodi z drugim nasiljem ali brez njega. Odločitve o vašem telesu, spolnosti ter o tem, ali in kdaj imeti otroka, pripadajo vam.\n\nLahko izgleda kot skrivanje ali metanje stran vaših tablet, poseganje v kondome, odstranjevanje obliža, vaginalnega obročka ali materničnega vložka ali zavračanje zaščite. Gre lahko tudi za nenehen pritisk, da zanosite, grožnje ali obljube, če ne zanosite, ali pritisk oziroma prisila, da nosečnost prekinete ali jo nadaljujete. Nekaterim preprečujejo obisk zdravnika ali pridobitev kontracepcije.\n\nLahko se počutite ujete, tesnobne ali niste prepričani, ali to »šteje«. Šteje. Je priznana oblika prisilnega nadzora in lahko vodi v nenačrtovano nosečnost, okužbe ter škodo za vaše zdravje in dobro počutje.",
+      "deep": "- **Z zdravnikom se pogovorite na samem.** Prosite, da vas sprejmejo same. Lahko rečete, da se želite pogovoriti o možnostih kontracepcije, ki jih drugi težko opazijo ali se z njimi težko poseže.\n- **Možnosti, o katerih lahko govori zdravnik.** Metode, ki ne zahtevajo vsakodnevnega ravnanja ali ki jih drugi ne morejo zlahka videti ali odstraniti, kot so vsadek, injekcija ali maternični vložek, skupaj z nujno kontracepcijo, če jo potrebujete. Katera vam ustreza, je odvisno od vašega zdravja.\n- **Pomislite na varnost.** Partner, ki to izve, se lahko odzove slabo. Podporna služba vam lahko pomaga načrtovati.\n- **Varnost pri branju.** Telefon, aplikacija ali račun so morda nadzorovani, zato po možnosti uporabite varno napravo.",
+      "when_to_see_doctor": "- Obiščite zdravnika ali medicinsko sestro, po možnosti na samem, in se pogovorite o kontracepciji, ki je zasebna in težko dostopna drugim.\n- Kmalu poiščite oskrbo, če ste imeli nezaščiten spolni odnos in vas skrbi nosečnost ali okužba ali če ste noseči in čutite pritisk v kakršno koli smer.\n- Lokalna podporna služba ali telefonska linija za pomoč ob nasilju v družini se lahko o tem pogovori z vami brez pritiska.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Grožnje, nasilje ali kaznovanje v zvezi z nosečnostjo ali kontracepcijo.\n- Preprečevanje dostopa do zdravstvene oskrbe ali zaklepanje.\n- Nasilje, ki se stopnjuje, ali partner, ki grozi, da vas bo poškodoval ali ubil.\n- Ste noseči in se bojite, kaj bo storil partner."
+    },
     "respect-not-control": {
       "title": "Spoštovanje, ne nadzor",
       "aliases": [
@@ -1467,6 +1692,22 @@
       "deep": null,
       "when_to_see_doctor": "- Obiščite osebnega zdravnika, če vas sprememba želje moti ali če jo spremljajo bolečina, suhost ali slabo razpoloženje.\n- Omenite to, če menite, da je morda vpleteno zdravilo ali kontracepcija. Zdravila ne prenehajte jemati sami; zdravnik se lahko z vami pogovori o možnostih.\n- Poiščite nasvet, če se želja dolgo po rojstvu otroka ni vrnila na običajno raven.\n- Zdravnik lahko preveri možne vzroke in morda predlaga pogovorno terapijo pri nekom, usposobljenem za spolne težave (včasih imenovano psihoseksualna terapija). Čakalne dobe pri specialističnih službah so lahko dolge, zato je smiselno vprašati zgodaj.",
       "red_flags": null
+    },
+    "sexual-harassment": {
+      "title": "Spolno nadlegovanje",
+      "aliases": [
+        "spolno nadlegovanje",
+        "neželene spolne pripombe",
+        "nadlegovanje v službi",
+        "nadlegovanje na ulici",
+        "spolno nadlegovanje na spletu",
+        "tipanje"
+      ],
+      "glance": "Spolno nadlegovanje je neželena spolna pozornost ali vedenje, zaradi katerega se počutite neprijetno ali ogroženo; nikoli ni vaša krivda in lahko poiščete podporo.",
+      "overview": "Spolno nadlegovanje je nezaželeno spolno vedenje. To so lahko pripombe o vašem telesu, šale, ponavljajoča se vabila, neželena sporočila ali slike, strmenje, zasledovanje, dotikanje ali pritisk za spolne usluge. O tem ne odloča namen: če je neželeno in vpliva na vas, je nadlegovanje.\n\nZgodi se lahko v službi, na ulici ali v prevozu, v šoli ali na univerzi, v zdravstvu ali športu ter na spletu. Oseba je lahko sodelavec, nadrejeni, učitelj, tujec ali nekdo, ki ga poznate. To je vedenje druge osebe, nikoli nekaj, kar bi povzročili z oblačili, tonom ali prijaznostjo.\n\nNadlegovanje vas lahko izčrpava. Lahko se počutite tesnobno, osramočeno, jezno ali napeto ali se želite izogibati nekaterim krajem ali ljudem. Ti odzivi so običajni. Neželeno spolno dotikanje je oblika spolnega nasilja, zato si oglejte sorodni članek, če to velja za vas.",
+      "deep": "- **Vodite zapis.** Zapišite datum, uro, kraj, kaj je bilo rečeno ali storjeno in kdo je to videl. Sporočila in posnetke zaslona shranite na varno mesto, stran od telefona ali računa, ki ga lahko vidijo drugi.\n- **Kam se obrniti.** V službi, šoli ali na univerzi se pogosto lahko obrnete na nadrejenega, kadrovsko službo, sindikat ali študentsko službo ali na osebo, ki ji zaupate. Zunaj teh okolij lahko pomaga lokalna podporna služba, pravna svetovalnica ali policija.\n- **V svojem tempu.** Lahko rečete ne, odidete, zahtevate, naj preneha, ali to komu poveste. Nikogar vam ni treba soočiti in dokazov ne potrebujete, da zaprosite za podporo.",
+      "when_to_see_doctor": "- Pogovorite se z zdravnikom, medicinsko sestro ali svetovalcem, če nadlegovanje vpliva na vaš spanec, razpoloženje ali zdravje ali se počutite tesnobno ali potrto.\n- Zdravnik lahko oskrbi morebitne poškodbe in vas usmeri k specializirani podpori.\n- Telefonska linija za pomoč ali lokalna podporna služba se lahko zaupno pogovori z vami o možnostih.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Neželeno dotikanje, pritiskanje v kot, zasledovanje ali grožnje.\n- Vedenje se stopnjuje ali oseba ve, kje živite.\n- V službi ali šoli se počutite ogroženo ali razmišljate o samopoškodovanju.\n- Pritisk za spolnost v zameno za službo, oceno ali uslugo."
     },
     "sexual-violence": {
       "title": "Spolno nasilje in soglasje",
@@ -1613,6 +1854,22 @@
       "when_to_see_doctor": "- **Takoj** se obrnite na svojo **babico ali porodni oddelek** – kadar koli, podnevi ali ponoči –, če se vaš **dojenček giblje manj kot običajno ali se njegovi gibi zdijo drugačni.** Nikoli ne čakajte, ali bo minilo; pregled je natanko pravi korak in nikoli ne boste v nadlego.\n- Po izgubi so vam na voljo specializirane babice in skupine za podporo v žalovanju – pri odločitvah, praktičnih korakih in žalosti. Ničesar od tega vam ni treba prestati sami, podporne skupine za starše, ki so izgubili otroka, pa so vam na voljo, dokler jih potrebujete.",
       "red_flags": null
     },
+    "strangulation": {
+      "title": "Davljenje in zadušitev s strani partnerja",
+      "aliases": [
+        "davljenje",
+        "partner me je davil",
+        "partner mi je stisnil vrat",
+        "nesmrtno davljenje",
+        "roke okoli grla",
+        "bila sem zadavljena"
+      ],
+      "glance": "Davljenje ali zadušitev s strani partnerja je resen opozorilni znak nevarnosti in zahteva nujno zdravniško oskrbo, tudi če se počutite dobro.",
+      "overview": "Davljenje pomeni pritisk na vrat, ki ovira dihanje ali pretok krvi. Partnerji temu včasih rečejo zadušitev, zgodi pa se lahko med prepirom ali pri spolnosti. Če se je to zgodilo brez vaše svobodne privolitve, je to nasilje in nikoli ni vaša krivda.\n\nGre za enega najmočnejših opozorilnih znakov prihodnje hude škode. Raziskave kažejo, da so ženske, ki jih je partner davil, pozneje v bistveno večji nevarnosti, da jih ta partner ubije. To ne pomeni, da se bo to zgodilo vam. Pomeni, da je to trenutek, ki ga je treba vzeti resno, nekomu povedati in poiskati podporo.\n\nMnogi imajo potem malo ali nič sledi, zato se lahko zdi nedolžno. Sprva se lahko počutite dobro, nato pa se vam čez ure ali dneve poslabša, ker se oteklina ali poškodba v vratu lahko razvije počasi.",
+      "deep": "- **Simptomi, na katere je treba paziti.** Hripav ali spremenjen glas, bolečina ali težave pri požiranju, težave z dihanjem, kašelj, omotica, zmedenost, glavobol, spremembe vida, luknje v spominu, občutek »zvezdic pred očmi« ali izguba nadzora nad mehurjem. Na obrazu ali vratu se lahko pojavijo sledi, modrice ali rdeče pike.\n- **Zakaj je potrebna oskrba.** Poškodba lahko prizadene žile, dihalne poti in možgane, tudi brez vidnih znakov. Zdravnik vas lahko pregleda, jasno mu povejte, da ste bili zadavljeni.\n- **Varnost.** Podporna služba vam lahko pomaga razmisliti, kako biti varnejša, v vašem tempu, vključno z varnostnim načrtom. Če bi lahko kdo nadzoroval vaš telefon ali račun, uporabite varno napravo.",
+      "when_to_see_doctor": "- Po vsakem davljenju poiščite nujno zdravniško oskrbo, tudi če se počutite dobro ali je bilo kratko, in tudi če ste omedleli.\n- Zdravniku natančno povejte, kaj se je zgodilo. Oskrbo lahko zahtevate, ne da bi karkoli prijavili.\n- Takoj se vrnite, če se simptomi pojavijo ali poslabšajo pozneje.\n- Telefonska linija za pomoč ob nasilju v družini vas lahko posluša in pomaga načrtovati naslednje korake.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Težave z dihanjem ali požiranjem, hrupno dihanje, zelo hripav ali izgubljen glas ali oteklina vratu.\n- Zmedenost, hud glavobol, omedlevica, krči, šibkost ali spremembe vida.\n- Ste noseči ali ste omedleli.\n- To se je zgodilo večkrat ali vam je oseba grozila s smrtjo."
+    },
     "stress-and-your-periods": {
       "title": "Stres, življenje in menstruacija",
       "aliases": [
@@ -1741,6 +1998,23 @@
       "deep": "Znaki, ki kažejo na premalo delujočo ščitnico, se običajno razvijajo počasi: huda utrujenost, občutek mraza, pridobivanje teže, zaprtje, slabo razpoloženje, suha koža in lasje, redčenje las, težave s koncentracijo in hripav glas.\n\nZnaki, ki kažejo na preveč delujočo ščitnico, so nervoza, tesnoba ali razdražljivost, težave s spanjem, občutek vročine, potenje, tresoče roke, hitro ali neredno bitje srca in hujšanje brez truda.\n\nVeliko teh simptomov ima tudi druge vzroke, zato ti sami po sebi ne povedo, kaj se dogaja. Zdravnik te lahko vpraša o simptomih in ščitnico preveri s krvno preiskavo. Če ugotovijo bolezen ščitnice, se lahko z zdravnikom pogovoriš o možnostih zdravljenja. Če si noseča ali nosečnost načrtuješ, mu to še posebej povej, saj so ravni ščitničnih hormonov pomembne za nosečnost in jih je morda treba pogosteje preverjati.\n\nNekatere bolezni ščitnice so avtoimunske, kar pomeni, da obrambni sistem telesa napak napade žlezo. Pri nekaterih ženskah so lahko na podoben način prizadeti tudi jajčniki, zato zdravniki gledajo celotno sliko.",
       "when_to_see_doctor": "Obisk osebnega zdravnika je smiseln, če:\n\n- so tvoje menstruacije opazno bolj obilne, šibkejše, neredne ali so izostale in ne veš, zakaj\n- težko zanosiš\n- imaš skupaj več simptomov, značilnih za ščitnico, kot so nenavadna utrujenost, občutek mraza ali vročine, spremembe teže, slabo razpoloženje ali tesnoba ali razbijanje srca\n- opaziš oteklino na sprednji strani vratu\n- imaš znano bolezen ščitnice in si noseča ali nosečnost načrtuješ",
       "red_flags": "- Poišči **nujno** zdravniško pomoč – pokliči **{{emergency}}** ali pojdi na urgenco – če imaš **zelo hitro ali neredno bitje srca z bolečino v prsnem košu ali težkim dihanjem** ali če se ob bolezni ščitnice počutiš **izjemno slabo, zmedeno ali zelo zaspano**."
+    },
+    "trafficking-and-exploitation": {
+      "title": "Trgovina z ljudmi in izkoriščanje",
+      "aliases": [
+        "trgovina z ljudmi",
+        "žrtev trgovine z ljudmi",
+        "prisilno delo",
+        "spolno izkoriščanje",
+        "dolžniško suženjstvo",
+        "delodajalec mi je vzel potni list",
+        "sodobno suženjstvo"
+      ],
+      "glance": "Trgovina z ljudmi je, ko je oseba nadzorovana in izkoriščana za dobiček s silo, grožnjami ali prevaro. Pomoč je na voljo in nikoli ni vaša krivda.",
+      "overview": "Trgovina z ljudmi in izkoriščanje pomenita, da drug človek osebo premika, zadržuje ali nadzoruje za lastno korist. Ženske, otroci in moški so lahko žrtve trgovine z ljudmi zaradi spolnega izkoriščanja, prisilnega dela ali domačega suženjstva. Začne se lahko z obljubo službe, zveze ali boljšega življenja, nato pa se spremeni.\n\nZnaki so lahko odvzem potnega lista ali dokumentov, trditev, da dolgujete dolg, ki ga nikoli ne boste odplačali, grožnje ali opazovanje, nezmožnost odhoda ali stika z družino ali prisila k delu ali spolnosti proti vaši volji. Lahko vam rečejo, da vas bodo aretirali ali izgnali, če prosite za pomoč. To so taktike nadzora.\n\nNiste krivi, tudi če ste sprva pristali ali vas niso fizično zaklenili. Ne glede na vaš imigracijski status vam lahko podporne službe svetujejo o možnostih in pravicah, in o ničemer se vam ni treba odločiti takoj.",
+      "deep": "Nekateri se ne vidijo kot žrtve trgovine z ljudmi, ker niso bili ugrabljeni. Pomembno je, ali vas silijo, prevarajo ali nadzorujejo.\n\n- **Če lahko, poiščite pomoč na varen način.** Telefonska linija za pomoč ali podporna služba se lahko z vami pogovori zaupno in v mnogih jezikih.\n- **Bodite previdni s telefonom.** Morda je nadzorovan.\n- **Zdravstvena oskrba je za vas.** Zdravnik, medicinska sestra ali klinika vas lahko zaupno oskrbi in poveže s podporo.\n\nČe vas skrbi za koga drugega, lahko telefonski liniji za pomoč ali zdravstvenemu delavcu poveste, kaj ste opazili.",
+      "when_to_see_doctor": "- Zaupno obiščite zdravnika ali medicinsko sestro zaradi poškodb, nosečnosti, okužb ali če se počutite slabo ali zelo prestrašeno. Lahko vas povežejo s specializiranimi službami.\n- Telefonska linija za pomoč ali podporna služba vam lahko pojasni vaše pravice in možnosti. Podporne službe vam lahko svetujejo glede statusa in varnosti.\n- Svetovanje lahko pomaga pri posledicah izkoriščanja za duševno zdravje.",
+      "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Vzeli so vam dokumente ali ne morete zapustiti kraja, kjer živite ali delate.\n- Silijo vas v delo ali spolnost proti vaši volji ali v odplačevanje dolga, ki nenehno raste.\n- Grozijo vam ali grozijo vaši družini.\n- Nasilje, zaklenjena vrata ali nekdo, ki nadzoruje vse vaše stike z drugimi."
     },
     "twin-pregnancy": {
       "title": "Dvojčki in večplodna nosečnost",
