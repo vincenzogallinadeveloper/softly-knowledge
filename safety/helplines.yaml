@@ -46,8 +46,9 @@
 #   No single national line confirmed on an official page: BA (entity lines 1265 /
 #     1264), BG (Animus contract ended June 2026, 116 016 not yet live), CA, CR, CU,
 #     EC, JM, MC, RU, VE, BH, IQ, JO, KW, KG, MO, NG, OM, SN, and the candidates whose
-#     official sites would not load: TH 1300, TN 1899, EG 15115, KE 1195, UG 116,
-#     DZ 1527, IR 123, BN 141, TZ 116.
+#     official sites would not load: TN 1899, EG 15115, UG 116,
+#     DZ 1527, IR 123, BN 141, TZ 116. (TH 1300 and KE 1195 added in a third pass the same
+#     night: TH on a Thai government page, KE on UN Women's page for the national GBV line.)
 # Every country without a dv_helpline gets a "Find help near you" link to
 # findahelpline.com in the app instead (iOS EmergencyNumbers.helplineDirectory).
 
@@ -729,6 +730,11 @@ helplines:
     medical: "922"
     medical_source: https://www.president.go.ke/wp-content/uploads/1.pdf
     medical_notes: "SHA 922 Lifeline, launched 5 Aug 2026: free on every network, routed to the National Ambulance Dispatch Centre."
+    dv_helpline:
+      name: "National Gender-Based Violence Toll-Free Helpline 1195 (run by Healthcare Assistance Kenya with the Kenyan government)"
+      number: "1195"
+      hours: "24/7"
+      url: https://africa.unwomen.org/en/stories/news/2024/10/kenyas-national-toll-free-helpline-1195-a-lifeline-for-gender-based-violence-survivors
 
   - code: KW
     country: Kuwait
@@ -1081,6 +1087,11 @@ helplines:
     medical: "1669"
     medical_source: https://www.gov.uk/foreign-travel-advice/thailand/getting-help
     medical_notes: "191 is the police / general line."
+    dv_helpline:
+      name: "Hotline 1300 (Ministry of Social Development and Human Security, Social Assistance Center)"
+      number: "1300"
+      hours: "24/7"
+      url: https://thailand.prd.go.th/en/content/category/detail/id/48/iid/342767
 
   - code: TT
     country: Trinidad and Tobago
