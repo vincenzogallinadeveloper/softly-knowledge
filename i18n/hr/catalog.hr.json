@@ -103,6 +103,26 @@
       "when_to_see_doctor": "- Javi se **primalji ili obiteljskom liječniku čim saznaš da si trudna** kako bi skrb mogla početi rano, idealno na vrijeme za onaj prvi pregled prije otprilike 10. do 12. tjedna.\n- Pokušaj doći na **sve** prenatalne preglede, čak i ako se osjećaš potpuno dobro: nekoliko pretraga osmišljeno je upravo zato da rano otkriju probleme koji nemaju simptoma.",
       "red_flags": null
     },
+    "anxiety-and-depression": {
+      "title": "Tjeskoba i depresija",
+      "aliases": [
+        "tjeskoba",
+        "anksioznost",
+        "depresija",
+        "loše raspoloženje",
+        "potištenost",
+        "panika",
+        "stalna briga",
+        "mentalno zdravlje",
+        "tuga prije menstruacije",
+        "hormoni i raspoloženje"
+      ],
+      "glance": "Tjeskoba i depresija su česte, stvarne i izlječive. Hormonske promjene mogu imati ulogu, a traženje pomoći snažan je korak.",
+      "overview": "Tjeskoba je više od uobičajene treme koju svatko osjeća. Može značiti brigu koju je teško isključiti, osjećaj napetosti i nemira, ubrzano srce, teškoće sa spavanjem i teško usredotočivanje. Depresija je više od lošeg dana. Može značiti loše ili prazno raspoloženje koje traje tjednima, gubitak zanimanja za stvari u kojima inače uživaš, osjećaj umora, beznađa ili krivnje te promjene u snu ili apetitu. Ta se dva stanja često javljaju zajedno.\n\nHormoni i životne faze kod nekih osoba mogu imati ulogu. Raspoloženje može pasti u danima prije menstruacije, a kod nekih su te promjene teške, kao kod PMDD-a. Trudnoća i mjeseci nakon poroda razdoblje su u kojem su tjeskoba i depresija česte. I perimenopauza, godine prije prestanka menstruacija, može donijeti loše raspoloženje, tjeskobu i lošiji san. Hormoni su samo jedan dio slagalice, uz stres, prošla iskustva, zdravlje, odnose i obiteljsku povijest, a ništa od toga nije znak slabosti.\n\nNe moraš se nositi sama. Praćenje raspoloženja uz ciklus može pomoći tebi i liječniku da vidite slijede li tvoji loši dani neki obrazac.",
+      "deep": "Podrška djeluje, a postoji nekoliko puteva. Razgovorne terapije, poput kognitivno-bihevioralne terapije, mnogima pomažu razumjeti i promijeniti tjeskobne ili sumorne misli. Pomoći mogu i razgovor s osobom kojoj vjeruješ, grupa podrške vršnjaka, boravak vani, kretanje na načine u kojima uživaš, redovit san i redovita prehrana. Nekim će osobama liječnik predložiti lijekove kao dio plana. O tome treba razgovarati s liječnikom, koji može objasniti mogućnosti i što ti odgovara.\n\nTraženje pomoći može biti teško. Možeš početi nečim jednostavnim poput: „Već nekoliko tjedana se ne osjećam kao ja i željela bih razgovarati o tome.“ Može pomoći da zapišeš kako si se osjećala, koliko dugo i kako to utječe na san, posao i odnose. Možeš povesti nekoga sa sobom. Ako prvi razgovor ne djeluje dobro, u redu je pokušati ponovno ili zatražiti drugu osobu.\n\nAko netko koga voliš teško prolazi, dobar početak je slušati bez osuđivanja i nježno ga poticati da ode liječniku.",
+      "when_to_see_doctor": "Vrijedi razgovarati s liječnikom, obiteljskim liječnikom ili primaljom ako:\n\n- loše raspoloženje, briga ili strah traju dulje od nekoliko tjedana\n- ometaju posao, učenje, odnose ili brigu o sebi\n- ti se raspoloženje oštro mijenja prije svake menstruacije\n- se osjećaš potišteno ili tjeskobno tijekom trudnoće ili nakon poroda\n- koristiš alkohol ili druge tvari da bi se nosila s tim\n- nisi sigurna je li ono što osjećaš „dovoljno“ da pitaš za pomoć. Jest.",
+      "red_flags": "- Ako imaš **misli o tome da si oduzmeš život ili da naudiš sebi** ili osjećaš da bi drugima bilo bolje bez tebe, potraži pomoć **odmah**: nazovi **{{emergency}}**, idi na najbliži hitni prijam ili nazovi kriznu liniju. Ako možeš, reci to nekome u blizini kako ne bi bila sama.\n- Ako imaš **misli o tome da naudiš svojoj bebi**, čuješ ili vidiš stvari koje drugi ne, ili se osjećaš vrlo zbunjeno ili izvan dodira sa stvarnošću, odmah potraži hitnu medicinsku pomoć."
+    },
     "baby-blues": {
       "title": "Poslijeporođajna tuga („baby blues“)",
       "aliases": [
@@ -599,6 +619,26 @@
       "when_to_see_doctor": "- Uskoro potraži liječnički savjet ako misliš da ti je u piće nešto ubačeno, čak i ako se osjećaš bolje.\n- Pitaj o testu urina ili krvi što je ranije moguće te o skrbi ako si možda bila seksualno napadnuta.\n- Javi se liječniku ili medicinskoj sestri ako imaš rupe u sjećanju i brine te što se dogodilo, ili zbog ozljeda, infekcije ili trudnoće.",
       "red_flags": "- Ako si u neposrednoj opasnosti, nazovi {{emergency}}.\n- Jaka pospanost, nemogućnost buđenja ili usporeno ili otežano disanje zahtijevaju hitnu pomoć.\n- Napadaji, bol u prsima ili vrlo ubrzani otkucaji srca.\n- Prijateljicu koja se onesvješćuje ili ne može hodati nikada ne ostavljaj samu.\n- Misliš da si možda bila napadnuta dok si bila drogirana."
     },
+    "eating-disorders": {
+      "title": "Poremećaji hranjenja",
+      "aliases": [
+        "poremećaji hranjenja",
+        "poremećaji prehrane",
+        "anoreksija",
+        "bulimija",
+        "prejedanje",
+        "ARFID",
+        "poremećeno hranjenje",
+        "ograničavanje hrane",
+        "izbacivanje hrane",
+        "izostanak menstruacije zbog premalo hrane"
+      ],
+      "glance": "Poremećaji hranjenja ozbiljna su, ali izlječiva stanja mentalnog zdravlja, a ne izbor niti faza. Oporavak je moguć i pomoć postoji.",
+      "overview": "Poremećaj hranjenja je stanje mentalnog zdravlja u kojem tvoj odnos prema hrani, jelu i tijelu postaje bolan i teško ga je kontrolirati. Mogu pogoditi bilo koga, bilo koje dobi, roda, oblika tijela ili podrijetla. Nisu stvar taštine i nikad nisu ničija krivnja.\n\nPostoji nekoliko vrsta. Kod anoreksije osoba jede mnogo manje nego što joj tijelo treba, često uz snažan strah od debljanja. Kod bulimije postoje ciklusi prejedanja nakon kojih slijedi pokušaj da se to poništi, primjerice izazivanjem povraćanja, laksativima ili pretjeranim vježbanjem. Kod poremećaja prejedanja osoba opetovano jede velike količine, često uz osjećaj gubitka kontrole i sram nakon toga. ARFID, poremećaj izbjegavanja i ograničavanja unosa hrane, znači jesti vrlo ograničen izbor ili količinu hrane zbog stvari poput teksture, straha od gušenja ili nedostatka interesa, a ne zbog slike o tijelu. Postoje i drugi obrasci koji se ne uklapaju u jedan naziv, a jednako su stvarni.\n\nZnakovi mogu uključivati preskakanje obroka ili izbjegavanje jela s drugima, snažnu brigu zbog oblika tijela, stalno provjeravanje tijela, tajno jedenje, odlazak u kupaonicu odmah nakon jela, velike promjene raspoloženja, osjećaj hladnoće ili umora i povlačenje od prijatelja. Ne pokazuje svatko sve znakove, a mnoge osobe izvana izgledaju dobro.",
+      "deep": "Kad tijelo ne dobiva dovoljno goriva, štiti se usporavanjem onoga bez čega može, uključujući menstruacije. Menstruacije mogu postati neredovite ili posve prestati. To je odgovor tijela na nisku dostupnost energije i važno je jer isti nizak estrogen koji zaustavlja menstruacije s vremenom može oslabiti kosti. Zato izostanak menstruacija vrijedi shvatiti ozbiljno, čak i ako se osjećaš dobro. Menstruacije se obično vraćaju kad se tijelo ponovno prehrani, iako to može potrajati.\n\nOporavak je moguć, a što prije osoba dobije podršku, to su izgledi obično bolji. Liječenje je obično razgovorna terapija sa stručnjacima, često uz podršku liječnika, a ponekad i nutricionista, a u njemu mogu sudjelovati obitelj ili prijatelji. Mnoge se osobe potpuno oporave.\n\nAko brineš za sebe, možeš početi tako da kažeš jednoj osobi od povjerenja ili da liječniku kažeš: „Teško mi je s hranom i željela bih pomoć.“ Ne moraš biti „dovoljno bolesna“ da bi zatražila pomoć. Ako brineš za nekoga drugog, odaberi miran, privatan trenutak, reci što si primijetila s brigom, a ne s prijekorom, izbjegavaj komentare o njegovu tijelu ili onome što jede i slušaj. Potakni ga da ode liječniku i nastavi nježno nuditi svoju podršku.",
+      "when_to_see_doctor": "Vrijedi razgovarati s liječnikom ili obiteljskim liječnikom ako:\n\n- hrana, jelo ili oblik tijela zauzimaju velik dio tvojih misli ili ti uzrokuju patnju\n- ograničavaš hranu, prejedaš se, izbacuješ hranu ili pretjerano vježbaš kako bi kontrolirala kako se osjećaš ili izgledaš\n- su ti menstruacije postale neredovite ili su prestale\n- se većinu vremena osjećaš slabo, omaglicu, hladno ili vrlo umorno\n- brineš za nekoga bliskog i želiš znati kako pomoći",
+      "red_flags": "- Potraži **hitnu medicinsku pomoć** (nazovi **{{emergency}}** ili idi na hitni prijam) ako ti ili netko do koga ti je stalo **padne u nesvijest, ima bol u prsima, vrlo spor, brz ili nepravilan rad srca**, ima poteškoća s disanjem ili je zbunjen ili ne može stajati.\n- Ako postoje **misli o oduzimanju života ili samoozljeđivanju**, potraži pomoć **odmah**: nazovi **{{emergency}}** ili kriznu liniju i nemoj ostati sama."
+    },
     "economic-abuse": {
       "title": "Ekonomsko nasilje",
       "aliases": [
@@ -988,6 +1028,64 @@
       "when_to_see_doctor": "Javi se obiteljskom liječniku ako:\n\n- ti obilne menstruacije utječu na svakodnevni život\n- obilno krvariš mnogo sati ili ti menstruacije dugo traju\n- imaš i jaku menstrualnu bol ili bol tijekom spolnog odnosa, mokrenja ili pražnjenja crijeva\n- krvariš između menstruacija ili nakon spolnog odnosa\n- se često osjećaš umorno ili zadihano (to može biti znak manjka željeza)\n\nObiteljski liječnik može potražiti uzrok i razgovarati s tobom o tome što bi moglo pomoći.",
       "red_flags": "- Potraži **hitnu** liječničku pomoć (javi se liječniku ili **dežurnoj službi**, odnosno nazovi **{{emergency}}** / idi na hitni prijam ako je stanje ozbiljno) ako **krvariš toliko jako da nekoliko sati zaredom potpuno natopiš jedan ili više uložaka svakog sata** ili osjećaš **nesvjesticu, vrtoglavicu ili nedostatak zraka**. To mogu biti znakovi gubitka previše krvi."
     },
+    "high-prolactin": {
+      "title": "Povišen prolaktin (hiperprolaktinemija)",
+      "aliases": [
+        "povišen prolaktin",
+        "hiperprolaktinemija",
+        "visok prolaktin",
+        "prolaktinom",
+        "mlijeko iz dojki bez dojenja",
+        "galaktoreja"
+      ],
+      "glance": "Prolaktin je hormon koji stoji iza majčina mlijeka. Više razine izvan trudnoće mogu poremetiti menstruacije, a obično se može liječiti.",
+      "overview": "Prolaktin stvara hipofiza, mala žlijezda u podnožju mozga. Razine prirodno rastu u trudnoći i tijekom dojenja. Mogu na kratko porasti i zbog stresa, tjelovježbe, spavanja ili podraživanja bradavica. Visoke razine u drugim razdobljima zovu se hiperprolaktinemija.\n\nPrevelika količina prolaktina može ometati hormone koji pokreću ovulaciju. Kod žena se to često očituje neredovitim ili izostalim menstruacijama, teškoćama sa začećem, manjom željom za spolnošću ili suhoćom rodnice. Neke žene primijete i curenje mliječne tekućine iz dojki kad nisu trudne niti doje, što se zove galaktoreja. Druge uopće nemaju simptoma, a nalaz je slučajan.\n\nAko je uzrok veća tvorba u hipofizi, mogu se javiti i glavobolje ili promjene vida.",
+      "deep": "Mogućih uzroka ima nekoliko. Prvo što treba isključiti je trudnoća. Ostali uključuju lijekove, primjerice neke koji se koriste za mentalno zdravlje, mučninu, visok krvni tlak ili bol, smanjenu aktivnost štitnjače, probleme s bubrezima ili jetrom te malu, nezločudnu tvorbu na hipofizi zvanu prolaktinom. Ponekad se uzrok ne pronađe.\n\nLiječnik će obično početi pretragom krvi na prolaktin, često uz test na trudnoću i provjeru štitnjače. Budući da stres i nedavna tjelovježba mogu nakratko povisiti prolaktin, pretraga se može ponoviti. Ako razina ostane visoka bez jasnog uzroka, može se dogovoriti magnetska rezonancija hipofize. Nemoj sama prestati uzimati propisani lijek, a ako misliš da bi mogao biti uzrok, razgovaraj s liječnikom koji ga je propisao.\n\nLiječenje ovisi o uzroku. Ako je odgovoran lijek, liječnik koji ga je propisao može ga preispitati. Smanjena aktivnost štitnjače liječi se zasebno. Za prolaktinom liječnici često koriste lijek koji snižava prolaktin i obično smanjuje tvorbu, a operacija se čuva za slučajeve koji ne reagiraju. Mnoge žene uz liječenje ponovno dobiju menstruacije i plodnost. Ako se godinama ne liječi, nizak estrogen može utjecati na čvrstoću kostiju, a to je jedan od razloga zašto se isplati provjeriti.",
+      "when_to_see_doctor": "Javi se liječniku ili obiteljskom liječniku ako:\n\n- su ti menstruacije postale neredovite ili su prestale, a nisi trudna niti u menopauzi\n- ti iz bradavica curi mliječna tekućina kad nisi trudna niti dojiš\n- ti je teško zatrudnjeti\n- imaš dugotrajnu glavobolju zajedno s bilo kojim od gornjih znakova",
+      "red_flags": "- Potraži hitnu medicinsku pomoć zbog **iznenadne, jake glavobolje ili iznenadnih promjena vida**, osobito ako ti je rečeno da imaš tvorbu na hipofizi.\n- Krvav iscjedak ili iscjedak iz samo jedne bradavice ili novu kvržicu u dojci treba žurno provjeriti."
+    },
+    "hormone-blood-tests": {
+      "title": "Hormonske pretrage krvi i menstruacija",
+      "aliases": [
+        "hormonski test",
+        "hormonska krvna slika",
+        "test plodnosti",
+        "FSH",
+        "progesteron 21. dan",
+        "AMH",
+        "test štitnjače",
+        "TSH",
+        "prolaktin",
+        "feritin",
+        "estradiol",
+        "testosteron",
+        "rezerva jajnika"
+      ],
+      "glance": "Pretrage krvi mogu izmjeriti hormone i srodne pokazatelje kako bi objasnile neredovite menstruacije ili poteškoće sa začećem. Često je važno u kojem si danu ciklusa.",
+      "overview": "Kad su menstruacije neredovite, izostaju, vrlo su obilne ili trudnoća izostaje, liječnik može predložiti pretrage krvi. Mali uzorak krvi uzima se iz vene na ruci, obično u ambulanti ili laboratoriju. Traje minutu-dvije, a nalaz stiže za nekoliko dana ili dulje.\n\nKoje će pretrage liječnik odabrati ovisi o tvojim simptomima. Uobičajene su FSH i LH, dva signalna hormona iz mozga koja pokreću jajnike; estradiol (oblik estrogena); progesteron, koji raste nakon ovulacije; prolaktin, hormon koji kad je povišen može poremetiti menstruacije; hormoni štitnjače poput TSH-a, jer prekomjerno ili smanjeno aktivna štitnjača može promijeniti ciklus; AMH, koji daje okvirnu sliku koliko je jajnih stanica preostalo; testosteron i srodni pokazatelji, koji se provjeravaju kad se sumnja na sindrom policističnih jajnika; i feritin, koji pokazuje zalihe željeza kad su menstruacije obilne.\n\nHormoni rastu i padaju tijekom ciklusa pa trenutak uzimanja krvi može promijeniti nalaz. Pretraga napravljena pogrešnog dana može izgledati odstupajuće iako je sve u redu.",
+      "deep": "Vrijeme se često navodi prema danu ciklusa, pri čemu se prvi dan pune menstruacije računa kao prvi dan. FSH, LH i estradiol obično se provjeravaju rano u ciklusu, u prvih nekoliko dana menstruacije. Progesteron se obično provjerava otprilike tjedan dana prije očekivane sljedeće menstruacije, oko 21. dana kod ciklusa od 28 dana, kako bi se vidjelo je li došlo do ovulacije. Ako je tvoj ciklus kraći, dulji ili neredovit, taj će dan biti drukčiji, a liječnik će ti reći kad doći, ponekad i da pretragu ponoviš. Praćenje ciklusa u aplikaciji može pomoći tebi i liječniku da odaberete pravi dan. Štitnjača, prolaktin, AMH, testosteron i feritin općenito su manje vezani uz dan ciklusa, iako ti liječnik ipak može preporučiti željeno vrijeme.\n\nLijekovi mogu promijeniti nalaze. Hormonska kontracepcija, uključujući tabletu, flaster, prsten, implantat i neke spirale, obično gasi prirodni obrazac pa se nekoliko ovih pretraga ne može ispravno očitati dok je koristiš. Nemoj sama prestati s kontracepcijom zbog pretrage; pitaj liječnika kako postupiti.\n\nNijedan pojedinačan hormonski nalaz nije dijagnoza. Nalazi se čitaju zajedno s tvojim simptomima, dobi, pregledom, a ponekad i ultrazvukom. AMH, primjerice, pomaže procijeniti zalihu jajnih stanica, ali sam po sebi ne predviđa hoćeš li zatrudnjeti. Uredan nalaz može postojati uz simptome koji traže pažnju, a nalaz malo izvan uobičajenog raspona često nije problem. U perimenopauzi razine hormona mogu varirati iz dana u dan pa je jedna pretraga često ne može potvrditi; simptomi obično govore više. Ako nešto izgleda neobično, liječnik može ponoviti pretragu ili dodati drugu prije donošenja zaključaka.",
+      "when_to_see_doctor": "Vrijedi otići liječniku ili obiteljskom liječniku, koji može odlučiti koje pretrage imaju smisla, ako:\n\n- su ti menstruacije postale neredovite ili su izostale tri mjeseca ili dulje, a nisi trudna\n- imaš vrlo obilne menstruacije ili se osjećaš umorno, omaglicu ili kratkoću daha\n- uz neredovite menstruacije imaš znakove poput pojačane dlakavosti lica ili tijela, akni ili stanjivanja kose\n- imaš mliječni iscjedak iz bradavica kad ne dojiš\n- bezuspješno pokušavaš zatrudnjeti godinu dana, ili šest mjeseci ako imaš 35 godina ili više\n- imaš simptome koji bi mogli biti vezani uz štitnjaču, poput neobičnog umora, promjene težine, osjećaja jake vrućine ili hladnoće ili lupanja srca\n- imaš manje od 40 godina i menstruacije ti prestanu ili imaš valunge",
+      "red_flags": "- Hormonska pretraga nikad nije pravi put u hitnom slučaju. Potraži **hitnu** pomoć ili nazovi **{{emergency}}** ako imaš **vrlo obilno krvarenje koje natopi uložak svaki sat kroz nekoliko sati**, **jaku bol u donjem dijelu trbuha** ili **nesvjesticu**, ili ako bi mogla biti trudna i imaš **bol ili krvarenje s jedne strane**."
+    },
+    "hormone-therapy-menopause": {
+      "title": "Hormonska terapija u menopauzi (HNL)",
+      "aliases": [
+        "HNL",
+        "hormonsko nadomjesno liječenje",
+        "hormonska nadomjesna terapija",
+        "HNT",
+        "MHT",
+        "hormonska terapija",
+        "estrogenski flasteri",
+        "vaginalni estrogen",
+        "hormoni u menopauzi"
+      ],
+      "glance": "HNL (ili MHT) nadomješta hormone koji padaju u menopauzi. Može ublažiti simptome i zaštititi kosti; rizici ovise o vrsti, dobi i zdravlju.",
+      "overview": "Oko perimenopauze i menopauze jajnici stvaraju manje estrogena, što može uzrokovati valunge, noćno znojenje, loš san, loše raspoloženje, suhoću rodnice i mokraćne tegobe. Hormonska terapija, poznata kao HNL ili MHT, nadomješta dio tog estrogena. Ako još imaš maternicu, dobivaš i progestagen, koji štiti sluznicu maternice. Ako si imala histerektomiju, obično je dovoljan sam estrogen.\n\nDolazi u nekoliko oblika: tablete, kožni flasteri, gelovi i sprejevi te vaginalni estrogen niske doze u obliku krema, tableta ili prstenova, koji uglavnom liječi lokalne simptome poput suhoće i boli. Prava vrsta ovisi o tvojim simptomima, imaš li još menstruacije, imaš li maternicu i o tvojoj zdravstvenoj povijesti.\n\nHNL je vrlo učinkovit kod valunga i noćnog znojenja te često pomaže raspoloženju, snu i vaginalnim simptomima. Pomaže i u očuvanju čvrstoće kostiju i smanjuje vjerojatnost osteoporoze. Nije obavezan i osobni je izbor, a ne nešto što moraš učiniti.",
+      "deep": "Slika rizika nije jedan broj, a ovisi o vrsti HNL-a, tvojoj dobi i trajanju uzimanja. Kako objašnjava NHS, za većinu zdravih žena mlađih od 60 godina s dosadnim simptomima koristi će vjerojatno premašiti rizike.\n\nKombinirani HNL (estrogen s progestagenom) povezan je s malim porastom rizika od raka dojke koji raste s duljim uzimanjem, a pada nakon prestanka. HNL samo s estrogenom nosi mali ili nikakav dodatni rizik od raka dojke. Tablete HNL-a blago povećavaju rizik od krvnih ugrušaka i moždanog udara, dok flasteri, gelovi i sprejevi to, čini se, ne čine, zato se kožni oblici često preferiraju kod osoba s većim rizikom od ugrušaka. Vaginalni estrogen djeluje uglavnom lokalno i općenito se smatra niskorizičnim.\n\nHNL možda nije prikladan ako si imala rak dojke, imaš neobjašnjeno krvarenje iz rodnice, imala si krvne ugruške ili određene probleme s jetrom ili imaš visok rizik od njih. Liječnik će proći tvoju povijest. Neplanirano krvarenje u prvim mjesecima je često i obično prestaje.\n\nAko radije ne bi uzimala hormone ili ne možeš, postoje druge mogućnosti: kognitivno-bihevioralna terapija, neki nehormonski lijekovi na recept za valunge, vaginalni hidratanti i lubrikanti te zdrave navike poput redovite tjelovježbe, dobrog sna i nepušenja. Biljni pripravci imaju malo dokaza i mogu djelovati s drugim lijekovima.\n\nHNL se ne smije postaviti i zaboraviti. Pregled kod liječnika otprilike jednom godišnje pomaže provjeriti odgovara li ti još, treba li promijeniti vrstu i kad bi možda željela prestati.",
+      "when_to_see_doctor": "Vrijedi otići liječniku ili obiteljskom liječniku ako:\n\n- simptomi menopauze utječu na tvoj san, raspoloženje, posao ili odnose i želiš razgovarati o HNL-u\n- imaš manje od 45 godina i menstruacije su ti prestale ili su postale vrlo neredovite\n- već uzimaš HNL i imaš nuspojave, krvarenje koje ne prestaje ili želiš promijeniti ili prestati\n- imaš povijest raka dojke, krvnih ugrušaka ili drugih stanja i želiš znati što je pravo za tebe",
+      "red_flags": "- Potraži hitnu medicinsku pomoć ako imaš **iznenadnu bol u prsima, nedostatak zraka, bolnu otečenu nogu ili znakove moždanog udara** (poput objesenog lica, slabosti ruke ili nerazgovijetnog govora), bez obzira uzimaš li HNL.\n- Žurno se javi liječniku ako primijetiš **kvržicu u dojci ili promjenu kože ili obilno, dugotrajno ili novo krvarenje iz rodnice** nakon što su ti menstruacije prestale."
+    },
     "hpv": {
       "title": "HPV (humani papiloma virus)",
       "aliases": [
@@ -1067,6 +1165,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lichen-sclerosus": {
+      "title": "Lihen skleroza",
+      "aliases": [
+        "lihen skleroza",
+        "lichen sclerosus",
+        "vulvarna lihen skleroza",
+        "bijele mrlje na stidnici",
+        "svrbež stidnice",
+        "bolest kože stidnice"
+      ],
+      "glance": "Lihen skleroza je dugotrajna bolest kože koja uzrokuje svrbljive, bolne, bijele mrlje na stidnici. Nije infekcija niti je zarazna, a liječenje pomaže.",
+      "overview": "Lihen skleroza je bolest kože koja najčešće zahvaća kožu oko stidnice i anusa. Koža može izgledati bijelo, tanko, glatko ili naborano, a može svrbjeti, boljeti, lako se ozlijediti ili biti sklona malim pucotinama i krvarenju. Može se javiti u bilo kojoj dobi, uključujući djecu, ali je najčešća nakon menopauze.\n\nNitko ne zna točno što je uzrokuje. Moguće je da je povezana s time da imunosni sustav reagira protiv kože. Jasno je da nije infekcija, da se ne može prenijeti na partnera i da nema veze s lošom higijenom.\n\nBudući da može izgledati i izazivati osjećaje kao gljivična infekcija ili drugi kožni problemi, lako je mjesecima liječiti pogrešnu stvar. Važna je dijagnoza liječnika, a važno je i liječenje, jer neliječena lihen skleroza s vremenom može uzrokovati ožiljke koji mijenjaju oblik stidnice i čine spolni odnos, mokrenje ili pražnjenje crijeva bolnima.",
+      "deep": "Trenutačno nema lijeka, ali liječenje kod većine osoba dobro djeluje. Uobičajeni prvi korak je jaka propisana kortikosteroidna mast koja se redovito koristi neko vrijeme, nakon čega liječnik može predložiti blažu kremu za održavanje mira. Važno je koristiti ih točno onako kako objasni liječnik ili ljekarnik. Neke se žene upućuju specijalistu za kožu ili ginekologu, a ponekad se uzima mali uzorak kože (biopsija) kako bi se dijagnoza potvrdila.\n\nSvakodnevna njega može ublažiti simptome: pranje sredstvom bez sapuna ili emolijensom, sušenje tapkanjem umjesto trljanjem, nošenje široke, meke donje robe, korištenje zaštitne masti, korištenje lubrikanta pri spolnom odnosu i nastojanje da se ne češeš. Pomoći može i prestanak pušenja.\n\nPostoji mali dugoročni rizik: lihen skleroza neznatno povećava vjerojatnost raka kože stidnice. Rizik je nizak i većina žena ga nikad ne razvije, ali to je razlog zašto su redoviti pregledi važni. Upoznavanje s time kako tvoja stidnica obično izgleda i kako se osjeća pomaže ti rano uočiti promjene.",
+      "when_to_see_doctor": "Vrijedi otići liječniku ili obiteljskom liječniku ako:\n\n- imaš svrbež, bol ili bijele ili blijede mrlje na stidnici ili oko anusa koje ne prolaze\n- si više puta liječena od gljivične infekcije, a nije pomoglo\n- su spolni odnos, mokrenje ili pražnjenje crijeva postali bolni ili koža puca ili lako krvari\n- ti je postavljena dijagnoza, a liječenje ne drži simptome pod kontrolom\n- primijetiš da se oblik ili koža tvoje stidnice mijenja\n\nAko ti je postavljena dijagnoza, nastavi dolaziti na kontrole čak i kad se osjećaš dobro.",
+      "red_flags": "- Žurno se javi liječniku ako primijetiš **novu kvržicu, ranu ili čir koji ne zacjeljuje, zadebljanu ili izdignutu kožu ili krvarenje koje nije od pucotine ili menstruacije**. Većina takvih promjena ima manje ozbiljan uzrok, ali ih uvijek treba provjeriti."
+    },
     "listening-and-support": {
       "title": "Slušanje i emocionalna podrška",
       "aliases": [
@@ -1112,6 +1226,22 @@
       "deep": "Lutealna faza obično je nešto ujednačenije duljine od prve polovice ciklusa i često traje otprilike dva tjedna, iako postoje normalne razlike od žene do žene. Budući da je njezin kraj vezan uz pad progesterona, dolazak menstruacije zapravo je vidljiv znak da su razine hormona pale. Praćenje toga kako se osjećaš tijekom lutealne faze može ti pomoći razlikovati ono što je za tebe poznat obrazac od onoga što je novo ili vrijedi razgovora s liječnikom.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mammogram": {
+      "title": "Probir dojke (mamografija)",
+      "aliases": [
+        "mamografija",
+        "mamogram",
+        "probir raka dojke",
+        "rendgen dojki",
+        "pregled dojki",
+        "mamografski pregled"
+      ],
+      "glance": "Mamografija je rendgensko snimanje dojki niskom dozom zračenja. Probir želi otkriti rak dojke rano, prije nego išta vidiš ili osjetiš.",
+      "overview": "Probir dojke koristi rendgenske snimke dojki, takozvane mamograme, kako bi pronašao promjene koje su premale da bi se napipale. Nudi se osobama koje nemaju nikakvih simptoma na dojkama, kao redovita provjera, s ciljem da se eventualni rak otkrije rano, kad se lakše liječi.\n\nTko se poziva i koliko često, ovisi o tome gdje živiš. U mnogim zemljama probir se nudi svake jedne do tri godine, obično od dobi između 40 i 50 godina pa sve do kasnih šezdesetih ili sedamdesetih. Neke zemlje automatski šalju poziv, a drugdje se naručuješ sama. Ako imaš povećan rizik, primjerice zbog izražene obiteljske povijesti, liječnik može predložiti raniji početak ili dodatne pretrage. Uvijek je tvoja odluka hoćeš li doći.\n\nPregled je kratak, obično traje manje od pola sata, a samo snimanje nekoliko minuta. Skidaš se do pojasa u privatnosti. Educirana tehničarka, često žena, stavlja jednu po jednu dojku na uređaj i nježno je na nekoliko sekundi spljošti između dvije ploče dok se snima. Većini je to neugodno, a nekima i bolno, ali ne traje dugo. Možeš reći ako boli i možeš zatražiti prekid u bilo kojem trenutku.",
+      "deep": "Ne treba ti mnogo pripreme. Dvodijelna odjeća praktičnija je od haljine. Neke ustanove traže da taj dan ne koristiš dezodorans, antiperspirant ili puder jer se mogu vidjeti na snimci. Ako ti je prethodna mamografija bila bolna, ako si nervozna, ako imaš implantate, steznik ili ti je teško stajati, dobro je to unaprijed reći osoblju kako bi se mogli prilagoditi.\n\nNalaz obično stiže u roku od dva tjedna, često poštom. Većini se kaže da nije viđeno ništa zabrinjavajuće. Ponekad te pozovu na dodatne snimke, ultrazvuk ili uzimanje malog uzorka jer prva snimka nije bila dovoljno jasna ili je pokazala nešto što treba pobliže pogledati. Ponovni poziv je čest i većina žena koje se ponovno pozovu nema rak. Dok čekaš, na pitanja obično može odgovoriti medicinska sestra za dojke.\n\nProbir nije savršen. Može previdjeti neke tumore, a ponekad pronađe promjene koje nikad ne bi naštetile, zato ustanove vagaju koristi i nedostatke za svaku dobnu skupinu. Uredan nalaz ne znači da između pregleda možeš prestati paziti na svoje dojke. Poznavanje onoga što je kod tebe uobičajeno, kako se opisuje u svjesnosti o dojkama, pomaže ti brzo primijetiti promjenu. Osjetljivost dojki koja dolazi i prolazi s ciklusom vrlo je česta i obično nije znak raka.",
+      "when_to_see_doctor": "Probir je namijenjen osobama bez simptoma. Ako primijetiš promjenu, nemoj čekati sljedeći poziv. Vrijedi se javiti liječniku ili obiteljskom liječniku ako:\n\n- napipaš novu kvržicu ili zadebljano područje u dojci ili pazuhu\n- koža dojke izgleda naborano, uvučeno, crveno ili ljuskasto\n- ti se bradavica uvuče, promijeni oblik ili na njoj nastane osip ili krastica\n- imaš iscjedak iz bradavice koji je nov, krvav ili samo iz jedne dojke\n- imaš novu, trajnu bol u jednoj dojci koja ne dolazi i prolazi s ciklusom\n- u obitelji imaš rak dojke ili jajnika i želiš razgovarati o vlastitom riziku\n- si nervozna zbog probira i želiš da ti se objasni\n\nVećina promjena na dojkama ispadne uzrokovana nečim bezazlenijim, ali ih uvijek vrijedi provjeriti.",
+      "red_flags": "- Javi se liječniku **žurno**, ne čekajući termin probira, ako primijetiš **novu kvržicu**, **krvav iscjedak iz bradavice** ili **promjenu oblika ili kože dojke**. Ako te liječnik uputi na daljnje pretrage, nemoj odgađati termin."
     },
     "mastitis": {
       "title": "Mastitis",
@@ -1259,6 +1389,21 @@
       "when_to_see_doctor": "- Liječnik obiteljske medicine ili savjetnik može pomoći ako uznemiravanje utječe na tvoj san, raspoloženje, apetit ili osjećaj sigurnosti.\n- Linija za pomoć ili lokalna služba podrške mogu s tobom razgovarati o mogućnostima, tvojim tempom.\n- Policija te može savjetovati ako su ti prijetili ili je tvoja adresa podijeljena.",
       "red_flags": "- Ako si u neposrednoj opasnosti, nazovi {{emergency}}.\n- Prijetnje smrću, prijetnje da će ozlijediti tebe ili tvoju obitelj ili da će doći u tvoj dom.\n- Podijeljena je tvoja adresa, radno mjesto ili škola tvoje djece.\n- Obrazac koji upućuje na poznatu osobu, poput partnera ili bivšeg partnera.\n- Osjećaj beznađa ili misli o samoozljeđivanju.\n- Podijeljene intimne slike ili prijetnja njihovim dijeljenjem, ili zlostavljanje u trudnoći."
     },
+    "ovarian-cancer": {
+      "title": "Rak jajnika",
+      "aliases": [
+        "rak jajnika",
+        "karcinom jajnika",
+        "napuhnutost koja ne prolazi",
+        "tihi rak",
+        "BRCA"
+      ],
+      "glance": "Rak jajnika može početi nejasnim znakovima poput napuhnutosti ili brzog osjećaja sitosti. Obično je riječ o nečem drugom, ali česte simptome treba provjeriti.",
+      "overview": "Rak jajnika počinje u jajnicima ili obližnjim jajovodima. Rijedak je i najčešće se otkriva nakon menopauze, iako se može javiti u bilo kojoj dobi. Budući da se rani znakovi lako pripisuju probavi, stresu ili starenju, često se primijeti kasno.\n\nZnakovi koje treba znati su oni koji su kod tebe novi, javljaju se često i ne popuštaju. Uključuju natečen ili napuhnut trbuh, brzi osjećaj sitosti ili gubitak apetita, bol ili osjetljivost u trbuhu ili zdjelici te hitniju ili češću potrebu za mokrenjem. Mogući su i probavne tegobe, promjena u pražnjenju crijeva, bol u leđima, dugotrajan umor, nehotično mršavljenje i neobično krvarenje iz rodnice.\n\nSvaki od ovih znakova je čest i obično ima običan uzrok, poput sindroma iritabilnog crijeva, upale mokraćnog mjehura ili hormonskih promjena. Važan je obrazac: simptomi koji se stalno vraćaju ili traju tri tjedna ili dulje zaslužuju pregled.",
+      "deep": "Rizik raste s dobi. Povećavaju ga i bliska rodbina s rakom jajnika ili dojke te nasljedna promjena u genima poput BRCA1 ili BRCA2 (ili promjena gena povezana s Lynchovim sindromom). Ulogu mogu imati i endometrioza, prethodni rak dojke ili debelog crijeva, kasna menopauza, to što nikad nisi bila trudna, prekomjerna težina, pušenje i neki oblici hormonske terapije nakon menopauze. Mnoge žene s rakom jajnika nemaju nijedan od tih čimbenika, a mnoge koje ih imaju nikad ga ne dobiju.\n\nZa razliku od probira za rak vrata maternice ili dojke, ne postoji pouzdana rutinska pretraga koja otkriva rak jajnika kod osoba bez simptoma. Probir za rak vrata maternice ga ne otkriva. Zato je glavna zaštita poznavati što je normalno za tvoje tijelo i reagirati na promjene. Ako liječnik posumnja na njega, prvi koraci obično su pretraga krvi i ultrazvuk, a zatim po potrebi daljnje pretrage.\n\nAko rak u tvojoj obitelji postoji, reci to liječniku. Možda te može uputiti u genetsku službu da razgovarate o tvom riziku i ima li smisla testiranje.",
+      "when_to_see_doctor": "Javi se liječniku ili obiteljskom liječniku ako:\n\n- često imaš napuhnutost, brzi osjećaj sitosti, bol u trbuhu ili zdjelici ili češću potrebu za mokrenjem nego inače\n- su ti ti simptomi novi i traju 3 tjedna ili dulje, ili se javljaju većinu dana\n- si već bila pregledana, ali simptomi nisu nestali, pogoršavaju se ili se javljaju češće\n- imaš neobično krvarenje iz rodnice, osobito nakon menopauze\n- je nekoliko bliskih srodnica imalo rak jajnika, dojke, debelog crijeva ili maternice\n\nU redu je vratiti se i reći „ovo i dalje nije u redu“.",
+      "red_flags": "- **Svako krvarenje iz rodnice nakon menopauze** treba žurno provjeriti.\n- Potraži hitnu medicinsku pomoć zbog **iznenadne jake boli u trbuhu ili zdjelici, povraćanja koje ne prestaje, trbuha koji brzo oteče ili otežanog disanja.**"
+    },
     "ovarian-cysts": {
       "title": "Ciste na jajnicima",
       "aliases": [
@@ -1356,6 +1501,59 @@
       "deep": "**Što još pomaže.** Odabir vježbi manjeg udarnog opterećenja poput pilatesa, stezanje dna zdjelice prije dizanja nečeg teškog, rano liječenje zatvora umjesto naprezanja, ujednačen unos tekućine te smanjenje kofeina i alkohola sve to može smanjiti curenje. Pomaže i nepušenje, jer stalni kašalj opterećuje mišiće.\n\n**Fizioterapeuti za zdravlje zdjelice.** Ako ne osjećaš da mišići rade, nisi sigurna da vježbe radiš ispravno ili ti ne biva bolje, fizioterapeut specijaliziran za dno zdjelice može te procijeniti i prilagoditi program. Obiteljski liječnik može te uputiti.\n\n**Nakon poroda.** Nježne vježbe za dno zdjelice i duboke trbušne mišiće mogu početi rano u oporavku, a pomoć možeš zatražiti i na pregledu nakon poroda. Curenje nakon poroda je često, ali vrijedi se pregledati ako se nastavlja.",
       "when_to_see_doctor": "- Javi se obiteljskom liječniku ako ti curi urin, bez obzira na vrstu. Liječnik može pronaći uzrok i predložiti mogućnosti, uključujući fizioterapiju.\n- Javi se obiteljskom liječniku ako teško kontroliraš stolicu, imaš osjećaj težine ili izbočine u rodnici ili bol tijekom spolnog odnosa.\n- Zatraži pomoć ako se curenje ne popravlja nakon nekoliko mjeseci redovitih vježbi.\n- Ako primijetiš krv u urinu, peckanje pri mokrenju ili ne možeš isprazniti mjehur, odmah se javi liječniku.",
       "red_flags": "- Ako odjednom ne možeš mokriti ili imaš jaku bol u donjem dijelu leđa ili trbuhu uz vrućicu, javi se dežurnom liječniku ili idi na hitni prijam."
+    },
+    "pelvic-inflammatory-disease": {
+      "title": "Upalna bolest zdjelice (PID)",
+      "aliases": [
+        "PID",
+        "upalna bolest zdjelice",
+        "upala zdjelice",
+        "upala maternice i jajovoda",
+        "salpingitis",
+        "komplikacije klamidije"
+      ],
+      "glance": "PID je infekcija maternice i jajovoda, često zbog neliječene spolno prenosive infekcije. Izlječiva je, a rano liječenje čuva tvoju plodnost.",
+      "overview": "Upalna bolest zdjelice je infekcija gornjeg dijela ženskog spolnog sustava: maternice, jajovoda, a ponekad i jajnika. Obično počinje kad bakterije iz rodnice i vrata maternice putuju prema gore. Najčešće potječu od spolno prenosive infekcije poput klamidije ili gonoreje, ali je ponekad mogu uzrokovati i uobičajene bakterije iz rodnice, osobito nakon poroda, spontanog pobačaja, namjernog prekida trudnoće ili zahvata koji prolazi kroz vrat maternice, poput uvođenja spirale.\n\nNeke žene uopće nemaju simptoma. Kad ih ima, mogu uključivati bol u donjem dijelu trbuha ili zdjelice, bol pri spolnom odnosu, neobičan iscjedak iz rodnice (ponekad neugodnog mirisa), krvarenje između menstruacija ili nakon spolnog odnosa, obilnije ili bolnije menstruacije i žarenje pri mokrenju. Mogu se javiti i vrućica ili opće loše osjećanje.\n\nBudući da su znakovi vrlo raznoliki i mogu sličiti drugim stanjima, lako ih je previdjeti. Ako misliš da si možda bila izložena spolno prenosivoj infekciji, test je brz način da saznaš.",
+      "deep": "PID se obično liječi kurom antibiotika, često kombinacijom dvaju ili triju, a ponekad jednom injekcijom. Liječnik će odlučiti što je pravo za tebe, a kuru treba završiti do kraja čak i kad se osjećaš bolje. Lijekovi protiv boli mogu ublažiti nelagodu. Ako imaš spiralu, liječnik će s tobom razgovarati treba li ostati.\n\nRano liječenje PID-a doista je važno. Ako se ne liječi, infekcija može ostaviti ožiljke na jajovodima. Ti ožiljci mogu otežati trudnoću, uzrokovati dugotrajnu bol u zdjelici i povećati vjerojatnost izvanmaterične trudnoće, u kojoj trudnoća raste izvan maternice.\n\nKad je PID povezan sa spolno prenosivom infekcijom, treba testirati i liječiti i tvoje nedavne spolne partnere, čak i ako nemaju simptoma. Inače infekciju možete prenositi naprijed-natrag. S tim ti može pomoći klinika za spolno zdravlje, koja može obavijestiti partnere umjesto tebe bez navođenja tvog imena. Obično se savjetuje izbjegavati spolne odnose dok ti i partneri ne završite liječenje. Kondomi i redovito testiranje smanjuju vjerojatnost PID-a.",
+      "when_to_see_doctor": "Javi se liječniku, obiteljskom liječniku ili klinici za spolno zdravlje ako:\n\n- imaš bol u zdjelici ili donjem dijelu trbuha koja ne prolazi ili novu bol pri spolnom odnosu\n- primijetiš neobičan iscjedak ili krvarenje nakon spolnog odnosa ili između menstruacija\n- si imala spolni odnos s osobom koja ima spolno prenosivu infekciju ili ti partner kaže da je ima\n- si liječena od PID-a, a simptomi se nakon nekoliko dana nisu poboljšali",
+      "red_flags": "- **Potraži hitnu medicinsku pomoć zbog jake boli u zdjelici ili trbuhu, visoke vrućice, ponavljanog povraćanja ili osjećaja da ćeš se onesvijestiti ili si se srušila.**\n- Iznenadna oštra bol s jedne strane, osobito ako bi mogla biti trudna ili ti je izostala menstruacija, može biti izvanmaterična trudnoća i zahtijeva hitnu skrb."
+    },
+    "pelvic-organ-prolapse": {
+      "title": "Spuštanje zdjeličnih organa",
+      "aliases": [
+        "spuštanje zdjeličnih organa",
+        "prolaps",
+        "spuštanje maternice",
+        "prolaps maternice",
+        "spuštanje mjehura",
+        "cistokela",
+        "rektokela",
+        "izbočenje u rodnici",
+        "osjećaj vučenja",
+        "nešto se spušta"
+      ],
+      "glance": "Spuštanje zdjeličnih organa znači da se maternica, mjehur ili crijevo spuštaju u rodnicu. Često je i blago, a postoje mnogi načini za nošenje s njim.",
+      "overview": "Maternicu, mjehur i crijevo na mjestu drže mišići dna zdjelice i okolna tkiva. Ako oslabe ili se rastegnu, jedan ili više organa može skliznuti prema dolje i pritisnuti rodnicu. To se zove prolaps. Čest je i mnoge žene imaju blagi a da to ne znaju.\n\nKad ima simptoma, oni često uključuju osjećaj težine ili vučenja u zdjelici ili rodnici, osjećaj kvržice ili izbočenja u rodnici ili koja izlazi iz nje, nelagodu pri spolnom odnosu, teškoće s potpunim pražnjenjem mjehura ili crijeva, čestu potrebu za mokrenjem ili curenje mokraće. Simptomi su često gori na kraju dana ili nakon dugog stajanja, a bolji nakon ležanja.\n\nČesti uzroci i čimbenici rizika uključuju trudnoću i vaginalni porod, pad estrogena nakon menopauze, starenje, dugotrajno naprezanje zbog zatvora, uporan kašalj, dizanje teških tereta, prekomjernu težinu i prijašnje operacije zdjelice poput histerektomije. Neke su žene prirodno sklonije zbog opuštenijeg vezivnog tkiva.",
+      "deep": "Ako te prolaps ne smeta, možda ti nije potrebno nikakvo liječenje. Kad smeta, postoji nekoliko mogućnosti i mnoge žene dobro funkcioniraju bez operacije.\n\nVježbanje mišića dna zdjelice, po mogućnosti uz vodstvo fizioterapeutkinje za zdravlje zdjelice, može ublažiti simptome i ponekad spriječiti pogoršanje prolapsa. Pomažu i zdrave navike: održavanje zdrave težine, izbjegavanje zatvora i naprezanja, liječenje dugotrajnog kašlja, pažljivo dizanje tereta i nepušenje. Nakon menopauze liječnik može predložiti vaginalni estrogen za pomoć tkivima.\n\nPesar je mekano, uklonjivo pomagalo koje se stavlja u rodnicu kako bi poduprlo organe. Prilagođava ga zdravstveni djelatnik i popularan je izbor, i za žene koje bi radije izbjegle ili odgodile operaciju. Kod većih prolapsa ili kad druge mogućnosti nisu uspjele, operacija može popraviti ili poduprijeti tkiva. Liječnik ti može objasniti koristi i rizike svake mogućnosti, a prava ovisi o tvojim simptomima i planovima, uključujući želiš li još djece.",
+      "when_to_see_doctor": "Vrijedi otići liječniku ili obiteljskom liječniku ako:\n\n- osjetiš kvržicu ili izbočenje u rodnici ili na njezinu ulazu\n- imaš osjećaj težine ili vučenja u zdjelici\n- imaš teškoća s pražnjenjem mjehura ili crijeva ili ti curi mokraća\n- ti je spolni odnos postao neugodan\n- si nedavno rodila i osjećaj se ne poboljšava\n\nTo je sasvim uobičajeno pitanje, a možeš zatražiti i liječnicu.",
+      "red_flags": "- Žurno potraži medicinsku pomoć ako **ne možeš mokriti, ne možeš isprazniti crijeva ili imaš jaku bol**.\n- Žurno se javi liječniku ako izbočenje postane **bolno, ima čir, krvari ili izgleda tamno ili promijenjene boje**, ili ako imaš **neobično krvarenje ili iscjedak**."
+    },
+    "pelvic-ultrasound": {
+      "title": "Ultrazvuk zdjelice",
+      "aliases": [
+        "ultrazvuk zdjelice",
+        "vaginalni ultrazvuk",
+        "transvaginalni ultrazvuk",
+        "ultrazvuk maternice",
+        "ultrazvuk jajnika",
+        "unutarnji ultrazvuk",
+        "ginekološki ultrazvuk"
+      ],
+      "glance": "Ultrazvuk zdjelice koristi zvučne valove za sliku tvoje maternice i jajnika. Većini je bezbolan i bez zračenja.",
+      "overview": "Ultrazvuk koristi visokofrekventne zvučne valove, previsoke da bismo ih čuli, kako bi na zaslonu stvorio sliku uživo. Ultrazvuk zdjelice pregledava maternicu, jajnike i okolno područje. Budući da koristi zvuk, a ne rendgenske zrake, nema zračenja.\n\nLiječnik ga može predložiti kako bi ispitao obilne ili bolne menstruacije, krvarenje između menstruacija, bol u zdjelici ili kvržicu. Može pokazati miome, ciste na jajnicima, sluznicu maternice i tipičan izgled jajnika kod stanja poput sindroma policističnih jajnika. Koristi se i kad pokušavaš zatrudnjeti te u ranoj trudnoći da se provjeri gdje trudnoća raste.\n\nPostoje dva uobičajena načina. Kod trbušnog ultrazvuka na donji dio trbuha nanese se gel i glatka sonda pomiče se po koži. Možda će te zamoliti da prije toga popiješ vodu kako bi ti mjehur bio pun jer je slika tada jasnija. Kod transvaginalnog ultrazvuka, zvanog i unutarnji, tanka sonda prekrivena čistim zaštitnim omotom i lubrikantom uvodi se kratko u rodnicu, obično uz prazan mjehur. Daje bliži i oštriji prikaz maternice i jajnika. Možda ćeš imati jedan ili oba.",
+      "deep": "Za transvaginalni ultrazvuk obično se skidaš od struka naniže iza paravana i ležiš na stolu, a pokrivena si plahtom. Sonda je široka otprilike kao prst ili malo deblja. Mnogima je to pritisak ili blaga nelagoda, a nekima neugodno, no ne bi smjelo biti oštro bolno. Cijeli pregled traje oko 10 do 45 minuta. Ako si alergična na lateks, reci to jer se može upotrijebiti drugi omot.\n\nTi imaš kontrolu. Možeš zatražiti pratnju, bilo nekoga koga poznaješ ili člana osoblja, a ako želiš, možeš zatražiti da pregled obavi žena. Možeš zamoliti osobu koja radi pregled da ti objasni svaki korak prije nego se dogodi. U svakom trenutku možeš reći stop i pregled će se prekinuti. To je posebno važno ako imaš vaginizam, bol pri spolnom odnosu, prošlu traumu ili si jednostavno tjeskobna. Neke žene same mogu uvesti sondu ako im je tako lakše, a slobodno to zatraži. Pregled se obično ne radi tijekom jakog krvarenja osim ako to liječnik ne traži, ali možeš doći i tijekom menstruacije ako ne možeš promijeniti termin.\n\nOsoba koja radi ultrazvuk možda ti ne može odmah dati potpuno objašnjenje. Snimke često pregledava specijalist, a nalaz ide liječniku koji je zatražio pregled. Pronalazak ciste ili mioma vrlo je čest i ne znači nužno da je nešto loše ili da treba liječenje. Ultrazvuk je samo jedan dio slagalice, a liječnik će ga povezati s tvojim simptomima i drugim pretragama.",
+      "when_to_see_doctor": "Vrijedi razgovarati s liječnikom ili obiteljskim liječnikom ako:\n\n- su ti menstruacije vrlo obilne, vrlo bolne ili su se primjetno promijenile\n- krvariš između menstruacija, nakon spolnog odnosa ili nakon menopauze\n- imaš dugotrajnu bol u zdjelici ili bol pri spolnom odnosu\n- napipaš kvržicu ili oteklinu u donjem dijelu trbuha\n- već neko vrijeme bezuspješno pokušavaš zatrudnjeti\n- te brine ultrazvuk i želiš razgovarati o mogućnostima",
+      "red_flags": "- Potraži **hitnu** medicinsku pomoć ili nazovi **{{emergency}}** / idi na hitni prijam ako imaš **iznenadnu, jaku bol u zdjelici ili donjem dijelu trbuha**, osobito uz **nesvjesticu, omaglicu ili bol na vrhu ramena**, ili ako bi mogla biti trudna i imaš **bol ili krvarenje s jedne strane**. To mogu biti znakovi izvanmaterične trudnoće ili puknute ili uvrnute ciste i treba ih brzo pregledati."
     },
     "perimenopause": {
       "title": "Perimenopauza",
@@ -1836,6 +2034,24 @@
       "when_to_see_doctor": "- Ako je test pozitivan, javi se **primalji ili obiteljskom liječniku** kako bi rano započela skrb u trudnoći (prenatalna skrb).\n- Ako ti menstruacija kasni, a testovi su negativni, ali simptomi ne prestaju, vrijedi se javiti obiteljskom liječniku da provjeri što bi se još moglo događati.",
       "red_flags": null
     },
+    "sleep-and-your-cycle": {
+      "title": "San i tvoj ciklus",
+      "aliases": [
+        "san",
+        "loš san",
+        "nesanica",
+        "ne mogu spavati",
+        "san i menstruacija",
+        "nesanica prije menstruacije",
+        "noćno znojenje i san",
+        "umor prije menstruacije"
+      ],
+      "glance": "Tvoj san može se mijenjati s ciklusom i životnom fazom. Male, ujednačene navike često pomažu, a o dugotrajno lošem snu vrijedi razgovarati s liječnikom.",
+      "overview": "Mnoge žene primijete da u određenim razdobljima mjeseca drukčije spavaju. U danima prije menstruacije neke teže zaspu, češće se bude ili su tijekom dana neobično umorne. Bol, grčevi i obilno krvarenje također mogu prekinuti noćni odmor tijekom menstruacije. Te su promjene često povezane s time kako hormoni rastu i padaju tijekom ciklusa i obično popuste kad menstruacija krene.\n\nVažne su i životne faze. U perimenopauzi, godinama prije menopauze, valunzi i noćno znojenje mogu te probuditi, a promjene raspoloženja ili briga mogu otežati ponovno uspavljivanje. Trudnoća i mjeseci nakon poroda donose vlastite isprekidane noći. Ako se tvoj san promijenio, a ne znaš zašto, bilježenje u dnevnik uz ciklus može ti pokazati obrazac.\n\nLoš san nije samo umor. Zbog njega se raspoloženje, koncentracija, bol i stres mogu teže podnositi, a loše raspoloženje ili tjeskoba mogu pak pogoršati san. Briga o snu stvaran je dio brige o zdravlju.",
+      "deep": "Neke navike mogu pomoći tijelu da se smiri. Odlazak u krevet i ustajanje u otprilike isto vrijeme, čak i u dane odmora, pomaže tvom biološkom satu. Rutina smirivanja, poput tople kupke, nježnog istezanja ili tihog čitanja, govori tijelu da dan završava. Spavaća soba koja je mračna, tiha i prohladna obično najbolje odgovara snu, a to može biti osobito korisno ako imaš noćno znojenje, primjerice uz laganu, prozračnu posteljinu.\n\nPomoći može i smanjivanje kofeina poslijepodne i navečer, izbjegavanje velikih obroka i alkohola blizu spavanja te držanje ekrana podalje u posljednjem satu prije spavanja. Redovito kretanje tijekom dana i malo dnevnog svjetla također podupiru bolji san. Ako dugo ležiš budna, bolje je ustati i raditi nešto mirno dok ne osjetiš pospanost nego gledati na sat.\n\nAko se tvoji problemi sa spavanjem čine povezanima s ciklusom, obrascem valunga ili brigama koje ne možeš odložiti, liječnik može s tobom razgovarati o mogućnostima. Može pitati o tvom ciklusu, boli, raspoloženju i svakodnevnoj rutini te predložiti pristupe koji ti odgovaraju.",
+      "when_to_see_doctor": "Vrijedi razgovarati s liječnikom ili obiteljskim liječnikom ako:\n\n- poteškoće sa spavanjem traju tjednima ili mjesecima ili se stalno vraćaju\n- utječu na tvoje raspoloženje, posao, sigurnost (primjerice pospanost za vožnje) ili svakodnevni život\n- te noćno znojenje ili valunzi redovito bude\n- te vrlo loše predmenstrualno raspoloženje ili bol sprječavaju u spavanju\n- glasno hrčeš, budiš se gušeći se ili si iscrpljena čak i nakon cijele noći sna\n- osjećaš se i vrlo potišteno ili tjeskobno",
+      "red_flags": "- Potraži hitnu pomoć ako loš san dolazi uz **misli o samoozljeđivanju ili o tome da si oduzmeš život**: odmah nazovi **{{emergency}}** ili kriznu liniju.\n- Žurno se javi liječniku zbog **obilnog noćnog znojenja uz neobjašnjivo mršavljenje, vrućicu ili novu kvržicu**, jer to treba provjeriti."
+    },
     "sleep-with-a-newborn": {
       "title": "Spavanje s novorođenčetom",
       "aliases": [
@@ -1904,6 +2120,24 @@
       "deep": null,
       "when_to_see_doctor": "- Obrati se **policiji** kako bi prijavila uhođenje te liniji za pomoć žrtvama nasilja ili uhođenja za podršku i savjet (u Italiji je **1522** namijenjena nasilju **i** uhođenju).\n- Čuvanje dokaza i izrada sigurnosnog plana, uz pomoć specijalizirane službe, mogu stvarno mnogo promijeniti.",
       "red_flags": "- Ako se osjećaš u **neposrednoj opasnosti**, odmah se obrati hitnim službama: **112** u EU-u (uključujući Italiju), **999** u Ujedinjenom Kraljevstvu, **911** u SAD-u i Kanadi.\n- U Italiji ti **1522**, besplatna, dostupna 24 sata dnevno, anonimna i višejezična linija, može pomoći telefonom ili putem chata."
+    },
+    "sti-testing": {
+      "title": "Testiranje na spolno prenosive infekcije",
+      "aliases": [
+        "test na SPI",
+        "testiranje na spolne bolesti",
+        "probir na spolne infekcije",
+        "pregled spolnog zdravlja",
+        "test na klamidiju",
+        "test na HIV",
+        "kućni test na SPI",
+        "klinika za spolno zdravlje"
+      ],
+      "glance": "Testiranje na spolno prenosive infekcije brza je i povjerljiva provjera: urin, bris ili krv. Mnoge infekcije nemaju simptoma, pa je testiranje jedini način da saznaš.",
+      "overview": "Spolno prenosive infekcije (SPI) česte su, a mnoge ne uzrokuju nikakve simptome. Možeš ih imati i osjećati se potpuno dobro te ih prenositi a da to ne znaš. Testiranje je jedini siguran način, a većina se SPI lako liječi ili drži pod kontrolom kad se otkrije.\n\nTestiranje je razuman, rutinski dio brige o zdravlju, a ne osuda. Vrijedi razmisliti o njemu ako imaš novog partnera, više partnera, partnera koji je bio s nekim drugim, ako ti je kondom pukao ili ga nisi koristila, ili ako imaš simptome poput neobičnog iscjetka, boli pri mokrenju, svrbeža, ranica, kvržica, osipa ili krvarenja nakon spolnog odnosa. Mnoge ustanove predlažu redovitu provjeru ako imaš manje od 25 godina i spolno si aktivna, ili kad mijenjaš partnera. Neki se testiraju i prije nego što s dugogodišnjim partnerom prestanu koristiti kondome.\n\nPretrage su jednostavne. Ovisno o infekciji, daješ uzorak urina, sama uzimaš bris ili ga uzima medicinska sestra (iz rodnice, grla ili anusa), ili ti se uzima mali uzorak krvi. Nije svima potrebna svaka pretraga. Zdravstveni djelatnik pitat će te kakve si spolne odnose imala kako bi odabrao prave. Pita sve, bez obzira na rod ili spolnu orijentaciju, i nema razloga da ti bude neugodno.",
+      "deep": "Vrijeme je važno. Nakon što se infekcija dobije, postoji razdoblje, zvano razdoblje prozora, prije nego što je test može pouzdano otkriti. Za neke infekcije to je nekoliko tjedana; za druge, uključujući HIV i sifilis, može biti dulje, do nekoliko tjedana ili oko tri mjeseca za najpouzdaniji rezultat. Ako se testiraš brzo nakon odnosa, ustanova ti može reći koje su pretrage korisne sad i treba li neke ponoviti kasnije. Ako si zabrinuta nakon nedavnog rizika, osobito za HIV, pitaj ustanovu o hitnoj preventivnoj terapiji, koja se mora započeti u kratkom roku nakon rizika, obično unutar 72 sata. Dok ne budeš pregledana i, ako je potrebno, liječena, koristi kondome ili lateks listiće (dental dam), i kod oralnog seksa.\n\nKlinike za spolno zdravlje obično su besplatne ili jeftine, ovisno o zemlji, i povjerljive. Na mnogim mjestima ne trebaš uputnicu ni termin, ne moraš navesti pravo ime, a tvoj posjet se ne dijeli s obiteljskim liječnikom osim ako to ne zatražiš. Često možeš zatražiti da te pregleda žena ili muškarac. Testirati te može i tvoj obiteljski liječnik. U mnogim krajevima postoje kućni testovi koje naručiš, uzmeš uzorak i pošalješ u laboratorij, a rezultat dobiješ porukom, telefonom ili online. Praktični su i privatni, iako testovi nisu uvijek dostupni za svaku infekciju, pa provjeri što pokrivaju i pažljivo slijedi upute kako bi uzorak bio upotrebljiv.\n\nAko test pokaže infekciju, liječenje ovisi o tome o kojoj je riječ. Mnoge se izliječe kratkom kurom antibiotika, a druge, poput herpesa i HIV-a, kontroliraju se lijekovima koji drže simptome i virus pod kontrolom. Važno je obavijestiti nedavne partnere kako bi se i oni testirali te izbjegavati spolne odnose dok ti i partneri ne završite liječenje. Ako ti je taj razgovor težak, ustanova često može obavijestiti partnere umjesto tebe, bez navođenja tvog imena. Probir za rak vrata maternice zasebna je provjera i ne testira na druge SPI.",
+      "when_to_see_doctor": "Razmisli o posjetu klinici za spolno zdravlje ili liječniku ako:\n\n- imaš bilo kakve simptome, poput neobičnog iscjetka, boli pri mokrenju, svrbeža, ranica, mjehurića, bradavica ili osipa\n- krvariš između menstruacija ili nakon spolnog odnosa\n- ti partner kaže da ima SPI ili misliš da si možda bila izložena\n- si imala nezaštićen spolni odnos, pukao ti je kondom ili si bila s novim partnerom\n- si trudna ili planiraš trudnoću, a nisi testirana\n- si doživjela spolno nasilje, bez obzira imaš li simptome; postoje službe koje ti mogu pomoći u tvom tempu i bez osude",
+      "red_flags": "- Potraži **hitnu** medicinsku pomoć ili nazovi **{{emergency}}** / idi na hitni prijam ako imaš **jaku bol u donjem dijelu trbuha uz vrućicu**, **vrlo obilno ili neobično krvarenje** ili **iznenadnu jaku bol ili oteklinu u spolnim organima**. Neliječene infekcije maternice i jajovoda mogu ostaviti trajne posljedice, zato nemoj čekati.\n- Ako si u posljednjih nekoliko dana mogla biti izložena **HIV-u**, primjerice nezaštićenim odnosom ili spolnim nasiljem, **odmah** se javi na hitni prijam ili u službu za spolno zdravlje, jer preventivni lijek najbolje djeluje kad se započne rano."
     },
     "stillbirth": {
       "title": "Mrtvorođenje",
@@ -2118,6 +2352,24 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "urinary-incontinence": {
+      "title": "Inkontinencija urina",
+      "aliases": [
+        "inkontinencija urina",
+        "nekontrolirano mokrenje",
+        "curenje mokraće",
+        "stresna inkontinencija",
+        "urgentna inkontinencija",
+        "preaktivni mjehur",
+        "curenje kad kašljem ili kihnem",
+        "pomokravanje"
+      ],
+      "glance": "Inkontinencija urina znači da ti mokraća curi kad to ne želiš. Vrlo je česta, osobito nakon trudnoće i oko menopauze, i može se liječiti.",
+      "overview": "Curenje mokraće nešto je s čime mnoge žene tiho žive, ali je često i nema razloga za sram. Može biti od nekoliko kapi kad kašlješ do iznenadne, hitne potrebe za mokrenjem koju ne možeš zadržati.\n\nDva najčešća oblika su stresna inkontinencija, kod koje mokraća curi kad se poveća pritisak na mjehur, primjerice kad kašlješ, kišeš, smiješ se, dižeš teret ili vježbaš, i urgentna inkontinencija, kod koje osjetiš iznenadnu, snažnu potrebu za mokrenjem i ne stigneš uvijek do zahoda. Neke žene imaju mješavinu obaju oblika.\n\nTrudnoća i vaginalni porod mogu oslabiti mišiće dna zdjelice koji podupiru mjehur, a pad estrogena oko menopauze može stanjiti tkiva i učiniti mjehur nadražljivijim. Ulogu mogu imati i prekomjerna težina, dugotrajna zatvorenost, uporan kašalj i obiteljska sklonost. Curenje je često, ali nije neizbježan dio starenja ili majčinstva.",
+      "deep": "Liječenje obično počinje jednostavnim, nekirurškim koracima koji često čine stvarnu razliku. Vježbanje mišića dna zdjelice, redovito i ispravno, glavni je korak kod stresnog curenja. Fizioterapeutkinja za zdravlje zdjelice može provjeriti stežeš li prave mišiće. Trening mjehura, što znači postupno produljivanje razmaka između odlazaka na zahod, pomaže kod hitnosti.\n\nSvakodnevne navike koje mogu pomoći uključuju održavanje zdrave težine, smanjivanje kofeina i alkohola ako pogoršavaju hitnost, ne piti premalo (vrlo koncentrirana mokraća može nadražiti mjehur), liječenje zatvora i ne odlaziti „za svaki slučaj“ prečesto, jer to može naučiti mjehur da se rano osjeća punim. Upijajući ulošci mogu biti korisna pričuva dok radiš na tome.\n\nAko to nije dovoljno, liječnik može razgovarati o lijekovima, vaginalnom estrogenu nakon menopauze ili zahvatima i operaciji za stresnu ili urgentnu inkontinenciju. Liječnik će često tražiti da vodiš kratki dnevnik što piješ i kad mokriš, što pomaže odrediti vrstu.",
+      "when_to_see_doctor": "Vrijedi otići liječniku ili obiteljskom liječniku ako:\n\n- redovito ti curi mokraća ili to utječe na tvoje samopouzdanje, vježbanje, san ili društveni život\n- često imaš hitnu ili vrlo čestu potrebu za mokrenjem\n- ti je mokraća curila nakon poroda i nije se popravilo\n- imaš osjećaj da ne možeš potpuno isprazniti mjehur\n- vježbe za mišiće dna zdjelice nisu pomogle\n\nTo je sasvim uobičajena tema za razgovor, a liječenje je često učinkovito.",
+      "red_flags": "- Žurno se javi liječniku ako curenje dolazi uz **bol ili žarenje pri mokrenju, krv u mokraći, vrućicu ili novu nemogućnost mokrenja**.\n- Potraži hitnu medicinsku pomoć ako imaš **utrnulost između nogu ili oko stražnjice, novi gubitak kontrole mjehura ili crijeva ili bol u leđima uz slabost nogu**."
+    },
     "vaginal-dryness": {
       "title": "Suhoća rodnice",
       "aliases": [
@@ -2182,6 +2434,22 @@
       "deep": "Ne postoji jedno rješenje, a mnoge žene kombiniraju više pristupa. Liječnik će te pitati o simptomima i možda provjeriti postoje li infekcije ili kožne bolesti koje bi mogle uzrokovati sličnu bol. Skrb često uključuje više vrsta stručnjaka.\n\nO čemu liječnik može razgovarati: lijekovi koji smiruju živčanu bol ili utrnu područje, fizioterapija mišića dna zdjelice, vaginalni dilatatori u obliku tampona za ublažavanje nelagode te psihološke terapije poput KBT-a ili psihoseksualne terapije, koje pomažu u nošenju sa stresom života s boli. Operacija se rijetko koristi i samo ako druge mogućnosti nisu pomogle.\n\nNeke svakodnevne navike mogu pomoći u izbjegavanju nadraženosti: odabir mekog, prozračnog donjeg rublja, izbjegavanje mirisnih sapuna i proizvoda, izbjegavanje ispiranja rodnice iznutra, izbjegavanje vrlo vrućih kupki i pauze ako dugo sjediš. Bilježenje onoga što bol ublažava ili pogoršava može pomoći tvom liječniku.",
       "when_to_see_doctor": "Vrijedi se javiti obiteljskom liječniku ako:\n\n- imaš bol, žarenje ili bolnost u stidnici koja ne prolazi ili se stalno vraća\n- ti zbog nje korištenje tampona, spolni odnos, vožnja bicikla ili sjedenje postaju neugodni\n- utječe na tvoj san, raspoloženje ili odnose\n\nMožeš zatražiti liječnicu ili da netko bude s tobom. Ako te nakon prvog pregleda nisu saslušali, u redu je zatražiti drugo mišljenje ili uputnicu specijalistu.",
       "red_flags": "- Brzo se javi liječniku ako bol u stidnici dolazi uz **vrućicu, nove ranice, mjehuriće, kvržicu, neuobičajeno krvarenje** ili iscjedak ili ako područje iznenada izgleda crveno i otečeno, jer to može upućivati na nešto što traži drukčije liječenje."
+    },
+    "womb-cancer": {
+      "title": "Rak maternice (endometrija)",
+      "aliases": [
+        "rak maternice",
+        "rak endometrija",
+        "karcinom maternice",
+        "karcinom endometrija",
+        "krvarenje nakon menopauze",
+        "postmenopauzalno krvarenje"
+      ],
+      "glance": "Rak maternice obično se rano pokaže neobičnim krvarenjem. Svako krvarenje nakon menopauze treba provjeriti, a često je riječ o nečem drugom.",
+      "overview": "Rak maternice, zvan i rak endometrija, počinje u sluznici maternice. Najčešći je nakon menopauze, ali može pogoditi i žene koje je još nisu prošle. Dobra vijest je da obično rano uzrokuje uočljive simptome, zato se često otkrije u ranoj fazi.\n\nGlavni znak je krvarenje ili točkasto krvarenje iz rodnice nakon menopauze, čak i ako je malo i čak i ako se dogodi samo jednom. Prije menopauze znakovi mogu biti krvarenje između menstruacija, menstruacije obilnije nego što je tebi uobičajeno ili promjena iscjetka iz rodnice. Rjeđe se javlja bol u donjem dijelu trbuha ili zdjelici, bol pri spolnom odnosu ili kvržica u zdjelici.\n\nTi su simptomi vrlo česti i obično imaju druge uzroke, poput stanjivanja sluznice rodnice nakon menopauze, polipa, mioma ili hormonskih promjena. Ipak ih treba provjeriti, jer je to jedini način da se zna.",
+      "deep": "Na sluznicu maternice utječe estrogen. Sve što tijekom vremena dovodi do viših razina estrogena može povećati rizik, uključujući prekomjernu težinu, to što nikad nisi rodila, kasnu menopauzu, sindrom policističnih jajnika i neke oblike hormonske terapije. Ostali čimbenici su šećerna bolest, obiteljska povijest raka maternice, jajnika ili debelog crijeva, nasljedno stanje zvano Lynchov sindrom te neka prijašnja liječenja poput zračenja zdjelice ili tamoksifena. Histerektomija kojom se uklanja maternica uklanja i taj rizik.\n\nKako bi ispitao simptome, liječnik može dogovoriti ultrazvuk zdjelice i uzeti mali uzorak sluznice maternice za pregled pod mikroskopom. To se obično radi ambulantno. Ne postoji rutinski probir za rak maternice kod osoba bez simptoma, a probir za rak vrata maternice ga ne provjerava.",
+      "when_to_see_doctor": "Javi se liječniku ili obiteljskom liječniku ako:\n\n- imaš bilo kakvo krvarenje ili točkasto krvarenje nakon menopauze\n- krvariš između menstruacija ili su ti menstruacije postale obilnije nego što je za tebe normalno, osobito ako imaš više od 40 godina ili čimbenike rizika\n- ti se iscjedak iz rodnice promijeni i promjena potraje\n- imaš dugotrajnu bol u zdjelici ili novu bol pri spolnom odnosu\n\nAko uzimaš hormonsku terapiju i imaš neočekivano krvarenje, i to spomeni.",
+      "red_flags": "- **Krvarenje nakon menopauze, koliko god bilo slabo ili kratko, treba provjeriti čim dobiješ termin.** Ne čekaj da vidiš hoće li se vratiti.\n- Potraži hitnu pomoć zbog obilnog krvarenja koje brzo natopi uloške ili krvarenja uz omaglicu ili nesvjesticu."
     }
   },
   "categories": {

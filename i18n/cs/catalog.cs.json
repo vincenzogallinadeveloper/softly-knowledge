@@ -104,6 +104,25 @@
       "when_to_see_doctor": "- Kontaktujte **porodní asistentku nebo praktického lékaře, jakmile zjistíte, že jste těhotná**, aby péče mohla začít včas – ideálně tak, abyste stihla první prohlídku zhruba do 10. až 12. týdne.\n- Snažte se dodržet **všechny** prenatální prohlídky, i když se cítíte úplně dobře – několik vyšetření je určeno k tomu, aby včas zachytilo problémy, které se navenek nijak neprojevují.",
       "red_flags": null
     },
+    "anxiety-and-depression": {
+      "title": "Úzkost a deprese",
+      "aliases": [
+        "úzkost",
+        "deprese",
+        "skleslá nálada",
+        "smutek",
+        "panika",
+        "neustálé obavy",
+        "duševní zdraví",
+        "smutek před menstruací",
+        "hormony a nálada"
+      ],
+      "glance": "Úzkost a deprese jsou časté, skutečné a léčitelné. Hormonální změny mohou hrát roli a požádat o pomoc je silný krok.",
+      "overview": "Úzkost je víc než běžná nervozita, kterou zažívá každý. Může znamenat starosti, které se těžko vypínají, pocit napětí, neklidu či stažení, bušení srdce, potíže se spánkem a nesnadné soustředění. Deprese je víc než špatný den. Může znamenat smutnou nebo prázdnou náladu, která trvá týdny, ztrátu zájmu o věci, které obvykle baví, pocit únavy, beznaděje či viny a změny spánku nebo chuti k jídlu. Obě se často objevují spolu.\n\nHormony a životní období mohou u některých žen hrát roli. Nálada může klesat ve dnech před menstruací a u několika žen jsou tyto změny závažné, jako u PMDD. Těhotenství a měsíce po porodu jsou obdobím, kdy jsou úzkost i deprese časté. Perimenopauza, léta před zastavením menstruace, může také přinést skleslou náladu, úzkost a horší spánek. Hormony jsou jen jeden dílek vedle stresu, dřívějších zkušeností, zdraví, vztahů a výskytu v rodině a nic z toho není známka slabosti.\n\nNemusíte to zvládat sama. Zaznamenávání nálady vedle cyklu vám i lékaři může pomoci zjistit, zda vaše špatné dny sledují nějaký vzorec.",
+      "deep": "Podpora funguje a vede k ní několik cest. Léčba rozhovorem, například kognitivně behaviorální terapie, pomáhá mnoha ženám porozumět úzkostným nebo skleslým myšlenkám a změnit je. Pomoci mohou také rozhovor s někým, komu důvěřujete, skupina vzájemné podpory, pobyt venku, pohyb, který vás baví, pravidelný spánek a pravidelné jídlo. U některých žen může lékař v rámci plánu probrat i léky. To je rozhovor pro lékaře, který vysvětlí možnosti a co vám vyhovuje.\n\nPožádat o pomoc může být těžké. Můžete začít něčím jednoduchým, například: „Už několik týdnů se necítím jako já a ráda bych si o tom promluvila.“ Může pomoci poznamenat si, jak jste se cítila, jak dlouho a jak to ovlivňuje spánek, práci a vztahy. Můžete vzít někoho s sebou. Pokud první rozhovor nepůsobí dobře, je v pořádku to zkusit znovu nebo požádat o někoho jiného.\n\nPokud někdo, koho máte ráda, zápasí, dobrým začátkem je naslouchat bez soudu a jemně ho povzbudit, aby navštívil lékaře.",
+      "when_to_see_doctor": "Stojí za to promluvit si s lékařem, praktickým lékařem nebo porodní asistentkou, pokud:\n\n- skleslá nálada, starosti nebo strach trvají déle než pár týdnů\n- brání práci, studiu, vztahům nebo péči o sebe\n- se vaše nálada před každou menstruací prudce mění\n- se cítíte skleslá nebo úzkostná v těhotenství nebo po porodu\n- používáte alkohol nebo jiné látky, abyste to zvládla\n- si nejste jistá, zda to, co cítíte, je „dost“ na to, abyste se zeptala. Je.",
+      "red_flags": "- Pokud máte **myšlenky na ukončení života nebo na ublížení sobě** nebo máte pocit, že by ostatním bylo bez vás lépe, vyhledejte pomoc **hned teď**: volejte **{{emergency}}**, jeďte na nejbližší pohotovost nebo kontaktujte krizovou linku. Pokud můžete, řekněte to někomu poblíž, abyste nebyla sama.\n- Pokud máte **myšlenky na ublížení svému miminku**, slyšíte nebo vidíte věci, které ostatní ne, nebo se cítíte velmi zmatená či mimo realitu, vyhledejte okamžitě neodkladnou lékařskou pomoc."
+    },
     "baby-blues": {
       "title": "Baby blues (poporodní splín)",
       "aliases": [
@@ -596,6 +615,26 @@
       "when_to_see_doctor": "- Vyhledejte lékařskou radu brzy, pokud si myslíte, že vám někdo něco přidal do pití, i když se cítíte lépe.\n- Zeptejte se na test moči nebo krve co nejdříve a na péči pro případ, že jste mohla být sexuálně napadena.\n- Obraťte se na lékaře nebo sestru, pokud máte výpadky paměti a bojíte se, co se stalo, nebo máte obavy ze zranění, infekce či těhotenství.",
       "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Velká ospalost, nemožnost probudit se nebo pomalé či obtížné dýchání vyžadují pohotovostní pomoc.\n- Křeče, bolest na hrudi nebo velmi rychlý tep.\n- Kamarádku, která omdlévá nebo nemůže chodit, nikdy nenechávejte samotnou.\n- Myslíte si, že jste mohla být napadena, když jste byla omámena."
     },
+    "eating-disorders": {
+      "title": "Poruchy příjmu potravy",
+      "aliases": [
+        "poruchy příjmu potravy",
+        "mentální anorexie",
+        "bulimie",
+        "záchvatovité přejídání",
+        "ARFID",
+        "poruchy stravování",
+        "omezování jídla",
+        "zvracení po jídle",
+        "problémy s jídlem",
+        "vymizení menstruace z nedostatku jídla"
+      ],
+      "glance": "Poruchy příjmu potravy jsou závažná, ale léčitelná duševní onemocnění, ne volba ani fáze. Uzdravení je možné a pomoc existuje.",
+      "overview": "Porucha příjmu potravy je duševní onemocnění, při kterém se váš vztah k jídlu, stravování a tělu stává bolestivým a těžko zvládnutelným. Může postihnout kohokoli, v jakémkoli věku, jakéhokoli pohlaví, postavy či původu. Nejde o ješitnost a nikdy to není ničí vina.\n\nExistuje několik druhů. U mentální anorexie člověk jí mnohem méně, než jeho tělo potřebuje, často se silným strachem z přibírání. U bulimie se střídají období hodně jíst a pak se to snažit vzít zpět, například vyvoláváním zvracení, užíváním projímadel nebo nadměrným cvičením. U záchvatovitého přejídání člověk opakovaně sní velké množství a často pak cítí ztrátu kontroly a stud. ARFID, vyhýbavá a restriktivní porucha příjmu potravy, znamená jíst velmi omezený druh nebo množství jídla kvůli věcem, jako je konzistence, strach z udušení nebo nezájem, a ne kvůli vnímání těla. Existují i další vzorce, které se nehodí do jednoho názvu, a jsou stejně skutečné.\n\nPříznaky mohou zahrnovat vynechávání jídel nebo vyhýbání se jídlu s ostatními, silné obavy o tvar těla, neustálé kontrolování těla, jídlo skrytě, chození na toaletu hned po jídle, velké změny nálady, pocit chladu či únavy a stahování se od přátel. Ne každý vykazuje všechny příznaky a mnoho lidí vypadá navenek zdravě.",
+      "deep": "Když tělo nedostává dost paliva, chrání se tím, že zpomalí věci, bez kterých se obejde, včetně menstruace. Menstruace může být nepravidelná, nebo úplně vymizet. Je to reakce těla na nízkou dostupnost energie a záleží na tom, protože stejný nízký estrogen, který zastaví menstruaci, může časem oslabit kosti. Vynechaná menstruace proto stojí za to brát vážně, i když se cítíte dobře. Menstruace se obvykle vrátí, jakmile se tělo znovu vyživí, i když to může trvat.\n\nUzdravení je možné a čím dříve člověk získá podporu, tím lepší bývá výhled. Léčbou je obvykle psychoterapie u specialistů, často spolu s podporou lékaře a někdy nutričního terapeuta, a součástí může být rodina nebo přátelé. Mnoho lidí se plně uzdraví.\n\nPokud se o sebe bojíte, můžete začít tím, že to řeknete jedné osobě, které důvěřujete, nebo lékaři řeknete: „Mám potíže s jídlem a chtěla bych pomoc.“ Nemusíte být „dost nemocná“, abyste se zeptala. Pokud se bojíte o někoho jiného, vyberte klidnou, soukromou chvíli, řekněte, čeho jste si všimla, s péčí a bez obviňování, vyhněte se poznámkám o jeho těle nebo o tom, co jí, a naslouchejte. Povzbuďte ho, aby navštívil lékaře, a dál jemně nabízejte svou podporu.",
+      "when_to_see_doctor": "Stojí za to promluvit si s lékařem nebo praktickým lékařem, pokud:\n\n- jídlo, stravování nebo tvar těla zabírají velkou část vašeho myšlení nebo způsobují trápení\n- omezujete jídlo, přejídáte se, zbavujete se jídla nebo nadměrně cvičíte, abyste ovládla, jak se cítíte nebo vypadáte\n- se vaše menstruace stala nepravidelnou nebo se zastavila\n- se většinu času cítíte slabá, je vám na omdlení, zima nebo jste velmi unavená\n- se bojíte o někoho blízkého a chcete vědět, jak pomoci",
+      "red_flags": "- Vyhledejte **neodkladnou lékařskou pomoc** (volejte **{{emergency}}** nebo jeďte na pohotovost), pokud vy nebo někdo, na kom vám záleží, **omdlí, má bolest na hrudi, velmi pomalý, rychlý či nepravidelný tep**, potíže s dýcháním, je zmatený nebo nemůže stát.\n- Pokud se objeví **myšlenky na ukončení života nebo sebepoškozování**, vyhledejte pomoc **hned teď**: volejte **{{emergency}}** nebo kontaktujte krizovou linku a nezůstávejte sama."
+    },
     "economic-abuse": {
       "title": "Ekonomické násilí",
       "aliases": [
@@ -989,6 +1028,63 @@
       "when_to_see_doctor": "Navštivte praktického lékaře, pokud:\n\n- silná menstruace ovlivňuje váš každodenní život\n- silně krvácíte mnoho hodin nebo vaše menstruace trvá dlouho\n- máte také silnou menstruační bolest nebo bolest při sexu, močení či vyprazdňování\n- krvácíte mezi menstruacemi nebo po sexu\n- se často cítíte unavená nebo zadýchaná (může to být známka nedostatku železa)\n\nPraktický lékař může hledat příčinu a probrat s vámi, co by mohlo pomoci.",
       "red_flags": "- Vyhledejte **neodkladnou** lékařskou pomoc – kontaktujte lékaře nebo **lékařskou pohotovostní službu**, nebo pokud je to vážné, volejte **{{emergency}}** / jeďte na pohotovost –, pokud **krvácíte tak silně, že vložku nebo víc promočíte každou hodinu několik hodin po sobě**, nebo máte **pocit na omdlení, závrať nebo jste dušná**. Mohou to být známky ztráty příliš velkého množství krve."
     },
+    "high-prolactin": {
+      "title": "Zvýšený prolaktin (hyperprolaktinemie)",
+      "aliases": [
+        "zvýšený prolaktin",
+        "hyperprolaktinemie",
+        "vysoký prolaktin",
+        "prolaktinom",
+        "mléko z prsou mimo kojení",
+        "galaktorea"
+      ],
+      "glance": "Prolaktin je hormon, který stojí za tvorbou mateřského mléka. Vyšší hladiny mimo těhotenství mohou narušit menstruaci a obvykle se dají léčit.",
+      "overview": "Prolaktin vytváří hypofýza, malá žláza při spodině mozku. Jeho hladiny přirozeně stoupají v těhotenství a při kojení. Mohou se krátkodobě zvýšit také při stresu, cvičení, spánku nebo dráždění bradavek. Vysoké hladiny v jiných obdobích se nazývají hyperprolaktinemie.\n\nPříliš mnoho prolaktinu může narušit hormony, které spouštějí ovulaci. U žen se to často projeví nepravidelnou nebo chybějící menstruací, potížemi s otěhotněním, sníženou chutí na sex nebo suchostí pochvy. Některé ženy si také všimnou, že jim z prsou uniká mléčná tekutina, i když nejsou těhotné ani nekojí; tomu se říká galaktorea. Jiné nemají žádné příznaky a zjistí se to náhodou.\n\nPokud je příčinou větší ložisko v hypofýze, mohou se objevit také bolesti hlavy nebo změny vidění.",
+      "deep": "Možných příčin je několik. Nejprve je třeba vyloučit těhotenství. Dalšími jsou léky, například některé používané při duševních potížích, nevolnosti, vysokém tlaku nebo bolesti, snížená funkce štítné žlázy, potíže s ledvinami či játry a malý nezhoubný útvar na hypofýze zvaný prolaktinom. Někdy se příčina nenajde.\n\nLékař obvykle začne krevním testem na prolaktin, často spolu s těhotenským testem a kontrolou štítné žlázy. Protože stres a nedávné cvičení mohou prolaktin krátkodobě zvýšit, může se test opakovat. Pokud hladina zůstává vysoká bez jasné příčiny, může se zajistit vyšetření hypofýzy magnetickou rezonancí. Žádné předepsané léky sama nevysazujte a pokud si myslíte, že by mohly být příčinou, promluvte si s lékařem, který je předepsal.\n\nLéčba závisí na příčině. Pokud za to může lék, může ho předepisující lékař přehodnotit. Snížená funkce štítné žlázy se léčí samostatně. U prolaktinomu lékaři často používají lék, který prolaktin snižuje a obvykle útvar zmenšuje, a operace se ponechává pro případy, které nereagují. Mnoha ženám se s léčbou vrátí menstruace i plodnost. Pokud zůstává roky neléčený, může nízká hladina estrogenu ovlivnit pevnost kostí, což je jeden z důvodů, proč stojí za to ho vyšetřit.",
+      "when_to_see_doctor": "Navštivte lékaře nebo praktického lékaře, pokud:\n\n- se vaše menstruace stala nepravidelnou nebo se zastavila a nejste těhotná ani v menopauze\n- vám z bradavek uniká mléčná tekutina, i když nejste těhotná ani nekojíte\n- máte potíže s otěhotněním\n- máte přetrvávající bolest hlavy spolu s některým z výše uvedených příznaků",
+      "red_flags": "- Vyhledejte neodkladnou lékařskou pomoc při **náhlé silné bolesti hlavy nebo náhlých změnách vidění**, zvlášť pokud vám bylo řečeno, že máte útvar na hypofýze.\n- Krvavý výtok nebo výtok jen z jedné bradavky či nový uzlík v prsu je třeba bez odkladu vyšetřit."
+    },
+    "hormone-blood-tests": {
+      "title": "Krevní testy hormonů a menstruace",
+      "aliases": [
+        "krevní test hormonů",
+        "hormonální testy",
+        "test plodnosti",
+        "FSH",
+        "progesteron 21. den",
+        "AMH",
+        "TSH",
+        "štítná žláza",
+        "prolaktin",
+        "ferritin",
+        "estradiol",
+        "testosteron",
+        "ovariální rezerva"
+      ],
+      "glance": "Krevní testy mohou změřit hormony a související ukazatele a pomoci vysvětlit nepravidelnou menstruaci nebo potíže s otěhotněním. Často záleží na načasování v cyklu.",
+      "overview": "Když je menstruace nepravidelná, chybí, je velmi silná nebo těhotenství nepřichází, může lékař doporučit krevní testy. Malý vzorek krve se odebírá ze žíly na paži, obvykle v ordinaci nebo na odběrovém místě. Trvá to minutu či dvě a výsledky přijdou za několik dní, někdy později.\n\nJaké testy lékař zvolí, závisí na vašich příznacích. Běžné jsou FSH a LH, dva řídicí hormony z mozku, které ovládají vaječníky; estradiol (forma estrogenu); progesteron, který stoupá po ovulaci; prolaktin, hormon, který při zvýšené hladině může narušovat menstruaci; hormony štítné žlázy, například TSH, protože nadměrná nebo nedostatečná funkce štítné žlázy může změnit cyklus; AMH, který dává hrubou představu o tom, kolik vajíček zbývá; testosteron a související ukazatele, které se kontrolují při podezření na syndrom polycystických vaječníků; a ferritin, který ukazuje zásoby železa při silné menstruaci.\n\nHormony během cyklu stoupají a klesají, takže na tom, kdy se krev odebere, může záviset výsledek. Test provedený ve špatný den může vypadat abnormálně, i když je všechno v pořádku.",
+      "deep": "Načasování se často udává dnem cyklu, přičemž první den plné menstruace se počítá jako den jedna. FSH, LH a estradiol se obvykle kontrolují na začátku cyklu, v prvních dnech menstruace. Progesteron se obvykle kontroluje asi týden před očekávanou další menstruací, při 28denním cyklu zhruba 21. den, aby se zjistilo, zda proběhla ovulace. Pokud je váš cyklus kratší, delší nebo nepravidelný, bude tento den jiný a lékař vám řekne, kdy přijít, někdy také požádá o zopakování. Zaznamenávání cyklu v aplikaci může vám i lékaři pomoci zvolit správný den. Štítná žláza, prolaktin, AMH, testosteron a ferritin jsou obecně méně závislé na dni cyklu, i když vám lékař může přesto doporučit vhodnou dobu.\n\nLéky mohou výsledky ovlivnit. Hormonální antikoncepce, včetně pilulek, náplasti, kroužku, implantátu a některých nitroděložních tělísek, obvykle vypne přirozený rytmus, takže několik z těchto testů nelze během jejího užívání správně posoudit. Antikoncepci kvůli testu sama nevysazujte; zeptejte se lékaře, jak postupovat.\n\nŽádný jednotlivý výsledek hormonu není diagnóza. Výsledky se hodnotí společně s příznaky, věkem, vyšetřením a někdy i ultrazvukem. AMH například pomáhá odhadnout zásobu vajíček, ale sám o sobě nepředpoví, zda otěhotníte. Normální výsledek může existovat vedle příznaků, které si zaslouží pozornost, a výsledek mírně mimo obvyklé rozmezí často není problém. V perimenopauze mohou hladiny hormonů kolísat ode dne ke dni, takže jediný test ji často nepotvrdí; víc obvykle řeknou příznaky. Pokud něco vypadá neobvykle, může lékař test zopakovat nebo doplnit další, než vyvodí závěry.",
+      "when_to_see_doctor": "Stojí za to navštívit lékaře nebo praktického lékaře, který rozhodne, jaké testy dávají smysl, pokud:\n\n- se vaše menstruace stala nepravidelnou nebo se zastavila na tři měsíce či déle a nejste těhotná\n- máte velmi silnou menstruaci, nebo se cítíte unavená, je vám na omdlení nebo se dusíte\n- máte příznaky, jako je nadměrné ochlupení na obličeji či těle, akné nebo řídnutí vlasů spolu s nepravidelnou menstruací\n- máte mléčný výtok z bradavek, i když nekojíte\n- se snažíte otěhotnět rok bez úspěchu, nebo půl roku, je-li vám 35 let nebo více\n- máte příznaky, které by mohly souviset se štítnou žlázou, například neobvyklou únavu, změnu hmotnosti, pocit velkého horka či zimy nebo bušení srdce\n- je vám méně než 40 let a menstruace se zastaví nebo máte návaly horka",
+      "red_flags": "- Test hormonů není nikdy správná cesta v naléhavé situaci. Vyhledejte **neodkladnou** pomoc, nebo volejte **{{emergency}}**, pokud máte **velmi silné krvácení, které několik hodin každou hodinu promočí vložku**, **silnou bolest podbřišku** nebo **mdloby**, nebo pokud můžete být těhotná a máte **bolest či krvácení na jedné straně**."
+    },
+    "hormone-therapy-menopause": {
+      "title": "Hormonální léčba v menopauze (HRT)",
+      "aliases": [
+        "HRT",
+        "hormonální substituční léčba",
+        "MHT",
+        "menopauzální hormonální terapie",
+        "hormonální léčba",
+        "estrogenové náplasti",
+        "vaginální estrogen",
+        "hormony v menopauze"
+      ],
+      "glance": "HRT (neboli MHT) nahrazuje hormony, které v menopauze klesají. Může zmírnit příznaky a chránit kosti; rizika závisejí na typu, věku a zdravotním stavu.",
+      "overview": "Kolem perimenopauzy a menopauzy vaječníky vytvářejí méně estrogenu, což může způsobit návaly horka, noční pocení, špatný spánek, skleslou náladu, suchost pochvy a potíže s močením. Hormonální léčba, známá jako HRT nebo MHT, část tohoto estrogenu nahrazuje. Pokud máte dělohu, dostáváte i gestagen, který chrání děložní sliznici. Pokud jste měla hysterektomii, obvykle stačí samotný estrogen.\n\nExistuje v několika podobách: tablety, kožní náplasti, gely a spreje a nízká dávka vaginálního estrogenu ve formě krémů, tablet nebo kroužků, které léčí hlavně místní potíže, jako je suchost a podráždění. Správný typ závisí na vašich příznacích, na tom, zda ještě menstruujete, zda máte dělohu, a na vaší zdravotní historii.\n\nHRT je velmi účinná při návalech horka a nočním pocení a často pomáhá náladě, spánku i poševním potížím. Také pomáhá chránit pevnost kostí a snižuje pravděpodobnost osteoporózy. Není povinná, je to osobní volba, ne něco, co musíte udělat.",
+      "deep": "Obraz rizik není jedno jediné číslo a závisí na druhu HRT, vašem věku a době užívání. Jak vysvětluje britská zdravotní služba NHS, u většiny zdravých žen do 60 let s obtěžujícími příznaky pravděpodobně přínosy převažují nad riziky.\n\nKombinovaná HRT (estrogen s gestagenem) je spojena s malým zvýšením rizika rakoviny prsu, které roste s delším užíváním a po vysazení klesá. HRT jen s estrogenem nese malé nebo žádné přidané riziko rakoviny prsu. Tablety HRT mírně zvyšují riziko krevních sraženin a mrtvice, zatímco náplasti, gely a spreje, jak se zdá, ne, a proto se pro ženy s vyšším rizikem sraženin často upřednostňují kožní formy. Vaginální estrogen působí převážně místně a obecně se považuje za nízkorizikový.\n\nHRT nemusí být vhodná, pokud jste prodělala rakovinu prsu, máte nevysvětlené krvácení z pochvy, prodělala jste krevní sraženiny nebo některé potíže s játry, nebo je u vás vysoké riziko těchto potíží. Lékař s vámi projde vaši anamnézu. Neplánované krvácení v prvních měsících je časté a často ustoupí.\n\nPokud hormony brát nechcete nebo nemůžete, existují jiné možnosti: kognitivně behaviorální terapie, některé nehormonální léky na předpis proti návalům horka, hydratační krémy a lubrikanty do pochvy a zdravé návyky, jako je pravidelné cvičení, dobrý spánek a nekouření. Bylinné přípravky mají málo důkazů a mohou se ovlivňovat s jinými léky.\n\nHRT by se neměla nasadit a zapomenout. Kontrola u lékaře zhruba jednou za rok pomůže ověřit, zda vám stále vyhovuje, zda upravit typ a kdy ji případně ukončit.",
+      "when_to_see_doctor": "Stojí za to navštívit praktického lékaře nebo lékaře, pokud:\n\n- příznaky menopauzy ovlivňují váš spánek, náladu, práci nebo vztahy a chtěla byste si o HRT promluvit\n- je vám méně než 45 let a menstruace se zastavila nebo je velmi nepravidelná\n- už HRT užíváte a máte vedlejší účinky, krvácení, které neustupuje, nebo ji chcete změnit či ukončit\n- jste prodělala rakovinu prsu, krevní sraženiny nebo jiné potíže a chcete vědět, co je pro vás správné",
+      "red_flags": "- Vyhledejte neodkladnou lékařskou pomoc při **náhlé bolesti na hrudi, dušnosti, bolestivé oteklé noze nebo příznacích mrtvice** (například pokleslý obličej, slabost paže nebo nezřetelná řeč), ať už HRT užíváte, nebo ne.\n- Navštivte lékaře bez odkladu, pokud si všimnete **uzlíku v prsu nebo změny kůže, nebo silného, dlouhého či nového krvácení z pochvy** poté, co se menstruace zastavila."
+    },
     "hpv": {
       "title": "HPV (lidský papilomavirus)",
       "aliases": [
@@ -1067,6 +1163,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lichen-sclerosus": {
+      "title": "Lichen sclerosus",
+      "aliases": [
+        "lichen sclerosus",
+        "lichen sclerosus vulvy",
+        "bílé skvrny na vulvě",
+        "svědění vulvy",
+        "svědění ohanbí",
+        "kožní onemocnění vulvy"
+      ],
+      "glance": "Lichen sclerosus je dlouhodobé kožní onemocnění, které způsobuje svědivé, bolestivé bílé skvrny na vulvě. Není to infekce ani se nepřenáší a léčba pomáhá.",
+      "overview": "Lichen sclerosus je kožní onemocnění, které nejčastěji postihuje kůži kolem vulvy a řitního otvoru. Kůže může být bílá, ztenčená, hladká nebo svraštělá a může svědit, bolet, snadno se poranit nebo být náchylná k drobným prasklinkám a krvácení. Může se objevit v kterémkoli věku, i u dětí, ale nejčastější je po menopauze.\n\nPřesně nikdo neví, co ho způsobuje. Může souviset s tím, že imunitní systém reaguje proti kůži. Jasné je, že nejde o infekci, nemůže se přenést na partnera a nemá nic společného s nedostatečnou hygienou.\n\nProtože může vypadat a působit jako kvasinková infekce nebo jiné kožní potíže, snadno se celé měsíce léčí něco jiného. Záleží na diagnóze od lékaře a také na tom, aby se onemocnění léčilo, protože neléčený lichen sclerosus může časem způsobit jizvení, které změní tvar vulvy a učiní sex, močení nebo vyprazdňování bolestivým.",
+      "deep": "Dosud neexistuje lék, který by ho vyléčil, ale léčba většině žen dobře pomáhá. Obvyklým prvním krokem je silná předepsaná steroidní mast používaná pravidelně po určitou dobu, po které může lékař doporučit jemnější krém na udržení klidu. Je důležité používat je přesně tak, jak vám vysvětlí lékař nebo lékárník. Některé ženy se posílají ke kožnímu nebo gynekologickému specialistovi a pro jistotu diagnózy se někdy odebírá malý vzorek kůže (biopsie).\n\nZmírnit příznaky může každodenní péče: mytí bez mýdla nebo s promašťující emulzí, osušování poklepáním místo tření, měkké volné spodní prádlo, ochranná mast, lubrikační gel při sexu a snaha se nedrbat. Pomoci může i přestat kouřit.\n\nExistuje malé dlouhodobé riziko: lichen sclerosus mírně zvyšuje pravděpodobnost rakoviny kůže vulvy. Riziko je nízké a většina žen ji nikdy nedostane, ale je to důvod, proč jsou pravidelné kontroly důležité. Když znáte, jak vaše vulva normálně vypadá a jaké to je, snáze si změn včas všimnete.",
+      "when_to_see_doctor": "Stojí za to navštívit praktického lékaře nebo lékaře, pokud:\n\n- máte svědění, bolest nebo bílé či světlé skvrny na vulvě nebo kolem řitního otvoru, které nemizí\n- jste byla opakovaně léčena kvůli kvasinkové infekci a nepomohlo to\n- sex, močení nebo vyprazdňování začalo bolet nebo se kůže trhá či snadno krvácí\n- vám byla stanovena diagnóza a léčba vaše příznaky nezvládá\n- si všimnete, že se mění tvar nebo kůže vaší vulvy\n\nPokud máte diagnózu, choďte na kontroly, i když se cítíte dobře.",
+      "red_flags": "- Vyhledejte lékaře bez odkladu, pokud si všimnete **nového uzlíku, vředu či bolavého místa, které se nehojí, ztluštělé či vyvýšené kůže nebo krvácení, které nepochází z prasklinky ani z menstruace**. Většina takových změn má méně závažnou příčinu, ale vždy je třeba je nechat vyšetřit."
+    },
     "listening-and-support": {
       "title": "Naslouchání a emoční podpora",
       "aliases": [
@@ -1112,6 +1224,22 @@
       "deep": "Délka luteální fáze bývá o něco stálejší než délka první poloviny cyklu a často trvá zhruba dva týdny, i když se mezi jednotlivými lidmi normálně liší. Protože její konec souvisí s poklesem progesteronu, je příchod menstruace vlastně viditelnou známkou toho, že hladiny hormonů klesly. Sledování toho, jak se během luteální fáze cítíte, vám může pomoci rozlišit, co je u vás známý vzorec a co je nové nebo stojí za rozhovor se zdravotníkem.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mammogram": {
+      "title": "Screening prsu (mamografie)",
+      "aliases": [
+        "mamografie",
+        "mamograf",
+        "screening prsu",
+        "rentgen prsu",
+        "screening rakoviny prsu",
+        "mamo"
+      ],
+      "glance": "Mamografie je rentgenové vyšetření prsou s nízkou dávkou záření. Screening má odhalit rakovinu prsu včas, ještě než byste cokoli viděla nebo nahmatala.",
+      "overview": "Screening prsu využívá rentgenové snímky prsou, takzvané mamogramy, k nalezení změn, které jsou příliš malé na to, aby se daly nahmatat. Nabízí se lidem bez jakýchkoli potíží s prsy jako pravidelná kontrola s cílem odhalit případnou rakovinu včas, kdy se snáze léčí.\n\nKdo je zván a jak často, závisí na tom, kde žijete. V mnoha zemích se screening nabízí každý jeden až tři roky, obvykle od věku někde mezi 40 a 50 lety až do konce šedesátky nebo sedmdesátky. Některé země posílají pozvánku automaticky, jinde se objednáváte sama. Pokud máte vyšší riziko, například kvůli výskytu nemoci v rodině, může vám lékař doporučit začít dříve nebo podstoupit další vyšetření. Je vždy na vás, zda půjdete.\n\nVyšetření je krátké, obvykle trvá méně než půl hodiny a samotné snímky zaberou jen pár minut. V soukromí se svléknete do půl těla. Vyškolená laborantka, často žena, položí každý prs na přístroj a na několik sekund ho jemně stlačí mezi dvě desky, zatímco se pořizuje snímek. Většina žen to vnímá jako nepříjemné, některé jako bolestivé, ale netrvá to dlouho. Můžete říct, že vás to bolí, a kdykoli požádat, aby se vyšetření přerušilo.",
+      "deep": "Příprava není nijak náročná. Dvoudílné oblečení se snímá snáz než šaty. Některá pracoviště vás požádají, abyste v den vyšetření nepoužívala deodorant, antiperspirant ani pudr, protože se mohou na snímku zobrazit. Pokud vás dřívější mamografie bolela, jste nervózní, máte implantáty, ortézu či korzet nebo vám dělá potíže stát, je dobré to personálu říct předem, aby se mohl přizpůsobit.\n\nVýsledky obvykle přijdou během několika týdnů, často dopisem. Většině žen se sdělí, že nebylo nalezeno nic znepokojivého. Někdy vás pozvou na další snímky, ultrazvuk nebo odběr malého vzorku, protože první snímek nebyl dost jasný nebo ukázal něco, na co je třeba se podívat blíže. Pozvání zpět je časté a většina žen, které si zavolají zpět, rakovinu nemá. Během čekání bývá k dispozici sestra specializovaná na péči o prsa, která odpoví na vaše otázky.\n\nScreening není dokonalý. Může některé nádory přehlédnout a někdy najde změny, které by nikdy nezpůsobily újmu, a proto pracoviště pro každou věkovou skupinu poměřují přínosy a nevýhody. Normální výsledek neznamená, že můžete mezi vyšetřeními přestat svým prsům věnovat pozornost. Když víte, co je pro vás normální, jak popisuje povědomí o vlastních prsech, rychle si změny všimnete. Citlivost prsou, která přichází a odchází s vaším cyklem, je velmi častá a obvykle není známkou rakoviny.",
+      "when_to_see_doctor": "Screening je určen lidem bez potíží. Pokud si všimnete změny, nečekejte prosím na další pozvánku. Navštivte lékaře nebo praktického lékaře, pokud:\n\n- nahmatáte nový uzlík nebo ztluštělé místo v prsu nebo v podpaží\n- kůže prsu vypadá zvrásněná, vtažená, zarudlá nebo šupinatá\n- se vám bradavka vtahuje dovnitř, mění tvar nebo se na ní objeví vyrážka či strupy\n- z bradavky vytéká nový výtok, krvavý nebo jen z jednoho prsu\n- máte novou, trvalou bolest v jednom prsu, která nepřichází a neodchází s cyklem\n- se u vás v rodině vyskytla rakovina prsu nebo vaječníků a chcete si o svém riziku promluvit\n- máte ze screeningu obavy a chcete, aby vám ho někdo vysvětlil\n\nVětšina změn na prsou se nakonec ukáže jako něco méně závažného, ale vždy stojí za to nechat je vyšetřit.",
+      "red_flags": "- Vyhledejte lékaře **bez odkladu**, aniž byste čekala na termín screeningu, pokud si všimnete **nového uzlíku**, **krvavého výtoku z bradavky** nebo **změny tvaru či kůže prsu**. Pokud vás lékař pošle na další vyšetření, neodkládejte termín."
     },
     "mastitis": {
       "title": "Zánět prsu (mastitida)",
@@ -1259,6 +1387,22 @@
       "when_to_see_doctor": "- Praktický lékař nebo poradce může pomoci, pokud obtěžování ovlivňuje váš spánek, náladu, chuť k jídlu nebo pocit bezpečí.\n- Linka pomoci nebo místní podpůrná služba s vámi může probrat možnosti, vaším tempem.\n- Policie může poradit, pokud vám bylo vyhrožováno nebo byla zveřejněna vaše adresa.",
       "red_flags": "- Pokud jste v bezprostředním nebezpečí, kontaktujte {{emergency}}.\n- Výhrůžky zabitím, ublížením vám či vaší rodině nebo příchodem k vám domů.\n- Byla zveřejněna vaše adresa, zaměstnání nebo škola vašich dětí.\n- Vzorec, který naznačuje známou osobu, například partnera či bývalého partnera.\n- Pocit beznaděje nebo myšlenky na sebepoškození.\n- Sdílené nebo vyhrožované intimní snímky, nebo násilí v těhotenství."
     },
+    "ovarian-cancer": {
+      "title": "Rakovina vaječníků",
+      "aliases": [
+        "rakovina vaječníků",
+        "karcinom vaječníku",
+        "nádor vaječníku",
+        "nadýmání, které nepřechází",
+        "tichá rakovina",
+        "BRCA"
+      ],
+      "glance": "Rakovina vaječníků může začít nenápadnými příznaky, jako je nadýmání nebo pocit rychlé sytosti. Většinou jde o něco jiného, ale časté příznaky nechte vyšetřit.",
+      "overview": "Rakovina vaječníků vzniká ve vaječnících nebo v blízkých vejcovodech. Je vzácná a nejčastěji se zjišťuje po menopauze, i když se může objevit v jakémkoli věku. Protože se časné příznaky snadno přičtou trávení, stresu nebo stárnutí, bývá často odhalena pozdě.\n\nPříznaky, které je dobré znát, jsou ty, které jsou pro vás nové, objevují se často a neustupují. Patří k nim oteklé nebo nafouklé břicho, pocit rychlé sytosti nebo ztráta chuti k jídlu, bolest či citlivost v břiše nebo v pánvi a nutkání močit naléhavěji nebo častěji. Dalšími možnými příznaky jsou pálení žáhy, změna vyprazdňování, bolest zad, trvalá únava, nechtěné hubnutí a neobvyklé krvácení z pochvy.\n\nKaždý z nich je běžný a obvykle má všední vysvětlení, například syndrom dráždivého tračníku, zánět močového měchýře nebo hormonální změny. Záleží na vzorci: příznaky, které se vracejí znovu a znovu nebo trvají tři týdny či déle, si zaslouží vyšetření.",
+      "deep": "Riziko s věkem roste. Zvyšuje ho také blízká příbuzná s rakovinou vaječníků nebo prsu či zděděná změna v genech, jako jsou BRCA1 nebo BRCA2 (nebo genová změna spojená s Lynchovým syndromem). Roli mohou hrát i další faktory, například endometrióza, prodělaná rakovina prsu nebo střeva, pozdní menopauza, žádné těhotenství v minulosti, nadváha, kouření a některé typy hormonální léčby po menopauze. Mnoho žen s rakovinou vaječníků nemá žádný z nich a mnoho žen, které je mají, ji nikdy nedostane.\n\nNa rozdíl od screeningu děložního čípku nebo prsu neexistuje spolehlivý rutinní test, který by rakovinu vaječníků odhalil u žen bez příznaků. Screening děložního čípku ji neodhalí. Proto je hlavní ochranou vědět, co je pro vaše tělo normální, a reagovat na změny. Pokud lékař má podezření, prvními kroky bývá obvykle krevní test a ultrazvuk, a pak v případě potřeby další vyšetření.\n\nPokud se rakovina vyskytuje ve vaší rodině, řekněte to lékaři. Může vás poslat do genetické poradny, kde si o svém riziku a o tom, zda má testování smysl, promluvíte.",
+      "when_to_see_doctor": "Navštivte lékaře nebo praktického lékaře, pokud:\n\n- máte často nadýmání, pocit rychlé sytosti, bolest břicha či pánve nebo nutkání močit častěji než obvykle\n- jsou tyto příznaky pro vás nové a trvají 3 týdny či déle, nebo se objevují většinu dní\n- jste už byla vyšetřena, ale příznaky nezmizely, zhoršují se nebo přicházejí častěji\n- máte neobvyklé krvácení z pochvy, zvlášť po menopauze\n- několik blízkých příbuzných mělo rakovinu vaječníků, prsu, střeva nebo dělohy\n\nJe naprosto v pořádku se vrátit a říct: „stále to není v pořádku“.",
+      "red_flags": "- **Jakékoli krvácení z pochvy po menopauze** je třeba bez odkladu vyšetřit.\n- Vyhledejte neodkladnou lékařskou pomoc při **náhlé silné bolesti břicha nebo pánve, zvracení, které nepřestává, rychle se zvětšujícím břiše nebo potížích s dýcháním.**"
+    },
     "ovarian-cysts": {
       "title": "Cysty na vaječnících",
       "aliases": [
@@ -1356,6 +1500,59 @@
       "deep": "**Další věci, které pomáhají.** Volba cvičení s menší zátěží, například Pilates, stažení pánevního dna před zvedáním něčeho těžkého, včasné řešení zácpy místo namáhání, pravidelný příjem tekutin a omezení kofeinu a alkoholu mohou všechno snížit úniky. Pomůže i nekouření, protože přetrvávající kašel namáhá svaly.\n\n**Fyzioterapeuti pro pánevní zdraví.** Pokud necítíte, jak svaly pracují, nejste si jistá, zda cvičíte správně, nebo se nelepšujete, může vás vyšetřit fyzioterapeut, který se specializuje na pánevní dno, a sestavit vám program. Odeslat vás může praktický lékař.\n\n**Po porodu.** Jemná cvičení pánevního dna a hlubokých svalů břicha mohou začít brzy v zotavení a na kontrole po porodu můžete požádat o pomoc. Únik moči po porodu je běžný, ale stojí za kontrolu, pokud přetrvává.",
       "when_to_see_doctor": "- Navštivte praktického lékaře, pokud unikne moč, ať je jakéhokoli typu. Lékař může najít příčinu a navrhnout možnosti, včetně fyzioterapie.\n- Navštivte praktického lékaře, pokud máte potíže s kontrolou stolice, pocit tíhy nebo vyboulení v pochvě, nebo bolest při sexu.\n- Požádejte o pomoc, pokud se úniky po několika měsících pravidelného cvičení nelepší.\n- Pokud si všimnete krve v moči, pálení při močení nebo pokud nemůžete vyprázdnit močový měchýř, co nejdříve navštivte lékaře.",
       "red_flags": "- Pokud najednou nemůžete močit, nebo máte silnou bolest v dolní části zad či břicha spojenou s horečkou, kontaktujte lékaře mimo ordinační hodiny nebo jděte na pohotovost."
+    },
+    "pelvic-inflammatory-disease": {
+      "title": "Zánětlivé onemocnění pánve (PID)",
+      "aliases": [
+        "PID",
+        "zánět pánve",
+        "pánevní infekce",
+        "zánět dělohy a vejcovodů",
+        "salpingitida",
+        "komplikace chlamydií"
+      ],
+      "glance": "PID je infekce dělohy a vejcovodů, často z neléčené pohlavně přenosné infekce. Dá se léčit a včasná léčba chrání vaši plodnost.",
+      "overview": "Zánětlivé onemocnění pánve je infekce horní části ženského rozmnožovacího ústrojí: dělohy, vejcovodů a někdy i vaječníků. Obvykle začne tak, že bakterie vystoupí z pochvy a děložního čípku. Nejčastěji pocházejí z pohlavně přenosné infekce, například chlamydií nebo kapavky, ale někdy ji mohou způsobit i běžné poševní bakterie, zvlášť po porodu, po potratu, po interrupci nebo po výkonu, který prochází děložním čípkem, například zavedení nitroděložního tělíska.\n\nNěkteré ženy nemají vůbec žádné příznaky. Pokud se příznaky objeví, mohou zahrnovat bolest v podbřišku či pánvi, bolest při sexu, neobvyklý poševní výtok (někdy nepříjemně zapáchající), krvácení mezi menstruacemi nebo po sexu, silnější či bolestivější menstruaci a pálení při močení. Může se objevit také horečka nebo celkově špatný pocit.\n\nProtože jsou příznaky velmi různorodé a mohou připomínat jiné potíže, snadno se přehlédnou. Pokud si myslíte, že jste mohla být vystavena pohlavně přenosné infekci, je test rychlý způsob, jak to zjistit.",
+      "deep": "PID se obvykle léčí kúrou antibiotik, často kombinací dvou či tří, a někdy jednou injekcí. Lékař rozhodne, co je vhodné, a kúru byste měla dokončit celou, i když se cítíte lépe. Úlevu od bolesti mohou přinést léky proti bolesti. Pokud máte nitroděložní tělísko, může s vámi lékař probrat, zda má zůstat zavedené.\n\nVčasná léčba PID opravdu záleží. Pokud se neléčí, infekce může způsobit zjizvení vejcovodů. Jizvy mohou ztížit otěhotnění, způsobit dlouhodobou bolest v pánvi a zvyšují riziko mimoděložního těhotenství, kdy těhotenství roste mimo dělohu.\n\nPokud PID souvisí s pohlavně přenosnou infekcí, musí se otestovat a léčit také vaši nedávní sexuální partneři, i když nemají příznaky. Jinak si můžete infekci předávat sem a tam. Poradna sexuálního zdraví vám s tím pomůže a může partnery kontaktovat za vás, aniž by uvedla vaše jméno. Obvykle se doporučuje vyhnout se sexu, dokud vy i partneři neukončíte léčbu. Používání kondomů a pravidelné testování riziko PID snižují.",
+      "when_to_see_doctor": "Navštivte lékaře, praktického lékaře nebo poradnu sexuálního zdraví, pokud:\n\n- máte bolest v pánvi či podbřišku, která neustupuje, nebo novou bolest při sexu\n- si všimnete neobvyklého výtoku nebo krvácení po sexu či mezi menstruacemi\n- jste měla sex s někým, kdo má pohlavně přenosnou infekci, nebo vám partner řekne, že ji má\n- jste byla léčena kvůli PID a po několika dnech se příznaky nezlepšily",
+      "red_flags": "- **Vyhledejte neodkladnou lékařskou pomoc při silné bolesti v pánvi nebo břiše, vysoké horečce, opakovaném zvracení nebo pocitu na omdlení či kolapsu.**\n- Náhlá ostrá bolest na jedné straně, zvlášť pokud můžete být těhotná nebo vám vynechala menstruace, může být mimoděložní těhotenství a vyžaduje neodkladnou péči."
+    },
+    "pelvic-organ-prolapse": {
+      "title": "Pokles pánevních orgánů",
+      "aliases": [
+        "pokles pánevních orgánů",
+        "prolaps",
+        "pokles dělohy",
+        "prolaps dělohy",
+        "pokles močového měchýře",
+        "cystokéla",
+        "rektokéla",
+        "výduť v pochvě",
+        "pocit tahu v podbřišku",
+        "něco vychází ven"
+      ],
+      "glance": "Pokles pánevních orgánů znamená, že se děloha, močový měchýř nebo střevo sesouvají do pochvy. Je častý, často mírný a existuje mnoho způsobů, jak ho zvládat.",
+      "overview": "Vaši dělohu, močový měchýř a střevo drží na místě svaly pánevního dna a okolní tkáně. Pokud zeslábnou nebo se povolí, jeden či více orgánů se může svézt dolů a tlačit do pochvy. Tomu se říká prolaps. Je častý a mnoho žen má mírný, aniž by o tom vědělo.\n\nPokud se příznaky objeví, často zahrnují pocit tíhy nebo tahu v pánvi či pochvě, pocit uzlíku nebo výdutě v pochvě či vystupující z ní, nepohodlí při sexu, potíže s úplným vyprázdněním močového měchýře nebo střeva, časté močení nebo únik moči. Příznaky bývají horší na konci dne nebo po dlouhém stání a lepší po ulehnutí.\n\nMezi časté příčiny a rizikové faktory patří těhotenství a vaginální porod, pokles estrogenu po menopauze, vyšší věk, dlouhodobé tlačení při zácpě, přetrvávající kašel, těžké zvedání, nadváha a dřívější operace v pánvi, například hysterektomie. Některé ženy jsou k němu přirozeně náchylnější kvůli volnější pojivové tkáni.",
+      "deep": "Pokud vám prolaps nevadí, nemusíte potřebovat žádnou léčbu. Pokud ano, existuje několik možností a mnoho žen si dobře vystačí bez operace.\n\nCvičení svalů pánevního dna, ideálně vedené fyzioterapeutkou zaměřenou na pánevní dno, může zmírnit příznaky a někdy zabránit zhoršování prolapsu. Pomáhají i zdravé návyky: udržování zdravé hmotnosti, předcházení zácpě a tlačení, léčba dlouhodobého kašle, opatrné zvedání a nekouření. Po menopauze může lékař probrat vaginální estrogen, který tkáním pomáhá.\n\nPesar je měkká vyjímatelná pomůcka zavedená do pochvy, která orgány podepírá. Přizpůsobuje ho zdravotník a je oblíbenou volbou, i pro ženy, které se chtějí operaci vyhnout nebo ji odložit. U větších prolapsů nebo když jiné možnosti nezabraly, může operace tkáně opravit nebo podepřít. Lékař vám vysvětlí přínosy a rizika jednotlivých možností a ta správná závisí na vašich příznacích a plánech, včetně toho, zda chcete další děti.",
+      "when_to_see_doctor": "Stojí za to navštívit praktického lékaře nebo lékaře, pokud:\n\n- cítíte uzlík nebo výduť v pochvě či u jejího vchodu\n- máte pocit tíhy nebo tahu v pánvi\n- máte potíže s vyprázdněním močového měchýře či střeva, nebo vám uniká moč\n- je sex nepříjemný\n- jste nedávno rodila a pocit se nezlepšuje\n\nJe to běžné téma a můžete požádat o lékařku.",
+      "red_flags": "- Vyhledejte lékařskou pomoc bez odkladu, pokud **nemůžete močit, nemůžete na stolici nebo máte silnou bolest**.\n- Navštivte lékaře bez odkladu, pokud se výduť stane **bolavou, s vředem, krvácí nebo vypadá tmavě či změněné barvy**, nebo pokud máte **neobvyklé krvácení či výtok**."
+    },
+    "pelvic-ultrasound": {
+      "title": "Ultrazvuk pánve",
+      "aliases": [
+        "ultrazvuk pánve",
+        "vaginální ultrazvuk",
+        "ultrazvuk přes pochvu",
+        "gynekologický ultrazvuk",
+        "ultrazvuk dělohy",
+        "ultrazvuk vaječníků",
+        "UZ pánve"
+      ],
+      "glance": "Ultrazvuk pánve pomocí zvukových vln vytvoří obraz vaší dělohy a vaječníků. Většinou nebolí a nepoužívá žádné záření.",
+      "overview": "Ultrazvukové vyšetření používá vysokofrekvenční zvukové vlny, které neslyšíme, a vytváří z nich živý obraz na obrazovce. Ultrazvuk pánve zobrazuje dělohu, vaječníky a okolní oblast. Protože využívá zvuk, a ne rentgenové záření, nemá žádné radiační zatížení.\n\nLékař ho může doporučit při silné nebo bolestivé menstruaci, krvácení mezi menstruacemi, bolesti v pánvi nebo při hmatném útvaru. Může ukázat myomy, cysty na vaječnících, sliznici dělohy a typický vzhled vaječníků u onemocnění, jako je syndrom polycystických vaječníků. Používá se také, když se snažíte otěhotnět, a v časném těhotenství ke kontrole, kde těhotenství roste.\n\nExistují dva běžné způsoby. Při vyšetření přes břicho se na podbřišek nanese gel a po kůži se posouvá hladká sonda; předem můžete dostat pokyn vypít vodu, aby byl močový měchýř plný, což zlepší obraz. Při vaginálním vyšetření, nazývaném také vnitřní, se štíhlá sonda s čistým ochranným návlekem a lubrikačním gelem zavede kousek do pochvy, obvykle při prázdném močovém měchýři. Poskytuje bližší a ostřejší pohled na dělohu a vaječníky. Můžete mít jedno z nich, nebo obě.",
+      "deep": "Při vaginálním vyšetření se obvykle za zástěnou svléknete od pasu dolů a lehnete si na lehátko, přikrytá prostěradlem. Sonda je široká asi jako prst nebo o něco silnější. Mnoho žen cítí tlak nebo mírné nepohodlí, někdy je to nepříjemné, ale nemělo by to být ostře bolestivé. Celé vyšetření trvá zhruba 10 až 45 minut. Pokud máte alergii na latex, řekněte to, protože lze použít jiný návlek.\n\nMáte situaci pod kontrolou. Můžete požádat o doprovod, ať už o někoho blízkého, nebo o člena personálu, a pokud chcete, můžete požádat, aby vyšetření provedla žena. Můžete požádat, aby vám vyšetřující každý krok předem vysvětlil. Kdykoli můžete říct stop a vyšetření se zastaví. To je důležité zvlášť, pokud trpíte vaginismem, bolestí při sexu, máte za sebou traumatický zážitek nebo prostě cítíte úzkost. Některé ženy si sondu mohou zavést samy, pokud je to pro ně snazší, a je v pořádku o to požádat. Vyšetření se obvykle neprovádí při silném krvácení, pokud to lékař výslovně nepožaduje, ale pokud termín nemůžete přesunout, je v pořádku přijít i během menstruace.\n\nOsoba, která ultrazvuk provádí, vám nemusí hned dát úplné vysvětlení. Snímky často posuzuje specialista a výsledky putují k lékaři, který vyšetření objednal. Nález cysty nebo myomu je velmi častý a nemusí znamenat, že je něco špatně nebo že je třeba léčba. Ultrazvuk je jen jeden dílek skládačky a lékař ho spojí s vašimi příznaky a dalšími vyšetřeními.",
+      "when_to_see_doctor": "Stojí za to promluvit si s lékařem nebo praktickým lékařem, pokud:\n\n- máte menstruaci velmi silnou, velmi bolestivou nebo výrazně změněnou\n- krvácíte mezi menstruacemi, po sexu nebo po menopauze\n- máte přetrvávající bolest v pánvi nebo bolest při sexu\n- nahmatáte v podbřišku uzlík nebo otok\n- se už delší dobu snažíte otěhotnět bez úspěchu\n- se vyšetření obáváte a chcete si probrat možnosti",
+      "red_flags": "- Vyhledejte **neodkladnou** lékařskou pomoc, nebo volejte **{{emergency}}** či jeďte na pohotovost, pokud máte **náhlou silnou bolest v pánvi nebo podbřišku**, zvlášť s **mdlobou, závratí nebo bolestí vystřelující do ramene**, nebo pokud můžete být těhotná a máte **bolest na jedné straně nebo krvácení**. Může jít o mimoděložní těhotenství nebo prasklou či zkroucenou cystu a je třeba rychlé vyšetření."
     },
     "perimenopause": {
       "title": "Perimenopauza",
@@ -1835,6 +2032,24 @@
       "when_to_see_doctor": "- Pokud je test pozitivní, kontaktujte **porodní asistentku nebo praktického lékaře**, abyste mohla včas začít s těhotenskou (prenatální) péčí.\n- Pokud se vám menstruace opožďuje a testy jsou negativní, ale příznaky přetrvávají, vyplatí se zajít k praktickému lékaři a zjistit, co dalšího by za tím mohlo být.",
       "red_flags": null
     },
+    "sleep-and-your-cycle": {
+      "title": "Spánek a váš cyklus",
+      "aliases": [
+        "spánek",
+        "špatný spánek",
+        "nespavost",
+        "nemůžu spát",
+        "spánek a menstruace",
+        "nespavost před menstruací",
+        "noční pocení a spánek",
+        "únava před menstruací"
+      ],
+      "glance": "Váš spánek se může měnit s cyklem i s životním obdobím. Často pomáhají malé, stálé návyky a trvalý špatný spánek stojí za rozhovor s lékařem.",
+      "overview": "Mnoho žen si všímá, že v určitých dnech měsíce spí jinak. Ve dnech před menstruací je pro některé těžší usnout, častěji se budí nebo se přes den cítí neobvykle unavené. Spánek mohou během menstruace přerušovat také bolest, křeče a silné krvácení. Tyto změny často souvisejí s tím, jak hormony během cyklu stoupají a klesají, a obvykle se zmírní, jakmile menstruace začne.\n\nZáleží i na životním období. V perimenopauze, v letech před menopauzou, vás mohou probouzet návaly horka a noční pocení, a změny nálady či starosti pak ztěžují opětovné usnutí. Těhotenství i měsíce po porodu přinášejí své vlastní přerušované noci. Pokud se váš spánek změnil a nevíte proč, zapisování do deníku vedle cyklu vám může ukázat vzorec.\n\nŠpatný spánek není jen únava. Může ztížit zvládání nálady, soustředění, bolesti a stresu a skleslá nálada či úzkost mohou spánek zase zhoršovat. Péče o spánek je skutečnou součástí péče o zdraví.",
+      "deep": "Některé návyky mohou tělu pomoci se uklidnit. Chodit spát a vstávat přibližně ve stejnou dobu, i ve dnech volna, podporuje vaše vnitřní hodiny. Večerní zklidnění, například teplá koupel, jemné protažení nebo klidné čtení, dává tělu signál, že den končí. Ložnice, která je tmavá, tichá a chladná, obvykle spánku nejvíc vyhovuje, což může být zvlášť užitečné, pokud máte noční pocení, například s lehkým prodyšným ložním prádlem.\n\nPomoci může také omezit kofein odpoledne a večer, vyhnout se velkým jídlům a alkoholu těsně před spaním a poslední hodinu před spánkem nepoužívat obrazovky. Spánek podporuje i pravidelný pohyb přes den a trocha denního světla. Pokud dlouho ležíte vzhůru, může být lepší vstát a dělat něco klidného, dokud se vám nezačne chtít spát, než sledovat hodiny.\n\nPokud se zdá, že vaše problémy se spánkem souvisejí s cyklem, s návaly horka nebo se starostmi, které nemůžete odložit, může s vámi lékař probrat možnosti. Může se zeptat na cyklus, bolest, náladu a denní režim a navrhnout přístupy, které vám vyhovují.",
+      "when_to_see_doctor": "Stojí za to promluvit si s lékařem nebo praktickým lékařem, pokud:\n\n- potíže se spánkem trvají týdny či měsíce, nebo se stále vracejí\n- ovlivňují vaši náladu, práci, bezpečnost (například ospalost při řízení) nebo každodenní život\n- vás noční pocení nebo návaly horka pravidelně budí\n- velmi špatná předmenstruační nálada nebo bolest ničí váš spánek\n- hlasitě chrápete, budíte se s lapáním po dechu nebo se cítíte vyčerpaná i po celé noci\n- se cítíte velmi skleslá nebo úzkostná i jinak",
+      "red_flags": "- Vyhledejte neodkladnou pomoc, pokud špatný spánek doprovázejí **myšlenky na ublížení sobě nebo na ukončení života**: volejte **{{emergency}}** nebo krizovou linku hned teď.\n- Navštivte lékaře bez odkladu při **propocených nocích s nevysvětlitelným hubnutím, horečkou nebo novým uzlíkem**, protože je třeba je vyšetřit."
+    },
     "sleep-with-a-newborn": {
       "title": "Spánek s novorozencem",
       "aliases": [
@@ -1901,6 +2116,24 @@
       "deep": null,
       "when_to_see_doctor": "- Stalking oznamte **policii** a obraťte se na linku pomoci pro oběti násilí nebo pronásledování, kde vám poskytnou podporu a radu (v Itálii je linka **1522** určena pro násilí **i** stalking).\n- Uchovávání důkazů i vytvoření bezpečnostního plánu s pomocí specializované služby mohou mít opravdu velký význam.",
       "red_flags": "- Pokud se cítíte v **bezprostředním nebezpečí**, kontaktujte hned tísňové služby: **112** v EU (včetně Itálie), **999** ve Spojeném království, **911** v USA a Kanadě.\n- V Itálii vám linka **1522** – zdarma, 24 hodin denně, anonymní a vícejazyčná – může pomoci po telefonu nebo přes chat."
+    },
+    "sti-testing": {
+      "title": "Testování na pohlavně přenosné infekce",
+      "aliases": [
+        "test na pohlavní infekce",
+        "testy na STI",
+        "screening pohlavních nemocí",
+        "kontrola sexuálního zdraví",
+        "test na chlamydie",
+        "test na HIV",
+        "domácí test na STI",
+        "poradna sexuálního zdraví"
+      ],
+      "glance": "Testování na pohlavně přenosné infekce je rychlá a důvěrná kontrola: moč, výtěr nebo krev. Mnoho infekcí nemá příznaky, takže jedině test vám dá jistotu.",
+      "overview": "Pohlavně přenosné infekce jsou časté a mnohé z nich nezpůsobují vůbec žádné příznaky. Můžete jednu mít a cítit se úplně dobře a můžete ji nevědomky přenést dál. Jistotu dává jen testování a většinu těchto infekcí lze po nalezení snadno vyléčit nebo zvládat.\n\nTestování je rozumná, běžná součást péče o vaše zdraví, ne odsouzení. Stojí za zvážení, pokud máte nového partnera, více partnerů, partner byl s někým jiným, praskl vám kondom nebo jste ho nepoužili, nebo máte jakékoli příznaky, například neobvyklý výtok, pálení při močení, svědění, vředy, uzlíky, vyrážku či krvácení po sexu. Mnoho služeb doporučuje pravidelnou kontrolu, pokud je vám méně než 25 let a máte sexuální život, nebo když měníte partnery. Někteří se také testují před tím, než přestanou používat kondomy s dlouhodobým partnerem.\n\nTesty jsou jednoduché. Podle infekce můžete odevzdat vzorek moči, odebrat si výtěr sama nebo jej nechat odebrat sestře (z pochvy, krku nebo konečníku) či dát malý vzorek krve. Ne každý potřebuje všechny testy. Zdravotník se vás zeptá, jaký druh sexu jste měla, aby vybral ty správné. Ptá se všech, bez ohledu na pohlaví či orientaci, a není třeba se stydět.",
+      "deep": "Záleží na načasování. Po nakažení uplyne doba, nazývaná inkubační okno (okno diagnostické nejistoty), než ji test spolehlivě odhalí. U některých infekcí je to pár týdnů; u jiných, včetně HIV a syfilis, může být delší, až několik týdnů, nebo asi tři měsíce pro nejspolehlivější výsledek. Pokud se testujete krátce po sexu, na pracovišti vám řeknou, které testy jsou teď užitečné a zda některé později zopakovat. Pokud se po nedávném riziku obáváte, zejména HIV, zeptejte se na pracovišti na neodkladnou preventivní léčbu, kterou je třeba zahájit v krátké době po riziku, obvykle do 72 hodin. Dokud nebudete vyšetřená a případně léčená, používejte kondomy nebo dental dam (tenký latexový list pro orální sex), i při orálním sexu.\n\nPoradny sexuálního zdraví jsou podle země obvykle zdarma nebo levné a jsou důvěrné. Na mnoha místech nepotřebujete doporučení ani objednání, nemusíte uvádět skutečné jméno a vaše návštěva se nesdílí s praktickým lékařem, pokud o to nepožádáte. Často můžete požádat o ženu či muže. Otestovat vás může i váš obvyklý lékař. V mnoha oblastech jsou k dispozici domácí sady, které si objednáte, odeberete vzorek a pošlete do laboratoře, s výsledky přes zprávu, telefon nebo online. Jsou pohodlné a soukromé, i když sady nejsou vždy dostupné pro každou infekci, takže si ověřte, co zahrnují, a pečlivě dodržujte pokyny, aby byl vzorek použitelný.\n\nPokud test ukáže infekci, léčba závisí na tom, o jakou jde. Mnohé se vyléčí krátkou kúrou antibiotik, jiné, například herpes a HIV, se zvládají léky, které udržují příznaky a virus pod kontrolou. Je důležité říct o tom nedávným partnerům, aby se mohli otestovat také, a vyhnout se sexu, dokud vy i partneři neukončíte léčbu. Pokud je pro vás tento rozhovor těžký, pracoviště často umí partnery kontaktovat za vás, aniž by uvedlo vaše jméno. Screening děložního čípku je samostatné vyšetření a jiné pohlavně přenosné infekce neodhaluje.",
+      "when_to_see_doctor": "Zvažte návštěvu poradny sexuálního zdraví nebo lékaře, pokud:\n\n- máte jakékoli příznaky, například neobvyklý výtok, pálení při močení, svědění, vředy, puchýře, bradavice nebo vyrážku\n- krvácíte mezi menstruacemi nebo po sexu\n- vám partner řekne, že má pohlavně přenosnou infekci, nebo si myslíte, že jste mohla být vystavena nákaze\n- jste měla nechráněný sex, prasklý kondom nebo sex s novým partnerem\n- jste těhotná nebo těhotenství plánujete a nebyla jste testována\n- jste byla sexuálně napadena, ať už máte příznaky, nebo ne; služby vám pomohou ve vašem tempu a bez odsuzování",
+      "red_flags": "- Vyhledejte **neodkladnou** lékařskou pomoc, nebo volejte **{{emergency}}** či jeďte na pohotovost, pokud máte **silnou bolest podbřišku s horečkou**, **velmi silné nebo neobvyklé krvácení** nebo **náhlou silnou bolest či otok v oblasti genitálií**. Neléčené infekce dělohy a vejcovodů mohou způsobit trvalé následky, proto nečekejte.\n- Pokud jste mohla být v posledních dnech vystavena **HIV**, například nechráněným sexem nebo sexuálním napadením, kontaktujte pohotovost nebo službu sexuálního zdraví **okamžitě**, protože preventivní léčba nejlépe funguje, když se zahájí brzy."
     },
     "stillbirth": {
       "title": "Narození mrtvého dítěte",
@@ -2114,6 +2347,24 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "urinary-incontinence": {
+      "title": "Inkontinence moči",
+      "aliases": [
+        "inkontinence moči",
+        "unikání moči",
+        "únik moči",
+        "stresová inkontinence",
+        "urgentní inkontinence",
+        "hyperaktivní močový měchýř",
+        "únik moči při kašli a kýchnutí",
+        "pomočování"
+      ],
+      "glance": "Inkontinence moči znamená, že vám nechtěně uniká moč. Je velmi častá, zvlášť po těhotenství a kolem menopauzy, a dá se léčit.",
+      "overview": "Únik moči je něco, s čím mnoho žen tiše žije, ale je to časté a není třeba se stydět. Může jít od několika kapek při kašli až po náhlé naléhavé nutkání, které nelze udržet.\n\nDva nejčastější typy jsou stresová inkontinence, při které moč uniká, když stoupne tlak na močový měchýř, například při kašli, kýchání, smíchu, zvedání nebo cvičení, a urgentní inkontinence, kdy cítíte náhlé silné nutkání na močení a ne vždy stihnete dojít na toaletu. Některé ženy mají kombinaci obou.\n\nTěhotenství a vaginální porod mohou oslabit svaly pánevního dna, které podpírají močový měchýř, a pokles estrogenu kolem menopauzy může ztenčit tkáně a učinit měchýř dráždivějším. Roli může hrát také nadváha, dlouhodobá zácpa, přetrvávající kašel a výskyt v rodině. Únik moči je častý, ale není to jen nevyhnutelná součást stárnutí nebo mateřství.",
+      "deep": "Léčba obvykle začíná jednoduchými kroky bez operace a ty často udělají velký rozdíl. Hlavním postupem při stresových únicích je cvičení svalů pánevního dna, prováděné pravidelně a správně. Fyzioterapeutka zaměřená na pánevní dno vám může ověřit, že zatínáte správné svaly. Trénink močového měchýře, tedy postupné prodlužování intervalu mezi návštěvami toalety, pomáhá při naléhavém nutkání.\n\nPomoci mohou i každodenní návyky: udržování zdravé hmotnosti, omezení kofeinu a alkoholu, pokud nutkání zhoršují, nepít příliš málo (velmi koncentrovaná moč může močový měchýř dráždit), léčba zácpy a nechodit na toaletu „pro jistotu“ příliš často, protože tím se měchýř může naučit cítit plnost předčasně. Savé vložky mohou být užitečnou záložní jistotou, než na tom zapracujete.\n\nPokud to nestačí, může lékař hovořit o lécích, vaginálním estrogenu po menopauze nebo o výkonech a operacích při stresové či urgentní inkontinenci. Lékař vás často požádá, abyste si chvíli vedla krátký záznam o tom, co pijete a kdy močíte, což pomáhá určit typ.",
+      "when_to_see_doctor": "Stojí za to navštívit praktického lékaře nebo lékaře, pokud:\n\n- vám moč uniká pravidelně, nebo to ovlivňuje vaše sebevědomí, cvičení, spánek či společenský život\n- často potřebujete močit naléhavě nebo velmi často\n- vám začala unikat moč po porodu a nezlepšuje se to\n- máte pocit, že se močový měchýř nevyprázdní úplně\n- cvičení pánevního dna nepomohlo\n\nJe to docela běžné téma a léčba bývá účinná.",
+      "red_flags": "- Vyhledejte lékaře bez odkladu, pokud únik moči doprovází **bolest či pálení při močení, krev v moči, horečka nebo nová neschopnost vymočit se**.\n- Vyhledejte neodkladnou lékařskou pomoc, pokud máte **necitlivost mezi nohama nebo kolem konečníku, novou ztrátu kontroly nad močením či stolicí nebo bolest zad se slabostí nohou**."
+    },
     "vaginal-dryness": {
       "title": "Suchost pochvy",
       "aliases": [
@@ -2177,6 +2428,22 @@
       "deep": "Neexistuje jediné řešení a mnoho lidí kombinuje více přístupů. Lékař se zeptá na příznaky a může vyloučit infekce nebo kožní onemocnění, která by mohla způsobovat podobnou bolest. Péče často zahrnuje více než jeden typ specialisty.\n\nLékař může probrat například léky, které utišují nervovou bolest nebo oblast znecitlivují, fyzioterapii pánevního dna, vaginální trenažéry ve tvaru tamponu, které zmírňují nepohodlí, a psychologické terapie, jako je KBT nebo psychosexuální terapie, které pomáhají se stresem ze života s bolestí. Operace se používá zřídka a jen tehdy, když nepomohly jiné možnosti.\n\nNěkteré každodenní návyky mohou pomoci předejít podráždění: nosit měkké prodyšné spodní prádlo, vyhýbat se parfémovaným mýdlům a přípravkům, nevyplachovat pochvu zevnitř, nevkládat se do velmi horkých koupelí a dělat přestávky, pokud dlouho sedíte. Zápisky o tom, co bolest zlepšuje nebo zhoršuje, mohou pomoci vašemu lékaři.",
       "when_to_see_doctor": "Vyplatí se navštívit praktického lékaře, pokud:\n\n- máte bolest vulvy, pálení nebo bolestivost, která neodezní nebo se stále vrací\n- kvůli tomu je nepohodlné používat tampony, mít pohlavní styk, jezdit na kole nebo sedět\n- ovlivňuje to váš spánek, náladu nebo vztahy\n\nMůžete požádat o lékařku nebo o to, aby s vámi byl někdo další. Pokud po první návštěvě nemáte pocit, že jste byla vyslyšena, je v pořádku požádat o jiný názor nebo o odeslání ke specialistovi.",
       "red_flags": "- Vyhledejte lékaře brzy, pokud bolest vulvy doprovází **horečka, nové rány, puchýře, hmatná hrudka, neobvyklé krvácení** nebo výtok, nebo pokud je oblast náhle zarudlá a oteklá, protože to může ukazovat na něco, co vyžaduje jinou léčbu."
+    },
+    "womb-cancer": {
+      "title": "Rakovina dělohy (endometria)",
+      "aliases": [
+        "rakovina dělohy",
+        "karcinom endometria",
+        "nádor dělohy",
+        "rakovina děložní sliznice",
+        "krvácení po menopauze",
+        "postmenopauzální krvácení"
+      ],
+      "glance": "Rakovina dělohy se obvykle brzy projeví neobvyklým krvácením. Každé krvácení po menopauze je třeba nechat vyšetřit a často jde o něco jiného.",
+      "overview": "Rakovina dělohy, nazývaná také rakovina endometria, vzniká ve sliznici dělohy. Nejčastější je po menopauze, ale může postihnout i ženy, které jí ještě neprošly. Dobrou zprávou je, že obvykle způsobuje nápadné příznaky už na začátku, a proto se často zjistí v rané fázi.\n\nHlavním příznakem je krvácení nebo špinění z pochvy po menopauze, i když je malé a i když se objeví jen jednou. Před menopauzou může jít o krvácení mezi menstruacemi, o menstruaci silnější, než je u vás obvyklé, nebo o změnu poševního výtoku. Méně často se objeví bolest v podbřišku či pánvi, bolest při sexu nebo uzlík v pánvi.\n\nTyto příznaky jsou velmi časté a obvykle mají jiné příčiny, například ztenčení poševní sliznice po menopauze, polypy, myomy nebo hormonální změny. Přesto je nutné je vyšetřit, protože jiný způsob, jak to zjistit, neexistuje.",
+      "deep": "Sliznici dělohy ovlivňuje estrogen. Cokoli, co v čase vede k vyšším hladinám estrogenu, může zvýšit riziko, včetně nadváhy, žádného porodu, pozdní menopauzy, syndromu polycystických vaječníků a některých typů hormonální léčby. Dalšími faktory jsou cukrovka, výskyt rakoviny dělohy, vaječníků či střeva v rodině, zděděné onemocnění zvané Lynchův syndrom a některé dřívější způsoby léčby, například ozařování pánve nebo tamoxifen. Po hysterektomii, při které se odstraní děloha, riziko zaniká.\n\nK objasnění příznaků může lékař zajistit ultrazvuk pánve a odebrat malý vzorek sliznice dělohy k vyšetření pod mikroskopem. Obvykle se to provádí ambulantně. Rutinní screening rakoviny dělohy u žen bez příznaků neexistuje a screening děložního čípku ji nekontroluje.",
+      "when_to_see_doctor": "Navštivte lékaře nebo praktického lékaře, pokud:\n\n- máte jakékoli krvácení nebo špinění po menopauze\n- krvácíte mezi menstruacemi, nebo je vaše menstruace silnější, než je pro vás normální, zvlášť je-li vám přes 40 let nebo máte rizikové faktory\n- se změní váš poševní výtok a změna přetrvává\n- máte přetrvávající bolest v pánvi nebo novou bolest při sexu\n\nPokud užíváte hormonální léčbu a máte neočekávané krvácení, zmiňte to také.",
+      "red_flags": "- **Krvácení po menopauze, ať je jakkoli slabé nebo krátké, je třeba nechat vyšetřit, jakmile se objednáte.** Nečekejte, zda se vrátí.\n- Vyhledejte neodkladnou pomoc při silném krvácení, které rychle promáčí vložky, nebo při krvácení se závratí či mdlobou."
     }
   },
   "categories": {

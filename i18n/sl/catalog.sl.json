@@ -103,6 +103,25 @@
       "when_to_see_doctor": "- **Takoj, ko ugotovite, da ste noseči**, se obrnite na **babico ali osebnega zdravnika**, da se bo vaša oskrba lahko začela zgodaj – po možnosti pravočasno za prvi pregled, ki naj bi bil opravljen pred približno 10. do 12. tednom.\n- Poskusite se udeležiti **vseh** predporodnih pregledov, tudi če se počutite popolnoma zdravi – več pregledov je namreč namenjenih zgodnjemu odkrivanju težav, ki še ne povzročajo simptomov.",
       "red_flags": null
     },
+    "anxiety-and-depression": {
+      "title": "Tesnoba in depresija",
+      "aliases": [
+        "tesnoba",
+        "depresija",
+        "slabo razpoloženje",
+        "potrtost",
+        "panika",
+        "stalna zaskrbljenost",
+        "duševno zdravje",
+        "žalost pred menstruacijo",
+        "hormoni in razpoloženje"
+      ],
+      "glance": "Tesnoba in depresija sta pogosti, resnični in ozdravljivi. Hormonske spremembe lahko imajo vlogo, iskanje pomoči pa je močan korak.",
+      "overview": "Tesnoba je več kot običajna živčnost, ki jo občutijo vsi. Lahko pomeni skrb, ki je ne morete izklopiti, občutek napetosti in nemira, razbijanje srca, težave s spanjem in težko zbranost. Depresija je več kot slab dan. Lahko pomeni potrto ali prazno razpoloženje, ki traja tedne, izgubo zanimanja za stvari, ki vam sicer ugajajo, utrujenost, brezupnost ali krivdo ter spremembe spanja ali apetita. Pogosto se pojavita skupaj.\n\nPri nekaterih ženskah lahko vlogo igrajo hormoni in življenjska obdobja. Razpoloženje lahko upade v dneh pred menstruacijo, pri nekaterih pa so te spremembe hude, kot pri PMDD. Nosečnost in meseci po porodu so obdobje, ko sta tesnoba in depresija pogosti. Tudi perimenopavza, leta pred koncem menstruacij, lahko prinese slabo razpoloženje, tesnobo in slabši spanec. Hormoni so le en del, poleg stresa, preteklih izkušenj, zdravja, odnosov in družinske zgodovine, nič od tega pa ni znak šibkosti.\n\nNi vam treba kljubovati sami. Beleženje razpoloženja skupaj s ciklom lahko vam in zdravniku pomaga videti, ali vaši slabi dnevi sledijo vzorcu.",
+      "deep": "Podpora deluje in poti je več. Pogovorne terapije, kot je kognitivno-vedenjska terapija, mnogim pomagajo razumeti in premakniti tesnobne ali potrte misli. Pomagajo lahko tudi pogovor z osebo, ki ji zaupate, vključitev v skupino za vzajemno podporo, bivanje na prostem, gibanje, ki vam je všeč, reden spanec in redno prehranjevanje. Pri nekaterih se lahko zdravnik kot del načrta pogovori tudi o zdravilih. Gre za pogovor z zdravnikom, ki lahko razloži možnosti in kaj vam ustreza.\n\nProsti za pomoč je lahko težko. Začnete lahko s preprostim stavkom: »Že nekaj tednov se ne počutim kot jaz in rada bi se pogovorila o tem.« Pomaga lahko, če si zapišete, kako ste se počutili, kako dolgo in kako to vpliva na spanec, delo in odnose. S seboj lahko pripeljete nekoga. Če prvi pogovor ni prav, je povsem v redu poskusiti znova ali prositi za drugo osebo.\n\nČe se kdo, ki ga imate radi, bori, je dober začetek, da ga poslušate brez obsojanja in ga nežno spodbudite, naj obišče zdravnika.",
+      "when_to_see_doctor": "Priporočljivo je, da se posvetujete z zdravnikom ali babico, če:\n\n- slabo razpoloženje, skrb ali strah trajajo več kot dva tedna\n- ovirajo delo, študij, odnose ali skrb zase\n- se vaše razpoloženje pred vsako menstruacijo močno spremeni\n- ste potrti ali tesnobni med nosečnostjo ali po porodu\n- si pomagate z alkoholom ali drugimi snovmi\n- niste prepričani, ali je to, kar čutite, »dovolj«, da bi vprašali. Je.",
+      "red_flags": "- Če imate **misli o končanju življenja ali samopoškodovanju** ali čutite, da bi bilo drugim brez vas bolje, poiščite pomoč **takoj**: pokličite **{{emergency}}**, pojdite v najbližji urgentni center ali pokličite krizno telefonsko linijo. Če lahko, povejte nekomu v bližini, da niste sami.\n- Če imate **misli, da bi poškodovali svojega otroka**, slišite ali vidite stvari, ki jih drugi ne, ali ste zelo zmedeni ali izgubljeni v stiku z resničnostjo, takoj poiščite nujno zdravniško pomoč."
+    },
     "baby-blues": {
       "title": "Poporodna otožnost (baby blues)",
       "aliases": [
@@ -589,6 +608,26 @@
       "when_to_see_doctor": "- Kmalu poiščite zdravniški nasvet, če menite, da so vam nekaj primešali, tudi če se počutite bolje.\n- Čim prej vprašajte po testu urina ali krvi in po oskrbi za primer, da ste bili morda spolno napadeni.\n- Obiščite zdravnika ali medicinsko sestro, če imate luknje v spominu in vas skrbi, kaj se je zgodilo, ali zaradi poškodb, okužbe ali nosečnosti.",
       "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Huda zaspanost, nezmožnost zbuditve ali počasno ali težko dihanje zahtevajo nujno pomoč.\n- Krči, bolečina v prsih ali zelo hiter srčni utrip.\n- Prijateljice, ki omedleva ali ne more hoditi, nikoli ne pustite same.\n- Menite, da ste bili napadeni, ko ste bili omamljeni."
     },
+    "eating-disorders": {
+      "title": "Motnje hranjenja",
+      "aliases": [
+        "motnje hranjenja",
+        "anoreksija",
+        "bulimija",
+        "kompulzivno prenajedanje",
+        "ARFID",
+        "moteno hranjenje",
+        "omejevanje hrane",
+        "izbruhavanje",
+        "težave s hrano",
+        "izguba menstruacije zaradi premalo hrane"
+      ],
+      "glance": "Motnje hranjenja so resne, a ozdravljive težave z duševnim zdravjem, ne izbira ali obdobje. Okrevanje je mogoče, pomoč je na voljo.",
+      "overview": "Motnja hranjenja je duševna težava, pri kateri postane vaš odnos do hrane, prehranjevanja in telesa boleč in težko obvladljiv. Prizadene lahko vsakogar, v vsaki starosti, ne glede na spol, postavo ali ozadje. Ne gre za domišljavost in nikoli ni ničja krivda.\n\nObstaja več vrst. Pri anoreksiji oseba je veliko manj, kot ga telo potrebuje, pogosto z močnim strahom pred pridobivanjem teže. Pri bulimiji se izmenjujejo obdobja prenajedanja in poskusi, da bi to izničili, na primer s siljenjem k bruhanju, odvajali ali pretirano telesno vadbo. Pri motnji kompulzivnega prenajedanja oseba ponavljajoče zaužije velike količine hrane, pogosto z občutkom izgube nadzora in sramom po tem. ARFID, izogibajoča se in omejujoča motnja vnosa hrane, pomeni uživanje zelo omejenega nabora ali količine hrane zaradi stvari, kot so tekstura, strah pred zadušitvijo ali pomanjkanje zanimanja, ne pa zaradi podobe telesa. Obstajajo tudi drugi vzorci, ki se ne ujemajo z nobenim imenom, in so prav tako resnični.\n\nZnaki lahko vključujejo izpuščanje obrokov ali izogibanje hranjenju v družbi, močno skrb za obliko telesa, nenehno preverjanje telesa, skrivno prehranjevanje, odhod na stranišče takoj po jedi, velike spremembe razpoloženja, občutek mraza ali utrujenosti in umikanje od prijateljev. Vsi nimajo vseh znakov in mnogi navzven izgledajo dobro.",
+      "deep": "Kadar telo ne dobi dovolj goriva, se zaščiti tako, da upočasni stvari, brez katerih lahko preživi, vključno z menstruacijo. Menstruacije lahko postanejo neredne ali povsem izostanejo. To je odziv telesa na nizko razpoložljivost energije in je pomembno, ker lahko isti nizki estrogen, ki ustavi menstruacijo, sčasoma oslabi kosti. Izostanek menstruacije je zato vredno vzeti resno, tudi če se počutite dobro. Menstruacija se običajno vrne, ko je telo spet nahranjeno, čeprav lahko to traja.\n\nOkrevanje je mogoče in prej ko oseba dobi podporo, boljši so običajno obeti. Zdravljenje je običajno pogovorna terapija pri specialistih, pogosto skupaj s podporo zdravnika in včasih dietetika, vanjo pa so lahko vključeni tudi družina ali prijatelji. Mnogi popolnoma okrevajo.\n\nČe vas skrbi zase, lahko začnete tako, da poveste eni osebi, ki ji zaupate, ali zdravniku rečete: »Imam težave s hrano in rada bi pomoč.« Ni vam treba biti »dovolj bolni«, da bi prosili. Če vas skrbi za koga drugega, izberite miren, zaseben trenutek, z naklonjenostjo in brez očitanja povejte, kaj ste opazili, izogibajte se komentarjem o njegovem telesu ali o tem, kaj je, in poslušajte. Spodbudite ga, naj obišče zdravnika, in mu nežno še naprej nudite podporo.",
+      "when_to_see_doctor": "Priporočljivo je, da se posvetujete z zdravnikom, če:\n\n- hrana, prehranjevanje ali oblika vašega telesa zavzemajo velik del vaših misli ali povzročajo stisko\n- omejujete hrano, se prenajedate, izbruhavate ali pretirano telovadite, da bi nadzorovali, kako se počutite ali kako izgledate\n- so vaše menstruacije postale neredne ali so prenehale\n- se večino časa počutite šibko, vrtoglavo, vas zebe ali ste zelo utrujeni\n- vas skrbi za koga blizu in želite vedeti, kako pomagati",
+      "red_flags": "- Poiščite **nujno zdravniško pomoč** (pokličite **{{emergency}}** ali pojdite v urgentni center), če vi ali oseba, ki vam je mar zanjo, **omedli, ima bolečino v prsih, zelo počasen, hiter ali neraven srčni utrip**, težko diha, je zmedena ali ne more stati.\n- Če obstajajo **misli o končanju življenja ali samopoškodovanju**, poiščite pomoč **takoj**: pokličite **{{emergency}}** ali krizno telefonsko linijo in ne ostanite sami."
+    },
     "economic-abuse": {
       "title": "Ekonomsko nasilje",
       "aliases": [
@@ -957,6 +996,62 @@
       "when_to_see_doctor": "Obrnite se na osebnega zdravnika, če:\n\n- močne menstruacije vplivajo na vaše vsakdanje življenje\n- močno krvavite mnogo ur ali menstruacija traja dolgo\n- imate tudi hude menstrualne bolečine ali bolečine med spolnim odnosom, pri uriniranju ali odvajanju blata\n- krvavite med menstruacijami ali po spolnem odnosu\n- se pogosto počutite utrujeni ali zadihani (to je lahko znak pomanjkanja železa)\n\nOsebni zdravnik lahko poišče vzrok in se z vami pogovori o tem, kaj bi lahko pomagalo.",
       "red_flags": "- Poiščite **nujno** zdravniško pomoč – obrnite se na zdravnika ali **dežurno službo**, v hujših primerih pa pokličite **{{emergency}}** ali pojdite v urgentni center –, če **krvavite tako močno, da vsako uro popolnoma prepojite vložek ali več, in to nekaj ur zapored**, ali če **imate občutek, da boste omedleli, se vam vrti ali ste zadihani**. To so lahko znaki, da izgubljate preveč krvi."
     },
+    "high-prolactin": {
+      "title": "Povišan prolaktin (hiperprolaktinemija)",
+      "aliases": [
+        "povišan prolaktin",
+        "hiperprolaktinemija",
+        "visok prolaktin",
+        "prolaktinom",
+        "mleko iz dojk, ko ne dojite",
+        "galaktoreja"
+      ],
+      "glance": "Prolaktin je hormon, ki skrbi za nastajanje materinega mleka. Višje ravni zunaj nosečnosti lahko motijo menstruacije, običajno pa je ozdravljivo.",
+      "overview": "Prolaktin izloča hipofiza, majhna žleza na dnu možganov. Ravni se naravno dvignejo v nosečnosti in med dojenjem. Za kratek čas se lahko povišajo tudi zaradi stresa, telesne vadbe, spanja ali draženja bradavic. Visoke ravni ob drugih časih imenujemo hiperprolaktinemija.\n\nPrevelika količina prolaktina lahko moti hormone, ki sprožijo ovulacijo. Pri ženskah se to pogosto pokaže kot neredne ali izostale menstruacije, težave z zanositvijo, zmanjšana spolna želja ali suhost nožnice. Nekatere ženske opazijo tudi iztekanje mlečne tekočine iz dojk, ko niso noseče in ne dojijo, kar imenujemo galaktoreja. Druge nimajo nobenih simptomov in težavo odkrijejo po naključju.\n\nČe je vzrok večja zrastlina v hipofizi, lahko dobite tudi glavobole ali spremembe vida.",
+      "deep": "Možnih vzrokov je več. Najprej je treba izključiti nosečnost. Drugi so zdravila, na primer nekatera, ki se uporabljajo za duševno zdravje, slabost, visok krvni tlak ali bolečino, premalo delujoča ščitnica, težave z ledvicami ali jetri ter majhna, nerakava zrastlina na hipofizi, imenovana prolaktinom. Včasih vzroka ne najdejo.\n\nZdravnik bo običajno začel s krvno preiskavo prolaktina, pogosto skupaj s testom nosečnosti in pregledom ščitnice. Ker lahko stres in nedavna telesna vadba prolaktin za kratek čas zvišata, preiskavo lahko ponovijo. Če raven ostane visoka brez jasnega vzroka, lahko uredijo MRI hipofize. Nobenega predpisanega zdravila ne prenehajte jemati sami; če menite, da je lahko vzrok, se pogovorite z zdravnikom, ki ga je predpisal.\n\nZdravljenje je odvisno od vzroka. Če je kriv zdravilo, ga lahko zdravnik pregleda. Premalo delujočo ščitnico zdravijo posebej. Pri prolaktinomu zdravniki pogosto uporabijo zdravilo, ki zniža prolaktin in običajno skrči zrastlino, operacija pa je rezervirana za primere, ki se ne odzovejo. Pri mnogih ženskah se po zdravljenju vrneta menstruacija in plodnost. Če ostane več let neozdravljen, lahko nizek estrogen vpliva na trdnost kosti, kar je en od razlogov, da je pregled smiseln.",
+      "when_to_see_doctor": "Obiščite zdravnika, če:\n\n- so vaše menstruacije postale neredne ali so prenehale in niste noseči ali v menopavzi\n- vam iz bradavic izteka mlečna tekočina, ko niste noseči in ne dojite\n- težko zanosite\n- imate dolgotrajen glavobol skupaj s katerim od zgornjih znakov",
+      "red_flags": "- Poiščite nujno zdravniško pomoč ob **nenadnem hudem glavobolu ali nenadnih spremembah vida**, zlasti če so vam povedali, da imate zrastlino na hipofizi.\n- Krvav iztok ali iztok iz ene same bradavice ali nova bulica v dojki je treba hitro pregledati."
+    },
+    "hormone-blood-tests": {
+      "title": "Hormonske krvne preiskave in menstruacija",
+      "aliases": [
+        "hormonski test",
+        "krvni test hormonov",
+        "test plodnosti",
+        "test FSH",
+        "progesteron 21. dan",
+        "test AMH",
+        "test ščitnice",
+        "TSH",
+        "prolaktin",
+        "feritin",
+        "estradiol",
+        "testosteron",
+        "test jajčne rezerve"
+      ],
+      "glance": "S krvnimi preiskavami lahko izmerijo hormone in sorodne kazalnike, kar pomaga pojasniti neredne menstruacije ali težave z zanositvijo. Pomembno je, kdaj v ciklu odvzamejo kri.",
+      "overview": "Kadar so menstruacije neredne, jih ni, so zelo obilne ali nosečnost ne nastopi, vam lahko zdravnik predlaga krvne preiskave. Majhen vzorec krvi vam odvzamejo iz žile na roki, običajno v ambulanti ali laboratoriju. Traja minuto ali dve, izvidi pa prispejo čez nekaj dni ali kasneje.\n\nKatere preiskave izbere zdravnik, je odvisno od vaših simptomov. Pogoste so FSH in LH, hormona, ki ju izloča možgani in spodbujata jajčnike; estradiol (oblika estrogena); progesteron, ki se poviša po ovulaciji; prolaktin, hormon, ki lahko, kadar je povišan, moti menstruacije; ščitnični hormoni, kot je TSH, ker lahko prekomerno ali premalo delujoča ščitnica spremeni cikel; AMH, ki približno pokaže, koliko jajčec je še ostalo; testosteron in sorodni kazalniki, ki jih preverjajo ob sumu na sindrom policističnih jajčnikov; in feritin, ki pri obilnih menstruacijah pokaže zaloge železa.\n\nHormoni se čez cikel dvigajo in padajo, zato lahko čas odvzema krvi spremeni izvid. Test, opravljen na napačen dan, je lahko videti nenormalen, čeprav je vse v redu.",
+      "deep": "Čas odvzema je pogosto podan kot dan cikla, pri čemer prvi dan polne menstruacije štejete za prvi dan. FSH, LH in estradiol običajno preverjajo zgodaj v ciklu, v prvih dneh menstruacije. Progesteron običajno preverjajo približno teden dni pred pričakovano naslednjo menstruacijo, pri 28-dnevnem ciklu okoli 21. dne, da vidijo, ali je prišlo do ovulacije. Če je vaš cikel krajši, daljši ali neredno, bo ta dan drugačen, zdravnik pa vam bo povedal, kdaj naj pridete, včasih tudi, da test ponovite. Beleženje cikla v aplikaciji lahko vam in zdravniku pomaga izbrati pravi dan. Ščitnica, prolaktin, AMH, testosteron in feritin so običajno manj odvisni od dneva cikla, čeprav vam lahko zdravnik kljub temu določi priporočen čas.\n\nZdravila lahko spremenijo izvide. Hormonska kontracepcija, vključno s tabletami, obližem, obročkom, vsadkom in nekaterimi vložki, običajno izklopi naravni vzorec, zato nekaterih od teh preiskav med uporabo ni mogoče pravilno razbrati. Zaradi preiskave ne prenehajte sami z uporabo kontracepcije; zdravnika vprašajte, kako ravnati.\n\nNoben posamezen hormonski izvid ni diagnoza. Izvide berejo skupaj z vašimi simptomi, starostjo, pregledom in včasih ultrazvokom. AMH na primer pomaga oceniti zalogo jajčec, vendar sam ne napove, ali boste zanosili. Običajen izvid lahko spremljajo simptomi, ki zahtevajo pozornost, izvid, ki je nekoliko izven običajnega območja, pa pogosto ni težava. V perimenopavzi se ravni hormonov lahko iz dneva v dan spreminjajo, zato ena preiskava pogosto ne more potrditi perimenopavze; več povedo simptomi. Če je kaj nenavadno, lahko zdravnik preiskavo ponovi ali doda novo, preden naredi zaključke.",
+      "when_to_see_doctor": "Priporočljivo je, da obiščete zdravnika, ki bo presodil, katere preiskave so smiselne, če:\n\n- so vaše menstruacije postale neredne ali jih ni že tri mesece ali več in niste noseči\n- imate zelo obilne menstruacije ali ste utrujeni, vrti se vam ali težko dihate\n- imate znake, kot so čezmerna dlakavost na obrazu ali telesu, akne ali redčenje las, skupaj z nerednimi menstruacijami\n- imate mlečen iztok iz bradavic, ko ne dojite\n- že eno leto poskušate zanositi, pa vam ne uspeva, oziroma pol leta, če ste stari 35 let ali več\n- imate simptome, ki bi lahko bili povezani s ščitnico, na primer nenavadno utrujenost, spremembo telesne teže, občutek velike vročine ali mraza ali razbijanje srca\n- ste mlajši od 40 let in se vam menstruacije prenehajo ali imate vročinske oblive",
+      "red_flags": "- Hormonska preiskava nikoli ni prava pot v nujnem primeru. **Nujno** poiščite pomoč ali pokličite **{{emergency}}**, če imate **zelo močno krvavitev, ki v nekaj urah vsako uro prepoji vložek**, **hudo bolečino v spodnjem delu trebuha** ali **omedlevico**, ali če ste morda noseči in imate **bolečino ali krvavitev na eni strani**."
+    },
+    "hormone-therapy-menopause": {
+      "title": "Hormonsko zdravljenje v menopavzi (HNZ)",
+      "aliases": [
+        "HNZ",
+        "hormonsko nadomestno zdravljenje",
+        "hormonsko zdravljenje",
+        "hormonsko zdravljenje v menopavzi",
+        "estrogenski obliži",
+        "vaginalni estrogen",
+        "hormoni v menopavzi"
+      ],
+      "glance": "HNZ nadomesti hormone, ki padejo v menopavzi. Lahko omili simptome in varuje kosti; tveganja so odvisna od vrste, starosti in zdravja.",
+      "overview": "V perimenopavzi in menopavzi jajčniki izločajo manj estrogena, kar lahko povzroči vročinske oblive, nočno potenje, slab spanec, slabo razpoloženje, suhost nožnice in težave s sečili. Hormonsko zdravljenje, znano kot HNZ, nadomesti del tega estrogena. Če še imate maternico, dobite tudi progestogen, ki ščiti sluznico maternice. Če vam je bila maternica odstranjena, običajno zadošča samo estrogen.\n\nNa voljo je v več oblikah: tablete, obliži na koži, geli in pršila ter vaginalni estrogen v nizkem odmerku v obliki kreme, tablet ali obročka, ki zdravi predvsem lokalne težave, kot sta suhost in občutljivost. Prava vrsta je odvisna od vaših simptomov, od tega, ali imate še menstruacije, ali imate maternico, in od vaše zdravstvene zgodovine.\n\nHNZ je zelo učinkovito pri vročinskih oblivih in nočnem potenju, pogosto pa pomaga tudi pri razpoloženju, spanju in težavah z nožnico. Pomaga tudi ohranjati trdnost kosti in zmanjša možnost osteoporoze. Ni obvezno in je osebna izbira, ne nujnost.",
+      "deep": "Slika tveganj ni ena sama številka, odvisna je od vrste HNZ, vaše starosti in od tega, kako dolgo ga jemljete. Kot pojasnjuje angleška zdravstvena služba NHS, koristi pri večini zdravih žensk, mlajših od 60 let, z moteče simptome verjetno odtehtajo tveganja.\n\nKombinirano HNZ (estrogen s progestogenom) je povezano z majhnim povečanjem tveganja za raka dojk, ki se z daljšo uporabo povečuje in po prenehanju upada. Samo estrogensko HNZ prinaša malo ali nič dodatnega tveganja za raka dojk. Tablete HNZ rahlo povečajo tveganje za krvne strdke in možgansko kap, obliži, geli in pršila pa očitno ne, zato so oblike za kožo pogosto izbrane pri ženskah z večjim tveganjem za strdke. Vaginalni estrogen deluje večinoma lokalno in ga na splošno štejejo za nizko tvegano.\n\nHNZ morda ni primeren, če ste imeli raka dojk, imate nepojasnjeno krvavitev iz nožnice, ste imeli krvne strdke ali določene težave z jetri ali ste zanje močno ogroženi. Zdravnik bo pregledal vašo zgodovino. Nenačrtovana krvavitev v prvih mesecih je pogosta in pogosto mine.\n\nČe hormonov ne želite ali ne smete jemati, so na voljo druge možnosti: kognitivno-vedenjska terapija, nekatera nehormonska zdravila na recept za vročinske oblive, vlažilci in lubrikanti za nožnico ter zdrave navade, kot so redna telesna vadba, dober spanec in opustitev kajenja. Zeliščni pripravki imajo malo dokazov in lahko vplivajo na druga zdravila.\n\nHNZ ni nekaj, kar bi enkrat nastavili in pozabili. Pregled pri zdravniku približno enkrat na leto pomaga preveriti, ali vam še ustreza, ali naj se vrsta prilagodi in kdaj bi ga morda želeli opustiti.",
+      "when_to_see_doctor": "Obisk pri zdravniku je smiseln, če:\n\n- simptomi menopavze vplivajo na vaš spanec, razpoloženje, delo ali odnose in se želite pogovoriti o HNZ\n- ste mlajši od 45 let in so vam menstruacije prenehale ali postale zelo neredne\n- že jemljete HNZ in imate stranske učinke, krvavitev, ki ne mine, ali ga želite zamenjati ali opustiti\n- ste imeli raka dojk, krvne strdke ali druga stanja in želite vedeti, kaj je pravo za vas",
+      "red_flags": "- Poiščite nujno zdravniško pomoč, če imate **nenadno bolečino v prsih, težko dihanje, boleče otečeno nogo ali znake možganske kapi** (kot so povešen obraz, oslabelost roke ali zamegljen govor), ne glede na to, ali jemljete HNZ.\n- **Takoj** obiščite zdravnika, če opazite **bulico v dojki ali spremembo kože ali obilno, dolgotrajno ali novo krvavitev iz nožnice** po tem, ko so vam menstruacije prenehale."
+    },
     "hpv": {
       "title": "HPV (humani papilomavirus)",
       "aliases": [
@@ -1036,6 +1131,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lichen-sclerosus": {
+      "title": "Lichen sclerosus",
+      "aliases": [
+        "lichen sclerosus",
+        "lichen sclerosus vulve",
+        "beli madeži na vulvi",
+        "srbeča vulva",
+        "srbenje vulve",
+        "kožna bolezen vulve"
+      ],
+      "glance": "Lichen sclerosus je dolgotrajna kožna bolezen, ki povzroča srbeče, boleče bele lise na vulvi. Ni okužba in ni nalezljiva, zdravljenje pa pomaga.",
+      "overview": "Lichen sclerosus je kožna bolezen, ki najpogosteje prizadene kožo okoli vulve in zadnjika. Koža je lahko videti bela, tanka, gladka ali nagubana, lahko srbi, boli, se zlahka poškoduje ali je nagnjena k majhnim razpokam in krvavitvam. Pojavi se lahko v vsaki starosti, tudi pri otrocih, najpogostejši pa je po menopavzi.\n\nNihče natančno ne ve, kaj ga povzroča. Morda je povezan z odzivom imunskega sistema proti koži. Jasno je, da ni okužba, da ga ni mogoče prenesti na partnerja in da nima nobene zveze s slabo higieno.\n\nKer je lahko videti in se občutiti kot kandidoza ali druge kožne težave, se zlahka mesece zdravi napačno stanje. Pomembna sta zdravnikova diagnoza in zdravljenje, saj lahko neozdravljen lichen sclerosus sčasoma povzroči brazgotine, ki spremenijo obliko vulve in naredijo spolnost, uriniranje ali odvajanje blata boleče.",
+      "deep": "Trenutno ozdravitve ni, vendar zdravljenje pri večini žensk dobro deluje. Običajni prvi korak je močno predpisano steroidno mazilo, ki ga redno uporabljate določen čas, nato pa vam lahko zdravnik predlaga milejšo kremo, s katero stanje ostane mirno. Pomembno je, da jih uporabljate natanko tako, kot vam razloži zdravnik ali farmacevt. Nekatere ženske napotijo k specialistu za kožo ali ginekologu, včasih pa za potrditev diagnoze odvzamejo majhen vzorec kože (biopsijo).\n\nSimptome lahko ublaži vsakodnevna nega: umivanje z izdelkom brez mila ali z emolientom, popivanje namesto drgnjenja, nošenje ohlapnega, mehkega spodnjega perila, uporaba zaščitnega mazila, uporaba lubrikanta pri spolnosti in poskus, da se ne praskate. Pomaga lahko tudi opustitev kajenja.\n\nObstaja majhno dolgoročno tveganje: lichen sclerosus nekoliko poveča možnost kožnega raka vulve. Tveganje je nizko in večina žensk raka nikoli ne dobi, vendar so zato redni pregledi pomembni. Če se naučite, kako vaša vulva običajno izgleda in kako se počuti, lažje zgodaj opazite spremembe.",
+      "when_to_see_doctor": "Obisk pri zdravniku je smiseln, če:\n\n- imate srbenje, bolečino ali bele ali bledeče lise na vulvi ali okoli zadnjika, ki ne izginejo\n- ste bili že večkrat zdravljeni zaradi kandidoze in ni pomagalo\n- so spolnost, uriniranje ali odvajanje blata postali boleči ali se koža trga ali zlahka krvavi\n- imate postavljeno diagnozo in zdravljenje ne nadzoruje simptomov\n- opazite, da se oblika ali koža vulve spreminja\n\nČe imate postavljeno diagnozo, hodite na kontrolne preglede, tudi ko se počutite dobro.",
+      "red_flags": "- **Takoj** obiščite zdravnika, če opazite **novo bulico, rano ali razjedo, ki se ne celi, odebeljeno ali dvignjeno kožo ali krvavitev, ki ni posledica razpoke ali menstruacije**. Večina takšnih sprememb ima manj resen vzrok, vendar jih je treba vedno pregledati."
+    },
     "listening-and-support": {
       "title": "Poslušanje in čustvena podpora",
       "aliases": [
@@ -1077,6 +1188,22 @@
       "deep": "Lutealna faza je po trajanju ponavadi nekoliko bolj stabilna kot prva polovica ciklusa in pogosto traja približno dva tedna, čeprav so med posameznicami normalna odstopanja. Ker je njen konec povezan s padcem ravni progesterona, je prihod menstruacije dejansko vidni znak, da so se ravni hormonov znižale. Če spremljate, kako se počutite med lutealno fazo, vam bo lažje razlikovati med vzorci, ki so vam znani, in tistimi, ki so novi ali o katerih se splača pogovoriti z zdravnikom.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mammogram": {
+      "title": "Presejalni pregled dojk (mamografija)",
+      "aliases": [
+        "mamografija",
+        "mamogram",
+        "presejanje dojk",
+        "rentgen dojk",
+        "presejanje za raka dojk",
+        "mamo"
+      ],
+      "glance": "Mamografija je rentgensko slikanje dojk z majhnim odmerkom sevanja. Presejanje želi odkriti raka dojk zgodaj, preden bi karkoli videli ali otipali.",
+      "overview": "Presejalni pregled dojk uporablja rentgenske slike dojk, imenovane mamogrami, da poišče spremembe, ki so premajhne za otip. Ponujajo ga ženskam brez težav z dojkami kot redni pregled, z namenom, da bi morebitnega raka odkrili zgodaj, ko ga je lažje zdraviti.\n\nKdo je povabljen in kako pogosto, je odvisno od tega, kje živite. V mnogih državah presejanje ponujajo vsako do tretje leto, običajno od starosti med 40 in 50 let do poznih šestdesetih ali sedemdesetih let. Nekatere države povabilo pošljejo samodejno, drugje se naročite sami. Če imate večje tveganje, na primer zaradi izrazite družinske obremenjenosti, vam lahko zdravnik predlaga, da začnete prej ali opravite dodatne preiskave. Vedno se sami odločite, ali boste šli.\n\nPregled je kratek, običajno traja manj kot pol ure, samo slikanje pa le nekaj minut. Do pasu se slečete v zasebnosti. Usposobljen radiološki inženir, pogosto ženska, položi vsako dojko na aparat in jo za nekaj sekund nežno stisne med dve plošči, medtem ko nastane slika. Večina žensk to občuti kot neprijetno, nekatere kot boleče, vendar ne traja dolgo. Povejte, če boli, in kadar koli prosite, naj nehajo.",
+      "deep": "Posebne priprave niso potrebne. Dvodelno oblačilo je lažje kot obleka. Nekatere službe prosijo, naj na dan pregleda ne uporabljate dezodoranta, antiperspiranta ali pudra, ker se lahko vidijo na sliki. Če vas je prejšnja mamografija bolela, če ste živčni, če imate vsadke, steznik ali težave s stanjem, je dobro, da osebju to poveste vnaprej, da se lahko prilagodi.\n\nRezultati običajno prispejo v dveh tednih, pogosto po pošti. Večini žensk sporočijo, da ni bilo opaziti ničesar zaskrbljujočega. Včasih vas prosijo, da pridete še na dodatne slike, ultrazvok ali odvzem majhnega vzorca, ker prva slika ni bila dovolj jasna ali je pokazala nekaj, kar je treba pogledati natančneje. Ponovni klic je pogost in večina žensk, ki jih pokličejo nazaj, raka nima. Med čakanjem je običajno na voljo medicinska sestra za bolezni dojk, ki odgovori na vprašanja.\n\nPresejanje ni popolno. Nekatere rake lahko zgreši, včasih pa odkrije spremembe, ki nikoli ne bi škodovale, zato službe za vsako starostno skupino pretehtajo koristi in slabosti. Običajen izvid ne pomeni, da lahko med pregledi nehate paziti na svoje dojke. Če veste, kaj je običajno za vas, kot opisuje zavedanje o dojkah, hitro opazite spremembo. Občutljivost dojk, ki prihaja in odhaja skupaj z ciklom, je zelo pogosta in običajno ni znak raka.",
+      "when_to_see_doctor": "Presejanje je namenjeno ženskam brez težav. Če opazite spremembo, ne čakajte na naslednje povabilo. Obisk pri zdravniku je smiseln, če:\n\n- otipate novo bulico ali zadebelitev v dojki ali pazduhi\n- je koža dojke videti vdrta, nagubana, rdeča ali luščeča\n- se bradavica obrne navznoter, spremeni obliko ali ima izpuščaj ali krasto\n- imate iztok iz bradavice, ki je nov, krvav ali samo na eni strani\n- imate novo, vztrajno bolečino v eni dojki, ki ne prihaja in odhaja skupaj s ciklom\n- imate v družini raka dojk ali jajčnikov in se želite pogovoriti o svojem tveganju\n- vas je pred presejanjem strah in želite, da vam ga razložijo\n\nVečina sprememb na dojkah ima manj resen vzrok, vendar jih je vedno vredno dati pregledati.",
+      "red_flags": "- **Takoj** obiščite zdravnika, ne da bi čakali na presejalni pregled, če opazite **novo bulico**, **krvav iztok iz bradavice** ali **spremembo oblike ali kože dojke**. Če vas zdravnik napoti na nadaljnje preiskave, termina ne odlašajte."
     },
     "mastitis": {
       "title": "Mastitis",
@@ -1218,6 +1345,21 @@
       "when_to_see_doctor": "- Zdravnik splošne prakse ali svetovalec vam lahko pomaga, če nadlegovanje vpliva na vaš spanec, razpoloženje, apetit ali občutek varnosti.\n- Telefonska linija za pomoč ali lokalna podporna služba se lahko z vami pogovori o možnostih, v vašem tempu.\n- Policija vam lahko svetuje, če so vam grozili ali je bil vaš naslov objavljen.",
       "red_flags": "- Če ste v neposredni nevarnosti, pokličite {{emergency}}.\n- Grožnje s smrtjo, s škodo vam ali vaši družini ali da bodo prišli na vaš dom.\n- Objavljen je bil vaš naslov, delovno mesto ali šola vaših otrok.\n- Vzorec, ki kaže na znano osebo, na primer partnerja ali bivšega.\n- Občutek brezupa ali misli na samopoškodovanje.\n- Intimni posnetki so deljeni ali se z deljenjem grozi ali zloraba v nosečnosti."
     },
+    "ovarian-cancer": {
+      "title": "Rak jajčnikov",
+      "aliases": [
+        "rak jajčnikov",
+        "rak na jajčniku",
+        "napihnjenost, ki ne mine",
+        "tihi rak",
+        "BRCA"
+      ],
+      "glance": "Rak jajčnikov se lahko začne z nejasnimi znaki, kot sta napihnjenost ali hitra sitost. Običajno gre za kaj drugega, vendar pogoste težave dajte pregledati.",
+      "overview": "Rak jajčnikov se začne v jajčnikih ali bližnjih jajcevodih. Je redek in ga najpogosteje odkrijejo pri ženskah po menopavzi, čeprav se lahko pojavi v vsaki starosti. Ker zgodnje znake zlahka pripišemo prebavi, stresu ali staranju, ga pogosto opazijo pozno.\n\nZnaki, ki jih je dobro poznati, so tisti, ki so za vas novi, se pojavljajo pogosto in ne minejo. Sem sodijo napihnjen ali otekel trebuh, hitra sitost ali izguba apetita, bolečina ali občutljivost v trebuhu ali medenici ter nujnejše ali pogostejše uriniranje. Drugi možni znaki so slaba prebava, sprememba odvajanja, bolečina v križu, dolgotrajna utrujenost, nenamerno hujšanje in nenavadna krvavitev iz nožnice.\n\nVsak od teh znakov je pogost in ima običajno navaden vzrok, na primer sindrom razdražljivega črevesja, okužbo mehurja ali hormonske spremembe. Pomemben je vzorec: simptome, ki se vedno znova vračajo ali trajajo tri tedne ali več, je vredno dati pregledati.",
+      "deep": "Tveganje narašča s starostjo. Zvišajo ga tudi bližnji sorodnik z rakom jajčnikov ali dojk ter podedovana sprememba v genih, kot sta BRCA1 ali BRCA2 (ali genska sprememba, povezana z Lynchevim sindromom). Med drugimi dejavniki, ki lahko imajo vlogo, so endometrioza, prebolel rak dojk ali črevesja, pozna menopavza, da še nikoli niste bili noseči, prekomerna telesna teža, kajenje in nekatere vrste hormonskega zdravljenja po menopavzi. Mnoge ženske z rakom jajčnikov nimajo nobenega od teh dejavnikov, mnoge z njimi pa raka nikoli ne dobijo.\n\nZa razliko od presejanja za raka materničnega vratu ali dojk ni zanesljive rutinske preiskave, ki bi odkrila raka jajčnikov pri ženskah brez simptomov. Presejanje za raka materničnega vratu ga ne odkrije. Zato je glavna zaščita, da veste, kaj je običajno za vaše telo, in se na spremembe odzovete. Če zdravnik sumi nanj, so prvi koraki običajno krvni test in ultrazvok, po potrebi pa še nadaljnje preiskave.\n\nČe rak pri vas v družini ni redkost, to povejte zdravniku. Morda vas bo lahko napotil v genetsko svetovalnico, kjer se boste pogovorili o svojem tveganju in o tem, ali je testiranje smiselno.",
+      "when_to_see_doctor": "Obiščite zdravnika, če:\n\n- imate pogosto napihnjenost, hitro sitost, bolečino v trebuhu ali medenici ali morate pogosteje na stranišče kot običajno\n- so ti simptomi za vas novi in trajajo 3 tedne ali več ali se pojavljajo večino dni\n- ste že bili pregledani, vendar težave niso minile, se slabšajo ali so pogostejše\n- imate nenavadno krvavitev iz nožnice, zlasti po menopavzi\n- je več bližnjih sorodnic imelo raka jajčnikov, dojk, črevesja ali maternice\n\nPovsem v redu je, da se vrnete in rečete: »Še vedno ni v redu.«",
+      "red_flags": "- **Vsako krvavitev iz nožnice po menopavzi** je treba hitro pregledati.\n- Poiščite nujno zdravniško pomoč ob **nenadni hudi bolečini v trebuhu ali medenici, bruhanju, ki ne preneha, hitro naraščajoči oteklini trebuha ali težkem dihanju.**"
+    },
     "ovarian-cysts": {
       "title": "Ciste na jajčnikih",
       "aliases": [
@@ -1312,6 +1454,59 @@
       "deep": "**Druge stvari, ki pomagajo.** Uhajanje lahko zmanjšajo vadba z manjšo obremenitvijo, kot je pilates, stisk medeničnega dna pred dvigovanjem nečesa težkega, zgodnje zdravljenje zaprtja namesto napenjanja, enakomeren vnos tekočine ter zmanjšanje kofeina in alkohola. Pomaga tudi nekajenje, saj vztrajen kašelj obremenjuje mišice.\n\n**Fizioterapevti za zdravje medenice.** Če ne čutite, da mišice delujejo, niste prepričani, da vaje izvajate pravilno, ali ne napredujete, vas lahko fizioterapevt, specializiran za medenično dno, oceni in prilagodi program. Napotnico vam lahko izda osebni zdravnik.\n\n**Po porodu.** Nežne vaje za medenično dno in globoke trebušne mišice se lahko začnejo zgodaj med okrevanjem, pomoč pa lahko zaprosite ob poporodnem pregledu. Uhajanje po porodu je pogosto, vendar ga je vredno pregledati, če se nadaljuje.",
       "when_to_see_doctor": "- Obiščite osebnega zdravnika, če vam uhaja urin, ne glede na vrsto. Zdravnik lahko poišče vzrok in predlaga možnosti, vključno s fizioterapijo.\n- Obiščite osebnega zdravnika, če težko nadzorujete črevo, čutite težo ali izboklino v nožnici ali imate bolečino med spolnim odnosom.\n- Zaprosite za pomoč, če se uhajanje po nekaj mesecih redne vadbe ne izboljša.\n- Če opazite kri v urinu, pekoč občutek pri uriniranju ali ne morete izprazniti mehurja, takoj obiščite zdravnika.",
       "red_flags": "- Če nenadoma ne morete urinirati ali imate hudo bolečino v spodnjem delu hrbta ali trebuha z vročino, se obrnite na dežurnega zdravnika ali pojdite v urgentni center."
+    },
+    "pelvic-inflammatory-disease": {
+      "title": "Vnetje medeničnih organov (PID)",
+      "aliases": [
+        "PID",
+        "vnetje medeničnih organov",
+        "okužba v medenici",
+        "okužba maternice in jajcevodov",
+        "vnetje jajcevodov",
+        "zapleti klamidije"
+      ],
+      "glance": "PID je okužba maternice in jajcevodov, pogosto zaradi neozdravljene spolno prenosljive okužbe. Zdravljenje je mogoče, zgodnje pa varuje vašo plodnost.",
+      "overview": "Vnetje medeničnih organov je okužba zgornjega dela ženskega spolnega sistema: maternice, jajcevodov in včasih jajčnikov. Običajno se začne, ko bakterije potujejo navzgor iz nožnice in materničnega vratu. Najpogosteje izvirajo iz spolno prenosljive okužbe, kot sta klamidija ali gonoreja, včasih pa jo lahko povzročijo tudi običajne nožnične bakterije, zlasti po porodu, splavu, prekinitvi nosečnosti ali posegu skozi maternični vrat, kot je vstavitev maternične spirale.\n\nNekatere ženske nimajo nobenih simptomov. Kadar jih imajo, so lahko bolečina v spodnjem delu trebuha ali medenici, bolečina pri spolnosti, nenavaden izcedek iz nožnice (včasih neprijetnega vonja), krvavitev med menstruacijami ali po spolnem odnosu, obilnejše ali bolj boleče menstruacije in pekoč občutek pri uriniranju. Pojavita se lahko tudi vročina ali splošno slabo počutje.\n\nKer so znaki zelo različni in so lahko podobni drugim stanjem, jih je zlahka spregledati. Če menite, da ste bili morda izpostavljeni spolno prenosljivi okužbi, je test hiter način, da ugotovite.",
+      "deep": "PID običajno zdravijo s serijo antibiotikov, pogosto kombinacijo dveh ali treh, včasih pa z eno samo injekcijo. Zdravnik bo odločil, kaj je primerno, vi pa morate zdravljenje dokončati, tudi ko se počutite bolje. Zdravila proti bolečinam lahko ublažijo nelagodje. Če imate maternično spiralo, se bo zdravnik z vami morda pogovoril, ali naj ostane.\n\nZgodnje zdravljenje PID je zelo pomembno. Če ostane neozdravljeno, lahko okužba pusti brazgotine na jajcevodih. Te brazgotine lahko otežijo zanositev, povzročijo dolgotrajno bolečino v medenici in povečajo možnost zunajmaternične nosečnosti, pri kateri se nosečnost razvija zunaj maternice.\n\nČe je PID povezan s spolno prenosljivo okužbo, je treba testirati in zdraviti tudi vaše nedavne spolne partnerje, čeprav nimajo simptomov. Sicer si lahko okužbo prenašata naprej in nazaj. Pri tem vam lahko pomaga ambulanta za spolno zdravje, ki lahko partnerje obvesti namesto vas, ne da bi povedala vaše ime. Običajno je priporočljivo, da se spolnim odnosom izogibate, dokler vi in vaši partnerji ne končate zdravljenja. Uporaba kondomov in redno testiranje zmanjšata možnost za PID.",
+      "when_to_see_doctor": "Obiščite zdravnika ali ambulanto za spolno zdravje, če:\n\n- imate bolečino v medenici ali spodnjem delu trebuha, ki ne mine, ali novo bolečino pri spolnosti\n- opazite nenavaden izcedek ali krvavitev po spolnem odnosu ali med menstruacijami\n- ste imeli spolni odnos z nekom, ki ima spolno prenosljivo okužbo, ali vam partner pove, da jo ima\n- ste bili zdravljeni zaradi PID in se simptomi po nekaj dneh niso izboljšali",
+      "red_flags": "- **Poiščite nujno zdravniško pomoč ob hudi bolečini v medenici ali trebuhu, visoki vročini, ponavljajočem se bruhanju ali občutku omedlevice oziroma kolapsu.**\n- Nenadna ostra bolečina na eni strani, zlasti če ste morda noseči ali vam je menstruacija izostala, je lahko zunajmaternična nosečnost in zahteva nujno oskrbo."
+    },
+    "pelvic-organ-prolapse": {
+      "title": "Prolaps medeničnih organov",
+      "aliases": [
+        "prolaps",
+        "prolaps medeničnih organov",
+        "prolaps maternice",
+        "spust maternice",
+        "prolaps mehurja",
+        "cistokela",
+        "rektokela",
+        "izboklina v nožnici",
+        "občutek vlečenja",
+        "nekaj se spušča"
+      ],
+      "glance": "Pri prolapsu medeničnih organov se maternica, mehur ali črevo spustijo v nožnico. Je pogost, pogosto blag, obvladujemo ga na več načinov.",
+      "overview": "Maternico, mehur in črevo držijo na mestu mišice medeničnega dna in okolna tkiva. Če so oslabljene ali raztegnjene, lahko eden ali več organov zdrsne navzdol in pritiska v nožnico. Temu pravimo prolaps. Je pogost in mnoge ženske imajo blago obliko, ne da bi vedele.\n\nKadar so simptomi prisotni, pogosto vključujejo občutek teže ali vlečenja v medenici ali nožnici, občutek bulice ali izbokline v nožnici ali iz nje, nelagodje pri spolnosti, težave s popolnim praznjenjem mehurja ali črevesja, pogosto uriniranje ali uhajanje urina. Simptomi so pogosto hujši proti koncu dneva ali po dolgem stanju, boljši pa po ležanju.\n\nPogosti vzroki in dejavniki tveganja so nosečnost in vaginalni porod, upad estrogena po menopavzi, staranje, dolgotrajno napenjanje zaradi zaprtja, vztrajen kašelj, dvigovanje težkih bremen, prekomerna telesna teža in prejšnja operacija v medenici, kot je odstranitev maternice. Nekatere ženske so zaradi ohlapnejšega vezivnega tkiva po naravi bolj dovzetne.",
+      "deep": "Če vas prolaps ne moti, zdravljenje morda ni potrebno. Kadar moti, je na voljo več možnosti in mnoge ženske si dobro pomagajo brez operacije.\n\nVadba mišic medeničnega dna, po možnosti pod vodstvom fizioterapevta za zdravje medenice, lahko ublaži simptome in včasih prepreči, da bi se prolaps poslabšal. Pomagajo tudi zdrave navade: ohranjanje zdrave telesne teže, izogibanje zaprtju in napenjanju, zdravljenje dolgotrajnega kašlja, previdno dvigovanje bremen in opustitev kajenja. Po menopavzi se lahko zdravnik pogovori z vami o vaginalnem estrogenu, ki pomaga tkivom.\n\nPesar je mehek, odstranljiv pripomoček, ki se vstavi v nožnico in podpira organe. Prilagodi ga zdravstveni delavec in je priljubljena izbira, tudi za ženske, ki bi se operaciji raje izognile ali jo odložile. Pri večjih prolapsih ali kadar druge možnosti niso uspele, lahko operacija popravi ali podpre tkiva. Zdravnik vam lahko razloži koristi in tveganja posamezne možnosti, prava izbira pa je odvisna od vaših simptomov in načrtov, tudi od tega, ali želite še otroke.",
+      "when_to_see_doctor": "Obisk pri zdravniku je smiseln, če:\n\n- v nožnici ali na njenem vhodu začutite bulico ali izboklino\n- imate občutek teže ali vlečenja v medenici\n- imate težave s praznjenjem mehurja ali črevesja ali vam uhaja urin\n- je spolnost postala neprijetna\n- ste pred kratkim rodili in občutek ne mine\n\nTo je običajna tema za pogovor, lahko pa prosite tudi za zdravnico.",
+      "red_flags": "- **Takoj** poiščite zdravniško pomoč, če **ne morete urinirati, ne morete odvajati blata ali imate hudo bolečino**.\n- **Takoj** obiščite zdravnika, če izboklina postane **boleča, razjedena, krvavi ali je videti temna ali obarvana**, ali če imate **nenavadno krvavitev ali izcedek**."
+    },
+    "pelvic-ultrasound": {
+      "title": "Ultrazvok medenice",
+      "aliases": [
+        "ultrazvok medenice",
+        "vaginalni ultrazvok",
+        "notranji ultrazvok",
+        "ultrazvok maternice",
+        "ultrazvok jajčnikov",
+        "ginekološki ultrazvok",
+        "transvaginalni ultrazvok"
+      ],
+      "glance": "Ultrazvok medenice s pomočjo zvočnih valov ustvari sliko maternice in jajčnikov. Večini žensk ni boleč in ne uporablja sevanja.",
+      "overview": "Ultrazvočni pregled uporablja visokofrekvenčne zvočne valove, ki so previsoki, da bi jih slišali, in na zaslonu ustvari sliko v živo. Ultrazvok medenice pregleda maternico, jajčnike in območje okoli njih. Ker uporablja zvok in ne rentgenskih žarkov, sevanja ni.\n\nZdravnik ga lahko predlaga, če želi raziskati obilne ali boleče menstruacije, krvavitve med menstruacijami, bolečino v medenici ali bulico. Prikaže lahko miome, ciste na jajčnikih, sluznico maternice in značilen videz jajčnikov pri boleznih, kot je sindrom policističnih jajčnikov. Uporablja se tudi, kadar poskušate zanositi, in v zgodnji nosečnosti, da preverijo, kje se nosečnost razvija.\n\nObstajata dva pogosta načina. Pri trebušnem pregledu vam na spodnji del trebuha nanesejo gel in po koži vodijo gladko sondo; pred pregledom vas lahko prosijo, naj popijete vodo, da je mehur poln, kar izboljša sliko. Pri transvaginalnem pregledu, imenovanem tudi notranji pregled, v nožnico vstavijo kratek del tanke sonde, prekrite s čisto zaščitno prevleko in lubrikantom, običajno ob praznem mehurju. Tako dobijo bližji in ostrejši pogled na maternico in jajčnike. Opravljen je lahko eden od pregledov ali oba.",
+      "deep": "Za transvaginalni pregled se običajno za zaslonom slečete od pasu navzdol in legnete na preiskovalno mizo, pokriti s plahto. Sonda je široka približno kot prst ali malo debelejša. Veliko žensk občuti nekaj pritiska ali blago nelagodje, nekaterim je neprijetno; ostre bolečine ne bi smelo biti. Celoten pregled traja od 10 do 45 minut. Če ste alergični na lateks, to povejte, saj lahko uporabijo drugačno prevleko.\n\nVi imate nadzor. Lahko prosite za spremljevalca, bodisi osebo, ki jo poznate, bodisi člana osebja, in lahko prosite, naj pregled opravi ženska, če vam je tako ljubše. Osebo, ki pregled izvaja, lahko prosite, naj vam vsak korak razloži, preden ga naredi. Kadar koli lahko rečete stop in pregled se bo ustavil. To je še posebej pomembno, če imate vaginizem, bolečine pri spolnosti, pretekle travme ali ste preprosto tesnobni. Nekatere ženske sondo lahko vstavijo same, če jim je tako lažje, in prositi za to je povsem v redu. Pregledov običajno ne opravljajo med hudo krvavitvijo, razen če to zahteva vaš zdravnik, vendar je med menstruacijo prav tako v redu priti, če termina ne morete prestaviti.\n\nOseba, ki opravlja pregled, vam morda ne bo mogla takoj dati popolne razlage. Slike pogosto pregleda specialist, izvid pa gre zdravniku, ki je pregled naročil. Cista ali miom sta zelo pogosta in ne pomenita nujno, da je kaj narobe ali da je potrebno zdravljenje. Ultrazvok je le del sestavljanke, zdravnik ga bo združil z vašimi simptomi in drugimi preiskavami.",
+      "when_to_see_doctor": "Priporočljivo je, da se posvetujete z zdravnikom, če:\n\n- imate menstruacije, ki so zelo obilne, zelo boleče ali so se opazno spremenile\n- krvavite med menstruacijami, po spolnem odnosu ali po menopavzi\n- imate dolgotrajno bolečino v medenici ali bolečine pri spolnosti\n- otipate bulico ali oteklino v spodnjem delu trebuha\n- že nekaj časa poskušate zanositi, pa vam ne uspeva\n- vas skrbi pregled in se želite pogovoriti o možnostih",
+      "red_flags": "- **Nujno** poiščite zdravniško pomoč ali pokličite **{{emergency}}** oziroma pojdite v urgentni center, če imate **nenadno, hudo bolečino v medenici ali spodnjem delu trebuha**, še posebej skupaj z **omedlevico, omotico ali bolečino na konici rame**, ali če ste morda noseči in imate **bolečino ali krvavitev na eni strani**. To so lahko znaki zunajmaternične nosečnosti ali počene ali zasukane ciste in zahtevajo hiter pregled."
     },
     "perimenopause": {
       "title": "Perimenopavza",
@@ -1775,6 +1970,24 @@
       "when_to_see_doctor": "- Če je test pozitiven, se obrnite na **babico ali osebnega zdravnika**, da čim prej začnete s predporodno oskrbo.\n- Če menstruacija zamuja in so testi negativni, simptomi pa ne minejo, je vredno obiskati osebnega zdravnika, da preveri, kaj drugega bi se lahko dogajalo.",
       "red_flags": null
     },
+    "sleep-and-your-cycle": {
+      "title": "Spanje in vaš cikel",
+      "aliases": [
+        "spanje",
+        "slabo spanje",
+        "nespečnost",
+        "ne morem spati",
+        "spanje in menstruacija",
+        "nespečnost pred menstruacijo",
+        "nočno potenje in spanje",
+        "utrujenost pred menstruacijo"
+      ],
+      "glance": "Vaše spanje se lahko spreminja skupaj s ciklom in življenjskim obdobjem. Majhne, redne navade pogosto pomagajo, dolgotrajno slabo spanje pa je vredno omeniti zdravniku.",
+      "overview": "Mnoge ženske opazijo, da v določenih obdobjih meseca spijo drugače. V dneh pred menstruacijo nekatere težje zaspijo, se pogosteje zbujajo ali so čez dan nenavadno utrujene. Tudi bolečina, krči in obilna menstruacija lahko med menstruacijo prekinejo nočni počitek. Te spremembe so pogosto povezane z dvigovanjem in padanjem hormonov čez cikel in običajno ponehajo, ko se menstruacija razvije.\n\nPomembna so tudi življenjska obdobja. V perimenopavzi, letih pred menopavzo, vas lahko vročinski obliv in nočno potenje zbudijo, spremembe razpoloženja ali skrbi pa otežijo ponovno zaspanost. Nosečnost in meseci po porodu prinesejo svoje prekinjene noči. Če se je vaše spanje spremenilo in ne veste zakaj, vam lahko zapis v dnevniku skupaj s ciklom pokaže vzorec.\n\nSlabo spanje ni samo utrujenost. Zaradi njega se težje spopadate z razpoloženjem, koncentracijo, bolečino in stresom, slabo razpoloženje ali tesnoba pa lahko po drugi strani poslabšata spanec. Skrb za spanje je resnični del skrbi za zdravje.",
+      "deep": "Nekatere navade lahko telesu pomagajo, da se umiri. Hoditi spat in vstajati ob približno istem času, tudi ob prostih dneh, pomaga vaši notranji uri. Večerni ritual, kot so topla kopel, nežno raztezanje ali tiho branje, telesu sporoči, da se dan končuje. Zatemnjena, tiha in hladna spalnica običajno najbolj ustreza spanju, kar je lahko še posebej v pomoč, če imate nočno potenje, na primer z lahko, zračno posteljnino.\n\nPomaga lahko tudi, če popoldne in zvečer zmanjšate kofein, se pred spanjem izogibate obilnim obrokom in alkoholu ter zadnjo uro pred spanjem ne uporabljate zaslonov. Redno gibanje čez dan in nekaj dnevne svetlobe prav tako podpirata boljši spanec. Če dolgo ležite budni, je bolje vstati in početi nekaj umirjenega, dokler ne postanete zaspani, kot pa gledati na uro.\n\nČe se zdi, da so težave s spanjem povezane z vašim ciklom, vzorcem vročinskih oblivov ali skrbmi, ki jih ne morete odložiti, se lahko zdravnik z vami pogovori o možnostih. Vprašal vas bo o ciklu, bolečini, razpoloženju in vsakdanji rutini ter predlagal pristope, ki vam ustrezajo.",
+      "when_to_see_doctor": "Priporočljivo je, da se posvetujete z zdravnikom, če:\n\n- težave s spanjem trajajo tedne ali mesece ali se vedno znova vračajo\n- vplivajo na vaše razpoloženje, delo, varnost (na primer zaspanost med vožnjo) ali vsakdanje življenje\n- vas nočno potenje ali vročinski obliv redno zbujata\n- zelo slabo predmenstrualno razpoloženje ali bolečina uničujeta vaše spanje\n- glasno smrčite, se zbujate z lovljenjem sape ali ste izčrpani tudi po celi noči spanja\n- ste hkrati zelo potrti ali tesnobni",
+      "red_flags": "- Poiščite nujno pomoč, če slabo spanje spremljajo **misli o samopoškodovanju ali o končanju življenja**: takoj pokličite **{{emergency}}** ali krizno telefonsko linijo.\n- **Takoj** obiščite zdravnika ob **močnem nočnem potenju, ki prepoji posteljnino, z nepojasnjenim hujšanjem, vročino ali novo bulico**, saj je to treba pregledati."
+    },
     "sleep-with-a-newborn": {
       "title": "Spanje z novorojenčkom",
       "aliases": [
@@ -1838,6 +2051,24 @@
       "deep": null,
       "when_to_see_doctor": "- Zalezovanje prijavite **policiji**, za podporo in nasvet pa se obrnite na telefonsko linijo za pomoč ob nasilju ali zalezovanju (v Italiji je **1522** namenjena nasilju **in** zalezovanju).\n- Zbiranje dokazov in priprava varnostnega načrta s pomočjo specializirane službe lahko res veliko spremenita.",
       "red_flags": "- Če se počutite v **neposredni nevarnosti**, takoj pokličite reševalne službe: **112** v EU (vključno z Italijo), **999** v Združenem kraljestvu, **911** v ZDA in Kanadi.\n- V Italiji vam lahko **številka 1522** – brezplačna, na voljo 24 ur na dan, anonimna in večjezična – pomaga po telefonu ali prek klepeta."
+    },
+    "sti-testing": {
+      "title": "Testiranje na spolno prenosljive okužbe",
+      "aliases": [
+        "test na SPO",
+        "test na spolne bolezni",
+        "presejanje na SPO",
+        "pregled spolnega zdravja",
+        "test na klamidijo",
+        "test na HIV",
+        "domači test na SPO",
+        "ambulanta za spolno zdravje"
+      ],
+      "glance": "Testiranje na spolno prenosljive okužbe je hitro in zaupno: urin, bris ali kri. Mnoge okužbe nimajo simptomov, zato je testiranje edini način, da veste.",
+      "overview": "Spolno prenosljive okužbe so pogoste in mnoge sploh ne povzročajo simptomov. Okužbo lahko imate in se počutite popolnoma zdravo, pa jo lahko brez vednosti prenesete naprej. Testiranje je edini način, da ste prepričani, večino okužb pa je ob odkritju lahko zdraviti ali obvladovati.\n\nTestiranje je smiseln, rutinski del skrbi za zdravje, ne obsodba. Premislite o njem, če imate novega partnerja, več kot enega partnerja, partnerja, ki je bil z nekom drugim, če se je kondom strgal ali ga niste uporabili, ali če imate kakršne koli simptome, kot so nenavaden izcedek, bolečina pri uriniranju, srbenje, rane, bunkice, izpuščaj ali krvavitev po spolnem odnosu. Mnoge službe priporočajo redne preglede, če ste mlajši od 25 let in spolno aktivni ali ko zamenjate partnerja. Nekatere se testirajo tudi, preden s stalnim partnerjem prenehajo uporabljati kondome.\n\nPreiskave so preproste. Glede na okužbo oddate vzorec urina, sami vzamete bris ali ga vzame medicinska sestra (iz nožnice, žrela ali zadnjika) ali pa vam odvzamejo majhen vzorec krvi. Vsakdo ne potrebuje vseh preiskav. Zdravstveni delavec vas bo vprašal o vrsti spolnosti, ki ste jo imeli, da izbere prave preiskave. To vprašanje zastavijo vsem, ne glede na spol ali spolno usmerjenost, zato vam ni treba biti v zadregi.",
+      "deep": "Čas je pomemben. Ko se okužite, mine nekaj časa, imenovano okno, preden jo test zanesljivo odkrije. Pri nekaterih okužbah je to nekaj tednov, pri drugih, vključno z virusom HIV in sifilisom, pa je lahko daljše, do več tednov ali približno tri mesece za najzanesljivejši izvid. Če se testirate kmalu po spolnem odnosu, vam bodo v ambulanti povedali, katere preiskave so zdaj smiselne in katere je treba kasneje ponoviti. Če vas po nedavnem tveganju skrbi, zlasti glede HIV, v ambulanti vprašajte o nujni preventivni zdravilni zaščiti, ki jo je treba začeti kmalu po tveganju, običajno v 72 urah. Dokler niste pregledani in po potrebi zdravljeni, uporabljajte kondome ali zaščitne lističe iz lateksa (dental dam), tudi pri oralnem seksu.\n\nAmbulante za spolno zdravje so običajno brezplačne ali poceni, odvisno od države, in zaupne. Marsikje ne potrebujete napotnice ali naročila, ni vam treba povedati pravega imena, obisk pa se ne sporoči vašemu osebnemu zdravniku, razen če to želite. Pogosto lahko prosite za žensko ali moškega zdravnika. Testira vas lahko tudi vaš osebni zdravnik. Mnoga območja ponujajo domače komplete, ki jih naročite, sami vzamete vzorec in ga pošljete v laboratorij, izvide pa dobite po sporočilu, telefonu ali spletu. So priročni in zasebni, vendar komplet ni vedno na voljo za vsako okužbo, zato preverite, kaj zajema, in natančno upoštevajte navodila, da bo vzorec uporaben.\n\nČe test pokaže okužbo, je zdravljenje odvisno od tega, za katero gre. Mnoge ozdravijo s kratkim zdravljenjem z antibiotiki, druge, kot sta herpes in HIV, obvladujejo z zdravili, ki simptome in virus držijo pod nadzorom. Pomembno je, da o tem obvestite nedavne partnerje, da se lahko testirajo tudi oni, in da se spolnim odnosom izogibate, dokler vi in vaši partnerji ne končate zdravljenja. Če vam je ta pogovor težak, lahko ambulanta partnerje pogosto obvesti namesto vas, ne da bi povedala vaše ime. Presejanje za raka materničnega vratu je ločen pregled in ne preverja drugih spolno prenosljivih okužb.",
+      "when_to_see_doctor": "Razmislite o obisku ambulante za spolno zdravje ali zdravnika, če:\n\n- imate kakršne koli simptome, kot so nenavaden izcedek, bolečina pri uriniranju, srbenje, rane, mehurčki, bradavice ali izpuščaj\n- krvavite med menstruacijami ali po spolnem odnosu\n- vam partner pove, da ima spolno prenosljivo okužbo, ali menite, da ste bili izpostavljeni\n- ste imeli nezaščiteno spolnost, strgan kondom ali spolnost z novim partnerjem\n- ste noseči ali načrtujete nosečnost in še niste bili testirani\n- ste bili spolno napadeni, ne glede na to, ali imate simptome; na voljo so službe, ki vam bodo pomagale v vašem tempu in brez obsojanja",
+      "red_flags": "- **Nujno** poiščite zdravniško pomoč ali pokličite **{{emergency}}** oziroma pojdite v urgentni center, če imate **hudo bolečino v spodnjem delu trebuha z vročino**, **zelo močno ali nenavadno krvavitev** ali **nenadno hudo bolečino ali oteklino v spolovilu**. Neozdravljene okužbe maternice in jajcevodov lahko povzročijo trajno škodo, zato ne čakajte.\n- Če ste bili v zadnjih dneh morda izpostavljeni **HIV**, na primer pri nezaščiteni spolnosti ali spolnem napadu, se **takoj** obrnite na urgentni center ali službo za spolno zdravje, saj preventivno zdravilo najbolje deluje, če ga začnete zgodaj."
     },
     "stillbirth": {
       "title": "Mrtvorojenost",
@@ -2048,6 +2279,24 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "urinary-incontinence": {
+      "title": "Uhajanje urina (inkontinenca)",
+      "aliases": [
+        "inkontinenca",
+        "uhajanje urina",
+        "uhajanje vode",
+        "stresna inkontinenca",
+        "urgentna inkontinenca",
+        "prekomerno aktiven mehur",
+        "uhajanje ob kihanju ali kašljanju",
+        "zmočiti se"
+      ],
+      "glance": "Inkontinenca pomeni, da vam urin uhaja, ne da bi hoteli. Zelo je pogosta, zlasti po nosečnosti in v obdobju menopavze, in je ozdravljiva.",
+      "overview": "Uhajanje urina je nekaj, s čimer mnoge ženske tiho živijo, vendar je pogosto in ni se vam treba sramovati. Lahko gre za nekaj kapljic ob kašlju ali za nenadno, nujno potrebo po uriniranju, ki je ne morete zadržati.\n\nDve najpogostejši vrsti sta stresna inkontinenca, pri kateri urin uhaja, ko se poveča pritisk na mehur, na primer ob kašljanju, kihanju, smehu, dvigovanju ali telesni vadbi, in urgentna inkontinenca, pri kateri začutite nenadno, močno potrebo po uriniranju in ne pridete vedno pravočasno na stranišče. Nekatere imajo kombinacijo obeh.\n\nNosečnost in vaginalni porod lahko oslabita mišice medeničnega dna, ki podpirajo mehur, upad estrogena okoli menopavze pa lahko tkiva stanjša in mehur naredi bolj razdražljiv. Vlogo lahko igrajo tudi prekomerna telesna teža, dolgotrajen zaprtje, vztrajen kašelj in družinska nagnjenost. Uhajanje je pogosto, vendar ni neizogiben del staranja ali materinstva.",
+      "deep": "Zdravljenje se običajno začne s preprostimi, neoperativnimi koraki, ki pogosto naredijo pravo razliko. Vadba mišic medeničnega dna, opravljena redno in pravilno, je glavna pri stresnem uhajanju. Fizioterapevt za zdravje medenice lahko preveri, ali stiskate prave mišice. Trening mehurja, ki pomeni postopno daljšanje časa med obiski stranišča, pomaga pri nujnosti.\n\nPomagajo lahko vsakodnevne navade: ohranjanje zdrave telesne teže, zmanjšanje kofeina in alkohola, če stopnjujeta nujnost, ne pitje premalo (zelo koncentriran urin lahko draži mehur), zdravljenje zaprtja in da ne hodite na stranišče »za vsak primer« prepogosto, ker se mehur tako nauči, da se zgodaj čuti poln. Vpojne vložke lahko uporabljate kot koristno zaščito, medtem ko delate na težavi.\n\nČe to ni dovolj, lahko zdravnik predlaga zdravila, vaginalni estrogen po menopavzi ali posege in operacijo za stresno ali urgentno inkontinenco. Zdravnik vas bo pogosto prosil, da kratek čas vodite dnevnik, kaj pijete in kdaj uriniate, kar pomaga ugotoviti vrsto.",
+      "when_to_see_doctor": "Obisk pri zdravniku je smiseln, če:\n\n- vam urin uhaja redno ali to vpliva na vaše samozavest, vadbo, spanje ali družabno življenje\n- morate pogosto nujno ali zelo pogosto na stranišče\n- vam je urin začel uhajati po porodu in se ne izboljšuje\n- imate občutek, da mehurja ne morete popolnoma izprazniti\n- vaje za mišice medeničnega dna niso pomagale\n\nTo je čisto običajna tema za pogovor, zdravljenje pa je pogosto učinkovito.",
+      "red_flags": "- **Takoj** obiščite zdravnika, če uhajanje spremljajo **bolečina ali pekoč občutek pri uriniranju, kri v urinu, vročina ali nova nezmožnost uriniranja**.\n- Poiščite nujno zdravniško pomoč, če imate **odrevenelost med nogami ali okoli zadnjika, novo izgubo nadzora nad mehurjem ali črevesjem ali bolečino v hrbtu z oslabelostjo nog**."
+    },
     "vaginal-dryness": {
       "title": "Suhost nožnice",
       "aliases": [
@@ -2109,6 +2358,21 @@
       "deep": "Ni ene same rešitve in mnoge ženske uporabljajo kombinacijo pristopov. Zdravnik te bo vprašal o simptomih in morda preveril okužbe ali kožne bolezni, ki lahko povzročajo podobno bolečino. Oskrba pogosto vključuje več vrst specialistov.\n\nZdravnik se bo morda pogovoril o zdravilih, ki pomirjajo živčno bolečino ali omrtvijo predel, o fizioterapiji medeničnega dna, vaginalnih trenerjih v obliki tampona za lajšanje neugodja ter psiholoških terapijah, kot sta KVT ali psihoseksualna terapija, ki pomagajo pri stresu zaradi življenja z bolečino. Operacijo uporabljajo redko in le, če druge možnosti niso pomagale.\n\nNekatere vsakdanje navade lahko pomagajo preprečiti draženje: izbira mehkega, zračnega perila, izogibanje dišečim milom in izdelkom, izogibanje izpiranju nožnice (spiranju znotraj nožnice), izogibanje zelo vročim kopelim in odmori, če dolgo sediš. Zapis, kaj bolečino lajša ali poslabša, lahko pomaga tvojemu zdravniku.",
       "when_to_see_doctor": "Obisk osebnega zdravnika je smiseln, če:\n\n- imaš bolečino, pekoč občutek ali občutljivost v vulvi, ki ne mine ali se vrača\n- zaradi nje uporaba tamponov, spolni odnosi, kolesarjenje ali sedenje niso prijetni\n- vpliva na tvoj spanec, razpoloženje ali odnose\n\nLahko zaprosiš za zdravnico ali da je pri pregledu nekdo z vami. Če se ob prvem obisku ne počutiš slišana, je povsem v redu, da zaprosiš za drugo mnenje ali napotitev k specialistu.",
       "red_flags": "- Hitro obišči zdravnika, če bolečino v vulvi spremljajo **vročina, nove razjede, mehurji, bulica, nenavadna krvavitev** ali izcedek, ali če je predel nenadoma rdeč in otekel, saj to lahko kaže na nekaj, kar zahteva drugačno zdravljenje."
+    },
+    "womb-cancer": {
+      "title": "Rak maternice (endometrija)",
+      "aliases": [
+        "rak maternice",
+        "rak endometrija",
+        "rak materničnega telesa",
+        "krvavitev po menopavzi",
+        "postmenopavzna krvavitev"
+      ],
+      "glance": "Rak maternice se običajno zgodaj pokaže kot nenavadna krvavitev. Vsako krvavitev po menopavzi je treba pregledati, pogosto pa gre za kaj drugega.",
+      "overview": "Rak maternice, imenovan tudi rak endometrija, se začne v sluznici maternice. Najpogostejši je po menopavzi, lahko pa prizadene tudi ženske, ki je še niso dosegle. Dobra novica je, da običajno že zgodaj povzroči opazne simptome, zato ga pogosto odkrijejo v zgodnji fazi.\n\nGlavni znak je krvavitev ali pikanje iz nožnice po menopavzi, tudi če je majhno in tudi če se zgodi le enkrat. Pred menopavzo so znaki lahko krvavitev med menstruacijami, menstruacije, ki so obilnejše kot običajno za vas, ali sprememba izcedka iz nožnice. Redkeje se pojavijo bolečina v spodnjem delu trebuha ali medenici, bolečina pri spolnosti ali bulica v medenici.\n\nTi simptomi so zelo pogosti in imajo običajno druge vzroke, na primer tanjšanje nožnične sluznice po menopavzi, polipe, miome ali hormonske spremembe. Kljub temu jih je treba pregledati, saj je to edini način, da veste.",
+      "deep": "Na sluznico maternice vpliva estrogen. Vse, kar sčasoma vodi v višje ravni estrogena, lahko poveča tveganje, med drugim prekomerna telesna teža, da nikoli niste rodili, pozna menopavza, sindrom policističnih jajčnikov in nekatere vrste hormonskega zdravljenja. Drugi dejavniki so sladkorna bolezen, rak maternice, jajčnikov ali črevesja v družini, podedovano stanje, imenovano Lynchev sindrom, in nekatera pretekla zdravljenja, kot sta obsevanje medenice ali tamoksifen. Če vam z operacijo odstranijo maternico (histerektomija), tveganja ni več.\n\nZa raziskavo simptomov lahko zdravnik uredi ultrazvok medenice in odvzame majhen vzorec sluznice maternice za pregled pod mikroskopom. To običajno opravijo ambulantno. Rednega presejanja za raka maternice pri ženskah brez simptomov ni, presejanje za raka materničnega vratu pa ga ne preverja.",
+      "when_to_see_doctor": "Obiščite zdravnika, če:\n\n- imate kakršno koli krvavitev ali pikanje po menopavzi\n- krvavite med menstruacijami ali so vaše menstruacije obilnejše, kot je običajno za vas, zlasti če ste stari več kot 40 let ali imate dejavnike tveganja\n- se vaš izcedek iz nožnice spremeni in sprememba vztraja\n- imate dolgotrajno bolečino v medenici ali novo bolečino pri spolnosti\n\nČe jemljete hormonsko zdravljenje in imate nepričakovano krvavitev, to prav tako omenite.",
+      "red_flags": "- **Krvavitev po menopavzi, pa naj bo še tako lahka ali kratka, je treba pregledati, takoj ko dobite termin.** Ne čakajte, ali se bo ponovila.\n- Poiščite nujno pomoč ob močni krvavitvi, ki hitro prepoji vložke, ali ob krvavitvi z omotico ali omedlevico."
     }
   },
   "categories": {

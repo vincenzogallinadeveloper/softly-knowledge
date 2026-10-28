@@ -102,6 +102,25 @@
       "when_to_see_doctor": "- **Amint kiderül, hogy várandós vagy, vedd fel a kapcsolatot szülésznővel vagy háziorvossal**, hogy a gondozásod korán elkezdődhessen – ideális esetben még időben ahhoz az első vizsgálathoz, nagyjából a 10–12. hét előtt.\n- Próbálj meg **minden** várandósgondozási vizsgálaton részt venni, akkor is, ha teljesen jól érzed magad – több ellenőrzés kifejezetten arra szolgál, hogy a tünetet nem okozó problémákat korán kiszűrje.",
       "red_flags": null
     },
+    "anxiety-and-depression": {
+      "title": "Szorongás és depresszió",
+      "aliases": [
+        "szorongás",
+        "depresszió",
+        "lehangoltság",
+        "levertség",
+        "pánik",
+        "állandó aggódás",
+        "mentális egészség",
+        "szomorúság menstruáció előtt",
+        "hormonok és hangulat"
+      ],
+      "glance": "A szorongás és a depresszió gyakori, valódi és kezelhető. A hormonális változások szerepet játszhatnak, és a segítségkérés erős lépés.",
+      "overview": "A szorongás több, mint a hétköznapi izgalom, amelyet mindenki érez. Jelentheti a nehezen kikapcsolható aggodalmat, a feszültség, nyugtalanság érzését, a szapora szívverést, az alvászavart és a koncentrálás nehézségét. A depresszió több egy rossz napnál. Jelentheti a hetekig tartó lehangolt vagy üres hangulatot, azt, hogy elveszíted az érdeklődésed a dolgok iránt, amelyeket általában szeretsz, a fáradtság, a reménytelenség vagy a bűntudat érzését, valamint az alvás vagy az étvágy megváltozását. A kettő gyakran együtt jelentkezik.\n\nA hormonok és az életszakaszok egyeseknél szerepet játszhatnak. A hangulat a menstruáció előtti napokban lehangolódhat, és néhány embernél ezek a változások súlyosak, mint a PMDD esetén. A terhesség és a szülés utáni hónapok olyan időszak, amikor a szorongás és a depresszió gyakori. A perimenopauza, a menstruáció megszűnése előtti évek is hozhat lehangoltságot, szorongást és rosszabb alvást. A hormonok csak egy darabkát jelentenek a stressz, a korábbi élmények, az egészség, a kapcsolatok és a családi előzmények mellett, és ez egyik sem a gyengeség jele.\n\nNem kell egyedül megbirkóznod vele. Ha a hangulatodat a ciklusoddal együtt követed, az segíthet neked és az orvosnak meglátni, hogy a rossz napjaid követnek-e mintázatot.",
+      "deep": "A támogatás működik, és több útja van. A beszélgetésalapú terápiák, például a kognitív viselkedésterápia sokaknak segítenek megérteni és megváltoztatni a szorongó vagy lehangolt gondolataikat. Segíthet az is, ha beszélsz valakivel, akiben megbízol, csatlakozol egy társaktámogató csoporthoz, a szabadban töltesz időt, olyan módon mozgatod a tested, amit szeretsz, rendszeresen alszol és rendszeresen étkezel. Egyeseknél az orvos a terv részeként gyógyszerről is beszélhet. Ezt az orvossal érdemes megbeszélni, aki elmagyarázhatja a lehetőségeket, és hogy mi illik hozzád.\n\nA segítségkérés nehéznek tűnhet. Elkezdheted valami egyszerűvel, például: „Pár hete nem érzem magam önmagamnak, és szeretnék beszélni róla.” Segíthet, ha felírod, hogyan érezted magad, mióta, és hogyan hat az alvásodra, a munkádra és a kapcsolataidra. Vihetsz magaddal valakit. Ha az első beszélgetés nem tűnik megfelelőnek, nyugodtan próbáld újra, vagy kérj másik szakembert.\n\nHa valaki, akit szeretsz, küzd, jó kezdet, ha ítélkezés nélkül meghallgatod, és finoman bátorítod, hogy forduljon orvoshoz.",
+      "when_to_see_doctor": "Érdemes orvossal, háziorvossal vagy szülésznővel beszélned, ha:\n\n- a lehangoltság, az aggódás vagy a félelem néhány hétnél tovább tart\n- akadályozza a munkádat, a tanulásodat, a kapcsolataidat vagy az önmagadról való gondoskodást\n- a hangulatod minden menstruáció előtt élesen megváltozik\n- lehangolt vagy szorongó vagy a terhesség alatt vagy szülés után\n- alkoholt vagy más szereket használsz a megbirkózáshoz\n- nem vagy biztos benne, hogy amit érzel, az „elég-e” ahhoz, hogy rákérdezz. Elég.",
+      "red_flags": "- Ha **az életed befejezésére vagy önkárosításra gondolsz**, vagy úgy érzed, hogy mások jobban járnának nélküled, kérj segítséget **azonnal**: hívd a **{{emergency}}** számot, menj a legközelebbi sürgősségi osztályra, vagy hívj egy krízis-segélyvonalat. Ha tudsz, mondd el valakinek a közeledben, hogy ne maradj egyedül.\n- Ha **a babád bántására gondolsz**, vagy olyat hallasz vagy látsz, amit mások nem, vagy nagyon zavartnak érzed magad, illetve elszakadtnak a valóságtól, azonnal kérj sürgős orvosi segítséget."
+    },
     "baby-blues": {
       "title": "A baby blues",
       "aliases": [
@@ -597,6 +616,25 @@
       "when_to_see_doctor": "- Hamarosan kérj orvosi tanácsot, ha úgy gondolod, hogy beleinjekcióztak vagy belekevertek az italodba, akkor is, ha már jobban vagy.\n- Kérdezz rá a vizelet- vagy vérvizsgálatra minél előbb, és az ellátásra arra az esetre, ha szexuális erőszak érhetett.\n- Fordulj orvoshoz vagy ápolóhoz, ha emlékezetkiesésed van és aggódsz amiatt, mi történt, vagy sérülések, fertőzés vagy terhesség miatt.",
       "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Ha nagyon álmos vagy, nem lehet felébreszteni, vagy lassú, nehéz a légzésed, azonnali segítség kell.\n- Görcsroham, mellkasi fájdalom vagy nagyon gyors szívverés.\n- Aki elájul vagy nem tud járni, azt soha nem szabad egyedül hagyni.\n- Úgy gondolod, hogy bódult állapotban erőszak érhetett."
     },
+    "eating-disorders": {
+      "title": "Étkezési zavarok",
+      "aliases": [
+        "étkezési zavar",
+        "anorexia",
+        "bulimia",
+        "falási roham",
+        "evészavar",
+        "ARFID",
+        "kontrollálatlan evés",
+        "hánytatás",
+        "menstruáció kimaradása kevés evés miatt"
+      ],
+      "glance": "Az étkezési zavarok súlyos, de kezelhető mentális betegségek, nem döntés vagy átmeneti szakasz. A felépülés lehetséges, és van segítség.",
+      "overview": "Az étkezési zavar olyan mentális betegség, amelyben az ételhez, az evéshez és a testedhez fűződő viszonyod fájdalmassá és nehezen kontrollálhatóvá válik. Bárkit érinthet, bármilyen életkorban, nemtől, alkattól és háttértől függetlenül. Nem hiúságról szólnak, és soha senkinek nem a hibája.\n\nTöbb fajtája van. Az anorexiában az ember sokkal kevesebbet eszik, mint amire a testének szüksége van, gyakran a hízástól való erős félelemmel. A bulimiában a nagy mennyiségű evés és az azt követő „jóvátételi” kísérletek ciklusai váltják egymást, például hánytatással, hashajtók használatával vagy túlzott edzéssel. A falászavarban az ember ismételten nagy mennyiséget eszik, gyakran kontrollvesztés érzésével, és utána szégyenkezik. Az ARFID, az elkerülő-restriktív táplálékfelvételi zavar azt jelenti, hogy valaki nagyon korlátozott fajtájú vagy mennyiségű ételt eszik például az állag, a félrenyelés félelme vagy az érdeklődés hiánya miatt, nem pedig a testkép miatt. Léteznek más mintázatok is, amelyek nem illenek pontosan egyetlen névbe sem, és ugyanolyan valódiak.\n\nA jelek közé tartozhat az étkezések kihagyása vagy mások előtti evés kerülése, a testalkat miatti erős aggodalom, állandó testellenőrzés, titkos evés, evés után azonnali fürdőszobába menés, nagy hangulatváltozások, fázás vagy fáradtság, és a barátoktól való elhúzódás. Nem mindenkinél jelenik meg minden jel, és sokan kívülről egészségesnek látszanak.",
+      "deep": "Amikor a test nem kap elég üzemanyagot, úgy védi magát, hogy lelassítja azokat a működéseket, amelyek nélkül elvan, köztük a menstruációt. A menstruáció rendszertelenné válhat, vagy teljesen elmaradhat. Ez a test válasza az alacsony energiaellátottságra, és azért számít, mert ugyanaz az alacsony ösztrogénszint, amely leállítja a menstruációt, idővel gyengítheti a csontokat is. A kimaradó menstruációt ezért érdemes komolyan venni, akkor is, ha jól érzed magad. A menstruáció általában visszatér, ahogy a test újra táplálékhoz jut, bár ez időbe telhet.\n\nA felépülés lehetséges, és minél korábban kap valaki támogatást, annál jobbak általában a kilátások. A kezelés rendszerint beszélgetésalapú terápia szakemberekkel, gyakran orvosi támogatással, néha dietetikussal, és a család vagy a barátok is részt vehetnek benne. Sokan teljesen felépülnek.\n\nHa aggódsz magad miatt, kezdheted azzal, hogy elmondod egy megbízható személynek, vagy azt mondod egy orvosnak: „Küzdök az étellel, és szeretnék segítséget kapni.” Nem kell „elég betegnek” lenned ahhoz, hogy kérj. Ha valaki más miatt aggódsz, válassz egy nyugodt, privát pillanatot, mondd el gondosan, nem hibáztatva, mit vettél észre, kerüld a testére vagy az evésére vonatkozó megjegyzéseket, és hallgasd meg. Bátorítsd, hogy forduljon orvoshoz, és finoman kínáld fel továbbra is a támogatásodat.",
+      "when_to_see_doctor": "Érdemes orvossal, háziorvossal beszélned, ha:\n\n- az étel, az evés vagy a testalkatod sok gondolatodat leköti, vagy szenvedést okoz\n- korlátozod az evést, falsz, hánytatsz vagy túledzed magad, hogy kontrolláld, hogyan érzed magad vagy hogyan nézel ki\n- a menstruációd rendszertelenné vált vagy elmaradt\n- legtöbbször gyengének, szédülősnek, fázósnak vagy nagyon fáradtnak érzed magad\n- aggódsz valakiért, aki közel áll hozzád, és tudni szeretnéd, hogyan segíthetsz",
+      "red_flags": "- Kérj **sürgős orvosi segítséget** (hívd a **{{emergency}}** számot, vagy menj a sürgősségi osztályra), ha te vagy valaki, akiről gondoskodsz, **elájul, mellkasi fájdalma van, nagyon lassú, szapora vagy szabálytalan a szívverése**, nehezen lélegzik, zavart, vagy nem tud felállni.\n- Ha **az életed befejezésére vagy önkárosításra irányuló gondolatok** vannak, kérj segítséget **azonnal**: hívd a **{{emergency}}** számot vagy egy krízis-segélyvonalat, és ne maradj egyedül."
+    },
     "economic-abuse": {
       "title": "Anyagi bántalmazás",
       "aliases": [
@@ -987,6 +1025,62 @@
       "when_to_see_doctor": "Fordulj háziorvoshoz, ha:\n\n- az erős menstruáció hatással van a mindennapi életedre\n- sok órán át erősen vérzel, vagy hosszú ideig tart a menstruációd\n- erős menstruációs fájdalmad is van, vagy fájdalmat érzel szex, vizelés vagy székelés közben\n- a menstruációid között vagy szex után vérzel\n- gyakran érzed magad fáradtnak, vagy könnyen kifulladsz (ez vashiány jele lehet)\n\nA háziorvos megkeresheti az okát, és megbeszélheti veled, mi segíthet.",
       "red_flags": "- Kérj **sürgős** orvosi segítséget – fordulj orvoshoz vagy egy **ügyeleti szolgálathoz**, súlyos esetben pedig hívd a **{{emergency}}** segélyhívó számot / menj a sürgősségi osztályra –, ha **olyan erősen vérzel, hogy több órán át óránként egy vagy több betétet átáztatsz**, vagy **ájulásérzésed van, szédülsz, vagy kifulladsz**. Ezek a túl nagy vérveszteség jelei lehetnek."
     },
+    "high-prolactin": {
+      "title": "Magas prolaktinszint (hiperprolaktinémia)",
+      "aliases": [
+        "magas prolaktin",
+        "hiperprolaktinémia",
+        "emelkedett prolaktinszint",
+        "prolaktinóma",
+        "tejelválasztás szoptatás nélkül",
+        "galaktorrhoea"
+      ],
+      "glance": "A prolaktin az anyatejtermelésért felelős hormon. A terhességen kívüli magasabb szintje megzavarhatja a menstruációt, és általában kezelhető.",
+      "overview": "A prolaktint az agyalapi mirigy termeli, az agy alján található kis mirigy. A szintje természetesen megemelkedik a terhesség alatt és a szoptatás idején. Rövid időre emelkedhet stressz, testmozgás, alvás vagy a mellbimbó ingerlése hatására is. A más időszakokban fennálló magas szintet hiperprolaktinémiának nevezik.\n\nA túl sok prolaktin zavarhatja az ovulációt kiváltó hormonokat. Nőknél ez gyakran rendszertelen vagy elmaradó menstruációban, teherbeesési nehézségben, csökkent nemi vágyban vagy hüvelyszárazságban mutatkozik meg. Van, aki azt is észreveszi, hogy tejszerű folyadék szivárog a melléből, amikor nem terhes és nem szoptat; ezt galaktorrhoeának hívják. Másoknál egyáltalán nincs tünet, és véletlenül derül ki.\n\nHa az ok az agyalapi mirigy nagyobb növedéke, fejfájás vagy látásváltozás is jelentkezhet.",
+      "deep": "Több lehetséges ok van. Először a terhességet kell kizárni. További okok a gyógyszerek – például egyes, mentális egészségre, hányingerre, magas vérnyomásra vagy fájdalomra szedett szerek –, a pajzsmirigy alulműködése, vese- vagy májproblémák, valamint az agyalapi mirigy kis, nem rákos növedéke, az úgynevezett prolaktinóma. Néha nem találnak okot.\n\nAz orvos általában prolaktin-vérvizsgálattal kezd, gyakran terhességi teszttel és pajzsmirigy-vizsgálattal együtt. Mivel a stressz és a közelmúltbeli testmozgás átmenetileg megemelheti a prolaktint, a vizsgálatot megismételhetik. Ha a szint egyértelmű ok nélkül magas marad, az agyalapi mirigyről MR-vizsgálatot rendelhetnek. Ne hagyd abba magadtól a felírt gyógyszert, és beszélj a felíró orvossal, ha úgy gondolod, hogy az lehet az ok.\n\nA kezelés az októl függ. Ha egy gyógyszer a felelős, a felíró orvos felülvizsgálhatja. A pajzsmirigy alulműködését külön kezelik. A prolaktinómánál az orvosok gyakran olyan gyógyszert adnak, amely csökkenti a prolaktint, és általában összezsugorítja a növedéket; a műtétet azokra az esetekre tartják fenn, amelyek nem reagálnak. Sokaknál a kezeléssel visszatér a menstruáció és a termékenység. Ha évekig kezeletlen marad, az alacsony ösztrogénszint hatással lehet a csontok szilárdságára, és ez az egyik oka annak, hogy érdemes megvizsgáltatni.",
+      "when_to_see_doctor": "Fordulj orvoshoz, háziorvoshoz, ha:\n\n- a menstruációd rendszertelenné vált vagy elmaradt, és nem vagy terhes vagy menopauzában\n- tejszerű folyadék szivárog a mellbimbóidból, miközben nem vagy terhes és nem szoptatsz\n- nehezen esel teherbe\n- tartós fejfájásod van a fenti jelek bármelyikével együtt",
+      "red_flags": "- Kérj sürgős orvosi segítséget **hirtelen, erős fejfájás vagy hirtelen látásváltozás** esetén, főleg ha azt mondták neked, hogy agyalapi mirigy-növedéked van.\n- Az egyetlen mellbimbóból jövő véres vagy egyoldali váladékot, illetve az új mellcsomót haladéktalanul meg kell vizsgáltatni."
+    },
+    "hormone-blood-tests": {
+      "title": "Hormon- és menstruációs vérvizsgálatok",
+      "aliases": [
+        "hormonvizsgálat",
+        "hormon vérvétel",
+        "hormonszint",
+        "FSH vizsgálat",
+        "AMH vizsgálat",
+        "pajzsmirigy vizsgálat",
+        "TSH",
+        "prolaktin",
+        "ferritin",
+        "ösztradiol",
+        "tesztoszteron",
+        "progeszteron vizsgálat"
+      ],
+      "glance": "A vérvizsgálatok mérni tudják a hormonokat és a kapcsolódó értékeket, így segítenek megérteni a rendszertelen menstruációt vagy a babavárás nehézségeit. A ciklus időzítése gyakran számít.",
+      "overview": "Ha a menstruációd rendszertelen, kimarad, nagyon erős, vagy nem jön a terhesség, az orvos vérvizsgálatot javasolhat. Egy kis mintát vesznek a karod vénájából, általában rendelőben vagy klinikán. Egy-két percet vesz igénybe, az eredmény néhány nap vagy hosszabb idő múlva érkezik.\n\nMelyik vizsgálatokat választja az orvos, az a tüneteidtől függ. Gyakori az FSH és az LH, az agyból érkező két jelzőhormon, amely a petefészkeket irányítja; az ösztradiol (az ösztrogén egyik formája); a progeszteron, amely az ovuláció után emelkedik; a prolaktin, amely magas szinten megzavarhatja a menstruációt; a pajzsmirigyhormonok, például a TSH, mert a túl- vagy alulműködő pajzsmirigy megváltoztathatja a ciklusodat; az AMH, amely hozzávetőleges képet ad arról, mennyi petesejt maradt; a tesztoszteron és kapcsolódó értékek, amelyeket PCOS gyanúja esetén néznek; valamint a ferritin, amely erős menstruáció esetén megmutatja a vasraktáraidat.\n\nA hormonok a ciklus során emelkednek és csökkennek, ezért az is befolyásolhatja az eredményt, hogy mikor veszik le a vért. A rossz napon elvégzett vizsgálat kóros eredményt mutathat akkor is, ha minden rendben van.",
+      "deep": "Az időzítést gyakran a ciklusnap adja meg, a teljes menstruáció első napját tekintve az első napnak. Az FSH-t, az LH-t és az ösztradiolt általában a ciklus elején, a menstruáció első néhány napjában ellenőrzik. A progeszteront rendszerint a következő menstruáció várható időpontja előtt nagyjából egy héttel nézik, 28 napos ciklusnál a 21. nap körül, hogy kiderüljön, megtörtént-e az ovuláció. Ha a ciklusod rövidebb, hosszabb vagy rendszertelen, ez a nap más lesz, és az orvos megmondja, mikor menj, néha arra kér, hogy ismételd meg. Ha egy alkalmazásban követed a ciklusodat, az segíthet neked és az orvosodnak kiválasztani a megfelelő napot. A pajzsmirigy-, a prolaktin-, az AMH-, a tesztoszteron- és a ferritinvizsgálat általában kevésbé kötődik a ciklusnaphoz, bár az orvosod ezeknél is kérhet előnyben részesített időpontot.\n\nA gyógyszerek megváltoztathatják az eredményeket. A hormonális fogamzásgátlás – a tabletta, a tapasz, a gyűrű, az implantátum és egyes spirálok – általában kikapcsolja a természetes mintázatot, így több vizsgálat nem értékelhető megfelelően a használata alatt. Ne hagyd abba magadtól a fogamzásgátlást a vizsgálat kedvéért; kérdezd meg az orvost, hogyan kezeljétek ezt.\n\nEgyetlen hormonérték sem diagnózis. Az eredményeket a tüneteiddel, az életkoroddal, a fizikális vizsgálattal és néha ultrahanggal együtt értékelik. Az AMH például segít megbecsülni a petesejtkészletet, de önmagában nem jósolja meg, hogy teherbe esel-e. A normális eredmény mellett is lehetnek figyelmet igénylő tünetek, a szokásos tartománytól kissé eltérő érték pedig gyakran nem jelent problémát. A perimenopauza idején a hormonszintek napról napra ingadozhatnak, ezért egyetlen vizsgálat gyakran nem tudja megerősíteni; a tünetek általában többet elárulnak. Ha valami szokatlannak látszik, az orvosod megismételheti a vizsgálatot, vagy újabbat kérhet, mielőtt következtetéseket vonna le.",
+      "when_to_see_doctor": "Érdemes háziorvoshoz fordulnod, aki eldönti, mely vizsgálatoknak van értelme, ha:\n\n- a menstruációd rendszertelenné vált, vagy három hónapja vagy régebben elmaradt, és nem vagy terhes\n- nagyon erős a menstruációd, vagy szokatlanul fáradt, szédülős vagy kapkodó a légzésed\n- arcodon vagy testeden szokatlan szőrnövekedést, aknét vagy hajritkulást tapasztalsz rendszertelen menstruációval együtt\n- tejszerű váladék jön a mellbimbódból, miközben nem szoptatsz\n- egy éve próbálsz teherbe esni sikertelenül, vagy fél éve, ha elmúltál 35 éves\n- olyan tüneteid vannak, amelyek pajzsmirigyproblémára utalhatnak, például szokatlan fáradtság, testsúlyváltozás, nagyon meleg vagy hideg érzése, szapora szívverés\n- 40 év alatt a menstruációd elmarad, vagy hőhullámaid vannak",
+      "red_flags": "- A hormonvizsgálat sosem a megfelelő út vészhelyzetben. Kérj **sürgős** segítséget, vagy hívd a **{{emergency}}** számot, ha **nagyon erős vérzésed van, amely néhány órán át óránként átáztat egy betétet**, **erős alhasi fájdalmad** van, vagy **elájulsz**, illetve ha lehet, hogy terhes vagy, és **egyoldali fájdalmat vagy vérzést** tapasztalsz."
+    },
+    "hormone-therapy-menopause": {
+      "title": "Hormonkezelés a menopauzában (HRT)",
+      "aliases": [
+        "HRT",
+        "hormonpótló kezelés",
+        "hormonpótlás",
+        "menopauza hormonterápia",
+        "hormonterápia",
+        "ösztrogén tapasz",
+        "hüvelyi ösztrogén",
+        "hormonok a változókorban"
+      ],
+      "glance": "A HRT a menopauzánál lecsökkenő hormonokat pótolja. Enyhítheti a tüneteket és védheti a csontokat; a kockázatok a típustól, az életkortól és az egészségi állapottól függnek.",
+      "overview": "A perimenopauza és a menopauza körül a petefészkek kevesebb ösztrogént termelnek, ami hőhullámokat, éjszakai izzadást, rossz alvást, lehangoltságot, hüvelyszárazságot és vizelési panaszokat okozhat. A hormonkezelés, ismertebb nevén HRT (hormonpótló kezelés), ennek az ösztrogénnek egy részét pótolja. Ha még megvan a méhed, gesztagént is kapsz, amely védi a méh nyálkahártyáját. Ha eltávolították a méhedet, általában elég az ösztrogén önmagában.\n\nTöbb formában kapható: tabletta, bőrtapasz, gél és spray, valamint kis dózisú hüvelyi ösztrogén krém, tabletta vagy gyűrű formájában, amely főként a helyi tüneteket, például a szárazságot és a fájdalmat kezeli. A megfelelő típus a tüneteidtől, attól függ, hogy van-e még menstruációd, megvan-e a méhed, és az egészségügyi előzményeidtől.\n\nA HRT nagyon hatásos a hőhullámokra és az éjszakai izzadásra, és gyakran segít a hangulaton, az alváson és a hüvelyi tüneteken. Segít védeni a csontok szilárdságát is, és csökkenti a csontritkulás esélyét. Nem kötelező, személyes döntés, nem pedig kötelező lépés.",
+      "deep": "A kockázati kép nem egyetlen szám, hanem a HRT fajtájától, az életkorodtól és a szedés időtartamától függ. Ahogy az NHS ismerteti, a 60 év alatti, egészséges, zavaró tüneteket tapasztaló nők többségénél az előnyök valószínűleg meghaladják a kockázatokat.\n\nA kombinált HRT (ösztrogén gesztagénnel) az emlőrák kockázatának kis emelkedésével jár, amely hosszabb használattal nő, és abbahagyás után csökken. A csak ösztrogént tartalmazó HRT mellett az emlőrák kockázata nem vagy alig nő. A HRT-tabletták kismértékben növelik a vérrög és a szélütés kockázatát, a tapaszok, gélek és spray-k viszont úgy tűnik, nem, ezért a magasabb vérrög-kockázatú embereknek gyakran a bőrön át alkalmazott formákat részesítik előnyben. A hüvelyi ösztrogén főként helyileg hat, és általában alacsony kockázatúnak tekintik.\n\nA HRT nem biztos, hogy megfelelő, ha volt emlőrákod, megmagyarázhatatlan hüvelyi vérzésed van, vérrögképződésed vagy bizonyos májproblémáid voltak, vagy ezek kockázata magas. Az orvosod végigmegy az előzményeiden. A tervezetlen vérzés az első hónapokban gyakori, és gyakran megszűnik.\n\nHa nem szeretnél hormont szedni, vagy nem tudsz, vannak más lehetőségek: kognitív viselkedésterápia, a hőhullámokra néhány nem hormonális vényköteles gyógyszer, hüvelyi hidratálók és síkosítók, valamint egészséges szokások, mint a rendszeres mozgás, a jó alvás és a dohányzás kerülése. A gyógynövényes készítményeknek kevés a bizonyítéka, és kölcsönhatásba léphetnek más gyógyszerekkel.\n\nA HRT-t nem szabad beállítani és elfelejteni. Az orvosoddal évente nagyjából egyszer érdemes átbeszélni, hogy továbbra is megfelel-e neked, kell-e változtatni a típuson, és mikor szeretnéd abbahagyni.",
+      "when_to_see_doctor": "Érdemes háziorvoshoz vagy orvoshoz fordulnod, ha:\n\n- a menopauza tünetei hatással vannak az alvásodra, a hangulatodra, a munkádra vagy a kapcsolataidra, és szeretnél beszélni a HRT-ről\n- 45 év alatt a menstruációd elmaradt vagy nagyon rendszertelenné vált\n- már szeded a HRT-t, és mellékhatásaid vannak, nem szűnő vérzésed van, vagy változtatni vagy abbahagyni szeretnéd\n- előzményeidben emlőrák, vérrögképződés vagy más állapot szerepel, és szeretnéd tudni, mi a megfelelő számodra",
+      "red_flags": "- Kérj sürgős orvosi segítséget, ha **hirtelen mellkasi fájdalmad, nehézlégzésed, fájdalmas duzzadt lábad vagy szélütés jelei** (például lógó arc, kargyengeség vagy elmosódott beszéd) jelentkeznek, függetlenül attól, hogy szeded-e a HRT-t.\n- Fordulj orvoshoz haladéktalanul, ha **mellcsomót vagy bőrelváltozást, illetve erős, elhúzódó vagy új hüvelyi vérzést** észlelsz, miután a menstruációd megszűnt."
+    },
     "hpv": {
       "title": "HPV (humán papillómavírus)",
       "aliases": [
@@ -1065,6 +1159,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lichen-sclerosus": {
+      "title": "Lichen sclerosus",
+      "aliases": [
+        "lichen sclerosus",
+        "szeméremtest bőrbetegség",
+        "fehér foltok a szeméremtesten",
+        "viszkető szeméremtest",
+        "vulvaviszketés",
+        "vulva bőrelváltozás"
+      ],
+      "glance": "A lichen sclerosus hosszan tartó bőrbetegség, amely viszkető, fájó, fehér foltokat okoz a szeméremtesten. Nem fertőzés és nem ragályos, és a kezelés segít.",
+      "overview": "A lichen sclerosus olyan bőrbetegség, amely leggyakrabban a szeméremtest és a végbélnyílás körüli bőrt érinti. A bőr fehérnek, vékonynak, simának vagy ráncosnak látszhat, viszkethet, fájhat, könnyen sérülhet, és hajlamos lehet apró berepedésekre és vérzésre. Bármely életkorban előfordulhat, gyerekeknél is, de a menopauza után a leggyakoribb.\n\nPontosan senki sem tudja, mi okozza. Összefügghet azzal, hogy az immunrendszer a bőr ellen fordul. Az viszont világos, hogy nem fertőzés, nem adható át a partnernek, és semmi köze a rossz higiéniához.\n\nMivel kinézetre és érzetre hasonlíthat a gombás fertőzésre vagy más bőrproblémákra, könnyen előfordul, hogy hónapokig a rossz dolgot kezelik. Az orvosi diagnózis számít, és a kezelés is, mert a kezeletlen lichen sclerosus idővel hegesedést okozhat, amely megváltoztatja a szeméremtest alakját, és fájdalmassá teszi a szexet, a vizelést vagy a székelést.",
+      "deep": "Jelenleg nincs gyógymód, de a kezelés a legtöbb embernél jól működik. A szokásos első lépés egy erős, felírt szteroidkenőcs rendszeres használata egy ideig, majd az orvos javasolhat egy enyhébb krémet, hogy a tünetek nyugodtak maradjanak. Fontos, hogy pontosan úgy használd, ahogy az orvosod vagy a gyógyszerészed elmondja. Egyeseket bőrgyógyászhoz vagy nőgyógyászhoz utalnak, és néha kis bőrmintát (biopsziát) is vesznek a diagnózis biztosításához.\n\nA mindennapi gondoskodás enyhítheti a tüneteket: szappanmentes mosakodószer vagy bőrápoló használata, törlés helyett itatás szárításkor, laza, puha alsónemű viselése, védőkenőcs használata, síkosító alkalmazása szex közben, és a vakarás kerülése. A dohányzás abbahagyása is segíthet.\n\nVan egy kis hosszú távú kockázat: a lichen sclerosus kismértékben növeli a szeméremtest bőrrákjának esélyét. A kockázat alacsony, és a legtöbb embernél soha nem alakul ki, de ezért fontosak a rendszeres kontrollok. Ha megismered, hogyan néz ki és milyen érzés normálisan a szeméremtested, korán észreveheted a változásokat.",
+      "when_to_see_doctor": "Érdemes háziorvoshoz vagy orvoshoz fordulnod, ha:\n\n- viszketést, fájdalmat vagy fehér vagy halvány foltokat észlelsz a szeméremtesten vagy a végbélnyílás körül, amelyek nem múlnak el\n- már többször kezeltek gombás fertőzés miatt, és nem segített\n- fájdalmassá vált a szex, a vizelés vagy a székelés, vagy a bőr könnyen szakad vagy vérzik\n- diagnózist kaptál, és a kezelésed nem tartja kordában a tüneteidet\n- észreveszed, hogy a szeméremtested alakja vagy bőre megváltozik\n\nHa diagnózist kaptál, járj el a kontrollvizsgálatokra akkor is, ha jól érzed magad.",
+      "red_flags": "- Fordulj orvoshoz haladéktalanul, ha **új csomót, nem gyógyuló sebet vagy fekélyt, megvastagodott vagy kiemelkedő bőrt, illetve olyan vérzést** észlelsz, amely nem berepedésből vagy menstruációból ered. Az ilyen elváltozások többségének kevésbé súlyos oka van, de mindig meg kell vizsgáltatni őket."
+    },
     "listening-and-support": {
       "title": "Meghallgatás és érzelmi támogatás",
       "aliases": [
@@ -1110,6 +1220,22 @@
       "deep": "A luteális szakasz hossza általában kicsit egyenletesebb, mint a ciklus első feléé, gyakran nagyjából két hét körül alakul, bár emberenként normális eltérések vannak. Mivel a vége a progeszteronszint csökkenéséhez kötődik, a menstruáció megérkezése valójában annak látható jele, hogy a hormonszintek leestek. Ha követed, hogyan érzed magad a luteális szakasz során, az segíthet elkülöníteni azt, ami nálad megszokott mintázat, attól, ami új, vagy amiről érdemes beszélni egy egészségügyi szakemberrel.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mammogram": {
+      "title": "Emlőszűrés (mammográfia)",
+      "aliases": [
+        "mammográfia",
+        "mammo",
+        "emlőszűrés",
+        "mellszűrés",
+        "mellröntgen",
+        "emlőrák-szűrés"
+      ],
+      "glance": "A mammográfia az emlők kis dózisú röntgenvizsgálata. A szűrés célja, hogy korán megtalálja az emlőrákot, még mielőtt bármit látnál vagy éreznél.",
+      "overview": "Az emlőszűrés során röntgenfelvételek, úgynevezett mammogramok készülnek az emlőkről, hogy kimutassák azokat az elváltozásokat, amelyek még túl kicsik ahhoz, hogy kitapintsd őket. Azoknak ajánlják, akiknek nincs mellpanaszuk, rutinvizsgálatként, azzal a céllal, hogy az esetleges daganatot korán, könnyebben kezelhető állapotban megtalálják.\n\nAz, hogy kit hívnak be és milyen gyakran, attól függ, hol élsz. Sok országban egy-három évente kínálják a szűrést, általában 40 és 50 éves kor között kezdődik, és a hatvanas vagy hetvenes évek végéig tart. Néhány országban automatikusan kapsz meghívót, máshol magadnak kell időpontot foglalnod. Ha nagyobb a kockázatod, például erős családi halmozódás miatt, az orvos javasolhatja, hogy korábban kezdd, vagy további vizsgálatokat is végezzenek. Mindig te döntesz arról, hogy elmész-e.\n\nA vizsgálat rövid, általában fél óránál is kevesebb ideig tart, maga a felvételkészítés pedig csak néhány perc. Egy külön helyiségben vetkőzöl le derékig. A képzett asszisztens – gyakran nő – ráhelyezi az egyik emlődet a készülékre, és a felvétel elkészítésének pár másodpercére finoman lelapítja két lemez között. A legtöbben kellemetlennek találják, van, aki fájdalmasnak, de nem tart sokáig. Szólhatsz, ha fáj, és bármikor kérheted, hogy hagyják abba.",
+      "deep": "Nem kell sokat készülnöd. Egy kétrészes öltözék kényelmesebb, mint egy ruha. Egyes szűrőhelyek azt kérik, hogy aznap ne használj dezodort, izzadásgátlót vagy púdert, mert ezek látszódhatnak a felvételen. Ha korábban fájdalmas volt a mammográfiád, ha izgulsz, ha implantátumod vagy kötésed van, vagy nehezen állsz, jó, ha előre szólsz a személyzetnek, hogy alkalmazkodni tudjanak hozzád.\n\nAz eredmény általában pár héten belül megérkezik, gyakran levélben. A legtöbb embernek azt mondják, hogy nem láttak semmi aggasztót. Néha visszahívnak további felvételekre, ultrahangra vagy egy kis mintavételre, mert az első kép nem volt elég éles, vagy olyasmit mutatott, amit közelebbről is meg kell nézni. A visszahívás gyakori, és a visszahívottak többségénél nem derül ki daganat. A várakozás ideje alatt általában elérhető egy emlőápolási szakápoló, aki válaszol a kérdéseidre.\n\nA szűrés nem tökéletes. Előfordulhat, hogy egyes daganatokat nem talál meg, és néha olyan elváltozásokat is kimutat, amelyek soha nem okoztak volna bajt – ezért mérlegelik a szűrők az előnyöket és a hátrányokat az egyes korcsoportoknál. A normális eredmény nem jelenti azt, hogy a vizsgálatok között ne figyelnél oda a mellednek. Ha tudod, mi számít normálisnak nálad, ahogy az emlőtudatosságnál leírják, gyorsan észreveszed a változást. A ciklusoddal együtt jövő-menő mellfeszülés nagyon gyakori, és általában nem a rák jele.",
+      "when_to_see_doctor": "A szűrés tünetmentes embereknek szól. Ha változást veszel észre, kérlek, ne várj a következő meghívóra. Érdemes orvoshoz, háziorvoshoz fordulnod, ha:\n\n- új csomót vagy megvastagodott területet találsz az emlődben vagy a hónaljadban\n- az emlő bőre behúzódottnak, ráncosnak, pirosnak vagy pikkelyesnek látszik\n- a mellbimbód befelé fordul, megváltozik az alakja, vagy kiütés, illetve pörk jelenik meg rajta\n- új, véres vagy csak az egyik oldalról érkező váladék jön a mellbimbóból\n- új, tartós fájdalmat érzel az egyik emlődben, amely nem a ciklusoddal jön-megy\n- családodban volt emlő- vagy petefészekrák, és szeretnél beszélni a saját kockázatodról\n- izgulsz a szűrés miatt, és szeretnéd, hogy elmagyarázzák\n\nA legtöbb emlőelváltozás hátterében kevésbé súlyos ok áll, de mindig érdemes megvizsgáltatni.",
+      "red_flags": "- Fordulj orvoshoz **haladéktalanul**, ne várd meg a szűrővizsgálat időpontját, ha **új csomót**, **véres mellbimbóváladékot** vagy az emlő **alakjának vagy bőrének megváltozását** észleled. Ha az orvos további vizsgálatokra küld, ne halaszd el az időpontot."
     },
     "mastitis": {
       "title": "Mellgyulladás",
@@ -1260,6 +1386,22 @@
       "when_to_see_doctor": "- A háziorvos vagy egy tanácsadó segíthet, ha a zaklatás hatással van az alvásodra, a hangulatodra, az étvágyadra vagy a biztonságérzetedre.\n- Egy segélyvonal vagy helyi támogató szolgálat a saját tempódban átbeszéli a lehetőségeidet.\n- A rendőrség tanácsot adhat, ha megfenyegettek, vagy a címedet megosztották.",
       "red_flags": "- Ha **közvetlen veszélyben vagy**, hívd a **{{emergency}}** segélyhívó számot.\n- Halállal, téged vagy a családodat érő bántalmazással fenyegetés, vagy azzal, hogy eljönnek az otthonodba.\n- A címedet, a munkahelyedet vagy a gyermekeid iskoláját megosztották.\n- Olyan mintázat, amely ismerős személyre utal, például a párodra vagy a volt párodra.\n- Reménytelenséget érzel, vagy arra gondolsz, hogy ártasz magadnak.\n- Intim képeket osztottak meg vagy azzal fenyegetnek, illetve bántalmazás terhesség alatt."
     },
+    "ovarian-cancer": {
+      "title": "Petefészekrák",
+      "aliases": [
+        "petefészekrák",
+        "petefészek daganat",
+        "puffadás, ami nem múlik",
+        "csendes rák",
+        "BRCA",
+        "petevezeték-rák"
+      ],
+      "glance": "A petefészekrák homályos jelekkel, például puffadással vagy gyors teltségérzéssel kezdődhet. Általában valami más áll a háttérben, de a gyakori tüneteket vizsgáltasd meg.",
+      "overview": "A petefészekrák a petefészkekben vagy a közeli petevezetékekben indul ki. Ritka, és leggyakrabban a menopauzán túli nőknél találják meg, bár bármely életkorban előfordulhat. Mivel a korai jeleket könnyű az emésztésre, a stresszre vagy az öregedésre fogni, gyakran későn veszik észre.\n\nAzokat a jeleket érdemes ismerni, amelyek újak nálad, gyakran jelentkeznek, és nem múlnak el. Ilyen a felpuffadt, duzzadt has, a gyors teltségérzés vagy az étvágytalanság, a has vagy a kismedence fájdalma vagy érzékenysége, valamint a sürgetőbb vagy gyakoribb vizelési inger. További lehetséges jelek az emésztési panaszok, a székelési szokások megváltozása, a hátfájás, a tartós fáradtság, a szándékolatlan fogyás és a szokatlan hüvelyi vérzés.\n\nEzek mindegyike gyakori, és általában hétköznapi magyarázata van, például irritábilis bél szindróma, hólyaghurut vagy hormonális változások. A lényeg a mintázat: azokat a tüneteket, amelyek újra és újra visszatérnek, vagy három hétig vagy tovább tartanak, érdemes megvizsgáltatni.",
+      "deep": "A kockázat az életkorral nő. Növeli, ha közeli rokonodnál petefészek- vagy emlőrák fordult elő, vagy ha örökölt változás van olyan génekben, mint a BRCA1 vagy a BRCA2 (vagy a Lynch-szindrómához kapcsolódó génváltozás). Szerepet játszhat az endometriózis, a korábbi emlő- vagy bélrák, a késői menopauza, az, hogy sosem voltál terhes, a túlsúly, a dohányzás és a menopauza utáni hormonkezelés egyes fajtái. A petefészekrákos nők közül sokaknál egyik sem áll fenn, és sokan, akiknél igen, sosem betegednek meg.\n\nA méhnyak- vagy emlőszűréssel ellentétben nincs megbízható rutinvizsgálat, amely tünetmentes embereknél kimutatná a petefészekrákot. A méhnyakszűrés nem mutatja ki. Ezért a fő védelem az, ha tudod, mi a normális a tested számára, és cselekszel a változásokra. Ha az orvos gyanakszik, az első lépés általában egy vérvizsgálat és egy ultrahang, majd szükség esetén további vizsgálatok.\n\nHa a családodban előfordul rák, mondd el az orvosodnak. Lehet, hogy tud küldeni genetikai tanácsadásra, ahol megbeszélhetitek a kockázatodat, és hogy van-e értelme a vizsgálatnak.",
+      "when_to_see_doctor": "Fordulj orvoshoz, háziorvoshoz, ha:\n\n- gyakran puffadsz, gyorsan teltnek érzed magad, fáj a hasad vagy a kismedencéd, vagy a szokásosnál többször kell vizelned\n- ezek a tünetek újak nálad, és 3 hétig vagy tovább tartanak, vagy a legtöbb napon jelentkeznek\n- már megvizsgáltak, de a tünetek nem múltak el, romlanak, vagy gyakoribbá váltak\n- szokatlan hüvelyi vérzésed van, főleg a menopauza után\n- több közeli rokonodnak volt petefészek-, emlő-, bél- vagy méhrákja\n\nNyugodtan menj vissza, és mondd el: „ez még mindig nem jó”.",
+      "red_flags": "- **A menopauza utáni bármilyen hüvelyi vérzést** haladéktalanul meg kell vizsgáltatni.\n- Kérj sürgős orvosi segítséget **hirtelen jelentkező erős has- vagy kismedencei fájdalom, megállíthatatlan hányás, gyorsan duzzadó has vagy nehézlégzés** esetén."
+    },
     "ovarian-cysts": {
       "title": "Petefészek-ciszta",
       "aliases": [
@@ -1358,6 +1500,59 @@
       "deep": "**Más, ami segít.** Kisebb terheléssel járó mozgást, például pilatest választani, megfeszíteni a gátizmot, mielőtt valami nehezet emelsz, a székrekedést időben kezelni ahelyett, hogy nyomnál, egyenletesen inni, és csökkenteni a koffeint és az alkoholt – mindez csökkentheti a szivárgást. A dohányzás elhagyása is segít, mert a tartós köhögés megterheli az izmokat.\n\n**Kismedencei gyógytornászok.** Ha nem érzed az izmok munkáját, nem vagy biztos benne, hogy jól csinálod a gyakorlatokat, vagy nem javulsz, a gátizomra szakosodott gyógytornász felmérhet, és személyre szabott programot állíthat össze. A háziorvosod beutalhat.\n\n**Szülés után.** Gyengéd gátizom- és mély hasizom-gyakorlatok a felépülés korai szakaszában elkezdhetők, és a szülés utáni kontrollon kérhetsz segítséget. A szülés utáni szivárgás gyakori, de ha tovább tart, érdemes megnézetni.",
       "when_to_see_doctor": "- Fordulj háziorvoshoz, ha vizeletszivárgásod van, bármilyen típusú is. Az egészségügyi szakember megkeresheti az okot, és javasolhat lehetőségeket, köztük gyógytornát.\n- Fordulj háziorvoshoz, ha nehezen tudod kontrollálni a bélműködésedet, nehézség- vagy dudorérzést tapasztalsz a hüvelyben, vagy szex közben fájdalmad van.\n- Kérj segítséget, ha a szivárgás néhány hónapnyi rendszeres gyakorlás után sem javul.\n- Ha vért látsz a vizeletedben, vizeléskor égő érzésed van, vagy nem tudod kiüríteni a hólyagodat, mielőbb fordulj orvoshoz.",
       "red_flags": "- Ha hirtelen nem tudsz vizelni, vagy erős derék- vagy hasi fájdalmad van lázzal, fordulj ügyeleti orvoshoz, vagy menj a sürgősségi osztályra."
+    },
+    "pelvic-inflammatory-disease": {
+      "title": "Kismedencei gyulladás (PID)",
+      "aliases": [
+        "PID",
+        "kismedencei gyulladás",
+        "kismedencei fertőzés",
+        "méh- és petevezeték-gyulladás",
+        "petevezeték-gyulladás",
+        "chlamydia szövődmények"
+      ],
+      "glance": "A PID a méh és a petevezetékek fertőzése, gyakran kezeletlen nemi úton terjedő fertőzés miatt. Kezelhető, és a korai kezelés védi a termékenységedet.",
+      "overview": "A kismedencei gyulladás a női felső nemi szervek fertőzése: a méhé, a petevezetékeké és néha a petefészkeké. Általában úgy indul, hogy baktériumok jutnak fel a hüvelyből és a méhnyakból. Leggyakrabban nemi úton terjedő fertőzésből, például chlamydiából vagy gonorrhoeából erednek, de a hüvely hétköznapi baktériumai is okozhatják néha, főleg szülés, vetélés, terhességmegszakítás vagy a méhnyakon áthaladó beavatkozás, például spirál behelyezése után.\n\nVannak, akiknek egyáltalán nincs tünetük. Ha vannak, ide tartozhat az alhasi vagy kismedencei fájdalom, a fájdalmas szex, a szokatlan hüvelyi folyás (néha kellemetlen szaggal), a menstruációk közötti vagy szex utáni vérzés, az erősebb vagy fájdalmasabb menstruáció és a vizeléskor jelentkező égő érzés. Láz vagy általános rossz közérzet is előfordulhat.\n\nMivel a jelek nagyon változatosak, és más dolgokra is hasonlíthatnak, könnyű elnézni. Ha úgy gondolod, hogy fertőzésnek lehettél kitéve, a vizsgálat gyors módja annak, hogy kiderüljön.",
+      "deep": "A PID-et általában antibiotikum-kúrával kezelik, gyakran kettő vagy három gyógyszer kombinációjával, néha egyetlen injekcióval. Az orvos dönti el, mi a megfelelő, és akkor is be kell fejezned a teljes kúrát, ha már jobban érzed magad. A fájdalomcsillapítás enyhíti a kellemetlenséget. Ha spirálod van, az orvos megbeszélheti veled, hogy bent maradjon-e.\n\nA PID korai kezelése igazán számít. Ha nem kezelik, a fertőzés hegesedést okozhat a petevezetékekben. Ez megnehezítheti a teherbeesést, hosszan tartó kismedencei fájdalmat okozhat, és növeli a méhen kívüli terhesség esélyét, amikor a terhesség a méhen kívül fejlődik.\n\nHa a PID nemi úton terjedő fertőzéshez kapcsolódik, a legutóbbi szexuális partnereidet is meg kell vizsgálni és kezelni kell, még ha nincs is tünetük. Különben oda-vissza továbbadhatjátok a fertőzést. Ebben segíthet a szexuális egészségügyi klinika, amely a neved elhallgatásával értesítheti a partnereket. Általában azt javasolják, hogy kerüld a szexet, amíg te és a partnereid be nem fejezitek a kezelést. Az óvszer használata és a rendszeres vizsgálatok csökkentik a PID kockázatát.",
+      "when_to_see_doctor": "Fordulj orvoshoz, háziorvoshoz vagy szexuális egészségügyi klinikához, ha:\n\n- kismedencei vagy alhasi fájdalmad nem múlik, vagy új a fájdalmas szex\n- szokatlan folyást, illetve szex utáni vagy menstruációk közötti vérzést észlelsz\n- olyannal feküdtél le, akinek nemi úton terjedő fertőzése van, vagy egy partnered azt mondja, hogy neki van\n- kezeltek PID miatt, és néhány nap után sem javultak a tüneteid",
+      "red_flags": "- **Kérj sürgős orvosi segítséget erős kismedencei vagy hasi fájdalom, magas láz, ismétlődő hányás, ájulásérzés vagy összeesés esetén.**\n- A hirtelen jelentkező éles, egyoldali fájdalom – főleg ha lehet, hogy terhes vagy, vagy kimaradt a menstruációd – méhen kívüli terhesség jele lehet, és sürgősségi ellátást igényel."
+    },
+    "pelvic-organ-prolapse": {
+      "title": "Kismedencei szervek süllyedése (prolapsus)",
+      "aliases": [
+        "prolapsus",
+        "méhsüllyedés",
+        "hólyagsüllyedés",
+        "kismedencei szervek süllyedése",
+        "hüvelyfali sérv",
+        "cystocele",
+        "rectocele",
+        "kitüremkedés a hüvelyben",
+        "lehúzó érzés"
+      ],
+      "glance": "A kismedencei szervek süllyedésekor a méh, a hólyag vagy a bél a hüvelybe csüng. Gyakori, gyakran enyhe, és sokféleképpen kezelhető.",
+      "overview": "A méhet, a hólyagot és a belet a kismedencei izmok és a környező szövetek tartják a helyükön. Ha ezek meggyengülnek vagy megnyúlnak, egy vagy több szerv lecsúszhat, és a hüvelybe nyomódhat. Ezt nevezik süllyedésnek (prolapsusnak). Gyakori, és sokaknak enyhe fokú van belőle anélkül, hogy tudnának róla.\n\nHa vannak tünetek, ezek gyakran magukban foglalják a kismedencei vagy hüvelyi nehézség- vagy lehúzó érzést, a hüvelyben lévő vagy a hüvelyből kitüremkedő csomó vagy dudor érzését, kellemetlenséget szex közben, a hólyag vagy a bél teljes kiürítésének nehézségét, a gyakori vizelési ingert vagy a vizeletszivárgást. A tünetek gyakran a nap végén vagy hosszas állás után erősebbek, fekvés után pedig enyhébbek.\n\nGyakori okok és kockázati tényezők a terhesség és a hüvelyi szülés, a menopauza utáni ösztrogénszint-csökkenés, az öregedés, a székrekedés miatti hosszan tartó erőlködés, a tartós köhögés, a nehéz emelés, a túlsúly és a korábbi kismedencei műtét, például méheltávolítás. Egyesek a lazább kötőszövetük miatt eleve hajlamosabbak rá.",
+      "deep": "Ha a süllyedés nem zavar, lehet, hogy nincs szükséged kezelésre. Ha zavar, többféle lehetőség van, és sokan műtét nélkül is jól boldogulnak.\n\nA kismedencei izmok edzése, ideális esetben kismedencei egészséggel foglalkozó gyógytornász irányításával, enyhítheti a tüneteket, és néha megakadályozhatja a süllyedés romlását. Az egészséges szokások is segítenek: az egészséges testsúly megtartása, a székrekedés és az erőlködés elkerülése, a tartós köhögés kezelése, az óvatos emelés és a dohányzás kerülése. A menopauza után az orvos javasolhat hüvelyi ösztrogént a szövetek megsegítésére.\n\nA pesszárium puha, kivehető eszköz, amelyet a hüvelybe helyeznek a szervek megtámasztására. Egészségügyi szakember illeszti be, és népszerű választás, azok számára is, akik kerülnék vagy halasztanák a műtétet. Nagyobb süllyedésnél, vagy ha más lehetőségek nem váltak be, műtéttel helyreállíthatók vagy megtámaszthatók a szövetek. Az orvos elmagyarázhatja az egyes lehetőségek előnyeit és kockázatait, és a megfelelő megoldás a tüneteidtől és a terveidtől függ, például attól, hogy szeretnél-e még gyereket.",
+      "when_to_see_doctor": "Érdemes háziorvoshoz vagy orvoshoz fordulnod, ha:\n\n- a hüvelyben vagy a hüvelynyílásnál csomót vagy dudort érzel\n- nehézség- vagy lehúzó érzésed van a kismedencédben\n- nehezen ürül a hólyagod vagy a beled, vagy szivárog a vizeleted\n- kellemetlenné vált a szex\n- nemrég szültél, és az érzés nem javul\n\nHétköznapi dolog rákérdezni, és kérhetsz női orvost.",
+      "red_flags": "- Kérj haladéktalanul orvosi segítséget, ha **nem tudsz vizelni, nem tudsz székelni, vagy erős fájdalmad van**.\n- Fordulj orvoshoz haladéktalanul, ha a kitüremkedés **fájdalmassá válik, kifekélyesedik, vérzik, vagy sötétnek, elszíneződöttnek látszik**, vagy ha **szokatlan vérzésed vagy folyásod van**."
+    },
+    "pelvic-ultrasound": {
+      "title": "Kismedencei ultrahangvizsgálat",
+      "aliases": [
+        "kismedencei ultrahang",
+        "hüvelyi ultrahang",
+        "méh ultrahang",
+        "nőgyógyászati ultrahang",
+        "petefészek ultrahang",
+        "hasi ultrahang",
+        "belső ultrahang",
+        "vaginális UH"
+      ],
+      "glance": "A kismedencei ultrahang hanghullámokkal készít képet a méhedről és a petefészkeidről. A legtöbb embernek fájdalommentes, és nem jár sugárzással.",
+      "overview": "Az ultrahangvizsgálat nagyfrekvenciás, a fül számára nem hallható hanghullámokkal épít fel élő képet a képernyőn. A kismedencei ultrahang a méhet, a petefészkeket és a környező területet vizsgálja. Mivel hanghullámokat használ röntgensugarak helyett, nincs sugárterhelés.\n\nAz orvos javasolhatja erős vagy fájdalmas menstruáció, menstruációk közötti vérzés, kismedencei fájdalom vagy csomó kivizsgálására. Kimutathat miómát, petefészek-ciszta, a méhnyálkahártya állapotát, valamint a petefészkek jellegzetes képét olyan állapotokban, mint a policisztás petefészek-szindróma (PCOS). Alkalmazzák akkor is, ha babát szeretnél, és a korai terhességben annak megállapítására, hogy hol fejlődik a terhesség.\n\nKét gyakori módja van. A hasi vizsgálatnál gélt kennek az alhasadra, és egy sima fejjel mozognak a bőrödön; előtte megkérhetnek, hogy igyál vizet, hogy tele legyen a hólyagod, mert így tisztább a kép. A hüvelyi, más néven belső vizsgálatnál egy vékony, tiszta védőhuzattal és síkosítóval ellátott fejet vezetnek be rövid szakaszon a hüvelybe, általában üres hólyaggal. Ez közelebbi, élesebb képet ad a méhről és a petefészkekről. Lehet, hogy az egyiket, lehet, hogy mindkettőt elvégzik.",
+      "deep": "A hüvelyi vizsgálathoz általában egy paraván mögött vetkőzöl le derék alatt, és egy vizsgálóágyon fekszel, lepedővel letakarva. A vizsgálófej nagyjából ujjnyi vastagságú, vagy kicsit vastagabb. Sokan nyomást vagy enyhe kellemetlenséget éreznek, néhányan kellemetlennek találják, de nem szabad éles fájdalmat okoznia. A teljes időpont nagyjából 10–45 percig tart. Ha latexallergiád van, mondd el, mert más típusú védőhuzat is használható.\n\nTe irányítasz. Kérhetsz kísérőt, aki lehet ismerősöd vagy a személyzet tagja, és ha jobban szeretnéd, kérheted, hogy nő végezze a vizsgálatot. Kérheted a vizsgálót, hogy minden lépést magyarázzon el, mielőtt megtörténne. Bármikor mondhatod, hogy állj, és a vizsgálat leáll. Ez különösen fontos, ha vaginizmusod van, fájdalmas a szex, korábban trauma ért, vagy egyszerűen szorongsz. Van, aki maga is be tudja vezetni a vizsgálófejet, ha neki így könnyebb, és nyugodtan kérdezd meg. Erős vérzés idején általában nem végeznek vizsgálatot, hacsak az orvosod nem kéri, de ha nem tudod átütemezni, menstruáció alatt is elmehetsz.\n\nLehet, hogy a vizsgáló nem tud azonnal teljes magyarázatot adni. A képeket gyakran szakorvos nézi át, és az eredmény ahhoz az orvoshoz kerül, aki a vizsgálatot kérte. A ciszta vagy a mióma nagyon gyakori, és nem feltétlenül jelent bajt vagy kezelési igényt. A vizsgálat csak egy darabja a kirakósnak, az orvosod a tüneteiddel és más vizsgálatokkal együtt értékeli.",
+      "when_to_see_doctor": "Érdemes orvossal, háziorvossal beszélned, ha:\n\n- nagyon erős vagy nagyon fájdalmas a menstruációd, vagy észrevehetően megváltozott\n- menstruációk között, szex után vagy a menopauza után vérzel\n- tartós kismedencei fájdalmad van, vagy fáj a szex\n- csomót vagy duzzanatot érzel az alhasadban\n- már egy ideje próbálsz teherbe esni, de nem sikerül\n- aggódsz a vizsgálat miatt, és át szeretnéd beszélni a lehetőségeidet",
+      "red_flags": "- Kérj **sürgős** orvosi segítséget, vagy hívd a **{{emergency}}** számot, illetve menj a sürgősségi osztályra, ha **hirtelen, erős kismedencei vagy alhasi fájdalmad** van, főleg ha **ájulás, szédülés vagy vállcsúcsba sugárzó fájdalom** kíséri, vagy ha lehet, hogy terhes vagy, és **egyoldali fájdalmat vagy vérzést** tapasztalsz. Ezek méhen kívüli terhesség vagy megrepedt, illetve elcsavarodott ciszta jelei lehetnek, és gyorsan el kell látni őket."
     },
     "perimenopause": {
       "title": "Perimenopauza",
@@ -1843,6 +2038,23 @@
       "when_to_see_doctor": "- Ha pozitív a teszt, vedd fel a kapcsolatot egy **szülésznővel vagy háziorvossal**, hogy korán elkezdődhessen a várandósgondozásod.\n- Ha késik a menstruációd, és a tesztek negatívak, de a tünetek továbbra is fennállnak, érdemes háziorvoshoz fordulnod, hogy megnézze, mi más állhat a háttérben.",
       "red_flags": null
     },
+    "sleep-and-your-cycle": {
+      "title": "Alvás és a ciklusod",
+      "aliases": [
+        "alvás",
+        "rossz alvás",
+        "álmatlanság",
+        "nem tudok aludni",
+        "alvás és menstruáció",
+        "éjszakai izzadás",
+        "fáradtság menstruáció előtt"
+      ],
+      "glance": "Az alvásod változhat a ciklusoddal és az életszakaszoddal. Az apró, állandó szokások gyakran segítenek, a tartósan rossz alvásról pedig érdemes orvossal beszélni.",
+      "overview": "Sokan észreveszik, hogy a hónap bizonyos pontjain másképp alszanak. A menstruáció előtti napokban van, akinek nehezebb elaludni, gyakrabban ébred, vagy szokatlanul fáradt napközben. A fájdalom, a görcsök és az erős vérzés a menstruáció alatt is megzavarhatják az éjszakai pihenést. Ezek a változások gyakran összefüggenek azzal, ahogy a hormonok a ciklus során emelkednek és csökkennek, és általában enyhülnek, ha a menstruáció már elkezdődött.\n\nAz életszakaszok is számítanak. A perimenopauzában, a menopauzát megelőző években a hőhullámok és az éjszakai izzadás felébreszthetnek, a hangulatváltozások vagy az aggódás pedig megnehezíthetik az újbóli elalvást. A terhesség és a szülés utáni hónapok megvannak a maguk megszakított éjszakái. Ha megváltozott az alvásod, és nem tudod, miért, segíthet, ha egy naplóban a ciklusoddal együtt jegyzed fel, mert így kirajzolódhat egy mintázat.\n\nA rossz alvás nem csak fáradtság. Ettől nehezebben kezelhető a hangulat, a figyelem, a fájdalom és a stressz, a lehangoltság vagy a szorongás pedig viszont ronthatja az alvást. Az alvásodra való odafigyelés az egészségedre való odafigyelés valódi része.",
+      "deep": "Néhány szokás segíthet a testednek megnyugodni. Ha nagyjából ugyanakkor fekszel le és kelsz fel, szabadnapokon is, azzal a biológiai órádat segíted. Egy lenyugvási rutin, például meleg fürdő, finom nyújtás vagy csendes olvasás, jelzi a testnek, hogy a nap véget ér. Az alváshoz általában a sötét, csendes, hűvös hálószoba a legjobb, és ez különösen hasznos lehet, ha éjszaka izzadsz, például könnyű, légáteresztő ágyneművel.\n\nSegíthet az is, ha délután és este visszafogod a koffeint, kerülöd a nagy étkezéseket és az alkoholt lefekvés előtt, és az utolsó órában távol tartod a képernyőket. A rendszeres napközbeni mozgás és némi nappali fény szintén támogatja a jobb alvást. Ha sokáig ébren fekszel, jobb lehet felkelni és valami nyugodt dolgot csinálni, amíg álmosnak nem érzed magad, mint az órát nézni.\n\nHa az alvásproblémáid a ciklusodhoz, egy hőhullámmintázathoz vagy olyan aggodalmakhoz kötődnek, amelyeket nem tudsz letenni, az orvos végigbeszélheti veled a lehetőségeket. Megkérdezheti a ciklusodról, a fájdalmadról, a hangulatodról és a napi rutinodról, és olyan megközelítéseket javasolhat, amelyek illenek hozzád.",
+      "when_to_see_doctor": "Érdemes orvossal, háziorvossal beszélned, ha:\n\n- az alvási nehézség hetekig vagy hónapokig tart, vagy újra és újra visszatér\n- hatással van a hangulatodra, a munkádra, a biztonságodra (például vezetés közbeni álmosság) vagy a mindennapi életedre\n- az éjszakai izzadás vagy a hőhullámok rendszeresen felébresztenek\n- a nagyon rossz menstruáció előtti hangulat vagy fájdalom tönkreteszi az alvásodat\n- hangosan horkolsz, zihálva ébredsz, vagy egy teljes éjszaka után is kimerült vagy\n- emellett nagyon lehangolt vagy szorongó is vagy",
+      "red_flags": "- Kérj sürgős segítséget, ha a rossz alvás **önkárosító vagy életed befejezésére irányuló gondolatokkal** jár: hívd a **{{emergency}}** számot vagy egy krízis-segélyvonalat most.\n- Fordulj orvoshoz haladéktalanul **átáztató éjszakai izzadás, megmagyarázhatatlan fogyás, láz vagy új csomó** esetén, mert ezeket meg kell vizsgálni."
+    },
     "sleep-with-a-newborn": {
       "title": "Alvás az újszülöttel",
       "aliases": [
@@ -1908,6 +2120,24 @@
       "deep": null,
       "when_to_see_doctor": "- Fordulj a **rendőrséghez**, hogy feljelentést tegyél zaklatás miatt, és egy erőszak vagy zaklatás elleni segélyvonalhoz támogatásért és tanácsért (Olaszországban az **1522** az erőszak **és** a zaklatás esetén is segít).\n- A bizonyítékok megőrzése és egy biztonsági terv elkészítése egy szakszolgálat segítségével valódi különbséget jelenthet.",
       "red_flags": "- Ha úgy érzed, hogy **közvetlen veszélyben vagy**, most azonnal hívd a segélyhívó szolgálatot – az EU-ban (Olaszországot is beleértve) a **112**, az Egyesült Királyságban a **999**, az Egyesült Államokban és Kanadában a **911** a szám.\n- Olaszországban az **1522** – ingyenes, a nap 24 órájában elérhető, névtelen, többnyelvű – telefonon vagy chaten segíthet."
+    },
+    "sti-testing": {
+      "title": "Nemi úton terjedő fertőzések tesztelése",
+      "aliases": [
+        "STI teszt",
+        "STD teszt",
+        "nemi betegség szűrés",
+        "szexuális egészség vizsgálat",
+        "chlamydia teszt",
+        "HIV teszt",
+        "otthoni STI teszt",
+        "nemi úton terjedő fertőzés"
+      ],
+      "glance": "A nemi úton terjedő fertőzések tesztelése gyors, bizalmas vizsgálat: vizelet, tampon- (törlet-) minta vagy vérvétel. Sok fertőzés tünetmentes, ezért csak a vizsgálat ad biztos választ.",
+      "overview": "A nemi úton terjedő fertőzések (STI) gyakoriak, és sokuk egyáltalán nem okoz tünetet. Lehet, hogy fertőzött vagy, mégis teljesen jól érzed magad, és tudtodon kívül továbbadhatod. Csak a vizsgálat ad biztos választ, és a legtöbb STI könnyen kezelhető vagy kordában tartható, ha megtalálják.\n\nA vizsgálat a saját egészségedről való gondoskodás ésszerű, rutinszerű része, nem ítélkezés. Érdemes megfontolnod, ha új partnered van, egynél több partnered van, a partnered mással is volt, elszakadt az óvszer vagy nem volt használva, vagy ha olyan tüneteid vannak, mint szokatlan folyás, fájdalmas vizelés, viszketés, sebek, csomók, kiütés vagy szex utáni vérzés. Sok szolgáltató rendszeres vizsgálatot javasol, ha 25 év alatti vagy és szexuálisan aktív, vagy ha partnert váltasz. Van, aki azelőtt is vizsgáltatja magát, mielőtt egy tartós partnerrel elhagyják az óvszert.\n\nA vizsgálatok egyszerűek. A fertőzéstől függően vizeletmintát adsz, magad veszel mintát tamponnal, vagy egy ápoló veszi le (a hüvelyből, a torokból vagy a végbélből), esetleg egy kis vérmintát vesznek. Nem mindenkinek van szüksége minden vizsgálatra. A szakember megkérdezi, milyen szexuális együttlétek voltak, hogy kiválaszthassa a megfelelőket. Mindenkitől megkérdezik, nemtől és szexuális irányultságtól függetlenül, és nem kell szégyenkezned.",
+      "deep": "Az időzítés számít. A fertőzés elkapása után van egy időszak, az úgynevezett ablak-periódus, amely alatt a vizsgálat még nem tudja megbízhatóan kimutatni. Egyes fertőzéseknél ez pár hét; másoknál, köztük a HIV és a szifilisz esetében, hosszabb is lehet, akár több hét, vagy a legmegbízhatóbb eredményhez nagyjából három hónap. Ha röviddel a szex után vizsgáltatod magad, a klinika megmondja, mely vizsgálatok hasznosak most, és melyeket kell később megismételni. Ha egy közelmúltbeli kockázat után aggódsz, különösen a HIV miatt, kérdezz rá a klinikán a sürgősségi megelőző gyógyszerre, amelyet a kockázat után rövid időn belül, általában 72 órán belül el kell kezdeni. Amíg meg nem vizsgáltak, és ha kell, nem kezeltek, használj óvszert vagy latex védőlapot (dental dam) – a szájon át történő szexnél is.\n\nA szexuális egészségügyi klinikák az országtól függően általában ingyenesek vagy olcsók, és bizalmasak. Sok helyen nem kell beutaló vagy időpont, nem kell a valódi nevedet megadnod, és a látogatásról nem értesítik a háziorvosodat, hacsak nem kéred. Gyakran kérheted, hogy nő vagy férfi vizsgáljon. A háziorvosod is el tudja végezni a vizsgálatot. Sok helyen elérhető otthoni teszt, amelyet megrendelsz, mintát veszel, és elküldöd egy laboratóriumba; az eredményt SMS-ben, telefonon vagy online kapod meg. Ezek kényelmesek és diszkrétek, bár nem minden fertőzésre létezik teszt, ezért nézd meg, mit fed le, és pontosan kövesd az útmutatót, hogy a minta használható legyen.\n\nHa a vizsgálat fertőzést mutat, a kezelés attól függ, melyikről van szó. Sokat egy rövid antibiotikum-kúra meggyógyít, másokat, például a herpeszt és a HIV-et olyan gyógyszerekkel kezelik, amelyek kordában tartják a tüneteket és a vírust. Fontos, hogy értesítsd a legutóbbi partnereidet, hogy ők is megvizsgáltathassák magukat, és hogy kerüld a szexet, amíg te és a partnereid be nem fejezitek a kezelést. Ha ez a beszélgetés nehéz neked, a klinika gyakran a nevedet elhallgatva értesíti helyetted a partnereket. A méhnyakszűrés külön vizsgálat, és más STI-ket nem mutat ki.",
+      "when_to_see_doctor": "Fontold meg a szexuális egészségügyi klinika vagy az orvos felkeresését, ha:\n\n- bármilyen tünetet észlelsz, például szokatlan folyást, fájdalmas vizelést, viszketést, sebeket, hólyagokat, szemölcsöket vagy kiütést\n- menstruációk között vagy szex után vérzel\n- egy partnered azt mondja, hogy STI-je van, vagy úgy gondolod, hogy ki lehettél téve fertőzésnek\n- védekezés nélküli szexed volt, elszakadt az óvszer, vagy új partnerrel volt szexed\n- terhes vagy, vagy terhességet tervezel, és még nem vizsgáltattad magad\n- szexuális erőszak áldozata lettél, akár vannak tüneteid, akár nincsenek; vannak szolgáltatások, amelyek a saját tempódban és ítélkezés nélkül segítenek",
+      "red_flags": "- Kérj **sürgős** orvosi segítséget, vagy hívd a **{{emergency}}** számot, illetve menj a sürgősségi osztályra, ha **erős alhasi fájdalmad van lázzal**, **nagyon erős vagy szokatlan vérzésed** van, vagy **hirtelen, erős fájdalom vagy duzzanat jelentkezik a nemi szerveken**. A kezeletlen méh- és petevezeték-fertőzések tartós károsodást okozhatnak, ezért ne várj.\n- Ha az elmúlt néhány napban **HIV**-fertőzésnek lehettél kitéve, például védekezés nélküli szex vagy szexuális erőszak során, **azonnal** fordulj a sürgősségi osztályhoz vagy egy szexuális egészségügyi szolgálathoz, mert a megelőző gyógyszer akkor hat a legjobban, ha korán elkezdik."
     },
     "stillbirth": {
       "title": "Halvaszülés",
@@ -2123,6 +2353,24 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "urinary-incontinence": {
+      "title": "Vizeletinkontinencia",
+      "aliases": [
+        "vizeletinkontinencia",
+        "vizeletszivárgás",
+        "vizeletvesztés",
+        "stresszinkontinencia",
+        "urge inkontinencia",
+        "túlműködő hólyag",
+        "köhögéskor, tüsszentéskor csöpög",
+        "ingerlékeny hólyag"
+      ],
+      "glance": "A vizeletinkontinencia azt jelenti, hogy akaratlanul szivárog a vizelet. Nagyon gyakori, főleg a terhesség után és a menopauza körül, és kezelhető.",
+      "overview": "A vizelet szivárgásával sok nő csendben együtt él, pedig gyakori, és nem kell szégyellned. Lehet néhány csepp köhögéskor, vagy hirtelen, sürgető vizelési inger, amelyet nem tudsz visszatartani.\n\nA két leggyakoribb típus a stresszinkontinencia, amikor a hólyagra nehezedő nyomás megnövekedésekor szivárog a vizelet, például köhögéskor, tüsszentéskor, nevetéskor, emeléskor vagy sportoláskor, valamint az urge inkontinencia, amikor hirtelen, erős vizelési ingert érzel, és nem mindig érsz időben a mosdóba. Van, akinek a kettő keveréke van.\n\nA terhesség és a hüvelyi szülés gyengítheti a hólyagot tartó kismedencei izmokat, a menopauza körüli ösztrogénszint-csökkenés pedig vékonyabbá teheti a szöveteket, és ingerlékenyebbé a hólyagot. Szerepet játszhat a túlsúly, a hosszan tartó székrekedés, a tartós köhögés és a családi hajlam is. A szivárgás gyakori, de nem egyszerűen az öregedés vagy az anyaság elkerülhetetlen velejárója.",
+      "deep": "A kezelés általában egyszerű, nem műtéti lépésekkel kezdődik, és ezek gyakran valódi különbséget jelentenek. A kismedencei izmok edzése, rendszeresen és helyesen végezve, a stresszes szivárgás fő kezelése. A kismedencei egészséggel foglalkozó gyógytornász ellenőrizheti, hogy a megfelelő izmokat feszíted-e meg. A hólyagtréning, vagyis a mosdóba járás közötti idő fokozatos növelése, a sürgető ingeren segít.\n\nSegíthetnek a mindennapi szokások: az egészséges testsúly megtartása, a koffein és az alkohol csökkentése, ha rontják a sürgető ingert, az, hogy ne igyál túl keveset (a nagyon töményen kiválasztott vizelet irritálhatja a hólyagot), a székrekedés kezelése, és az, hogy ne járj túl gyakran „biztos, ami biztos” alapon, mert ez megtaníthatja a hólyagot, hogy korán teltnek érezze magát. Amíg dolgozol rajta, a nedvszívó betétek hasznos tartalékot jelenthetnek.\n\nHa ezek nem elegendők, az orvos beszélhet gyógyszerekről, a menopauza utáni hüvelyi ösztrogénről, valamint a stressz- vagy urge inkontinencia beavatkozásairól és műtétéről. Az orvos gyakran megkér, hogy vezess rövid naplót arról, mit iszol és mikor vizelsz, ami segít megállapítani a típust.",
+      "when_to_see_doctor": "Érdemes háziorvoshoz vagy orvoshoz fordulnod, ha:\n\n- rendszeresen szivárog a vizeleted, vagy ez hatással van az önbizalmadra, a mozgásodra, az alvásodra vagy a társasági életedre\n- gyakran van sürgető vizelési ingered, vagy nagyon gyakran kell vizelned\n- szülés után kezdődött a szivárgás, és nem javult\n- úgy érzed, hogy nem tudod teljesen kiüríteni a hólyagodat\n- a kismedencei izmok edzése nem segített\n\nNagyon hétköznapi dolog felhozni, és a kezelés gyakran hatásos.",
+      "red_flags": "- Fordulj orvoshoz haladéktalanul, ha a szivárgás **fájdalommal vagy égő érzéssel vizeléskor, vér a vizeletben, lázzal, vagy hirtelen jelentkező vizeletürítési képtelenséggel** jár.\n- Kérj sürgős orvosi segítséget, ha **zsibbadást érzel a combjaid között vagy a fenekednél, új hólyag- vagy bélkontroll-vesztést tapasztalsz, vagy hátfájásod van lábgyengeséggel**."
+    },
     "vaginal-dryness": {
       "title": "Hüvelyszárazság",
       "aliases": [
@@ -2188,6 +2436,22 @@
       "deep": "Nincs egyetlen megoldás, és sokan többféle módszert kombinálnak. Az orvos megkérdezi a tüneteidről, és megvizsgálhat fertőzéseket vagy bőrbetegségeket, amelyek hasonló fájdalmat okozhatnak. Az ellátás gyakran többféle szakembert igényel.\n\nOlyan dolgokról, amelyekről az orvos beszélhet, többek között az idegi fájdalmat csillapító vagy a területet elzsibbasztó gyógyszerek, a medencefenék-fizioterápia, a tamponra emlékeztető hüvelyi tréningeszközök a kellemetlenség enyhítésére, valamint pszichológiai terápiák, például kognitív viselkedésterápia (CBT) vagy pszichoszexuális terápia, amelyek a fájdalommal élés stresszével segítenek. Műtétet ritkán alkalmaznak, csak akkor, ha a többi lehetőség nem segített.\n\nNéhány mindennapi szokás segíthet elkerülni az irritációt: puha, légáteresztő fehérnemű viselése, illatosított szappanok és termékek kerülése, a hüvelyöblítés (a hüvely belsejének mosása) elkerülése, a nagyon forró fürdők mellőzése, és szünetek tartása, ha hosszabb ideig ülsz. Ha feljegyzed, mi enyhíti vagy erősíti a fájdalmat, az segíthet az orvosodnak.",
       "when_to_see_doctor": "Érdemes háziorvoshoz vagy orvoshoz menned, ha:\n\n- a vulvádban olyan fájdalmat, égő érzést vagy fájdalmas érzékenységet tapasztalsz, ami nem múlik el, vagy visszatér\n- ez nehezíti a tampon használatát, a szexet, a kerékpározást vagy az ülést\n- befolyásolja az alvásodat, a hangulatodat vagy a kapcsolataidat\n\nKérhetsz női orvost, vagy kérheted, hogy legyen veled valaki. Ha az első időpont után nem érzed úgy, hogy meghallgattak, nyugodtan kérhetsz második véleményt vagy szakorvosi beutalót.",
       "red_flags": "- Hamar keress fel orvost, ha a vulvafájdalom **lázzal, új sebekkel, hólyagokkal, csomóval, szokatlan vérzéssel** vagy folyással jár, vagy ha a terület hirtelen pirosnak és duzzadtnak látszik, mert ezek más, eltérő kezelést igénylő okra utalhatnak."
+    },
+    "womb-cancer": {
+      "title": "Méhrák (méhnyálkahártya-rák)",
+      "aliases": [
+        "méhrák",
+        "méhtestrák",
+        "endometrium rák",
+        "méhnyálkahártya-rák",
+        "vérzés a menopauza után",
+        "postmenopauzális vérzés"
+      ],
+      "glance": "A méhrák általában korán szokatlan vérzéssel jelzi magát. A menopauza utáni bármilyen vérzést meg kell vizsgáltatni, és gyakran valami más áll a háttérben.",
+      "overview": "A méhrák, más néven endometriumrák, a méh nyálkahártyájában indul ki. A menopauza után a leggyakoribb, de olyanokat is érinthet, akik még nem estek át rajta. A jó hír, hogy általában már korán feltűnő tüneteket okoz, ezért gyakran korai szakaszban fedezik fel.\n\nA fő jel a menopauza utáni hüvelyi vérzés vagy pecsételés, akár kis mennyiségben, akár csak egyszer fordul elő. A menopauza előtt a jelek közé tartozhat a menstruációk közötti vérzés, a számodra szokásosnál erősebb menstruáció vagy a hüvelyi folyás megváltozása. Ritkábban alhasi vagy kismedencei fájdalom, fájdalmas szex vagy a kismedencében tapintható csomó fordul elő.\n\nEzek a tünetek nagyon gyakoriak, és általában más okuk van, például a hüvelynyálkahártya elvékonyodása a menopauza után, polipok, miómák vagy hormonális változások. Ettől még meg kell vizsgáltatni őket, mert csak így lehet biztosat tudni.",
+      "deep": "A méh nyálkahártyáját az ösztrogén befolyásolja. Bármi, ami hosszú távon magasabb ösztrogénszintet okoz, növelheti a kockázatot, például a túlsúly, az, hogy sosem szültél, a késői menopauza, a policisztás petefészek-szindróma és a hormonkezelés egyes fajtái. További tényezők a cukorbetegség, a méh-, petefészek- vagy bélrák a családban, a Lynch-szindrómának nevezett örökletes állapot, valamint egyes korábbi kezelések, például a kismedencei sugárkezelés vagy a tamoxifen. Ha a méheltávolító műtét során eltávolították a méhet, a kockázat megszűnik.\n\nA tünetek kivizsgálásához az orvos kismedencei ultrahangot rendelhet el, és kis mintát vehet a méhnyálkahártyából, hogy mikroszkóp alatt megvizsgálják. Ezeket általában járóbeteg-ellátásban végzik. Tünetmentes embereknél nincs rutinszerű szűrés a méhrákra, és a méhnyakszűrés sem vizsgálja.",
+      "when_to_see_doctor": "Fordulj orvoshoz, háziorvoshoz, ha:\n\n- a menopauza után bármilyen vérzésed vagy pecsételésed van\n- menstruációk között vérzel, vagy a menstruációd erősebb lett a számodra szokásosnál, főleg ha elmúltál 40 éves, vagy vannak kockázati tényezőid\n- megváltozik a hüvelyi folyásod, és a változás tartós\n- új, tartós kismedencei fájdalmad vagy fájdalmas szexed van\n\nHa hormonkezelést kapsz, és váratlan vérzésed van, azt is említsd meg.",
+      "red_flags": "- **A menopauza utáni vérzést, bármilyen enyhe vagy rövid is, meg kell vizsgáltatni, amint időpontot kapsz.** Ne várd meg, hogy visszatér-e.\n- Kérj sürgős segítséget, ha a vérzés erős, gyorsan átáztatja a betéteket, vagy ha szédüléssel, ájulással jár."
     }
   },
   "categories": {

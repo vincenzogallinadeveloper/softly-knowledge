@@ -103,6 +103,25 @@
       "when_to_see_doctor": "- Võta **ämmaemanda või perearstiga ühendust kohe, kui saad teada, et oled rase**, et sinu jälgimine saaks alata varakult – soovitavalt nii, et jõuad esimesele vastuvõtule enne umbes 10.–12. rasedusnädalat.\n- Püüa käia **kõigil** rasedusaegsetel vastuvõttudel, isegi kui tunned end täiesti hästi – mitu kontrolli on mõeldud selleks, et avastada varakult probleeme, mis endast ise märku ei anna.",
       "red_flags": null
     },
+    "anxiety-and-depression": {
+      "title": "Ärevus ja depressioon",
+      "aliases": [
+        "ärevus",
+        "depressioon",
+        "madal meeleolu",
+        "masendus",
+        "paanika",
+        "pidev mure",
+        "vaimne tervis",
+        "kurbus enne menstruatsiooni",
+        "hormoonid ja meeleolu"
+      ],
+      "glance": "Ärevus ja depressioon on sagedased, päris ja ravitavad. Hormoonide muutused võivad rolli mängida ning abi küsimine on tugev samm.",
+      "overview": "Ärevus on enamat kui tavaline närvilisus, mida kõik tunnevad. See võib tähendada muret, mida on raske välja lülitada, pinges olemist, rahutust, kiiret südamelööki, unehäireid ja raskusi keskendumisega. Depressioon on enamat kui halb päev. See võib tähendada madalat või tühja meeleolu, mis kestab nädalaid, huvi kadumist asjade vastu, mis tavaliselt rõõmu pakuvad, väsimust, lootusetust või süütunnet ning une või isu muutusi. Need kaks esinevad sageli koos.\n\nHormoonid ja elujärgud võivad mõnel inimesel rolli mängida. Meeleolu võib langeda päevadel enne menstruatsiooni ja mõnel on need muutused rasked, nagu PMDD puhul. Rasedus ja kuud pärast sünnitust on aeg, mil ärevus ja depressioon on sagedased. Ka perimenopaus, menstruatsiooni lakkamisele eelnevad aastad, võib tuua madalat meeleolu, ärevust ja halvemat und. Hormoonid on vaid üks tükk koos stressi, varasemate kogemuste, tervise, suhete ja suguvõsa looga ning mitte miski sellest ei ole nõrkuse märk.\n\nSa ei pea üksi hakkama saama. Meeleolu jälgimine koos tsükliga võib aidata sul ja arstil näha, kas sinu madalad päevad järgivad mustrit.",
+      "deep": "Tugi toimib ja viise on mitu. Vestlusravi, näiteks kognitiiv-käitumisteraapia, aitab paljudel mõista ja muuta ärevaid või madalaid mõtteid. Abiks võivad olla ka rääkimine kellegagi, keda usaldad, kaaslastest koosnev tugigrupp, õues viibimine, keha liigutamine viisil, mis sulle meeldib, korrapärane uni ja korrapärane söömine. Mõne jaoks võib arst arutada ravimeid osana plaanist. See on vestlus, mida pidada arstiga, kes saab selgitada valikuid ja seda, mis sulle sobib.\n\nAbi küsimine võib tunduda raske. Võid alustada midagi lihtsat, näiteks: „Ma ei ole mitu nädalat end ise tundnud ja tahaksin sellest rääkida.“ Võib aidata, kui paned kirja, kuidas sa end oled tundnud, kui kaua ja kuidas see mõjutab und, tööd ja suhteid. Sa võid kaasa tuua kellegi. Kui esimene vestlus ei tundu õige, on okei proovida uuesti või paluda teist inimest.\n\nKui keegi, keda sa armastad, vaevleb, on hea algus kuulata ilma hinnanguteta ja õrnalt julgustada teda arsti juurde minema.",
+      "when_to_see_doctor": "Tasub rääkida arsti, perearsti või ämmaemandaga, kui:\n\n- madal meeleolu, mure või hirm kestab üle paari nädala\n- see segab tööd, õppimist, suhteid või enda eest hoolitsemist\n- sinu meeleolu muutub enne iga menstruatsiooni järsult\n- sa tunned end raseduse ajal või pärast lapse sündi madala meeleolu või ärevana\n- sa kasutad toimetulekuks alkoholi või muid aineid\n- sa ei ole kindel, kas see, mida sa tunned, on „piisav“, et selle kohta küsida. See on.",
+      "red_flags": "- Kui sul on **mõtteid elu lõpetamisest või endale viga tegemisest** või tunned, et teistel oleks ilma sinuta parem, otsi abi **kohe**: helista numbrile **{{emergency}}**, mine lähimasse erakorralise meditsiini osakonda või võta ühendust kriisiabiliiniga. Kui saad, ütle sellest kellelegi enda läheduses, et sa ei oleks üksi.\n- Kui sul on **mõtteid oma lapsele viga teha** või kuuled või näed asju, mida teised ei kuule ega näe, või tunned end väga segaduses või reaalsusest lahus, otsi kohe kiiret arstiabi."
+    },
     "baby-blues": {
       "title": "Sünnitusjärgne kurvameelsus (baby blues)",
       "aliases": [
@@ -584,6 +603,26 @@
       "when_to_see_doctor": "- Otsi peagi arstiabi, kui arvad, et sinu jooki lisati midagi, isegi kui tunned end paremini.\n- Küsi uriini- või veeniproovi kohta võimalikult varakult ja abi kohta, kui sind võidi seksuaalselt rünnata.\n- Mine arsti või õe juurde, kui sul on mälulüngad ja muretsed toimunu pärast või vigastuste, nakkuse või raseduse pärast.",
       "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Väga unine olek, äratamatus või aeglane või raske hingamine vajab hädaabi.\n- Krambid, valu rinnus või väga kiire südametegevus.\n- Sõbrannat, kes minestab või ei saa kõndida, ei tohi kunagi üksi jätta.\n- Sa arvad, et sind võidi uimastatuna rünnata."
     },
+    "eating-disorders": {
+      "title": "Söömishäired",
+      "aliases": [
+        "söömishäired",
+        "anoreksia",
+        "buliimia",
+        "ahmimishäire",
+        "ARFID",
+        "häiritud söömine",
+        "toidu piiramine",
+        "oksendamine söömise järel",
+        "söömisprobleemid",
+        "menstruatsiooni kadumine vähese söömise tõttu"
+      ],
+      "glance": "Söömishäired on tõsised, kuid ravitavad vaimse tervise seisundid, mitte valik ega faas. Taastumine on võimalik ja abi on olemas.",
+      "overview": "Söömishäire on vaimse tervise seisund, mille korral sinu suhe toidu, söömise ja oma kehaga muutub valulikuks ja raskesti kontrollitavaks. Need võivad tabada igaüht, igas east, soost, kehakujust ja taustaga. Need ei ole edevusest ja see ei ole kunagi kellegi süü.\n\nNeid on mitut liiki. Anoreksia korral sööb inimene palju vähem, kui tema keha vajab, sageli tugeva kaalutõusu hirmuga. Buliimia korral on tsüklid, kus süüakse palju ja siis püütakse seda tühistada, näiteks oksendades, kasutades lahtisteid või liigselt treenides. Ahmimishäire korral sööb inimene korduvalt suuri koguseid, tundes sageli kontrolli kaotust ja häbi pärast. ARFID ehk vältiv-piirav toidutarbimise häire tähendab väga piiratud valiku või koguse söömist selliste asjade tõttu nagu tekstuur, lämbumishirm või huvipuudus, mitte kehapildi pärast. On ka teisi mustreid, mis ei mahu ühegi nime alla, ja need on sama päris.\n\nMärkide hulka võivad kuuluda söögikordade vahelejätmine või teistega koos söömise vältimine, tugev mure kehakuju pärast, pidev keha kontrollimine, salaja söömine, vetsu minek kohe pärast söömist, suured meeleolumuutused, külmatunne või väsimus ning sõpradest eemaldumine. Mitte igaüks ei näita kõiki märke ja paljud näevad väljastpoolt välja terved.",
+      "deep": "Kui keha ei saa piisavalt kütust, kaitseb ta end, aeglustades asju, millest ta saab loobuda, sealhulgas menstruatsiooni. Menstruatsioon võib muutuda ebaregulaarseks või lakata täielikult. See on keha vastus vähesele energiale ja see on oluline, sest sama madal östrogeen, mis menstruatsiooni peatab, võib aja jooksul nõrgestada ka luid. Seetõttu tasub menstruatsiooni puudumist tõsiselt võtta, ka siis, kui tunned end hästi. Menstruatsioon taastub tavaliselt, kui keha on uuesti toidetud, kuigi see võib aega võtta.\n\nTaastumine on võimalik ja mida varem keegi tuge saab, seda parem on väljavaade tavaliselt. Ravi on tavaliselt vestlusravi spetsialistidega, sageli koos arsti ja vahel toitumisnõustaja toega, ning selles võivad osaleda pere või sõbrad. Paljud paranevad täielikult.\n\nKui oled enda pärast mures, võid alustada ühele usaldusväärsele inimesele rääkimisest või arstile ütlemisest: „Mul on toiduga raskusi ja tahaksin abi.“ Sa ei pea olema „piisavalt haige“, et küsida. Kui oled mures kellegi teise pärast, vali rahulik, privaatne hetk, ütle hoolivalt, mida oled märganud, süüdistamata, väldi kommentaare tema keha või söödu kohta ja kuula. Julgusta teda arsti juurde minema ning jätka õrnalt oma toetuse pakkumist.",
+      "when_to_see_doctor": "Tasub rääkida arsti või perearstiga, kui:\n\n- toit, söömine või su kehakuju võtavad suure osa su mõtetest või põhjustavad kannatusi\n- sa piirad, ahmid, puhastad ennast või treenid liigselt, et kontrollida, kuidas sa end tunned või välja näed\n- sinu menstruatsioon on muutunud ebaregulaarseks või lakanud\n- sa tunned end enamasti nõrga, pearinglusega, külmana või väga väsinuna\n- sa oled mures kellegi lähedase pärast ja tahad teada, kuidas aidata",
+      "red_flags": "- Otsi **kiiret arstiabi** (helista numbrile **{{emergency}}** või mine erakorralise meditsiini osakonda), kui sina või keegi, kelle eest hoolid, **minestab, tal on valu rinnus, väga aeglane, kiire või ebaregulaarne südamelöök**, hingamisraskus või kui ta on segaduses või ei suuda seista.\n- Kui on **mõtteid elu lõpetamisest või enesekahjustamisest**, otsi abi **kohe**: helista numbrile **{{emergency}}** või võta ühendust kriisiabiliiniga ja ära jää üksi."
+    },
     "economic-abuse": {
       "title": "Majanduslik vägivald",
       "aliases": [
@@ -952,6 +991,62 @@
       "when_to_see_doctor": "Pöördu perearsti poole, kui:\n\n- rohked menstruatsioonid mõjutavad su igapäevaelu\n- sul on mitu tundi tugev veritsus või su menstruatsioon kestab kaua\n- sul on ka tugev menstruatsioonivalu või valu seksi ajal, urineerimisel või roojamisel\n- sul on veritsust menstruatsioonide vahel või pärast seksi\n- tunned end sageli väsinuna või sul on õhupuudus (see võib olla rauavaeguse märk)\n\nPerearst saab otsida põhjust ja arutada, mis võiks aidata.",
       "red_flags": "- Otsi **kiiresti** arstiabi – võta ühendust arsti või **valvearstiga** või helista numbrile **{{emergency}}** / mine erakorralise meditsiini osakonda, kui olukord on tõsine –, kui **veritsus on nii tugev, et hügieenisidemeid (üks või rohkem) saab täiesti läbimärjaks iga tunni järel paar tundi järjest**, või kui sul on **minestamistunne, pearinglus või õhupuudus**. Need võivad olla liigse verekaotuse märgid."
     },
+    "high-prolactin": {
+      "title": "Kõrge prolaktiin (hüperprolaktineemia)",
+      "aliases": [
+        "kõrge prolaktiin",
+        "hüperprolaktineemia",
+        "tõusnud prolaktiin",
+        "prolaktinoom",
+        "piim rindadest väljaspool imetamist",
+        "galaktorröa"
+      ],
+      "glance": "Prolaktiin on rinnapiima eest vastutav hormoon. Kõrgem tase väljaspool rasedust võib menstruatsiooni häirida ja see on tavaliselt ravitav.",
+      "overview": "Prolaktiini toodab hüpofüüs, väike näärmeke aju põhjas. Tase tõuseb loomulikult raseduse ajal ja rinnaga toitmise ajal. See võib lühiajaliselt tõusta ka stressi, treeningu, une või nibude stimuleerimise tõttu. Kõrget taset muul ajal nimetatakse hüperprolaktineemiaks.\n\nLiiga palju prolaktiini võib segada hormoone, mis käivitavad ovulatsiooni. Naistel avaldub see sageli ebaregulaarse või puuduva menstruatsiooni, raskuste rasestumisega, vähenenud sugutungi või tupekuivusena. Mõned märkavad ka piimjat vedelikku rindadest, kui nad ei ole rasedad ega toida rinnaga, mida nimetatakse galaktorröaks. Teistel ei ole sümptomeid üldse ja see leitakse juhuslikult.\n\nKui põhjuseks on hüpofüüsi suurem kasvaja, võivad lisanduda ka peavalu või nägemise muutused.",
+      "deep": "Võimalikke põhjuseid on mitu. Esimese asjana tuleb välistada rasedus. Teised on ravimid, näiteks mõned vaimse tervise, iivelduse, kõrge vererõhu või valu puhul kasutatavad, alatalitlev kilpnääre, neeru- või maksaprobleemid ja väike healoomuline kasvaja hüpofüüsis, mida nimetatakse prolaktinoomiks. Vahel põhjust ei leita.\n\nArst alustab tavaliselt prolaktiini vereanalüüsiga, sageli koos rasedustesti ja kilpnäärme kontrolliga. Kuna stress ja hiljutine treening võivad prolaktiini lühiajaliselt tõsta, võidakse analüüsi korrata. Kui tase jääb põhjuseta kõrgeks, võidakse korraldada hüpofüüsi magnetresonantsuuring. Ära lõpeta ühtegi välja kirjutatud ravimit omal käel ja räägi ravimi väljakirjutajaga, kui arvad, et see võib olla põhjuseks.\n\nRavi oleneb põhjusest. Kui põhjuseks on ravim, võib väljakirjutaja seda üle vaadata. Alatalitlevat kilpnääret ravitakse eraldi. Prolaktinoomi puhul kasutavad arstid sageli ravimit, mis langetab prolaktiini ja tavaliselt kahandab kasvajat, ning operatsioon jäetakse juhtudeks, mis ravile ei allu. Paljudel taastuvad ravi toimel menstruatsioon ja viljakus. Aastaid ravimata jäädes võib madal östrogeen mõjutada luude tugevust, mis on üks põhjus, miks seda tasub kontrollida.",
+      "when_to_see_doctor": "Pöördu arsti või perearsti poole, kui:\n\n- sinu menstruatsioon on muutunud ebaregulaarseks või on lakanud ja sa ei ole rase ega menopausis\n- sinu nibudest tuleb piimjat vedelikku, kui sa ei ole rase ega toida rinnaga\n- sul on raske rasestuda\n- sul on püsiv peavalu koos mõne ülalnimetatud märgiga",
+      "red_flags": "- Otsi kiiret arstiabi **äkilise tugeva peavalu või äkiliste nägemismuutuste** korral, eriti kui sulle on öeldud, et sul on hüpofüüsi kasvaja.\n- Verine või ühepoolne eritis ühest nibust või uus sõlm rinnas tuleb kiiresti üle vaadata lasta."
+    },
+    "hormone-blood-tests": {
+      "title": "Hormoonide ja menstruatsiooni vereanalüüsid",
+      "aliases": [
+        "hormoonide analüüs",
+        "hormoonide vereanalüüs",
+        "viljakuse analüüs",
+        "FSH analüüs",
+        "progesterooni analüüs",
+        "AMH analüüs",
+        "kilpnäärme analüüs",
+        "TSH",
+        "prolaktiini analüüs",
+        "ferritiini analüüs",
+        "östradiooli analüüs",
+        "testosterooni analüüs",
+        "munasarjade reservi analüüs"
+      ],
+      "glance": "Vereanalüüsid võivad mõõta hormoone ja nendega seotud näitajaid, et selgitada ebaregulaarset menstruatsiooni või raskusi rasestumisega. Sageli on oluline aeg tsüklis.",
+      "overview": "Kui menstruatsioon on ebaregulaarne, puudub, on väga rohke või rasedus ei teki, võib arst soovitada vereanalüüse. Käe veenist võetakse väike vereproov, tavaliselt kliinikus või arstikabinetis. See võtab minuti või paar ja tulemused tulevad mõne päeva või kauema aja pärast.\n\nAnalüüsid, mille arst valib, oleneb sinu sümptomitest. Sagedased on FSH ja LH, kaks ajust tulevat signaalhormooni, mis juhivad munasarju; östradiool (östrogeeni vorm); progesteroon, mis tõuseb pärast ovulatsiooni; prolaktiin, hormoon, mis kõrgena võib menstruatsiooni häirida; kilpnäärmehormoonid nagu TSH, sest üli- või alatalitlev kilpnääre võib tsüklit muuta; AMH, mis annab umbkaudse ettekujutuse sellest, kui palju munarakke on alles; testosteroon ja sellega seotud näitajad, mida kontrollitakse, kui kahtlustatakse polütsüstiliste munasarjade sündroomi; ning ferritiin, mis näitab sinu rauavarusid, kui menstruatsioon on rohke.\n\nHormoonid tõusevad ja langevad tsükli jooksul, seega võib vere võtmise aeg tulemust muuta. Vale päeval tehtud analüüs võib näida ebanormaalne, kuigi kõik on korras.",
+      "deep": "Ajastus antakse sageli tsükli päevana, kus täieliku menstruatsiooni esimene päev on esimene päev. FSH-d, LH-d ja östradiooli kontrollitakse tavaliselt tsükli alguses, menstruatsiooni esimestel päevadel. Progesterooni kontrollitakse tavaliselt umbes nädal enne järgmise menstruatsiooni oodatavat algust, 28-päevase tsükli korral umbes 21. päeval, et näha, kas ovulatsioon on toimunud. Kui sinu tsükkel on lühem, pikem või ebaregulaarne, on see päev teine ja arst ütleb sulle, millal minna, mõnikord palub analüüsi korrata. Tsükli jälgimine rakenduses aitab sul ja arstil õige päeva valida. Kilpnäärme, prolaktiini, AMH, testosterooni ja ferritiini analüüs ei sõltu üldiselt nii palju tsükli päevast, kuigi arst võib siiski anda eelistatud aja.\n\nRavimid võivad tulemusi muuta. Hormonaalne rasestumisvastane vahend, sealhulgas tablett, plaaster, rõngas, implantaat ja mõned emakasisesed vahendid, lülitab tavaliselt loomuliku mustri välja, mistõttu paljusid neist analüüsidest ei saa selle kasutamise ajal õigesti tõlgendada. Ära lõpeta rasestumisvastast vahendit analüüsi pärast omal käel, vaid küsi arstilt, kuidas toimida.\n\nÜkski üksik hormoonitulemus ei ole diagnoos. Tulemusi loetakse koos sinu sümptomite, vanuse, läbivaatuse ja vahel ultraheliga. AMH näiteks aitab hinnata munarakkude varu, kuid see üksi ei ennusta, kas sa rasestud. Normaalne tulemus võib esineda koos sümptomitega, mis vajavad tähelepanu, ning veidi tavapärasest erinev tulemus ei ole sageli probleem. Perimenopausis võivad hormoonitasemed päevast päeva kõikuda, mistõttu ühest analüüsist sageli ei piisa selle kinnitamiseks; sümptomid ütlevad tavaliselt rohkem. Kui midagi näib ebatavaline, võib arst analüüsi korrata või lisada teise, enne kui järeldusi teeb.",
+      "when_to_see_doctor": "Tasub pöörduda arsti või perearsti poole, kes saab otsustada, millised analüüsid on mõistlikud, kui:\n\n- sinu menstruatsioon on muutunud ebaregulaarseks või on puudunud kolm kuud või kauem ja sa ei ole rase\n- sul on väga rohke menstruatsioon või tunned end väsinuna, pearinglusega või õhupuudusega\n- sul on märke nagu liigne näo- või kehakarvakasv, akne või juuste hõrenemine koos ebaregulaarse menstruatsiooniga\n- sul on piimjas nibueritis, kui sa ei toida last rinnaga\n- sa oled püüdnud rasestuda aasta, või kuus kuud, kui oled 35-aastane või vanem, kuid edutult\n- sul on sümptomeid, mis võivad olla seotud kilpnäärmega, näiteks ebatavaline väsimus, kaalumuutus, väga külm või kuum tunne või südamekloppimine\n- sa oled alla 40-aastane ja menstruatsioon lakkab või sul on kuumahood",
+      "red_flags": "- Hormoonianalüüs ei ole kunagi õige tee hädaolukorras. Otsi **kiiret** abi või helista numbrile **{{emergency}}**, kui sul on **väga tugev veritsus, mis immutab mõne tunni jooksul iga tunni tagant hügieenisideme**, **tugev alakõhuvalu** või **minestamine**, või kui sa võid olla rase ja sul on **valu või veritsus ühel küljel**."
+    },
+    "hormone-therapy-menopause": {
+      "title": "Menopausi hormoonravi (HAR)",
+      "aliases": [
+        "HAR",
+        "hormoonasendusravi",
+        "menopausi hormoonravi",
+        "hormoonravi",
+        "östrogeenplaastrid",
+        "tupe östrogeen",
+        "hormoonid menopausi ajal"
+      ],
+      "glance": "Hormoonasendusravi (HAR) asendab hormoone, mis menopausi ajal vähenevad. See võib sümptomeid leevendada ja luid kaitsta; riskid sõltuvad tüübist, east ja tervisest.",
+      "overview": "Perimenopausi ja menopausi ümber toodavad munasarjad vähem östrogeeni, mis võib põhjustada kuumahooge, öist higistamist, halba und, madalat meeleolu, tupekuivust ja kuseteede sümptomeid. Hormoonravi, tuntud kui HAR, asendab osa sellest östrogeenist. Kui sul on veel emakas, saad ka progestageeni, mis kaitseb emaka limaskesta. Kui emakas on eemaldatud, piisab tavaliselt ainult östrogeenist.\n\nSeda on mitmel kujul: tabletid, nahaplaastrid, geelid ja pihustid ning väikese doosiga tupe östrogeen kreemide, tablettide või rõngastena, mis ravivad peamiselt kohalikke sümptomeid, nagu kuivus ja valulikkus. Õige tüüp oleneb sinu sümptomitest, sellest, kas sul on veel menstruatsioon, kas sul on emakas ning sinu enda terviseloost.\n\nHAR on kuumahoogude ja öise higistamise vastu väga tõhus ning aitab sageli ka meeleolu, une ja tupe sümptomite puhul. See aitab kaitsta ka luude tugevust ja vähendab osteoporoosi tõenäosust. See ei ole kohustuslik, vaid isiklik valik, mitte asi, mida peab tegema.",
+      "deep": "Riskipilt ei ole üks number ja see oleneb HAR-i liigist, sinu east ja kasutamise kestusest. Nagu selgitab Briti riiklik tervishoiuteenistus NHS, kaaluvad enamiku tervete alla 60-aastaste naiste puhul, kellel on häirivad sümptomid, kasud tõenäoliselt riskid üles.\n\nKombineeritud HAR (östrogeen koos progestageeniga) on seotud rinnavähi riski väikese tõusuga, mis suureneb pikema kasutamisega ja langeb pärast lõpetamist. Ainult östrogeeni sisaldav HAR ei lisa rinnavähi riski või lisab seda vähe. HAR-i tabletid suurendavad veidi trombide ja insuldi riski, plaastrid, geelid ja pihustid aga ilmselt mitte, mistõttu eelistatakse nahakaudseid vorme sageli neile, kellel on suurem trombirisk. Tupe östrogeen toimib peamiselt kohalikult ja seda peetakse üldiselt väikese riskiga.\n\nHAR ei pruugi sobida, kui sul on olnud rinnavähk, selgitamata veritsus tupest, trombid või teatud maksaprobleemid või kui sul on nende suur risk. Arst vaatab sinu haiguslugu läbi. Planeerimata veritsus esimestel kuudel on tavaline ja läheb sageli üle.\n\nKui sa ei soovi hormoone võtta või ei saa, on teisi võimalusi: kognitiiv-käitumisteraapia, mõned mittehormonaalsed retseptiravimid kuumahoogude vastu, tupe niisutajad ja libestid ning tervislikud harjumused, nagu korrapärane liikumine, hea uni ja suitsetamisest hoidumine. Taimsete vahendite kohta on vähe tõendeid ja need võivad teiste ravimitega koostoimida.\n\nHAR-i ei tohiks paika panna ja unustada. Ligikaudu kord aastas arstiga tehtav ülevaatus aitab kontrollida, kas see sobib sulle endiselt, kas tüüpi tuleks muuta ja millal võiksid tahta lõpetada.",
+      "when_to_see_doctor": "Tasub pöörduda perearsti või arsti poole, kui:\n\n- menopausi sümptomid mõjutavad sinu und, meeleolu, tööd või suhteid ja soovid HAR-ist rääkida\n- sa oled alla 45-aastane ja menstruatsioon on lakanud või muutunud väga ebaregulaarseks\n- sa kasutad juba HAR-i ja sul on kõrvaltoimeid, veritsus, mis ei lähe üle, või soovid ravi muuta või lõpetada\n- sul on olnud rinnavähk, trombid või muud seisundid ja soovid teada, mis sulle sobib",
+      "red_flags": "- Otsi kiiret arstiabi, kui sul on **äkiline valu rinnus, õhupuudus, valulik paistes jalg või insuldi tunnused** (nagu näo allaripnemine, käe nõrkus või segane kõne), olenemata sellest, kas kasutad HAR-i.\n- Pöördu arsti poole kiiresti, kui märkad **sõlme rinnas või naha muutust või tugevat, pikaajalist või uut veritsust tupest** pärast seda, kui menstruatsioon on lakanud."
+    },
     "hpv": {
       "title": "HPV (inimese papilloomiviirus)",
       "aliases": [
@@ -1029,6 +1124,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lichen-sclerosus": {
+      "title": "Lichen sclerosus (valgesamblik)",
+      "aliases": [
+        "lichen sclerosus",
+        "häbeme lichen sclerosus",
+        "valged laigud häbemel",
+        "sügelev häbe",
+        "häbeme sügelus",
+        "häbeme nahahaigus"
+      ],
+      "glance": "Lichen sclerosus on pikaajaline nahahaigus, mis põhjustab häbemel sügelevaid, valusaid valgeid laike. See ei ole nakkus ega nakkav ning ravi aitab.",
+      "overview": "Lichen sclerosus on nahahaigus, mis mõjutab kõige sagedamini häbeme ja päraku ümbritsevat nahka. Nahk võib näida valge, õhuke, sile või kortsuline ning see võib sügeleda, valutada, kergesti viga saada või kalduda väikestele pragudele ja veritsusele. See võib tekkida igas east, ka lastel, kuid kõige sagedamini esineb seda pärast menopausi.\n\nKeegi ei tea täpselt, mis seda põhjustab. See võib olla seotud immuunsüsteemi reageerimisega naha vastu. Selge on see, et see ei ole nakkus, seda ei saa partnerile edasi anda ja see ei ole seotud halva hügieeniga.\n\nKuna see võib välja näha ja tunduda nagu pärmseenenakkus või muud nahaprobleemid, on lihtne kuude kaupa ravida valet asja. Arsti diagnoos on oluline, nagu ka ravi, sest aja jooksul võib ravimata lichen sclerosus põhjustada armistumist, mis muudab häbeme kuju ning teeb seksi, urineerimise või roojamise valulikuks.",
+      "deep": "Praegu ravi, mis haiguse täielikult välja ravib, ei ole, kuid ravi aitab enamikku hästi. Tavaline esimene samm on tugev retseptiga steroidsalv, mida kasutatakse korrapäraselt teatud aja jooksul, misjärel võib arst soovitada leebemat kreemi, et seisundit rahulikuna hoida. On oluline neid kasutada täpselt nii, nagu arst või apteeker selgitab. Mõnda suunatakse naha- või günekoloogiaspetsialisti juurde ning diagnoosi kindlustamiseks võetakse vahel väike nahaproov (biopsia).\n\nIgapäevane hooldus võib sümptomeid leevendada: pesemine seebivaba pesuvahendi või pehmendava vahendiga, kuivatamine õrnalt patsutades, mitte hõõrudes, lahtise ja pehme aluspesu kandmine, kaitsva salvi kasutamine, libesti kasutamine seksi ajal ja sügamisest hoidumine. Suitsetamisest loobumine võib samuti aidata.\n\nOn väike pikaajaline risk: lichen sclerosus suurendab veidi häbeme nahavähi tõenäosust. Risk on madal ja enamikul seda ei teki, kuid see on põhjus, miks korrapärased kontrollid on olulised. Kui tead, kuidas sinu häbe tavaliselt välja näeb ja tundub, märkad muutusi varakult.",
+      "when_to_see_doctor": "Tasub pöörduda perearsti või arsti poole, kui:\n\n- sul on häbemel või päraku ümber sügelus, valulikkus või valged või kahvatud laigud, mis ei kao\n- sind on pärmseenenakkuse tõttu ravitud rohkem kui üks kord ja see ei ole aidanud\n- seks, urineerimine või roojamine on muutunud valulikuks või nahk rebeneb või veritseb kergesti\n- sulle on diagnoos pandud ja ravi ei hoia sümptomeid kontrolli all\n- märkad, et häbeme kuju või nahk muutub\n\nKui sulle on diagnoos pandud, käi kontrollvisiitidel ka siis, kui tunned end hästi.",
+      "red_flags": "- Pöördu arsti poole kiiresti, kui märkad **uut sõlme, haavandit, mis ei parane, paksenenud või kõrgenenud nahka või veritsust, mis ei tule praost ega menstruatsioonist**. Enamikul sellistest muutustest on vähem tõsine põhjus, kuid neid tuleb alati kontrollida."
+    },
     "listening-and-support": {
       "title": "Kuulamine ja emotsionaalne toetus",
       "aliases": [
@@ -1070,6 +1181,22 @@
       "deep": "Luteaalfaasi pikkus on tavaliselt veidi ühtlasem kui tsükli esimesel poolel, sageli umbes kaks nädalat, kuigi inimeseti on normaalne, et see mõnevõrra erineb. Kuna faasi lõpp on seotud progesterooni langusega, on menstruatsiooni algus tegelikult nähtav märk sellest, et hormoonide tase on langenud. Kui jälgid oma enesetunnet luteaalfaasi jooksul, aitab see eristada, mis on sinu jaoks tuttav muster ja mis on uus või väärib arstiga arutamist.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mammogram": {
+      "title": "Rinnavähi sõeluuring (mammograafia)",
+      "aliases": [
+        "mammograafia",
+        "mammogramm",
+        "rinnavähi sõeluuring",
+        "rindade röntgen",
+        "rindade uuring",
+        "mammo"
+      ],
+      "glance": "Mammograafia on rindade madala doosiga röntgenuuring. Sõeluuringu eesmärk on avastada rinnavähk varakult, enne kui sa midagi näed või tunned.",
+      "overview": "Rinnavähi sõeluuringul tehakse rindadest röntgenpildid, mida nimetatakse mammogrammideks, et leida muutusi, mis on veel liiga väikesed, et neid kombata. Seda pakutakse inimestele, kellel rindade sümptomeid ei ole, korrapärase kontrollina, eesmärgiga avastada vähk varakult, kui seda on lihtsam ravida.\n\nKes kutse saab ja kui sageli, oleneb sellest, kus sa elad. Paljudes riikides pakutakse sõeluuringut iga ühe kuni kolme aasta tagant, tavaliselt alates 40. ja 50. eluaasta vahepealsest east ning kuni kuuekümnendate lõpu või seitsmekümnendateni. Mõnes riigis saadetakse kutse automaatselt, teises broneerid aja ise. Kui sul on suurem risk, näiteks tugeva suguvõsa haiguslugu tõttu, võib arst soovitada alustada varem või teha lisauuringuid. Kas minna või mitte, on alati sinu enda otsus.\n\nVisiit on lühike, tavaliselt alla poole tunni, ja pildistamine ise võtab vaid paar minutit. Võtad vööst ülespoole riided ära privaatses ruumis. Väljaõppinud tehnik, sageli naine, asetab rinna aparaadile ja surub selle mõneks sekundiks õrnalt kahe plaadi vahel lamedaks, kuni pilt tehakse. Enamik leiab, et see on ebamugav, mõnele on see valus, kuid see ei kesta kaua. Sa võid öelda, kui see valutab, ja paluda igal ajal peatuda.",
+      "deep": "Eriti ette valmistuda ei pea. Kahe-osaline riietus on mugavam kui kleit. Mõnes keskuses palutakse sel päeval mitte kasutada deodoranti, higistamisvastast vahendit ega puudrit, sest need võivad pildil näha olla. Kui sul on varem olnud valulik mammograafia, kui sa oled närvis, kui sul on implantaadid, side või raskusi püstiseismisega, on abi sellest, kui räägid sellest personalile ette, et nad saaksid kohaneda.\n\nTulemused tulevad tavaliselt paari nädala jooksul, sageli kirjaga. Enamikule teatatakse, et midagi murettekitavat ei leitud. Vahel palutakse tulla tagasi lisapiltide, ultraheli või väikese proovi võtmiseks, sest esimene pilt ei olnud piisavalt selge või näitas midagi, mida tuleb lähemalt vaadata. Tagasikutsumine on tavaline ja enamikul tagasi kutsututest vähki ei leita. Ootamise ajal saab küsimusi tavaliselt esitada rinnatervise õele.\n\nSõeluuring ei ole täiuslik. See võib mõne vähi tähele panemata jätta ja mõnikord leiab see muutusi, mis ei oleks kunagi kahju teinud, ning seepärast kaalutakse iga vanuserühma puhul kasu ja miinuseid. Normaalne tulemus ei tähenda, et võid oma rindadele tähelepanu pööramise lõpetada. Kui tead, mis on sinu jaoks tavaline, märkad muutust kiiresti. Rindade hellus, mis tuleb ja läheb koos tsükliga, on väga sage ja ei ole tavaliselt vähi tunnus.",
+      "when_to_see_doctor": "Sõeluuring on mõeldud inimestele, kellel sümptomeid ei ole. Kui märkad muutust, ära oota järgmist kutset. Tasub pöörduda arsti või perearsti poole, kui:\n\n- leiad rinnast või kaenlaalusest uue sõlme või paksenenud koha\n- rinna nahk näib lohuline, kortsus, punane või kooriv\n- nibu tõmbub sissepoole, muudab kuju või sellel on lööve või koorik\n- nibust tuleb uut eritist, mis on verine või tuleb ainult ühest rinnast\n- sul on ühes rinnas uus püsiv valu, mis ei tule ja ei lähe koos tsükliga\n- sul on suguvõsas rinna- või munasarjavähki ja soovid oma riski kohta rääkida\n- sa oled sõeluuringu pärast närvis ja soovid, et seda selgitataks\n\nValdav osa rinnamuutusi on põhjustatud millestki vähem tõsisest, kuid need tasub alati üle vaadata lasta.",
+      "red_flags": "- Pöördu arsti poole **kiiresti**, ootamata sõeluuringu aega, kui märkad **uut sõlme**, **verist nibueritist** või **rinna kuju või naha muutust**. Kui arst suunab sind edasistele uuringutele, ära lükka aega edasi."
     },
     "mastitis": {
       "title": "Mastiit",
@@ -1214,6 +1341,21 @@
       "when_to_see_doctor": "- Perearst või nõustaja saab aidata, kui ahistamine mõjutab sinu und, meeleolu, söögiisu või turvatunnet.\n- Abiliin või kohalik tugiteenus saab sinuga võimalusi arutada, omas tempos.\n- Politsei saab nõu anda, kui sind on ähvardatud või su aadress on jagatud.",
       "red_flags": "- Kui oled vahetus ohus, võta ühendust numbril {{emergency}}.\n- Ähvardused sind tappa, sind või su perekonda vigastada või tulla su koju.\n- Su aadress, töökoht või laste kool on jagatud.\n- Muster, mis viitab tuttavale inimesele, näiteks partnerile või endisele.\n- Lootusetuse tunne või mõtted endale viga teha.\n- Intiimpilte on jagatud või nendega ähvardatud või vägivald raseduse ajal."
     },
+    "ovarian-cancer": {
+      "title": "Munasarjavähk",
+      "aliases": [
+        "munasarjavähk",
+        "munasarja vähk",
+        "kõhu puhitus, mis ei lähe üle",
+        "vaikne vähk",
+        "BRCA"
+      ],
+      "glance": "Munasarjavähk võib alata ebamääraste märkidega, nagu puhitus või kiire täiskõhutunne. Tavaliselt on põhjus midagi muud, kuid sagedased sümptomid tasub üle vaadata lasta.",
+      "overview": "Munasarjavähk algab munasarjades või lähedal asuvates munajuhades. See on haruldane ja avastatakse kõige sagedamini inimestel pärast menopausi, kuigi see võib tekkida igas east. Kuna varaseid märke on lihtne omistada seedimisele, stressile või vananemisele, märgatakse seda sageli hilja.\n\nMärgid, mida tasub teada, on need, mis on sinu jaoks uued, esinevad sageli ja ei lähe üle. Nende hulka kuuluvad paistes või puhitunud kõht, kiire täiskõhutunne või isu kadumine, valu või hellus kõhus või vaagnas ning vajadus urineerida kiiremini või sagedamini. Muud võimalikud märgid on kõrvetised, soolte töö muutus, seljavalu, püsiv väsimus, ootamatu kaalulangus ja ebatavaline veritsus tupest.\n\nIga neist on sage ja tavaliselt on sellel harilik seletus, näiteks ärritunud soole sündroom, põiepõletik või hormoonide muutused. Oluline on muster: sümptomid, mis tulevad üha uuesti tagasi või kestavad kolm nädalat või kauem, väärivad kontrolli.",
+      "deep": "Risk suureneb vanusega. Seda suurendab ka lähisugulane, kellel on munasarja- või rinnavähk, või päritud muutus sellistes geenides nagu BRCA1 või BRCA2 (või Lynchi sündroomiga seotud geenimuutus). Muude tegurite hulka, mis võivad rolli mängida, kuuluvad endometrioos, varasem rinna- või soolevähk, hiline menopaus, rasedaks mitte olemine, ülekaal, suitsetamine ja mõned menopausijärgse hormoonravi liigid. Paljudel munasarjavähiga inimestel ei ole ühtegi neist ja paljudel, kellel need on, vähki ei teki.\n\nErinevalt emakakaela või rinnavähi sõeluuringust ei ole usaldusväärset rutiinset testi, mis leiaks munasarjavähi inimestel, kellel sümptomeid ei ole. Emakakaela sõeluuring seda ei avasta. Seetõttu on peamine kaitse teada, mis on sinu keha jaoks tavaline, ja muutustele reageerida. Kui arst kahtlustab seda, on esimesed sammud tavaliselt vereanalüüs ja ultraheliuuring ning vajadusel edasised uuringud.\n\nKui vähk esineb sinu suguvõsas, ütle seda oma arstile. Ta võib sind suunata geneetikateenusesse, et arutada sinu riski ja seda, kas testimine on mõistlik.",
+      "when_to_see_doctor": "Pöördu arsti või perearsti poole, kui:\n\n- sul on sageli puhitus, kiire täiskõhutunne, kõhu- või vaagnavalu või vajadus urineerida tavapärasest rohkem\n- need sümptomid on sinu jaoks uued ja kestavad 3 nädalat või kauem või esinevad enamikul päevadel\n- sind on juba üle vaadatud, kuid sümptomid ei ole möödunud, süvenevad või tulevad sagedamini\n- sul on ebatavaline veritsus tupest, eriti pärast menopausi\n- mitmel lähisugulasel on olnud munasarja-, rinna-, soole- või emakavähk\n\nOn täiesti okei minna tagasi ja öelda: „see ikka ei ole korras“.",
+      "red_flags": "- **Iga veritsus tupest pärast menopausi** tuleb kiiresti üle vaadata lasta.\n- Otsi kiiret arstiabi **äkilise tugeva kõhu- või vaagnavalu, lakkamatu oksendamise, kiiresti paisuva kõhu või hingamisraskuse** korral."
+    },
     "ovarian-cysts": {
       "title": "Munasarjatsüstid",
       "aliases": [
@@ -1308,6 +1450,58 @@
       "deep": "**Muu, mis aitab.** Madalama koormusega liikumise, näiteks pilatese valimine, vaagnapõhja pingutamine enne raske asja tõstmist, kõhukinnisuse varajane ravimine pingutamise asemel, ühtlane vedeliku tarbimine ning kofeiini ja alkoholi vähendamine võivad kõik lekkimist vähendada. Aitab ka suitsetamisest loobumine, sest püsiv köha koormab lihaseid.\n\n**Vaagnatervise füsioterapeudid.** Kui sa ei tunne lihaste töötamist, ei ole kindel, et teed harjutusi õigesti, või ei parane, saab vaagnapõhjale spetsialiseerunud füsioterapeut sind hinnata ja koostada kohandatud programmi. Perearst saab sind suunata.\n\n**Pärast sünnitust.** Õrnad vaagnapõhja ja sügavate kõhulihaste harjutused võib alustada taastumise alguses ning võid sünnitusjärgsel kontrollil abi küsida. Lekkimine pärast sünnitust on sage, kuid kui see jätkub, tasub seda kontrollida.",
       "when_to_see_doctor": "- Pöördu perearsti poole, kui uriin lekib, olenemata liigist. Arst saab leida põhjuse ja pakkuda võimalusi, sealhulgas füsioteraapiat.\n- Pöördu perearsti poole, kui sul on raskusi soolte kontrollimisega, raskustunne või muhk tupes või valu vahekorra ajal.\n- Küsi abi, kui lekked ei parane pärast mõnda kuud regulaarseid harjutusi.\n- Kui märkad verd uriinis, kirvelust urineerimisel või kui ei suuda põit tühjendada, pöördu kiiresti arsti poole.",
       "red_flags": "- Kui sa ei suuda äkki urineerida või sul on tugev alaselja- või kõhuvalu koos palavikuga, võta ühendust valvearstiga või mine erakorralise meditsiini osakonda."
+    },
+    "pelvic-inflammatory-disease": {
+      "title": "Vaagnaelundite põletik",
+      "aliases": [
+        "vaagnaelundite põletik",
+        "PID",
+        "vaagnapõletik",
+        "emaka ja munajuhade põletik",
+        "salpingiit",
+        "klamüüdia tüsistused"
+      ],
+      "glance": "Vaagnaelundite põletik on emaka ja munajuhade nakkus, mis tuleneb sageli ravimata suguhaigusest. See on ravitav ja varane ravi kaitseb sinu viljakust.",
+      "overview": "Vaagnaelundite põletik on naise ülemise suguelundkonna nakkus: emaka, munajuhade ja vahel ka munasarjade oma. See algab tavaliselt sellest, et bakterid liiguvad tupest ja emakakaelast ülespoole. Kõige sagedamini on need pärit suguhaigusest nagu klamüüdia või gonorröa, kuid mõnikord võivad selle põhjustada ka tavalised tupebakterid, eriti pärast sünnitust, raseduse katkemist, aborti või protseduuri, mis läbib emakakaela, näiteks emakasisese vahendi paigaldamist.\n\nMõnel inimesel ei ole sümptomeid üldse. Kui sümptomeid on, võivad need olla valu alakõhus või vaagnas, valu seksi ajal, ebatavaline eritis tupest (vahel halva lõhnaga), veritsus menstruatsioonide vahel või pärast seksi, rohkem või valulikum menstruatsioon ja kõrvetustunne urineerimisel. Võib esineda ka palavik või üldine halb enesetunne.\n\nKuna märgid on nii erinevad ja võivad meenutada muud, on seda lihtne märkamata jätta. Kui arvad, et võisid puutuda kokku suguhaigusega, on test kiire viis teada saada.",
+      "deep": "Vaagnaelundite põletikku ravitakse tavaliselt antibiootikumikuuriga, sageli kahe või kolme ravimi kombinatsiooniga ja vahel ühe süstiga. Arst otsustab, mis on õige, ja sa pead kuuri lõpuni võtma ka siis, kui tunned end paremini. Valuvaigisti võib ebamugavust leevendada. Kui sul on emakasisene vahend, võib arst sinuga arutada, kas see peaks paigale jääma.\n\nPõletiku varane ravi on tõesti oluline. Ravimata jäetuna võib nakkus munajuhasid armistada. See armistumine võib raskendada rasestumist, põhjustada pikaajalist vaagnavalu ja suurendab emakavälise raseduse võimalust, kus rasedus areneb väljaspool emakat.\n\nKui vaagnaelundite põletik on seotud suguhaigusega, tuleb testida ja ravida ka sinu hiljutisi seksuaalpartnereid, isegi kui neil sümptomeid ei ole. Vastasel juhul võid nakkust edasi-tagasi anda. Seksuaaltervise kliinik aitab selles ja võib partnereid sinu eest teavitada ilma sinu nime ütlemata. Tavaliselt soovitatakse seksist hoiduda, kuni sina ja su partnerid olete ravi lõpetanud. Kondoomi kasutamine ja korrapärane testimine vähendab põletiku tekkimise võimalust.",
+      "when_to_see_doctor": "Pöördu arsti, perearsti või seksuaaltervise kliiniku poole, kui:\n\n- sul on vaagna- või alakõhuvalu, mis ei lähe üle, või uus valu seksi ajal\n- märkad ebatavalist eritist või veritsust pärast seksi või menstruatsioonide vahel\n- sul on olnud seks kellegagi, kellel on suguhaigus, või partner ütleb sulle, et tal see on\n- sind on põletiku tõttu ravitud ja sümptomid ei ole mõne päeva pärast paranenud",
+      "red_flags": "- **Otsi kiiret arstiabi tugeva vaagna- või kõhuvalu, kõrge palaviku, korduva oksendamise või nõrkustunde või kokkuvarisemise korral.**\n- Äkiline terav ühepoolne valu, eriti kui sa võid olla rase või sul on menstruatsioon hilinenud, võib olla emakaväline rasedus ja vajab erakorralist abi."
+    },
+    "pelvic-organ-prolapse": {
+      "title": "Vaagnaelundite prolaps",
+      "aliases": [
+        "vaagnaelundite prolaps",
+        "prolaps",
+        "emaka prolaps",
+        "emaka allasiirdumine",
+        "põie prolaps",
+        "tsüstotseele",
+        "rektotseele",
+        "punn tupes",
+        "allatõmbav tunne",
+        "midagi tuleb alla"
+      ],
+      "glance": "Vaagnaelundite prolaps on siis, kui emakas, põis või sool vajub alla tuppe. See on sage, sageli kerge, ja seda saab mitmel viisil hallata.",
+      "overview": "Sinu emakat, põit ja soolt hoiavad paigal vaagnapõhjalihased ja ümbritsevad koed. Kui need nõrgenevad või venivad, võivad ühed või mitmed elundid alla vajuda ja suruda tuppe. Seda nimetatakse prolapsiks. See on sage ja paljudel on kerge prolaps, ilma et nad seda teaksid.\n\nKui sümptomeid on, on need sageli raskustunne või allatõmbamine vaagnas või tupes, tunne, et tupes või tupest on tulemas sõlm või punn, ebamugavus seksi ajal, raskus põie või soolte täielikul tühjendamisel, sage urineerimisvajadus või uriini lekkimine. Sümptomid on sageli hullemad päeva lõpus või pärast pikka püsti olemist ja paremad pärast pikali olemist.\n\nSagedased põhjused ja riskitegurid on rasedus ja tupe kaudu sünnitus, östrogeeni langus pärast menopausi, vananemine, pikaajaline pingutamine kõhukinnisuse tõttu, püsiv köha, raskuste tõstmine, ülekaal ja varasem vaagnaoperatsioon, näiteks emaka eemaldamine. Mõned on loomulikult altimad lõdvema sidekoe tõttu.",
+      "deep": "Kui prolaps sind ei häiri, ei pruugi sa ravi vajada. Kui häirib, on mitu võimalust ja paljud saavad hästi hakkama ka ilma operatsioonita.\n\nVaagnapõhjalihaste treening, ideaalis vaagnapõhja füsioterapeudi juhendamisel, võib sümptomeid leevendada ja vahel peatada prolapsi süvenemise. Aitavad ka tervislikud harjumused: tervisliku kehakaalu hoidmine, kõhukinnisuse ja pingutamise vältimine, pikaajalise köha ravimine, ettevaatlik tõstmine ja suitsetamisest hoidumine. Pärast menopausi võib arst arutada tupe östrogeeni, mis aitab kudesid.\n\nPessaar on pehme, eemaldatav vahend, mis paigutatakse tuppe elundite toetamiseks. Selle sobitab tervishoiutöötaja ja see on populaarne valik, ka neile, kes soovivad operatsiooni vältida või edasi lükata. Suurema prolapsi korral või kui muud võimalused ei ole aidanud, saab operatsiooniga kudesid parandada või toetada. Arst saab selgitada iga võimaluse kasu ja riske ning õige valik oleneb sinu sümptomitest ja plaanidest, sealhulgas sellest, kas soovid veel lapsi.",
+      "when_to_see_doctor": "Tasub pöörduda perearsti või arsti poole, kui:\n\n- sa tunned tupes või tupeava juures sõlme või punni\n- sul on vaagnas raske või allatõmbav tunne\n- sul on raskusi põie või soole tühjendamisega või sul lekib uriini\n- seks on muutunud ebamugavaks\n- sa oled hiljuti sünnitanud ja tunne ei parane\n\nSee on tavaline teema, mille kohta küsida, ja sa võid paluda naisarsti.",
+      "red_flags": "- Otsi kiiresti arstiabi, kui **sa ei saa urineerida, ei saa roojata või sul on tugev valu**.\n- Pöördu arsti poole kiiresti, kui punn muutub **valulikuks, haavandunud, veritsevaks või näeb välja tume või värvi muutnud**, või kui sul on **ebatavaline veritsus või eritis**."
+    },
+    "pelvic-ultrasound": {
+      "title": "Vaagnaelundite ultraheliuuring",
+      "aliases": [
+        "vaagna ultraheli",
+        "tupe ultraheli",
+        "siseultraheli",
+        "emaka ultraheli",
+        "munasarjade ultraheli",
+        "günekoloogiline ultraheli"
+      ],
+      "glance": "Vaagna ultraheli teeb helilainete abil pildi sinu emakast ja munasarjadest. Enamikule on see valutu ja kiirgust ei kasutata.",
+      "overview": "Ultraheliuuring kasutab kõrgsageduslikke helilaineid, mis on kuuldamiseks liiga kõrged, et tekitada ekraanile elav pilt. Vaagna ultraheli vaatab emakat, munasarju ja nende ümbrust. Kuna kasutatakse heli, mitte röntgenikiirgust, kiirgust ei ole.\n\nArst võib seda soovitada, et uurida rohket või valulikku menstruatsiooni, vahepealseid veritsusi, vaagnavalu või tundmatut moodustist. See võib näidata müoome, munasarjatsüste, emaka limaskesta ning munasarjade tüüpilist välimust sellistel seisunditel nagu polütsüstiliste munasarjade sündroom. Seda kasutatakse ka siis, kui püüad rasestuda, ja varases raseduses, et kontrollida, kus rasedus areneb.\n\nSeda tehakse kahel tavalisel viisil. Kõhu kaudu tehtava uuringu korral määritakse alakõhule geeli ja sile andur liigub üle naha. Sul võidakse paluda eelnevalt vett juua, et põis oleks täis, mis teeb pildi selgemaks. Tupe kaudu tehtava uuringu ehk siseultraheli korral viiakse õhuke, puhta kaitsekatte ja libestiga kaetud andur tupe sisse lühikese maa taha, tavaliselt tühja põiega. See annab emakast ja munasarjadest lähedasema ja teravama pildi. Sulle võidakse teha üks neist või mõlemad.",
+      "deep": "Tupe kaudu tehtava uuringu jaoks võtad tavaliselt vööst allapoole riided ära kardina taga ja heidad lauale, kus on lina enda katmiseks. Andur on umbes sõrme laiune või veidi paksem. Paljud tunnevad survet või kerget ebamugavust ja mõnele on see ebamugav, kuid see ei tohiks olla terav valu. Kogu visiit kestab umbes 10 kuni 45 minutit. Kui sul on lateksiallergia, ütle seda, sest saab kasutada muud kattematerjali.\n\nSina oled olukorra peremees. Sa võid paluda tunnistajat ehk saatjat, kas kedagi sulle tuttavat või personali liiget, ja soovi korral paluda, et uuringu teeks naine. Sa võid paluda uuringu tegijal iga sammu enne selgitada. Sa võid igal ajal öelda „stopp“ ja uuring peatatakse. See on eriti oluline, kui sul on vaginism, valu seksi ajal, varasem trauma või oled lihtsalt ärevil. Mõned inimesed saavad anduri ise sisse viia, kui see on neile lihtsam, ja seda võib paluda. Uuringut ei tehta tavaliselt tugeva veritsuse ajal, välja arvatud juhul, kui arst seda palub, kuid kui sa ei saa aega ümber panna, võib tulla ka menstruatsiooni ajal.\n\nUuringu tegija ei pruugi sulle kohe täielikku selgitust anda. Pilte vaatab sageli spetsialist ja tulemused lähevad arstile, kes uuringu määras. Tsüsti või müoomi leidmine on väga sage ja ei tähenda tingimata, et midagi on valesti või vajab ravi. Ultraheli on üks pusletükk ning arst paneb selle kokku sinu sümptomite ja teiste uuringutega.",
+      "when_to_see_doctor": "Tasub rääkida arsti või perearstiga, kui:\n\n- sul on väga rohke, väga valulik või märgatavalt muutunud menstruatsioon\n- sul on veritsus menstruatsioonide vahel, pärast seksi või pärast menopausi\n- sul on püsiv vaagnavalu või valu seksi ajal\n- sa tunned alakõhus sõlme või paistetust\n- sa oled juba mõnda aega püüdnud rasestuda, kuid edutult\n- sa oled ultraheli pärast mures ja soovid oma võimalusi arutada",
+      "red_flags": "- Otsi **kiiret** arstiabi või helista numbrile **{{emergency}}** / mine erakorralise meditsiini osakonda, kui sul on **äkiline tugev vaagna- või alakõhuvalu**, eriti koos **minestamise, pearinglusega või valuga õla tipus**, või kui sa võid olla rase ja sul on **ühepoolne valu või veritsus**. Need võivad olla emakavälise raseduse või lõhkenud või väändunud tsüsti tunnused ning vajavad kiiret läbivaatust."
     },
     "perimenopause": {
       "title": "Perimenopaus",
@@ -1774,6 +1968,24 @@
       "when_to_see_doctor": "- Kui test on positiivne, võta ühendust **ämmaemanda või perearstiga**, et raseduse jälgimine saaks varakult alata.\n- Kui menstruatsioon hilineb ja testid on negatiivsed, kuid sümptomid jätkuvad, tasub pöörduda perearsti poole, et vaadata, mis muu võiks toimuda.",
       "red_flags": null
     },
+    "sleep-and-your-cycle": {
+      "title": "Uni ja sinu tsükkel",
+      "aliases": [
+        "uni",
+        "halb uni",
+        "unetus",
+        "ei saa magada",
+        "uni ja menstruatsioon",
+        "menstruatsiooni unetus",
+        "öine higistamine ja uni",
+        "väsimus enne menstruatsiooni"
+      ],
+      "glance": "Sinu uni võib muutuda koos tsükli ja elujärguga. Sageli aitavad väikesed ja püsivad harjumused ning pikaajalisest halvast unest tasub arstiga rääkida.",
+      "overview": "Paljud märkavad, et magavad kuu teatud aegadel teisiti. Päevadel enne menstruatsiooni on mõnel raskem uinuda, ärkab sagedamini või on päeval ebatavaliselt väsinud. Ka valu, krambid ja rohke veritsus võivad menstruatsiooni ajal öist puhkust katkestada. Need muutused on sageli seotud sellega, kuidas hormoonid tsükli jooksul tõusevad ja langevad, ning tavaliselt need leevenevad, kui menstruatsioon on alanud.\n\nOlulised on ka elujärgud. Perimenopausis, menopausile eelnevatel aastatel, võivad kuumahood ja öine higistamine sind äratada ning meeleolumuutused või mure võivad uuesti uinumise raskemaks teha. Rasedusel ja kuudel pärast sünnitust on omad katkendlikud ööd. Kui sinu uni on muutunud ja sa ei tea, miks, võib selle märkimine koos tsükliga päevikusse näidata mustrit.\n\nHalb uni ei ole lihtsalt väsimus. See võib muuta meeleolu, keskendumise, valu ja stressi raskemini talutavaks ning madal meeleolu või ärevus võivad omakorda und halvendada. Une eest hoolitsemine on tõeline osa oma tervise eest hoolitsemisest.",
+      "deep": "Mõned harjumused võivad aidata sinu kehal rahuneda. Magama minemine ja ärkamine ligikaudu samal ajal, ka vabadel päevadel, toetab keha kellasüsteemi. Rahunemisrutiin, näiteks soe vann, õrn venitamine või vaikne lugemine, annab kehale märku, et päev lõpeb. Pime, vaikne ja jahe magamistuba sobib unele tavaliselt kõige paremini ning see võib olla eriti abiks, kui sul on öist higistamist, näiteks kerge ja hingava voodipesuga.\n\nAbi võib olla ka kofeiini vähendamisest pärastlõunal ja õhtul, suurte einete ja alkoholi vältimisest enne magamaminekut ning ekraanide hoidmisest eemal viimasel tunnil enne und. Korrapärane liikumine päeval ja päevavalgus toetavad samuti paremat und. Kui lamad pikalt ärkvel, võib olla parem tõusta ja teha midagi rahulikku, kuni tunned unisust, kui kella vaadata.\n\nKui sinu unehäired näivad olevat seotud tsükliga, kuumahoogude mustriga või muredega, mida sa maha panna ei saa, saab arst sinuga võimalusi arutada. Ta võib küsida sinu tsükli, valu, meeleolu ja igapäevarutiini kohta ning soovitada sulle sobivaid lähenemisi.",
+      "when_to_see_doctor": "Tasub rääkida arsti või perearstiga, kui:\n\n- unehäired kestavad nädalaid või kuid või tulevad korduvalt tagasi\n- need mõjutavad sinu meeleolu, tööd, ohutust (näiteks uimasus autojuhtimisel) või igapäevaelu\n- öine higistamine või kuumahood äratavad sind korrapäraselt\n- väga halb premenstruaalne meeleolu või valu rikub sinu und\n- sa norskad valjusti, ärkad hingeldades või oled kurnatud ka pärast täisööd\n- sa tunned end ka väga madala meeleolu või ärevana",
+      "red_flags": "- Otsi kiiret abi, kui halva unega kaasnevad **mõtted endale viga teha või elu lõpetada**: helista kohe numbrile **{{emergency}}** või kriisiabiliinile.\n- Pöördu arsti poole kiiresti, kui sul on **läbimärjaks tegev öine higistamine koos seletamatu kaalulanguse, palaviku või uue sõlmega**, sest need vajavad kontrolli."
+    },
     "sleep-with-a-newborn": {
       "title": "Uni vastsündinuga",
       "aliases": [
@@ -1838,6 +2050,24 @@
       "deep": null,
       "when_to_see_doctor": "- Võta ühendust **politseiga**, et jälitamisest teatada, ning vägivalla või jälitamise korral abi pakkuva abiliiniga, et saada tuge ja nõu (Itaalias on **1522** mõeldud vägivalla **ja** jälitamise korral).\n- Tõendite säilitamine ja turvaplaani koostamine spetsialiseeritud abiteenuse toel võivad mõlemad tõeliselt aidata.",
       "red_flags": "- Kui tunned, et oled **vahetus ohus**, võta kohe ühendust hädaabiga: **112** ELis (sh Itaalias), **999** Ühendkuningriigis, **911** USAs ja Kanadas.\n- Itaalias saab numbril **1522** – tasuta, 24 tundi ööpäevas, anonüümselt, mitmes keeles – abi telefoni või vestluse (chat) kaudu."
+    },
+    "sti-testing": {
+      "title": "Suguhaiguste testimine",
+      "aliases": [
+        "suguhaiguste test",
+        "STI test",
+        "suguhaiguste sõeluuring",
+        "seksuaaltervise kontroll",
+        "klamüüdia test",
+        "HIV test",
+        "kodune suguhaiguste test",
+        "seksuaaltervise kliinik"
+      ],
+      "glance": "Suguhaiguste testimine on kiire ja konfidentsiaalne kontroll: uriin, tampoon või veri. Paljudel nakkustel sümptomeid ei ole, seega on testimine ainus viis teada saada.",
+      "overview": "Sugulisel teel levivad nakkused (STI) on sagedased ja paljud neist ei põhjusta üldse sümptomeid. Sul võib see olla ja sa võid end täiesti hästi tunda ning sa võid selle teadmatult edasi anda. Testimine on ainus viis kindel olla ja enamikku suguhaigusi on pärast avastamist lihtne ravida või kontrolli all hoida.\n\nTestimine on mõistlik ja tavaline osa oma tervise eest hoolitsemisest, mitte hinnang. Seda tasub kaaluda, kui sul on uus partner, rohkem kui üks partner, partner, kes on olnud kellegi teisega, kondoom, mis läks katki või mida ei kasutatud, või sümptomid nagu ebatavaline eritis, valu urineerimisel, sügelus, haavandid, kühmud, lööve või veritsus pärast seksi. Paljud teenused soovitavad korrapärast kontrolli, kui oled alla 25-aastane ja seksuaalselt aktiivne, või partneri vahetumisel. Mõni teeb testi ka enne, kui lõpetab kondoomi kasutamise pikaajalise partneriga.\n\nTestid on lihtsad. Olenevalt nakkusest võid anda uriiniproovi, võtta tampooniproovi ise või lasta õel või arstil see võtta (tupest, kurgust või päraku piirkonnast) või lasta võtta väikese vereproovi. Kõiki teste ei vaja igaüks. Arst või õde küsib, millist seksi sul on olnud, et valida õiged testid. Seda küsitakse kõigilt, olenemata soost või seksuaalsest sättumusest, ja häbeneda pole vaja.",
+      "deep": "Ajastus on oluline. Pärast nakatumist on vahe, mida nimetatakse aknaperioodiks, enne kui test suudab nakkuse usaldusväärselt leida. Mõne nakkuse puhul on see paar nädalat, teiste, sealhulgas HIV ja süüfilise puhul, võib see olla pikem, kuni mitu nädalat või kuni umbes kolm kuud kõige usaldusväärsema tulemuse jaoks. Kui testid teed varsti pärast seksi, oskab kliinik öelda, millised testid on praegu kasulikud ja milliseid tuleks hiljem korrata. Kui oled pärast hiljutist riski mures, eriti HIV pärast, küsi kliinikust hädaolukorra ennetava ravimi kohta, mis tuleb alustada lühikese aja jooksul pärast riski, tavaliselt 72 tunni jooksul. Kuni sind on kontrollitud ja vajadusel ravitud, kasuta kondoome või latekskilet (dental dam), sealhulgas suuseksi ajal.\n\nSeksuaaltervise kliinikud on tavaliselt tasuta või odavad, olenevalt riigist, ja konfidentsiaalsed. Paljudes kohtades ei ole vaja saatekirja ega aega, sa ei pea andma oma tegelikku nime ning sinu visiiti ei jagata perearstiga, kui sa seda ei palu. Sageli võid paluda naist või meest. Ka sinu tavaline arst saab sind testida. Paljudes piirkondades pakutakse koduseid komplekte, mille tellid, võtad proovi ja saadad laborisse, ning tulemused tulevad sõnumi, telefoni või veebi kaudu. Need on mugavad ja privaatsed, kuigi komplekte ei ole alati iga nakkuse jaoks, seega kontrolli, mida need hõlmavad, ja järgi juhiseid hoolikalt, et proov oleks kasutatav.\n\nKui test näitab nakkust, oleneb ravi sellest, mis nakkus see on. Paljud paranevad lühikese antibiootikumikuuriga, teisi, nagu herpes ja HIV, hoitakse kontrolli all ravimitega, mis hoiavad sümptomid ja viiruse nõrgana. Oluline on teavitada hiljutisi partnereid, et nemadki saaksid end testida, ja hoiduda seksist, kuni sina ja kõik partnerid on ravi lõpetanud. Kui see vestlus on raske, võib kliinik sageli partnerit sinu eest teavitada, sinu nime ütlemata. Emakakaela sõeluuring on eraldi kontroll ja see ei testi teisi suguhaigusi.",
+      "when_to_see_doctor": "Kaalu külastust seksuaaltervise kliinikusse või arsti juurde, kui:\n\n- sul on mõni sümptom, näiteks ebatavaline eritis, valu urineerimisel, sügelus, haavandid, villid, tüükad või lööve\n- sul on veritsus menstruatsioonide vahel või pärast seksi\n- partner ütleb sulle, et tal on suguhaigus, või arvad, et oled võinud nakatuda\n- sul on olnud kaitsmata seks, kondoom läks katki või seks uue partneriga\n- sa oled rase või plaanid rasedust ja sind ei ole testitud\n- sind on seksuaalselt rünnatud, olenemata sellest, kas sul on sümptomeid; abi on saadaval sinu enda tempos ja ilma hinnanguteta",
+      "red_flags": "- Otsi **kiiret** arstiabi või helista numbrile **{{emergency}}** / mine erakorralise meditsiini osakonda, kui sul on **tugev alakõhuvalu koos palavikuga**, **väga tugev või ebatavaline veritsus** või **äkiline tugev valu või paistetus suguelundites**. Ravimata emaka ja munajuhade nakkused võivad põhjustada püsivat kahju, seega ära oota.\n- Kui oled võinud puutuda kokku **HIV-iga** viimaste päevade jooksul, näiteks kaitsmata seksi või seksuaalse rünnaku kaudu, võta **kohe** ühendust erakorralise meditsiini osakonna või seksuaaltervise teenusega, sest ennetav ravim toimib kõige paremini, kui see alustatakse vara."
     },
     "stillbirth": {
       "title": "Surnultsünd",
@@ -2048,6 +2278,24 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "urinary-incontinence": {
+      "title": "Kusepidamatus",
+      "aliases": [
+        "kusepidamatus",
+        "põie leke",
+        "uriini lekkimine",
+        "stressinkontinents",
+        "pakitsusinkontinents",
+        "ülitalitlev põis",
+        "köhides või aevastades lekib",
+        "püksid märjaks"
+      ],
+      "glance": "Kusepidamatus tähendab uriini lekkimist, kui sa seda ei taha. See on väga sage, eriti pärast rasedust ja menopausi ümber, ning see on ravitav.",
+      "overview": "Uriini lekkimine on asi, millega paljud naised vaikselt elavad, kuid see on sage ja häbeneda pole vaja. See võib ulatuda mõnest tilgast köhimisel kuni äkilise, kiireloomulise vajaduseni minna, mida ei saa kinni hoida.\n\nKaks kõige tavalisemat tüüpi on stressinkontinents, kus uriin lekib, kui surve põiele suureneb, näiteks köhides, aevastades, naerdes, tõstes või trenni tehes, ja pakitsusinkontinents, kus tunned äkilist tugevat urineerimisvajadust ning ei jõua alati õigel ajal tualetti. Mõnel on mõlema segu.\n\nRasedus ja tupe kaudu sünnitus võivad nõrgestada põit toetavaid vaagnapõhjalihaseid ning östrogeeni langus menopausi ümber võib kudesid õhemaks muuta ja põit ärrituvamaks teha. Rolli võivad mängida ka ülekaal, pikaajaline kõhukinnisus, püsiv köha ja suguvõsas esinemine. Lekkimine on sage, kuid see ei ole lihtsalt möödapääsmatu osa vananemisest ega emaks olemisest.",
+      "deep": "Ravi algab tavaliselt lihtsate, mitteoperatiivsete sammudega ja need teevad sageli tõelise vahe. Vaagnapõhjalihaste treening, mida tehakse korrapäraselt ja õigesti, on stressilekete puhul peamine. Vaagnapõhja füsioterapeut saab kontrollida, kas pingutad õigeid lihaseid. Põie treening, mis tähendab tualetis käimiste vahe järkjärgulist pikendamist, aitab pakitsuse puhul.\n\nIgapäevastest harjumustest võivad aidata tervisliku kehakaalu hoidmine, kofeiini ja alkoholi vähendamine, kui need pakitsust süvendavad, mitte liiga vähe joomine (väga kontsentreeritud uriin võib põit ärritada), kõhukinnisuse ravimine ja mitte liiga sageli „igaks juhuks“ minemine, sest see võib põit õpetada vara täis tundma. Imavad sidemed võivad olla kasulik varuvariant, kuni tegeled probleemiga.\n\nKui need ei piisa, võib arst rääkida ravimitest, menopausijärgsest tupe östrogeenist või stressi- või pakitsusinkontinentsi protseduuridest ja operatsioonidest. Arst palub sageli pidada lühikest päevikut selle kohta, mida jood ja millal urineerid, mis aitab tüüpi kindlaks teha.",
+      "when_to_see_doctor": "Tasub pöörduda perearsti või arsti poole, kui:\n\n- sul lekib uriini korrapäraselt või see mõjutab sinu enesekindlust, liikumist, und või sotsiaalelu\n- sul on sageli vaja kiiresti või väga tihti urineerida\n- sul lekkis pärast lapse sünnitamist ja see ei ole paranenud\n- sul on tunne, et põis ei tühjene täielikult\n- vaagnapõhjaharjutused ei ole aidanud\n\nSee on väga tavaline teema, mida arstiga arutada, ja ravi on sageli tõhus.",
+      "red_flags": "- Pöördu arsti poole kiiresti, kui lekkimisega kaasneb **valu või kõrvetus urineerimisel, veri uriinis, palavik või uus võimetus uriini väljutada**.\n- Otsi kiiret arstiabi, kui sul on **tuimus jalgade vahel või päraku ümber, uus põie või soole kontrolli kaotus või seljavalu koos jalgade nõrkusega**."
+    },
     "vaginal-dryness": {
       "title": "Tupe kuivus",
       "aliases": [
@@ -2109,6 +2357,21 @@
       "deep": "Ühte ainsat lahendust ei ole ja paljud kasutavad erinevate võtete kombinatsiooni. Arst küsib sinu sümptomite kohta ja võib kontrollida infektsioone või nahahaigusi, mis võivad põhjustada sarnast valu. Ravis osaleb sageli rohkem kui üht liiki spetsialist.\n\nArst võib arutada närvivalu rahustavaid või piirkonda tuimestavaid ravimeid, vaagnapõhja füsioteraapiat, tampooni kujulisi vaginaalseid treeningvahendeid ebamugavuse leevendamiseks ning psühholoogilisi ravimeetodeid, nagu KKT või psühhoseksuaalteraapia, mis aitavad valuga elamise stressiga toime tulla. Operatsiooni kasutatakse harva ja ainult siis, kui muud võimalused ei ole aidanud.\n\nMõned igapäevased harjumused võivad aidata ärritust vältida: pehme, hingava aluspesu valimine, lõhnastatud seepide ja toodete vältimine, loputuste (tupe seestpoolt pesemise) vältimine, väga kuumade vannide vahelejätmine ja pauside tegemine, kui istud pikalt. Kirjapanek selle kohta, mis valu leevendab või süvendab, võib arsti aidata.",
       "when_to_see_doctor": "Tasub pöörduda perearsti või arsti poole, kui:\n\n- sul on häbemevalu, põletustunne või valulikkus, mis ei kao või tuleb pidevalt tagasi\n- see muudab tampoonide kasutamise, vahekorra, jalgrattasõidu või istumise ebamugavaks\n- see mõjutab sinu und, meeleolu või suhteid\n\nVõid paluda naisarsti või et keegi oleks sinuga. Kui esimene vastuvõtt ei jäta tunnet, et sind kuulati, on täiesti okei küsida teist arvamust või saatekirja eriarsti juurde.",
       "red_flags": "- Pöördu kiiresti arsti poole, kui häbemevalule lisandub **palavik, uued haavandid, villid, tükk, ebatavaline veritsus** või eritis või kui piirkond muutub äkki punaseks ja paistetanuks, sest need võivad viidata millelegi, mis vajab teistsugust ravi."
+    },
+    "womb-cancer": {
+      "title": "Emakavähk (endomeetriumi vähk)",
+      "aliases": [
+        "emakavähk",
+        "endomeetriumi vähk",
+        "emaka limaskesta vähk",
+        "veritsus pärast menopausi",
+        "menopausijärgne veritsus"
+      ],
+      "glance": "Emakavähk annab tavaliselt varakult märku ebatavalise veritsusena. Igat veritsust pärast menopausi tuleb kontrollida, ja sageli on põhjus midagi muud.",
+      "overview": "Emakavähk ehk endomeetriumi vähk algab emaka limaskestast. Seda esineb kõige sagedamini pärast menopausi, kuid see võib tabada ka inimesi, kes ei ole veel menopausi jõudnud. Hea uudis on see, et see põhjustab tavaliselt märgatavaid sümptomeid varakult, mistõttu avastatakse see sageli varases staadiumis.\n\nPeamine märk on veritsus või määrimine tupest pärast menopausi, ka väike kogus ja ka siis, kui see juhtub ainult ühe korra. Enne menopausi võivad märgid olla veritsus menstruatsioonide vahel, sinu jaoks tavapärasest rohkem menstruatsioon või tupeeritise muutus. Harvem esineb valu alakõhus või vaagnas, valu seksi ajal või kasvaja vaagnas.\n\nNeed sümptomid on väga sagedased ja tavaliselt on neil muud põhjused, näiteks tupe limaskesta hõrenemine pärast menopausi, polüübid, müoomid või hormoonide muutused. Siiski tuleb neid kontrollida, sest see on ainus viis teada saada.",
+      "deep": "Emaka limaskesta mõjutab östrogeen. Kõik, mis viib aja jooksul kõrgema östrogeenitasemeni, võib riski suurendada, sealhulgas ülekaal, lapse mittesünnitamine, hiline menopaus, polütsüstiliste munasarjade sündroom ja mõned hormoonravi liigid. Teised tegurid on diabeet, emaka-, munasarja- või soolevähk suguvõsas, pärilik seisund nimega Lynchi sündroom ning mõned varasemad ravid, näiteks vaagna kiiritusravi või tamoksifeen. Emaka eemaldamise operatsioon ehk hüsterektoomia kaotab riski.\n\nSümptomite uurimiseks võib arst korraldada vaagna ultraheliuuringu ja võtta väikese proovi emaka limaskestast mikroskoobis vaatamiseks. Neid tehakse tavaliselt ambulatoorselt. Emakavähi rutiinset sõeluuringut inimestele, kellel sümptomeid ei ole, ei tehta ja emakakaela sõeluuring seda ei kontrolli.",
+      "when_to_see_doctor": "Pöördu arsti või perearsti poole, kui:\n\n- sul on mis tahes veritsus või määrimine pärast menopausi\n- sul on veritsus menstruatsioonide vahel või su menstruatsioon muutub sinu jaoks tavapärasest rohkemaks, eriti kui oled üle 40-aastane või sul on riskitegureid\n- su tupeeritis muutub ja muutus püsib\n- sul on püsiv vaagnavalu või uus valu seksi ajal\n\nKui sa kasutad hormoonravi ja sul on ootamatu veritsus, maini ka seda.",
+      "red_flags": "- **Veritsust pärast menopausi, olgu see kui tahes kerge või lühiajaline, tuleb kontrollida niipea, kui aja saad.** Ära oota, kas see tuleb tagasi.\n- Otsi kiiret abi, kui veritsus on tugev ja immutab hügieenisidemeid kiiresti või kui veritsusega kaasneb pearinglus või minestamine."
     }
   },
   "categories": {

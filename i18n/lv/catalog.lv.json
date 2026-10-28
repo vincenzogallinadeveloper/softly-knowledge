@@ -101,6 +101,25 @@
       "when_to_see_doctor": "- Sazinieties ar **vecmāti vai ģimenes ārstu, tiklīdz uzzināt, ka esat stāvoklī**, lai aprūpe varētu sākties laikus — ideālā gadījumā tā, lai pirmā vizīte notiktu līdz apmēram 10.–12. nedēļai.\n- Centieties apmeklēt **visas** pirmsdzemdību vizītes, pat ja jūtaties pilnīgi vesela — vairākas pārbaudes ir paredzētas tam, lai laikus atklātu problēmas, kas vēl nerada nekādus simptomus.",
       "red_flags": null
     },
+    "anxiety-and-depression": {
+      "title": "Trauksme un depresija",
+      "aliases": [
+        "trauksme",
+        "depresija",
+        "nomākts garastāvoklis",
+        "skumjas",
+        "panika",
+        "pastāvīgas raizes",
+        "garīgā veselība",
+        "skumjas pirms menstruācijām",
+        "hormoni un garastāvoklis"
+      ],
+      "glance": "Trauksme un depresija ir biežas, reālas un ārstējamas. Hormonu izmaiņas var spēlēt lomu, un palīdzības lūgšana ir spēcīgs solis.",
+      "overview": "Trauksme ir vairāk nekā ierastā uztraukšanās, ko izjūt ikviens. Tā var nozīmēt raizes, kuras ir grūti izslēgt, nervozitāti, nemieru vai saspringumu, strauju sirdsdarbību, miega traucējumus un grūtības koncentrēties. Depresija ir vairāk nekā slikta diena. Tā var nozīmēt nomāktu vai tukšu garastāvokli, kas ilgst nedēļām, intereses zudumu par lietām, kas jums parasti patīk, nogurumu, bezcerības vai vainas sajūtu un izmaiņas miegā vai apetītē. Abas bieži parādās kopā.\n\nHormoni un dzīves posmi dažiem cilvēkiem var spēlēt lomu. Garastāvoklis var pasliktināties dienās pirms menstruācijām, un dažiem cilvēkiem šīs izmaiņas ir smagas, kā premenstruālā disforiskā traucējuma gadījumā. Grūtniecība un mēneši pēc dzemdībām ir laiks, kad trauksme un depresija ir bieža. Perimenopauze, gadi pirms menstruāciju izbeigšanās, var radīt arī nomāktu garastāvokli, trauksmi un sliktāku miegu. Hormoni ir tikai viens no elementiem līdzās stresam, pagātnes pieredzei, veselībai, attiecībām un ģimenes anamnēzei, un nekas no tā nav vājuma pazīme.\n\nJums nav jātiek galā vienai. Garastāvokļa uzskaite līdzās ciklam var palīdzēt jums un ārstam saskatīt, vai jūsu grūtās dienas seko kādai likumsakarībai.",
+      "deep": "Atbalsts darbojas, un ir vairāki ceļi. Sarunu terapijas, piemēram, kognitīvi biheiviorālā terapija, palīdz daudziem cilvēkiem izprast un mainīt trauksmainas vai nomāktas domas. Palīdzēt var arī saruna ar kādu, kam uzticaties, pievienošanās savstarpējā atbalsta grupai, uzturēšanās ārā, kustēšanās veidos, kas jums patīk, regulārs miegs un regulāra ēšana. Dažiem cilvēkiem ārsts var pārrunāt medikamentus kā daļu no plāna. Tā ir saruna, kas jāvada ar ārstu, kurš var izskaidrot izvēles iespējas un to, kas jums der.\n\nPalīdzības lūgšana var šķist grūta. Varat sākt ar kaut ko vienkāršu, piemēram: „Pēdējās nedēļās nejūtos kā es pati, un es vēlētos par to runāt.” Var palīdzēt, ja pierakstāt, kā esat jutusies, cik ilgi un kā tas ietekmē miegu, darbu un attiecības. Varat atvest līdzi kādu. Ja pirmā saruna nešķiet pareiza, ir pilnīgi normāli mēģināt vēlreiz vai lūgt citu cilvēku.\n\nJa kādam, ko mīlat, ir grūti, labs sākums ir klausīties bez nosodījuma un saudzīgi mudināt apmeklēt ārstu.",
+      "when_to_see_doctor": "Ir vērts runāt ar ārstu, ģimenes ārstu vai vecmāti, ja:\n\n- nomākts garastāvoklis, raizes vai bailes ilgst vairāk nekā pāris nedēļas\n- tas traucē darbam, mācībām, attiecībām vai rūpēm par sevi\n- jūsu garastāvoklis krasi mainās pirms katrām menstruācijām\n- jūtaties nomākta vai trauksmaina grūtniecības laikā vai pēc bērna piedzimšanas\n- jūs, lai tiktu galā, lietojat alkoholu vai citas vielas\n- jūs neesat droša, vai tas, ko jūtat, ir „pietiekami”, lai par to jautātu. Tā ir.",
+      "red_flags": "- Ja jums ir **domas izbeigt dzīvību vai kaitēt sev** vai ja jums šķiet, ka citiem bez jums būtu labāk, meklējiet palīdzību **tūlīt**: zvaniet uz **{{emergency}}**, dodieties uz tuvāko neatliekamās palīdzības nodaļu vai sazinieties ar krīzes tālruni. Ja iespējams, pastāstiet kādam sev blakus, lai neesat viena.\n- Ja jums ir **domas nodarīt pāri savam mazulim** vai ja dzirdat vai redzat to, ko citi neredz, vai jūtaties ļoti apjukusi vai zaudējusi saikni ar realitāti, nekavējoties meklējiet steidzamu medicīnisko palīdzību."
+    },
     "baby-blues": {
       "title": "Pēcdzemdību skumjas (baby blues)",
       "aliases": [
@@ -579,6 +598,25 @@
       "when_to_see_doctor": "- Drīz vērsieties pēc medicīniskas konsultācijas, ja domājat, ka jums kaut kas tika piejaukts, pat ja jūtaties labāk.\n- Pēc iespējas ātrāk jautājiet par urīna vai asins izmeklējumu, kā arī par aprūpi, ja iespējams, ka pret jums tika vērsta seksuāla vardarbība.\n- Vērsieties pie ārsta vai medmāsas, ja jums ir atmiņas robi un uztraucaties par to, kas notika, vai bažījaties par savainojumiem, infekciju vai grūtniecību.",
       "red_flags": "- Ja jums draud tūlītējas briesmas, sazinieties ar {{emergency}}.\n- Ļoti liela miegainība, nespēja pamodināt vai lēna, apgrūtināta elpošana prasa neatliekamu palīdzību.\n- Krampji, sāpes krūtīs vai ļoti ātra sirdsdarbība.\n- Draudzeni, kura ģībst vai nevar staigāt, nekad nedrīkst atstāt vienu.\n- Jūs domājat, ka jums varēja uzbrukt, kamēr bijāt apdullināta."
     },
+    "eating-disorders": {
+      "title": "Ēšanas traucējumi",
+      "aliases": [
+        "ēšanas traucējumi",
+        "anoreksija",
+        "bulīmija",
+        "kompulsīva pārēšanās",
+        "ARFID",
+        "ēšanas problēmas",
+        "ēdiena ierobežošana",
+        "vemšanas izraisīšana",
+        "menstruāciju zudums nepietiekama uztura dēļ"
+      ],
+      "glance": "Ēšanas traucējumi ir nopietni, bet ārstējami garīgās veselības stāvokļi, nevis izvēle vai posms. Atveseļošanās ir iespējama, un palīdzība ir pieejama.",
+      "overview": "Ēšanas traucējumi ir garīgās veselības stāvoklis, kad jūsu attiecības ar ēdienu, ēšanu un savu ķermeni kļūst sāpīgas un grūti kontrolējamas. Tie var skart ikvienu jebkurā vecumā, dzimumā, ķermeņa uzbūvē vai izcelsmē. Tie nav saistīti ar iedomību, un tie nekad nav neviena vaina.\n\nIr vairāki veidi. Anoreksijas gadījumā cilvēks ēd daudz mazāk, nekā nepieciešams viņa ķermenim, bieži ar spēcīgām bailēm pieņemties svarā. Bulīmijas gadījumā mijas lielas ēšanas epizodes un mēģinājumi to atcelt, piemēram, izraisot vemšanu, lietojot caurejas līdzekļus vai pārmērīgi vingrojot. Kompulsīvas pārēšanās traucējumu gadījumā cilvēks atkārtoti apēd lielu daudzumu, bieži jūtoties zaudējis kontroli un pēc tam apkaunots. ARFID — izvairīšanās un ierobežošanas ēšanas traucējumi — nozīmē ēst ļoti ierobežotu veidu vai daudzumu ēdiena tādu iemeslu dēļ kā tekstūra, bailes nosmakt vai intereses trūkums, nevis ķermeņa tēla dēļ. Pastāv arī citas shēmas, kas neietilpst nevienā konkrētā nosaukumā, un tās ir tikpat reālas.\n\nPazīmes var būt maltīšu izlaišana vai izvairīšanās ēst kopā ar citiem, spēcīgas raizes par ķermeņa formu, pastāvīga sava ķermeņa pārbaude, slepena ēšana, došanās uz vannasistabu uzreiz pēc ēšanas, lielas garastāvokļa izmaiņas, aukstuma vai noguruma sajūta un atsvešināšanās no draugiem. Ne visiem ir visas pazīmes, un daudzi cilvēki ārēji izskatās labi.",
+      "deep": "Kad ķermenis nesaņem pietiekami daudz degvielas, tas sevi aizsargā, palēninot to, bez kā var iztikt, tostarp menstruācijas. Menstruācijas var kļūt neregulāras vai apstāties pavisam. Tā ir ķermeņa atbilde uz zemu pieejamo enerģiju, un tas ir svarīgi, jo tas pats zemais estrogēna līmenis, kas aptur menstruācijas, laika gaitā var arī novājināt kaulus. Tāpēc izpalikušas menstruācijas ir jāuztver nopietni, pat ja jūtaties labi. Menstruācijas parasti atgriežas, kad ķermenis atkal tiek barots, taču tas var prasīt laiku.\n\nAtveseļošanās ir iespējama, un jo agrāk cilvēks saņem atbalstu, jo labāka parasti ir prognoze. Ārstēšana parasti ir sarunu terapija pie speciālistiem, bieži vien kopā ar ārsta atbalstu un dažkārt uztura speciālistu, un tajā var piedalīties ģimene vai draugi. Daudzi cilvēki atveseļojas pilnībā.\n\nJa uztraucaties par sevi, varat sākt, pastāstot vienam uzticamam cilvēkam vai sakot ārstam: „Man ir grūtības ar ēdienu, un es vēlētos palīdzību.” Jums nav jābūt „pietiekami slimai”, lai lūgtu. Ja uztraucaties par kādu citu, izvēlieties mierīgu, privātu brīdi, ar rūpību pastāstiet, ko esat pamanījusi, bez vainošanas, izvairieties no komentāriem par viņa ķermeni vai to, ko viņš ēd, un klausieties. Mudiniet apmeklēt ārstu un turpiniet saudzīgi piedāvāt savu atbalstu.",
+      "when_to_see_doctor": "Ir vērts runāt ar ārstu vai ģimenes ārstu, ja:\n\n- ēdiens, ēšana vai jūsu ķermeņa forma aizņem lielu daļu jūsu domu vai rada ciešanas\n- jūs ierobežojat ēšanu, pārēdaties, izraisāt vemšanu vai pārmērīgi vingrojat, lai kontrolētu, kā jūtaties vai izskatāties\n- jūsu menstruācijas ir kļuvušas neregulāras vai apstājušās\n- jūs lielāko daļu laika jūtaties vāja, jums reibst galva, jums ir auksti vai esat ļoti nogurusi\n- jūs uztraucaties par kādu tuvu cilvēku un vēlaties zināt, kā palīdzēt",
+      "red_flags": "- Meklējiet **steidzamu medicīnisko palīdzību** (zvaniet uz **{{emergency}}** vai dodieties uz neatliekamās palīdzības nodaļu), ja jūs vai kāds, par ko rūpējaties, **ģībst, ir sāpes krūtīs, ļoti lēna, ātra vai neregulāra sirdsdarbība**, apgrūtināta elpošana vai ir apjukums vai nespēja nostāvēt kājās.\n- Ja ir **domas izbeigt dzīvību vai nodarīt sev pāri**, meklējiet palīdzību **tūlīt**: zvaniet uz **{{emergency}}** vai sazinieties ar krīzes tālruni un nepaliecieties vieni."
+    },
     "economic-abuse": {
       "title": "Ekonomiskā vardarbība",
       "aliases": [
@@ -944,6 +982,63 @@
       "when_to_see_doctor": "Vērsieties pie ģimenes ārsta, ja:\n\n- bagātīgas menstruācijas ietekmē jūsu ikdienas dzīvi\n- stipra asiņošana ilgst daudzas stundas vai menstruācijas ilgst ilgu laiku\n- jums ir arī stipras menstruāciju sāpes vai sāpes dzimumakta laikā, urinējot vai izejot vēderam\n- jums ir asiņošana starp menstruācijām vai pēc dzimumakta\n- jūs bieži jūtaties nogurusi vai jums trūkst elpas (tā var būt dzelzs trūkuma pazīme)\n\nĢimenes ārsts var meklēt cēloni un pārrunāt, kas varētu palīdzēt.",
       "red_flags": "- **Steidzami** meklējiet medicīnisko palīdzību — sazinieties ar ārstu vai **dežūrārstu**, bet, ja stāvoklis ir smags, zvaniet uz numuru **{{emergency}}** vai dodieties uz neatliekamās palīdzības nodaļu —, ja **asiņošana ir tik stipra, ka dažas stundas pēc kārtas katru stundu pilnībā piesūcas viena higiēniskā pakete vai vairāk**, vai ja jūtat, ka **tūlīt noģībsiet, jums reibst galva vai trūkst elpas**. Tās var būt pazīmes, ka zaudējat pārāk daudz asiņu."
     },
+    "high-prolactin": {
+      "title": "Paaugstināts prolaktīns (hiperprolaktinēmija)",
+      "aliases": [
+        "paaugstināts prolaktīns",
+        "hiperprolaktinēmija",
+        "augsts prolaktīns",
+        "prolaktinoma",
+        "piens no krūtīm bez zīdīšanas",
+        "galaktoreja"
+      ],
+      "glance": "Prolaktīns ir hormons, kas atbild par mātes pienu. Augstāks līmenis ārpus grūtniecības var traucēt menstruācijas, un to parasti var ārstēt.",
+      "overview": "Prolaktīnu ražo hipofīze — neliels dziedzeris smadzeņu pamatnē. Tā līmenis dabiski paaugstinās grūtniecības laikā un zīdīšanas laikā. Tas var uz īsu laiku paaugstināties arī stresa, fiziskas slodzes, miega vai krūts galiņu stimulēšanas dēļ. Augstu līmeni citā laikā sauc par hiperprolaktinēmiju.\n\nPārāk daudz prolaktīna var traucēt hormonus, kas izraisa ovulāciju. Sievietēm tas bieži izpaužas kā neregulāras vai izpalikušas menstruācijas, grūtības ieņemt bērnu, mazāka dzimumtieksme vai maksts sausums. Dažas sievietes pamana arī pienam līdzīgu šķidrumu, kas izdalās no krūtīm, kad viņas nav stāvoklī un nezīda bērnu; to sauc par galaktoreju. Citām simptomu nav nemaz, un to atrod nejauši.\n\nJa cēlonis ir lielāks veidojums hipofīzē, var rasties arī galvassāpes vai redzes izmaiņas.",
+      "deep": "Iespējami vairāki cēloņi. Vispirms jāizslēdz grūtniecība. Citi cēloņi ir zāles, piemēram, dažas, ko lieto garīgās veselības problēmu, nelabuma, augsta asinsspiediena vai sāpju gadījumā, nepietiekami aktīvs vairogdziedzeris, nieru vai aknu problēmas un neliels, labdabīgs veidojums hipofīzē, ko sauc par prolaktinomu. Dažkārt cēloni neatrod.\n\nĀrsts parasti sāk ar prolaktīna asins analīzi, bieži kopā ar grūtniecības testu un vairogdziedzera pārbaudi. Tā kā stress un nesena fiziska slodze var īslaicīgi paaugstināt prolaktīnu, analīzi var atkārtot. Ja līmenis paliek augsts bez skaidra cēloņa, var nozīmēt hipofīzes magnētiskās rezonanses izmeklējumu. Nepārtrauciet nekādas nozīmētās zāles pēc savas iniciatīvas un runājiet ar zāļu nozīmētāju, ja domājat, ka tās varētu būt cēlonis.\n\nĀrstēšana ir atkarīga no cēloņa. Ja par to atbild kādas zāles, nozīmētājs var tās pārskatīt. Nepietiekami aktīvu vairogdziedzeri ārstē atsevišķi. Prolaktinomas gadījumā ārsti bieži izmanto zāles, kas pazemina prolaktīnu un parasti samazina veidojumu, bet operācija paliek gadījumiem, kad zāles nepalīdz. Daudziem cilvēkiem ārstēšanas rezultātā atgriežas menstruācijas un auglība. Ja gadiem ilgi neārstē, zems estrogēna līmenis var ietekmēt kaulu stiprību, un tas ir viens no iemesliem, kāpēc to ir vērts pārbaudīt.",
+      "when_to_see_doctor": "Vērsieties pie ārsta vai ģimenes ārsta, ja:\n\n- jūsu menstruācijas ir kļuvušas neregulāras vai apstājušās un jūs neesat stāvoklī vai menopauzē\n- no krūts galiņiem izdalās pienam līdzīgs šķidrums, kad neesat stāvoklī vai nezīdāt bērnu\n- jums ir grūtības ieņemt bērnu\n- jums ir ilgstošas galvassāpes kopā ar kādu no iepriekš minētajām pazīmēm",
+      "red_flags": "- Meklējiet steidzamu medicīnisko palīdzību, ja jums ir **pēkšņas, stipras galvassāpes vai pēkšņas redzes izmaiņas**, īpaši, ja jums ir teikts, ka jums ir veidojums hipofīzē.\n- Asiņaini vai vienpusēji izdalījumi no viena krūts galiņa vai jauns mezgls krūtī ir nekavējoties jāpārbauda."
+    },
+    "hormone-blood-tests": {
+      "title": "Hormonu un menstruāciju asins analīzes",
+      "aliases": [
+        "hormonu analīzes",
+        "hormonu asins analīze",
+        "auglības analīzes",
+        "FSH analīze",
+        "progesterons 21. dienā",
+        "AMH analīze",
+        "vairogdziedzera analīze",
+        "TSH",
+        "prolaktīna analīze",
+        "feritīna analīze",
+        "estradiola analīze",
+        "testosterona analīze",
+        "olnīcu rezerves analīze"
+      ],
+      "glance": "Asins analīzes var izmērīt hormonus un saistītos rādītājus, lai palīdzētu izskaidrot neregulāras menstruācijas vai grūtības ieņemt bērnu. Bieži ir svarīgs laiks ciklā.",
+      "overview": "Kad menstruācijas ir neregulāras, to nav, tās ir ļoti bagātīgas vai grūtniecība neiestājas, ārsts var ieteikt asins analīzes. No vēnas rokā tiek paņemts neliels asins daudzums, parasti klīnikā vai ārsta praksē. Tas aizņem minūti vai divas, un rezultāti pienāk pēc dažām dienām vai ilgāk.\n\nAnalīzes, ko ārsts var izvēlēties, ir atkarīgas no jūsu simptomiem. Biežākās ir FSH un LH — divi signālhormoni no smadzenēm, kas ietekmē olnīcas; estradiols (estrogēna veids); progesterons, kas paaugstinās pēc ovulācijas; prolaktīns, hormons, kas augsta līmeņa gadījumā var traucēt menstruācijas; vairogdziedzera hormoni, piemēram, TSH, jo pārāk aktīvs vai nepietiekami aktīvs vairogdziedzeris var mainīt jūsu ciklu; AMH, kas dod aptuvenu priekšstatu par atlikušo olšūnu skaitu; testosterons un saistītie rādītāji, ko pārbauda, ja ir aizdomas par policistisko olnīcu sindromu; un feritīns, kas bagātīgu menstruāciju gadījumā parāda dzelzs krājumus.\n\nHormonu līmenis cikla laikā paaugstinās un pazeminās, tāpēc asiņu paņemšanas laiks var mainīt rezultātu. Analīze, kas veikta nepareizā dienā, var izskatīties novirzīta, kaut arī viss ir kārtībā.",
+      "deep": "Laiku bieži norāda pēc cikla dienas, par pirmo dienu uzskatot pilnu menstruāciju pirmo dienu. FSH, LH un estradiolu parasti pārbauda cikla sākumā, pirmajās menstruāciju dienās. Progesteronu parasti pārbauda apmēram nedēļu pirms nākamajām menstruācijām, 28 dienu ciklā ap 21. dienu, lai noskaidrotu, vai ir notikusi ovulācija. Ja jūsu cikls ir īsāks, garāks vai neregulārs, šī diena būs cita, un ārsts pateiks, kad ierasties, dažkārt lūdzot analīzi atkārtot. Cikla uzskaite lietotnē var palīdzēt jums un ārstam izvēlēties īsto dienu. Vairogdziedzera hormonu, prolaktīna, AMH, testosterona un feritīna rezultāti kopumā mazāk saistīti ar cikla dienu, kaut arī ārsts var norādīt vēlamo laiku.\n\nZāles var mainīt rezultātus. Hormonālā kontracepcija, ieskaitot tableti, plāksteri, gredzenu, implantu un dažas spirāles, parasti izslēdz dabisko ritmu, tāpēc vairākas no šīm analīzēm nevar pareizi izvērtēt, kamēr to lietojat. Nepārtrauciet kontracepciju pēc savas iniciatīvas, lai veiktu analīzi; pajautājiet ārstam, kā rīkoties.\n\nNeviens atsevišķs hormona rādītājs nav diagnoze. Rezultātus vērtē kopā ar jūsu simptomiem, vecumu, apskati un dažkārt ultraskaņu. Piemēram, AMH palīdz novērtēt olšūnu krājumu, taču pats par sevi neprognozē, vai jums izdosies ieņemt bērnu. Normāls rezultāts var pastāvēt kopā ar simptomiem, kam jāpievērš uzmanība, bet rezultāts, kas nedaudz iziet ārpus parastajām robežām, bieži nav problēma. Perimenopauzē hormonu līmenis var svārstīties no dienas uz dienu, tāpēc ar vienu analīzi to bieži nevar apstiprināt; simptomi parasti pasaka vairāk. Ja kaut kas izskatās neparasti, ārsts pirms secinājumu izdarīšanas var analīzi atkārtot vai pievienot vēl kādu.",
+      "when_to_see_doctor": "Ir vērts vērsties pie ārsta vai ģimenes ārsta, kas var izlemt, kuras analīzes ir lietderīgas, ja:\n\n- jūsu menstruācijas ir kļuvušas neregulāras vai nav bijušas trīs mēnešus vai ilgāk un jūs neesat stāvoklī\n- jums ir ļoti bagātīgas menstruācijas vai jūtaties noguruši, reibst galva vai trūkst elpas\n- līdztekus neregulārām menstruācijām jums ir tādas pazīmes kā pārmērīga apmatojuma augšana sejā vai ķermenī, pinnes vai matu izkrišana\n- jums ir piena izdalījumi no krūts galiņiem, kad nebarojat bērnu ar krūti\n- jūs gadu mēģināt ieņemt bērnu bez panākumiem, bet, ja esat 35 gadus veca vai vecāka, — sešus mēnešus\n- jums ir simptomi, kas varētu būt saistīti ar vairogdziedzeri, piemēram, neparasts nogurums, svara izmaiņas, ļoti stipra karstuma vai aukstuma izjūta vai paātrināta sirdsdarbība\n- jums nav 40 gadu un menstruācijas apstājas vai jums ir karstuma viļņi",
+      "red_flags": "- Hormonu analīze nekad nav pareizais ceļš ārkārtas situācijā. Meklējiet **steidzamu** palīdzību vai zvaniet uz **{{emergency}}**, ja jums ir **ļoti bagātīga asiņošana, kas dažu stundu laikā ik stundu piesūcina higiēnisko paketi**, **stipras sāpes vēdera lejasdaļā** vai **ģībonis**, vai ja jūs varētu būt stāvoklī un jums ir **sāpes vai asiņošana vienā pusē**."
+    },
+    "hormone-therapy-menopause": {
+      "title": "Menopauzes hormonterapija (MHT)",
+      "aliases": [
+        "MHT",
+        "menopauzes hormonterapija",
+        "hormonu aizstājterapija",
+        "HAT",
+        "hormonterapija",
+        "estrogēna plāksteri",
+        "maksts estrogēns",
+        "hormoni menopauzes laikā"
+      ],
+      "glance": "Menopauzes hormonterapija (MHT) aizstāj hormonus, kuru līmenis menopauzē pazeminās. Tā var mazināt simptomus un aizsargāt kaulus; riski ir atkarīgi no veida, vecuma un veselības.",
+      "overview": "Ap perimenopauzi un menopauzi olnīcas ražo mazāk estrogēna, kas var izraisīt karstuma viļņus, svīšanu naktī, sliktu miegu, nomāktu garastāvokli, maksts sausumu un urīnceļu simptomus. Hormonterapija, ko sauc par MHT vai hormonu aizstājterapiju (HAT), aizstāj daļu šī estrogēna. Ja jums vēl ir dzemde, jums nozīmē arī progestogēnu, kas aizsargā dzemdes gļotādu. Ja jums veikta histerektomija, parasti pietiek tikai ar estrogēnu.\n\nTā ir pieejama vairākās formās: tabletes, ādas plāksteri, geli un aerosoli, kā arī mazas devas maksts estrogēns krēmu, tablešu vai gredzenu veidā, kas galvenokārt ārstē vietējus simptomus, piemēram, sausumu un sāpīgumu. Piemērotais veids ir atkarīgs no jūsu simptomiem, no tā, vai jums vēl ir menstruācijas, vai jums ir dzemde, un no jūsu veselības vēstures.\n\nMHT ir ļoti efektīva pret karstuma viļņiem un svīšanu naktī un bieži palīdz arī garastāvoklim, miegam un maksts simptomiem. Tā arī palīdz saglabāt kaulu stiprību un samazina osteoporozes iespējamību. Tā nav obligāta, un tā ir personiska izvēle, nevis nepieciešamība.",
+      "deep": "Riska aina nav viens vienīgs skaitlis, un tā ir atkarīga no MHT veida, jūsu vecuma un tā, cik ilgi to lietojat. Kā skaidro veselības aprūpes dienesti, lielākajai daļai veselu sieviešu, kas jaunākas par 60 gadiem un kurām ir traucējoši simptomi, ieguvumi, visticamāk, atsver riskus.\n\nKombinētā MHT (estrogēns ar progestogēnu) ir saistīta ar nelielu krūts vēža riska pieaugumu, kas palielinās, lietojot ilgāk, un samazinās pēc pārtraukšanas. Tikai estrogēna MHT rada nelielu vai nekādu papildu krūts vēža risku. MHT tabletes nedaudz palielina asins recekļu un insulta risku, kamēr plāksteri, geli un aerosoli, šķiet, to nedara, tāpēc cilvēkiem ar augstāku recekļu risku bieži dod priekšroku ādas formām. Maksts estrogēns iedarbojas galvenokārt lokāli, un to parasti uzskata par zema riska.\n\nMHT var nebūt piemērota, ja jums ir bijis krūts vēzis, ja jums ir neizskaidrojama asiņošana no maksts, ja jums ir bijuši asins recekļi vai noteiktas aknu problēmas vai ja jums ir augsts to risks. Ārsts izvērtēs jūsu vēsturi. Neplānota asiņošana pirmajos mēnešos ir bieža un bieži pāriet.\n\nJa nevēlaties lietot hormonus vai nevarat, ir arī citas iespējas: kognitīvi biheiviorālā terapija, dažas nehormonālas recepšu zāles pret karstuma viļņiem, maksts mitrinātāji un lubrikanti, kā arī veselīgi ieradumi, piemēram, regulāra fiziskā aktivitāte, labs miegs un nesmēķēšana. Augu izcelsmes līdzekļiem pierādījumu ir maz, un tie var mijiedarboties ar citām zālēm.\n\nMHT nevajadzētu nozīmēt un aizmirst. Pārskats pie ārsta aptuveni reizi gadā palīdz pārbaudīt, vai tā jums joprojām der, vai jāmaina veids un kad jūs varētu vēlēties to pārtraukt.",
+      "when_to_see_doctor": "Ir vērts vērsties pie ģimenes ārsta vai ārsta, ja:\n\n- menopauzes simptomi ietekmē jūsu miegu, garastāvokli, darbu vai attiecības un vēlaties runāt par MHT\n- jums nav 45 gadu un menstruācijas ir apstājušās vai kļuvušas ļoti neregulāras\n- jūs jau lietojat MHT un jums ir blakusparādības, asiņošana, kas nepāriet, vai vēlaties to mainīt vai pārtraukt\n- jums ir bijis krūts vēzis, asins recekļi vai citi stāvokļi un vēlaties zināt, kas jums ir piemērots",
+      "red_flags": "- Meklējiet steidzamu medicīnisko palīdzību, ja jums ir **pēkšņas sāpes krūtīs, elpas trūkums, sāpīga uzpūtusies kāja vai insulta pazīmes** (piemēram, sejas noslīdēšana, vājums rokā vai neskaidra runa), neatkarīgi no tā, vai lietojat MHT.\n- Vērsieties pie ārsta **nekavējoties**, ja pamanāt **mezglu krūtī vai ādas izmaiņas, vai bagātīgu, ilgstošu vai jaunu asiņošanu no maksts** pēc tam, kad menstruācijas ir apstājušās."
+    },
     "hpv": {
       "title": "HPV (cilvēka papilomas vīruss)",
       "aliases": [
@@ -1022,6 +1117,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lichen-sclerosus": {
+      "title": "Sklerozējošais ķērpis",
+      "aliases": [
+        "sklerozējošais ķērpis",
+        "vulvas sklerozējošais ķērpis",
+        "balti plankumi uz vulvas",
+        "vulvas nieze",
+        "niezoša vulva",
+        "vulvas ādas slimība"
+      ],
+      "glance": "Sklerozējošais ķērpis ir ilgstoša ādas slimība, kas izraisa niezošus, sāpīgus baltus plankumus uz vulvas. Tā nav infekcija un nav lipīga, un ārstēšana palīdz.",
+      "overview": "Sklerozējošais ķērpis ir ādas slimība, kas visbiežāk skar ādu ap vulvu un anālo atveri. Āda var izskatīties balta, plāna, gluda vai saburzīta, un tā var niezēt, sāpēt, viegli tikt bojāta vai būt pakļauta sīkām plaisām un asiņošanai. Tas var rasties jebkurā vecumā, arī bērniem, taču visbiežāk sastopams pēc menopauzes.\n\nNevienam nav zināms precīzs cēlonis. Iespējams, tas ir saistīts ar imūnsistēmas reakciju pret ādu. Skaidrs ir tas, ka tā nav infekcija, to nevar nodot partnerim un tam nav nekāda sakara ar nepietiekamu higiēnu.\n\nTā kā tas var izskatīties un justies kā piena sēnīte vai citas ādas problēmas, mēnešiem ilgi ir viegli ārstēt nepareizo. Svarīga ir ārsta diagnoze, kā arī ārstēšana, jo laika gaitā neārstēts sklerozējošais ķērpis var radīt rētošanos, kas maina vulvas formu un padara dzimumaktu, urinēšanu vai vēdera izeju sāpīgu.",
+      "deep": "Pašlaik izārstēšanas nav, taču ārstēšana lielākajai daļai cilvēku darbojas labi. Parasti pirmais solis ir spēcīga steroīdu ziede, kas nozīmēta regulārai lietošanai kādu laiku, pēc kā ārsts var ieteikt maigāku krēmu, lai stāvoklis saglabātos mierīgs. Svarīgi tos lietot tieši tā, kā skaidro jūsu ārsts vai farmaceits. Daži cilvēki tiek nosūtīti pie ādas slimību vai ginekoloģijas speciālista, un dažkārt tiek paņemts neliels ādas paraugs (biopsija), lai būtu droši par diagnozi.\n\nIkdienas aprūpe var mazināt simptomus: mazgāšanās ar līdzekli bez ziepēm vai emolientu, nosusināšana, viegli uzspiežot, nevis berzējot, valkāt vaļīgu, mīkstu apakšveļu, lietot aizsargājošu ziedi, dzimumakta laikā lietot lubrikantu un censties neskrāpēt. Palīdzēt var arī smēķēšanas atmešana.\n\nIr neliels ilgtermiņa risks: sklerozējošais ķērpis nedaudz palielina vulvas ādas vēža iespējamību. Risks ir zems, un lielākā daļa cilvēku to nekad neattīsta, taču tieši tāpēc ir svarīgas regulāras pārbaudes. Iepazīt, kā jūsu vulva parasti izskatās un jūtas, palīdz agrīni pamanīt izmaiņas.",
+      "when_to_see_doctor": "Ir vērts vērsties pie ģimenes ārsta vai ārsta, ja:\n\n- jums ir nieze, sāpīgums vai balti vai bāli plankumi uz vulvas vai ap anālo atveri, kas nepāriet\n- jūs vairāk nekā vienu reizi esat ārstēta no piena sēnītes un tas nav palīdzējis\n- dzimumakts, urinēšana vai vēdera izeja ir kļuvusi sāpīga vai āda plīst vai viegli asiņo\n- jums ir noteikta diagnoze un ārstēšana nekontrolē jūsu simptomus\n- pamanāt, ka mainās jūsu vulvas forma vai āda\n\nJa diagnoze jums ir noteikta, turpiniet apmeklēt kontrolvizītes arī tad, kad jūtaties labi.",
+      "red_flags": "- Vērsieties pie ārsta **nekavējoties**, ja pamanāt **jaunu mezglu, čūlu vai brūci, kas nedzīst, sabiezējušu vai paceltu ādu, vai asiņošanu, kas nav no plaisas vai menstruācijām**. Lielākajai daļai šādu izmaiņu ir mazāk nopietns cēlonis, taču tās vienmēr ir jāpārbauda."
+    },
     "listening-and-support": {
       "title": "Uzklausīšana un emocionāls atbalsts",
       "aliases": [
@@ -1063,6 +1174,22 @@
       "deep": "Luteālās fāzes ilgums parasti ir nedaudz stabilāks nekā cikla pirmajai pusei, bieži vien tas ir aptuveni divas nedēļas, lai gan starp atsevišķām sievietēm pastāv normālas atšķirības. Tā kā šīs fāzes beigas ir saistītas ar progesterona līmeņa pazemināšanos, menstruāciju sākšanās patiesībā ir redzama pazīme tam, ka hormonu līmenis ir samazinājies. Sekojot līdzi tam, kā jūs jūtaties luteālās fāzes laikā, varat vieglāk atšķirt jums ierasto ritmu no tā, kas ir jauns vai par ko būtu vērts aprunāties ar ārstu.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mammogram": {
+      "title": "Krūšu skrīnings (mamogrāfija)",
+      "aliases": [
+        "mamogrāfija",
+        "mamogramma",
+        "krūšu skrīnings",
+        "krūšu rentgens",
+        "krūts vēža skrīnings",
+        "mamo"
+      ],
+      "glance": "Mamogrāfija ir krūšu rentgenizmeklējums ar nelielu starojuma devu. Skrīninga mērķis ir atklāt krūts vēzi agrīni, pirms jūs kaut ko varētu redzēt vai sataustīt.",
+      "overview": "Krūšu skrīnings izmanto krūšu rentgena attēlus — mamogrammas —, lai meklētu izmaiņas, kas ir pārāk nelielas, lai tās sataustītu. To piedāvā cilvēkiem, kuriem nav krūšu simptomu, kā regulāru pārbaudi, lai jebkuru vēzi atklātu agrīni, kad to ir vieglāk ārstēt.\n\nKuri cilvēki tiek aicināti un cik bieži, ir atkarīgs no tā, kur jūs dzīvojat. Daudzās valstīs skrīnings tiek piedāvāts reizi vienā līdz trijos gados, parasti sākot kaut kur no 40 līdz 50 gadu vecuma un turpinot līdz sešdesmit gadu beigām vai septiņdesmit gadu vecumam. Dažās valstīs ielūgums tiek nosūtīts automātiski, citās pierakstāties pati. Ja jums ir paaugstināts risks, piemēram, ja ģimenē ir daudz krūts vēža gadījumu, ārsts var ieteikt sākt agrāk vai veikt papildu izmeklējumus. Vienmēr ir jūsu izvēle, vai iet.\n\nVizīte ir īsa, parasti mazāk nekā pusstunda, un pašu attēlu uzņemšana aizņem tikai dažas minūtes. Jūs privāti atsedzat ķermeņa augšdaļu. Apmācīts tehniķis, bieži vien sieviete, novieto katru krūti uz aparāta un uz dažām sekundēm saudzīgi saplacina starp divām plāksnēm, kamēr tiek uzņemts attēls. Lielākā daļa cilvēku to uzskata par nepatīkamu, daži — par sāpīgu, taču tas nav ilgi. Jūs varat pateikt, ja sāp, un jebkurā brīdī lūgt pārtraukt.",
+      "deep": "Īpaši gatavoties nav jāsāk. Divdaļīgs apģērbs ir ērtāks nekā kleita. Daži centri lūdz izvairīties no dezodoranta, antiperspiranta vai pudura lietošanas izmeklējuma dienā, jo tie var būt redzami attēlā. Ja iepriekšējā mamogrāfija bija sāpīga, ja uztraucaties, ja jums ir implanti, pārsējs vai grūtības stāvēt, ir lietderīgi par to iepriekš pastāstīt darbiniekiem, lai viņi varētu piemēroties.\n\nRezultāti parasti pienāk dažu nedēļu laikā, bieži vien pa pastu. Lielākajai daļai cilvēku paziņo, ka nekas satraucošs nav konstatēts. Dažkārt jūs aicina atgriezties uz papildu attēliem, ultraskaņu vai nelielu paraugu, jo pirmais attēls nebija pietiekami skaidrs vai tajā bija redzams kaut kas, ko vajag aplūkot tuvāk. Atkārtota izsaukšana ir bieža, un lielākajai daļai cilvēku, kas tiek izsaukti atkārtoti, vēzis nav. Gaidīšanas laikā jautājumus parasti var uzdot krūšu veselības māsiņai.\n\nSkrīnings nav ideāls. Tas var palaist garām dažus vēžus un dažkārt var atrast izmaiņas, kas nekad nebūtu nodarījušas ļaunumu, tāpēc dienesti katrai vecuma grupai izvērtē ieguvumus un trūkumus. Normāls rezultāts nenozīmē, ka starp vizītēm krūtīm var nepievērst uzmanību. Zināt, kas jums ir normāli, kā aprakstīts sadaļā par krūšu uzmanību, palīdz ātri pamanīt izmaiņas. Krūšu jutīgums, kas parādās un pāriet līdz ar ciklu, ir ļoti bieža parādība, un parasti tā nav vēža pazīme.",
+      "when_to_see_doctor": "Skrīnings paredzēts cilvēkiem bez simptomiem. Lūdzu, negaidiet nākamo ielūgumu, ja pamanāt izmaiņas. Ir vērts vērsties pie ārsta vai ģimenes ārsta, ja:\n\n- jūs atrodat jaunu mezglu vai sabiezējumu krūtī vai padusē\n- krūts āda izskatās ieliekta, saburzīta, apsārtusi vai zvīņaina\n- jūsu krūts galiņš ievelkas uz iekšu, maina formu vai tam ir izsitumi vai garoza\n- no krūts galiņa ir jaunas izdalījumi, asiņaini vai tikai no vienas puses\n- jums ir jaunas, noturīgas sāpes vienā krūtī, kas nenāk un neiet līdz ar ciklu\n- ģimenē ir bijis krūts vai olnīcu vēzis un jūs vēlaties pārrunāt savu risku\n- jūs uztraucaties par skrīningu un vēlaties, lai tas tiktu izskaidrots\n\nLielākā daļa krūšu izmaiņu izrādās izraisītas ar kaut ko mazāk nopietnu, taču tās vienmēr ir vērts pārbaudīt.",
+      "red_flags": "- Vērsieties pie ārsta **nekavējoties**, negaidot skrīninga vizīti, ja pamanāt **jaunu mezglu**, **asiņainus izdalījumus no krūts galiņa** vai **krūts formas vai ādas izmaiņas**. Ja ārsts jūs nosūta uz papildu izmeklējumiem, neatliekiet vizīti."
     },
     "mastitis": {
       "title": "Mastīts",
@@ -1203,6 +1330,21 @@
       "when_to_see_doctor": "- Ģimenes ārsts vai konsultants var palīdzēt, ja uzmākšanās ietekmē jūsu miegu, garastāvokli, apetīti vai drošības izjūtu.\n- Uzticības tālrunis vai vietējais atbalsta dienests var pārrunāt jūsu iespējas jūsu tempā.\n- Policija var sniegt padomu, ja jums ir draudēts vai jūsu adrese ir izplatīta.",
       "red_flags": "- Ja jums draud tūlītējas briesmas, sazinieties ar {{emergency}}.\n- Draudi nogalināt, nodarīt pāri jums vai jūsu ģimenei, vai ierasties pie jums mājās.\n- Jūsu adrese, darba vieta vai bērnu skola ir izplatīta.\n- Likumsakarība, kas liecina par pazīstamu cilvēku, piemēram, partneri vai bijušo.\n- Bezcerības sajūta vai domas par paškaitēšanu.\n- Intīmi attēli tiek vai tiek draudēts tos izplatīt, vai vardarbība grūtniecības laikā."
     },
+    "ovarian-cancer": {
+      "title": "Olnīcu vēzis",
+      "aliases": [
+        "olnīcu vēzis",
+        "olnīcas vēzis",
+        "vēdera uzpūšanās, kas nepāriet",
+        "kluss vēzis",
+        "BRCA"
+      ],
+      "glance": "Olnīcu vēzis var sākties ar nenoteiktām pazīmēm, piemēram, vēdera uzpūšanos vai ātru sāta sajūtu. Parasti tas ir kas cits, taču biežus simptomus vērts pārbaudīt.",
+      "overview": "Olnīcu vēzis sākas olnīcās vai tuvējos olvados. Tas ir rets, un visbiežāk to atrod cilvēkiem pēc menopauzes, kaut arī tas var rasties jebkurā vecumā. Tā kā agrīnās pazīmes ir viegli noraidīt kā gremošanas problēmas, stresu vai novecošanu, to bieži pamana novēloti.\n\nPazīmes, kas jāzina, ir tās, kas jums ir jaunas, parādās bieži un nepāriet. Tās ir pietūkis vai uzpūsts vēders, ātra sāta sajūta vai apetītes zudums, sāpes vai jutīgums vēderā vai iegurnī, kā arī steidzamāka vai biežāka vajadzība urinēt. Citas iespējamas pazīmes ir gremošanas traucējumi, izmaiņas zarnu darbībā, muguras sāpes, ilgstošs nogurums, nezināmu iemeslu svara zudums un neparasta asiņošana no maksts.\n\nKatra no šīm pazīmēm ir bieža, un tai parasti ir ikdienišķs skaidrojums, piemēram, kairināto zarnu sindroms, urīnpūšļa infekcija vai hormonālas izmaiņas. Svarīga ir likumsakarība: simptomi, kas atkārtojas vai ilgst trīs nedēļas vai ilgāk, ir pelnījuši pārbaudi.",
+      "deep": "Risks palielinās līdz ar vecumu. To palielina arī tuvs radinieks ar olnīcu vai krūts vēzi vai iedzimtas izmaiņas tādos gēnos kā BRCA1 vai BRCA2 (vai gēnu izmaiņas, kas saistītas ar Linča sindromu). Citi faktori, kas var ietekmēt, ir endometrioze, agrāk pārciests krūts vai zarnu vēzis, vēla menopauza, nekad nebūšana stāvoklī, liekais svars, smēķēšana un daži hormonterapijas veidi pēc menopauzes. Daudziem cilvēkiem ar olnīcu vēzi nav neviena no šiem faktoriem, un daudziem cilvēkiem, kam tie ir, tas nekad neattīstās.\n\nAtšķirībā no dzemdes kakla vai krūšu skrīninga nav uzticama regulāra testa, kas atrastu olnīcu vēzi cilvēkiem bez simptomiem. Dzemdes kakla skrīnings to neatklāj. Tāpēc galvenā aizsardzība ir zināt, kas jūsu ķermenim ir normāli, un reaģēt uz izmaiņām. Ja ārstam rodas aizdomas, pirmie soļi parasti ir asins analīze un ultraskaņas izmeklējums, bet pēc tam, ja vajadzīgs, citi izmeklējumi.\n\nJa vēzis jūsu ģimenē ir sastopams, pastāstiet par to ārstam. Viņš var jūs nosūtīt uz ģenētikas dienestu, lai pārrunātu jūsu risku un to, vai testēšana ir lietderīga.",
+      "when_to_see_doctor": "Vērsieties pie ārsta vai ģimenes ārsta, ja:\n\n- jums bieži ir vēdera uzpūšanās, ātra sāta sajūta, sāpes vēderā vai iegurnī vai vajadzība urinēt biežāk nekā parasti\n- šie simptomi jums ir jauni un ilgst 3 nedēļas vai ilgāk, vai parādās lielāko daļu dienu\n- jūs jau esat pārbaudīta, taču simptomi nav pārgājuši, kļūst smagāki vai parādās biežāk\n- jums ir neparasta asiņošana no maksts, īpaši pēc menopauzes\n- vairākiem tuviem radiniekiem ir bijis olnīcu, krūts, zarnu vai dzemdes vēzis\n\nIr pilnīgi normāli atgriezties un pateikt: „Joprojām nav kārtībā”.",
+      "red_flags": "- **Jebkura asiņošana no maksts pēc menopauzes** ir nekavējoties jāpārbauda.\n- Meklējiet steidzamu medicīnisko palīdzību, ja jums ir **pēkšņas, stipras sāpes vēderā vai iegurnī, nepārtraukti vemšanas lēkmes, strauji augošs vēders vai apgrūtināta elpošana.**"
+    },
     "ovarian-cysts": {
       "title": "Olnīcu cistas",
       "aliases": [
@@ -1297,6 +1439,58 @@
       "deep": "**Citas lietas, kas palīdz.** Noplūdes var mazināt, izvēloties mazāk triecienu radošas nodarbes, piemēram, pilates, savelkot iegurņa dibenu pirms kaut kā smaga pacelšanas, agri ārstējot aizcietējumu, nevis sasprindzinoties, uzturot vienmērīgu šķidruma uzņemšanu un samazinot kofeīnu un alkoholu. Palīdz arī nesmēķēšana, jo pastāvīgs klepus sasprindzina muskuļus.\n\n**Iegurņa veselības fizioterapeiti.** Ja nejūtat, ka muskuļi darbojas, neesat droša, vai vingrinājumus veicat pareizi, vai nejūtat uzlabojumu, fizioterapeits, kas specializējies iegurņa dibenā, var jūs novērtēt un izveidot jums piemērotu programmu. Nosūtījumu var izrakstīt ģimenes ārsts.\n\n**Pēc dzemdībām.** Maigus iegurņa dibena un dziļo vēdera muskuļu vingrinājumus var sākt jau atveseļošanās agrīnā posmā, un palīdzību varat lūgt pēcdzemdību pārbaudē. Noplūdes pēc dzemdībām ir biežas, taču, ja tās turpinās, ir vērts izmeklēties.",
       "when_to_see_doctor": "- Vērsieties pie ģimenes ārsta, ja jums ir urīna noplūdes, neatkarīgi no veida. Ārsts var atrast cēloni un ieteikt iespējas, tostarp fizioterapiju.\n- Vērsieties pie ģimenes ārsta, ja jums ir grūtības kontrolēt zarnu darbību, smaguma sajūta vai izciļnis makstī vai sāpes dzimumakta laikā.\n- Lūdziet palīdzību, ja noplūdes neuzlabojas pēc dažu mēnešu regulāriem vingrinājumiem.\n- Ja pamanāt asinis urīnā, dedzināšanu urinējot vai nevarat pilnībā iztukšot urīnpūsli, nekavējoties vērsieties pie ārsta.",
       "red_flags": "- Ja pēkšņi nevarat urinēt vai jums ir stipras sāpes muguras lejasdaļā vai vēderā ar drudzi, sazinieties ar dežūrārstu vai dodieties uz neatliekamās palīdzības nodaļu."
+    },
+    "pelvic-inflammatory-disease": {
+      "title": "Iegurņa iekaisuma slimība (IIS)",
+      "aliases": [
+        "iegurņa iekaisuma slimība",
+        "IIS",
+        "iegurņa infekcija",
+        "dzemdes un olvadu infekcija",
+        "salpingīts",
+        "hlamīdiju komplikācijas"
+      ],
+      "glance": "Iegurņa iekaisuma slimība ir dzemdes un olvadu infekcija, bieži neārstētas dzimumceļu infekcijas dēļ. Tā ir ārstējama, un agrīna ārstēšana pasargā jūsu auglību.",
+      "overview": "Iegurņa iekaisuma slimība ir sievietes reproduktīvās sistēmas augšējās daļas infekcija: dzemdes, olvadu un dažkārt olnīcu. Parasti tā sākas, kad baktērijas no maksts un dzemdes kakla pārvietojas uz augšu. Visbiežāk tās rodas no dzimumceļu infekcijas, piemēram, hlamīdiju vai gonorejas, taču dažkārt to var izraisīt arī parastās maksts baktērijas, īpaši pēc dzemdībām, spontānā aborta, aborta vai procedūras, kas notiek caur dzemdes kaklu, piemēram, spirāles ievietošanas.\n\nDažiem cilvēkiem simptomu nav nemaz. Ja simptomi ir, tie var būt sāpes vēdera lejasdaļā vai iegurnī, sāpes dzimumakta laikā, neparasti maksts izdalījumi (dažkārt ar nepatīkamu smaku), asiņošana starp menstruācijām vai pēc dzimumakta, bagātīgākas vai sāpīgākas menstruācijas un dedzināšana urinējot. Var būt arī drudzis vai vispārēja slikta pašsajūta.\n\nTā kā pazīmes ir ļoti dažādas un var atgādināt citas lietas, to ir viegli palaist garām. Ja domājat, ka varētu būt pakļauta dzimumceļu infekcijai, tests ir ātrs veids, kā to noskaidrot.",
+      "deep": "Iegurņa iekaisuma slimību parasti ārstē ar antibiotiku kursu, bieži vien divu vai triju zāļu kombināciju, un dažkārt ar vienu injekciju. Ārsts izlems, kas ir piemērots, un jums jāpabeidz viss kurss, pat ja jūtaties labāk. Sāpju remdējošie līdzekļi var mazināt diskomfortu. Ja jums ir spirāle, ārsts var pārrunāt ar jums, vai tai vajadzētu palikt.\n\nIegurņa iekaisuma slimības agrīna ārstēšana tiešām ir svarīga. Ja tā netiek ārstēta, infekcija var radīt olvadu rētošanos. Šī rētošanās var apgrūtināt grūtniecības iestāšanos, izraisīt ilgstošas sāpes iegurnī un palielināt ārpusdzemdes grūtniecības risku, kad grūtniecība attīstās ārpus dzemdes.\n\nJa iegurņa iekaisuma slimība ir saistīta ar dzimumceļu infekciju, jātestē un jāārstē arī jūsu pēdējie seksuālie partneri, pat ja viņiem nav simptomu. Pretējā gadījumā infekciju var nodot turp un atpakaļ. Seksuālās veselības klīnika var palīdzēt šajā jautājumā un var sazināties ar partneriem jūsu vietā, nenosaucot jūsu vārdu. Parasti iesaka atturēties no dzimumakta, līdz jūs un jūsu partneri esat pabeiguši ārstēšanu. Prezervatīvu lietošana un regulāra testēšana samazina iegurņa iekaisuma slimības iespējamību.",
+      "when_to_see_doctor": "Vērsieties pie ārsta, ģimenes ārsta vai seksuālās veselības klīnikā, ja:\n\n- jums ir sāpes iegurnī vai vēdera lejasdaļā, kas nepāriet, vai jaunas sāpes dzimumakta laikā\n- pamanāt neparastus izdalījumus vai asiņošanu pēc dzimumakta vai starp menstruācijām\n- jums bijis dzimumakts ar cilvēku, kuram ir dzimumceļu infekcija, vai partneris jums pasaka, ka viņam tāda ir\n- jums ir ārstēta iegurņa iekaisuma slimība un simptomi pēc dažām dienām nav uzlabojušies",
+      "red_flags": "- **Meklējiet steidzamu medicīnisko palīdzību, ja jums ir stipras sāpes iegurnī vai vēderā, augsts drudzis, atkārtota vemšana vai nespēks, vai ja jūs sabrūkat.**\n- Pēkšņas asas sāpes vienā pusē, īpaši, ja jūs varētu būt stāvoklī vai jums ir kavējušās menstruācijas, var būt ārpusdzemdes grūtniecība, un tai nepieciešama neatliekamā palīdzība."
+    },
+    "pelvic-organ-prolapse": {
+      "title": "Iegurņa orgānu noslīdējums",
+      "aliases": [
+        "iegurņa orgānu noslīdējums",
+        "noslīdējums",
+        "dzemdes noslīdējums",
+        "urīnpūšļa noslīdējums",
+        "cistocele",
+        "rektocele",
+        "izliekums makstī",
+        "vilkšanas sajūta",
+        "kaut kas nāk ārā"
+      ],
+      "glance": "Iegurņa orgānu noslīdējums ir tad, kad dzemde, urīnpūslis vai zarna noslīd makstī. Tas ir bieži, bieži vien viegls, un to var kontrolēt dažādos veidos.",
+      "overview": "Jūsu dzemdi, urīnpūsli un zarnu notur vietā iegurņa dibena muskuļi un apkārtējie audi. Ja tie novājinās vai izstiepjas, viens vai vairāki orgāni var noslīdēt un spiesties makstī. To sauc par noslīdējumu. Tas ir bieži, un daudziem cilvēkiem ir viegls noslīdējums, to nezinot.\n\nJa simptomi ir, tie bieži ietver smaguma vai vilkšanas sajūtu iegurnī vai makstī, sajūtu par mezglu vai izliekumu makstī vai tādu, kas nāk no maksts ārā, diskomfortu dzimumakta laikā, grūtības pilnībā iztukšot urīnpūsli vai zarnu, biežu vajadzību urinēt vai urīna noplūdi. Simptomi bieži ir smagāki dienas beigās vai pēc ilgas stāvēšanas un vieglāki pēc atgulšanās.\n\nBiežākie cēloņi un riska faktori ir grūtniecība un dzemdības caur maksti, estrogēna līmeņa pazemināšanās pēc menopauzes, novecošana, ilgstoša sasprindzināšanās aizcietējuma dēļ, noturīgs klepus, smagu lietu cilāšana, liekais svars un iepriekšēja iegurņa operācija, piemēram, histerektomija. Dažiem cilvēkiem ir dabiska nosliece uz to vaļīgāku saistaudu dēļ.",
+      "deep": "Ja noslīdējums netraucē, ārstēšana, iespējams, nav vajadzīga. Ja traucē, iespējas ir vairākas, un daudzi cilvēki tiek galā bez operācijas.\n\nIegurņa dibena muskuļu treniņš, ideālā gadījumā iegurņa veselības fizioterapeita vadībā, var mazināt simptomus un dažkārt apturēt noslīdējuma pasliktināšanos. Palīdz arī veselīgi ieradumi: veselīga svara uzturēšana, aizcietējuma un sasprindzināšanās novēršana, ilgstoša klepus ārstēšana, piesardzīga celšana un nesmēķēšana. Pēc menopauzes ārsts var pārrunāt maksts estrogēnu, lai palīdzētu audiem.\n\nPesārijs ir mīksta, izņemama ierīce, ko ievieto makstī, lai balstītu orgānus (nevis zāles). To pielāgo veselības aprūpes speciālists, un tā ir populāra izvēle, tostarp cilvēkiem, kas labāk vēlas izvairīties no operācijas vai to atlikt. Lielāku noslīdējumu gadījumā vai tad, ja citas iespējas nav palīdzējušas, operācija var salabot vai atbalstīt audus. Ārsts var izskaidrot katras iespējas ieguvumus un riskus, un piemērotākā ir atkarīga no jūsu simptomiem un plāniem, tostarp tā, vai vēlaties vēl bērnus.",
+      "when_to_see_doctor": "Ir vērts vērsties pie ģimenes ārsta vai ārsta, ja:\n\n- jūs jūtat mezglu vai izliekumu makstī vai pie maksts atveres\n- jums ir smaguma vai vilkšanas sajūta iegurnī\n- jums ir grūtības iztukšot urīnpūsli vai zarnu vai jums iztek urīns\n- dzimumakts ir kļuvis nepatīkams\n- nesen esat dzemdējusi un sajūta neuzlabojas\n\nTā ir pilnīgi ikdienišķa tēma, par ko jautāt, un jūs varat pieprasīt ārsti sievieti.",
+      "red_flags": "- Meklējiet medicīnisko palīdzību **nekavējoties**, ja jūs **nevarat urinēt, nevarat iztukšot zarnu vai jums ir stipras sāpes**.\n- Vērsieties pie ārsta **nekavējoties**, ja izliekums kļūst **sāpīgs, čūlains, asiņo vai izskatās tumšs vai mainījis krāsu**, vai ja jums ir **neparasta asiņošana vai izdalījumi**."
+    },
+    "pelvic-ultrasound": {
+      "title": "Iegurņa ultraskaņas izmeklējums",
+      "aliases": [
+        "iegurņa ultraskaņa",
+        "transvaginālā ultraskaņa",
+        "iekšējā ultraskaņa",
+        "vaginālā ultraskaņa",
+        "dzemdes ultraskaņa",
+        "olnīcu ultraskaņa",
+        "mazā iegurņa USG"
+      ],
+      "glance": "Iegurņa ultraskaņa ar skaņas viļņiem izveido jūsu dzemdes un olnīcu attēlu. Lielākajai daļai cilvēku tas ir nesāpīgi, un starojuma nav.",
+      "overview": "Ultraskaņas izmeklējums izmanto augstfrekvences skaņas viļņus, kas ir pārāk augsti, lai tos sadzirdētu, un ekrānā veido dzīvu attēlu. Iegurņa ultraskaņa aplūko dzemdi, olnīcas un apkārtējo apvidu. Tā kā tiek izmantota skaņa, nevis rentgena stari, starojuma nav.\n\nĀrsts to var ieteikt, lai noskaidrotu bagātīgu vai sāpīgu menstruāciju, asiņošanas starp menstruācijām, sāpju iegurnī vai kāda mezgla cēloni. Tā var parādīt miomas, olnīcu cistas, dzemdes gļotādu un olnīcu raksturīgo izskatu tādos stāvokļos kā policistisko olnīcu sindroms. To izmanto arī tad, kad mēģināt ieņemt bērnu, un agrīnā grūtniecībā, lai pārbaudītu, kur grūtniecība attīstās.\n\nIr divi biežākie veidi. Vēdera ultraskaņas laikā uz vēdera lejasdaļas tiek uzklāts gēls un pa ādu tiek virzīts gluds devējs; iepriekš jūs var lūgt izdzert ūdeni, lai urīnpūslis būtu pilns, kas padara attēlu skaidrāku. Transvaginālās jeb iekšējās ultraskaņas laikā neliels plāns devējs, kas pārklāts ar tīru aizsargpārklājumu un lubrikantu, tiek ievadīts makstī nelielā dziļumā, parasti ar tukšu urīnpūsli. Tas dod tuvāku un skaidrāku dzemdes un olnīcu skatu. Jums var veikt vienu vai abus veidus.",
+      "deep": "Transvaginālai ultraskaņai jūs parasti atsedzat ķermeņa apakšdaļu aiz aizslietņa un guļat uz kušetes, pārklājoties ar palagu. Devējs ir apmēram pirksta platumā vai nedaudz biezāks. Daudzi cilvēki izjūt spiedienu vai vieglu diskomfortu, un daži to uzskata par nepatīkamu; tam nevajadzētu būt asi sāpīgam. Visa vizīte aizņem apmēram no 10 līdz 45 minūtēm. Ja jums ir alerģija pret lateksu, pasakiet to, jo var izmantot citu pārklājumu.\n\nJūs kontrolējat situāciju. Varat lūgt pavadoni — vai nu kādu pazīstamu cilvēku, vai darbinieku —, un, ja vēlaties, varat lūgt, lai izmeklējumu veic sieviete. Varat lūgt izmeklētāju paskaidrot katru soli pirms tā veikšanas. Jūs varat jebkurā brīdī pateikt „stop”, un izmeklējums tiks pārtraukts. Tas ir īpaši svarīgi, ja jums ir vaginisms, sāpes dzimumakta laikā, pagātnes trauma vai vienkārši jūtaties satraukta. Daži cilvēki devēju var ievadīt paši, ja tas viņiem šķiet vieglāk, un to var droši palūgt. Izmeklējumus parasti neveic bagātīgas asiņošanas laikā, ja vien to neprasa ārsts, taču droši varat ierasties arī menstruāciju laikā, ja nevarat pārcelt vizīti.\n\nIzmeklētājs, iespējams, uz vietas nevarēs sniegt pilnu skaidrojumu. Attēlus bieži apskata speciālists, un rezultāti tiek nosūtīti ārstam, kas nosūtīja uz izmeklējumu. Cistas vai miomas atrašana ir ļoti bieža un ne vienmēr nozīmē, ka kaut kas nav kārtībā vai ka vajadzīga ārstēšana. Ultraskaņa ir tikai viens puzles gabaliņš, un ārsts to saliks kopā ar jūsu simptomiem un citiem izmeklējumiem.",
+      "when_to_see_doctor": "Ir vērts runāt ar ārstu vai ģimenes ārstu, ja:\n\n- jūsu menstruācijas ir ļoti bagātīgas, ļoti sāpīgas vai jūtami mainījušās\n- jums ir asiņošana starp menstruācijām, pēc dzimumakta vai pēc menopauzes\n- jums ir ilgstošas sāpes iegurnī vai sāpes dzimumakta laikā\n- jūs sataustāt mezglu vai pietūkumu vēdera lejasdaļā\n- jūs jau kādu laiku mēģināt ieņemt bērnu bez panākumiem\n- jūs uztraucaties par ultraskaņas izmeklējumu un vēlaties pārrunāt iespējas",
+      "red_flags": "- Meklējiet **steidzamu** medicīnisko palīdzību vai zvaniet uz **{{emergency}}** / dodieties uz neatliekamās palīdzības nodaļu, ja jums ir **pēkšņas, stipras sāpes iegurnī vai vēdera lejasdaļā**, īpaši kopā ar **ģīboni, reiboni vai sāpēm pleca galā**, vai ja jūs varētu būt stāvoklī un jums ir **sāpes vai asiņošana vienā pusē**. Tās var būt ārpusdzemdes grūtniecības vai plīsušas, vai savērtušās cistas pazīmes, un jums nepieciešams ātri tikt apskatītai."
     },
     "perimenopause": {
       "title": "Perimenopauze",
@@ -1755,6 +1949,24 @@
       "when_to_see_doctor": "- Ja tests ir pozitīvs, sazinieties ar **vecmāti vai ģimenes ārstu**, lai laikus sāktu grūtniecības (pirmsdzemdību) aprūpi.\n- Ja menstruācijas kavējas un testi ir negatīvi, bet simptomi turpinās, ir vērts vērsties pie ģimenes ārsta, lai noskaidrotu, kas vēl to varētu izraisīt.",
       "red_flags": null
     },
+    "sleep-and-your-cycle": {
+      "title": "Miegs un jūsu cikls",
+      "aliases": [
+        "miegs",
+        "slikts miegs",
+        "bezmiegs",
+        "nevaru aizmigt",
+        "miegs un menstruācijas",
+        "bezmiegs pirms menstruācijām",
+        "svīšana naktī un miegs",
+        "nogurums pirms menstruācijām"
+      ],
+      "glance": "Jūsu miegs var mainīties līdz ar ciklu un dzīves posmu. Mazi, noturīgi ieradumi bieži palīdz, un ilgstošu sliktu miegu ir vērts pārrunāt ar ārstu.",
+      "overview": "Daudzi cilvēki pamana, ka noteiktos mēneša brīžos guļ citādi. Dienās pirms menstruācijām dažiem ir grūtāk aizmigt, viņi biežāk pamostas vai dienā jūtas neparasti noguruši. Sāpes, krampji un bagātīgas asiņošanas var pārtraukt nakts miegu arī menstruāciju laikā. Šīs izmaiņas bieži ir saistītas ar to, kā cikla laikā paaugstinās un pazeminās hormonu līmenis, un parasti tās mazinās, kad menstruācijas ir sākušās.\n\nSvarīgi ir arī dzīves posmi. Perimenopauzē, gados pirms menopauzes, karstuma viļņi un svīšana naktī var jūs pamodināt, un garastāvokļa svārstības vai raizes var apgrūtināt atkal aizmigšanu. Grūtniecība un mēneši pēc dzemdībām nes savas pārtrauktās naktis. Ja jūsu miegs ir mainījies un nezināt, kāpēc, pierakstot to dienasgrāmatā līdzās ciklam, var atklāties likumsakarība.\n\nSlikts miegs nav tikai nogurums. Tas var padarīt garastāvokļa, koncentrēšanās spējas, sāpju un stresa pārvarēšanu grūtāku, un nomākts garastāvoklis vai trauksme savukārt var pasliktināt miegu. Rūpes par savu miegu ir īsta daļa no rūpēm par savu veselību.",
+      "deep": "Daži ieradumi var palīdzēt ķermenim nomierināties. Iet gulēt un celties apmēram vienā un tajā pašā laikā, arī brīvdienās, palīdz jūsu bioloģiskajam pulkstenim. Atslodzes rutīna, piemēram, silta vanna, viegla izstiepšanās vai klusa lasīšana, dod ķermenim signālu, ka diena beidzas. Tumša, klusa un vēsa guļamistaba parasti vislabāk der miegam, un tas var būt īpaši noderīgi, ja jums ir svīšana naktī, piemēram, ar vieglu, elpojošu gultas veļu.\n\nPalīdzēt var arī samazināt kofeīnu pēcpusdienā un vakarā, izvairīties no lielām maltītēm un alkohola tuvu gulētiešanai un pēdējā stundā pirms miega nelietot ekrānus. Regulāra kustība dienas laikā un dienasgaisma arī veicina labāku miegu. Ja ilgi guļat nomodā, labāk var būt piecelties un darīt ko mierīgu, līdz sajūtat miegainību, nekā skatīties pulkstenī.\n\nJa jūsu miega problēmas šķiet saistītas ar ciklu, karstuma viļņu ritmu vai raizēm, ko nevarat nolikt malā, ārsts var ar jums pārrunāt iespējas. Viņš var pajautāt par jūsu ciklu, sāpēm, garastāvokli un ikdienas režīmu un var ieteikt jums piemērotas pieejas.",
+      "when_to_see_doctor": "Ir vērts runāt ar ārstu vai ģimenes ārstu, ja:\n\n- miega traucējumi ilgst nedēļas vai mēnešus vai atkārtojas\n- tas ietekmē jūsu garastāvokli, darbu, drošību (piemēram, miegainība pie stūres) vai ikdienas dzīvi\n- svīšana naktī vai karstuma viļņi jūs regulāri pamodina\n- ļoti smags garastāvoklis vai sāpes pirms menstruācijām izposta jūsu miegu\n- jūs skaļi krācat, pamostaties, tverot elpu, vai jūtaties izsmelta pat pēc pilnas nakts\n- jums vienlaikus ir arī ļoti nomākts garastāvoklis vai trauksme",
+      "red_flags": "- Meklējiet steidzamu palīdzību, ja sliktu miegu pavada **domas par kaitēšanu sev vai dzīvības izbeigšanu**: zvaniet uz **{{emergency}}** vai krīzes tālruni tūlīt.\n- Vērsieties pie ārsta **nekavējoties**, ja ir **mitra svīšana naktī kopā ar nezināmu iemeslu svara zudumu, drudzi vai jaunu mezglu**, jo tas jāpārbauda."
+    },
     "sleep-with-a-newborn": {
       "title": "Miegs ar jaundzimušo",
       "aliases": [
@@ -1817,6 +2029,24 @@
       "deep": null,
       "when_to_see_doctor": "- Sazinieties ar **policiju**, lai ziņotu par vajāšanu, kā arī ar pretvardarbības vai pretvajāšanas palīdzības līniju, lai saņemtu atbalstu un padomu (Itālijā **numurs 1522** ir paredzēts vardarbības **un** vajāšanas gadījumiem).\n- Pierādījumu saglabāšana un drošības plāna izstrāde ar speciālistu palīdzību var būt ļoti nozīmīga.",
       "red_flags": "- Ja jūtat, ka jums draud **tūlītējs apdraudējums**, nekavējoties sazinieties ar ārkārtas dienestiem: **112** ES (tostarp Itālijā), **999** Apvienotajā Karalistē, **911** ASV un Kanādā.\n- Itālijā numurs **1522** — bezmaksas, pieejams 24 stundas diennaktī, anonīms, daudzvalodu — sniedz palīdzību pa tālruni vai tērzēšanu."
+    },
+    "sti-testing": {
+      "title": "Testēšana uz dzimumceļu infekcijām",
+      "aliases": [
+        "STI tests",
+        "dzimumceļu infekciju tests",
+        "seksuāli transmisīvo infekciju tests",
+        "seksuālās veselības pārbaude",
+        "hlamīdiju tests",
+        "HIV tests",
+        "mājas STI komplekts",
+        "seksuālās veselības klīnika"
+      ],
+      "glance": "Testēšana uz dzimumceļu infekcijām ir ātra, konfidenciāla pārbaude: urīns, uztriepe vai asinis. Daudzām infekcijām nav simptomu, tāpēc tikai testēšana ļauj to uzzināt.",
+      "overview": "Seksuāli transmisīvās infekcijas (STI) ir bieža parādība, un daudzas no tām neizraisa nekādus simptomus. Jums var būt infekcija, un jūs varat justies pilnīgi labi, un jūs varat to nodot tālāk, to nezinot. Tikai testēšana ļauj būt droši, un lielāko daļu STI ir viegli ārstēt vai kontrolēt, kad tās ir atklātas.\n\nTestēšanās ir saprātīga, ikdienišķa rūpēšanās par savu veselību, nevis vērtējums. Ir vērts to apsvērt, ja jums ir jauns partneris, vairāki partneri, partneris, kurš ir bijis kopā ar kādu citu, prezervatīvs ir pārplīsis vai nav lietots, vai ja jums ir kādi simptomi, piemēram, neparasti izdalījumi, sāpes urinējot, nieze, čūlas, mezgliņi, izsitumi vai asiņošana pēc dzimumakta. Daudzi dienesti iesaka regulāru pārbaudi, ja esat jaunāka par 25 gadiem un seksuāli aktīva vai mainot partnerus. Daži cilvēki testējas arī pirms atteikšanās no prezervatīviem ar ilgstošu partneri.\n\nTesti ir vienkārši. Atkarībā no infekcijas jūs varat iesniegt urīna paraugu, pati paņemt uztriepi vai ļaut to paņemt medmāsai (no maksts, rīkles vai tūplīša) vai ļaut paņemt nelielu asins paraugu. Ne katram vajadzīgi visi testi. Ārsts jautās par jūsu dzimumdzīves veidu, lai izvēlētos piemērotos testus. Viņi jautā visiem, neatkarīgi no dzimuma vai seksuālās orientācijas, un nav nepieciešamības justies samulsušai.",
+      "deep": "Laiks ir svarīgs. Pēc inficēšanās ir periods, ko sauc par logu periodu, pirms tests var droši atklāt infekciju. Dažām infekcijām tas ir pāris nedēļu; citām, tostarp HIV un sifilisam, tas var būt ilgāks — līdz vairākām nedēļām vai aptuveni trim mēnešiem, lai iegūtu visdrošāko rezultātu. Ja testējaties neilgi pēc dzimumakta, klīnika var pateikt, kuri testi ir lietderīgi tagad un vai dažus vajadzētu atkārtot vēlāk. Ja pēc nesena riska, īpaši attiecībā uz HIV, jūs uztraucaties, pajautājiet klīnikā par neatliekamo profilaktisko ārstēšanu, kas jāsāk īsā laikā pēc riska, parasti 72 stundu laikā. Kamēr neesat pārbaudīta un, ja nepieciešams, ārstēta, lietojiet prezervatīvus vai dentālās plēves (lateksa plēvītes orālajam seksam), tostarp orālā seksa laikā.\n\nSeksuālās veselības klīnikas parasti ir bezmaksas vai lētas, atkarībā no valsts, un tās ir konfidenciālas. Daudzviet nav vajadzīgs nosūtījums vai pieraksts, nav jānorāda īstais vārds, un jūsu vizīte netiek paziņota ģimenes ārstam, ja to nelūdzat. Bieži var lūgt pieņemšanu pie sievietes vai vīrieša. Jūs var pārbaudīt arī jūsu ierastais ārsts. Daudzviet ir pieejami mājas komplekti, ko pasūta, paņem paraugu un nosūta laboratorijai, rezultātus saņemot pa īsziņu, telefonu vai tiešsaistē. Tie ir ērti un privāti, kaut arī komplekti ne vienmēr ir pieejami visām infekcijām, tāpēc pārbaudiet, ko tie aptver, un rūpīgi ievērojiet norādījumus, lai paraugs būtu derīgs.\n\nJa tests uzrāda infekciju, ārstēšana ir atkarīga no tā, kura tā ir. Daudzas izārstē ar īsu antibiotiku kursu, citas, piemēram, herpes un HIV, kontrolē ar zālēm, kas notur simptomus un vīrusu pie kārtības. Ir svarīgi pastāstīt nesenajiem partneriem, lai arī viņi varētu nokārtot testus, un izvairīties no dzimumakta, līdz jūs un jūsu partneri esat pabeiguši ārstēšanu. Ja šī saruna jums ir grūta, klīnika bieži var sazināties ar partneriem jūsu vietā, nenosaucot jūsu vārdu. Dzemdes kakla skrīnings ir atsevišķa pārbaude, un tā neatklāj citas STI.",
+      "when_to_see_doctor": "Apsveriet vizīti seksuālās veselības klīnikā vai pie ārsta, ja:\n\n- jums ir kādi simptomi, piemēram, neparasti izdalījumi, sāpes urinējot, nieze, čūlas, pūslīši, kārpas vai izsitumi\n- jums ir asiņošana starp menstruācijām vai pēc dzimumakta\n- partneris jums pasaka, ka viņam ir STI, vai domājat, ka jūs varētu būt inficēta\n- jums bijis neaizsargāts dzimumakts, pārplīsis prezervatīvs vai dzimumakts ar jaunu partneri\n- jūs esat stāvoklī vai plānojat grūtniecību un neesat testēta\n- jums ir bijusi seksuāla vardarbība neatkarīgi no tā, vai jums ir simptomi; ir pieejami dienesti, kas palīdzēs jums pašai savā tempā un bez nosodījuma",
+      "red_flags": "- Meklējiet **steidzamu** medicīnisko palīdzību vai zvaniet uz **{{emergency}}** / dodieties uz neatliekamās palīdzības nodaļu, ja jums ir **stipras sāpes vēdera lejasdaļā ar drudzi**, **ļoti bagātīga vai neparasta asiņošana** vai **pēkšņas stipras sāpes vai pietūkums dzimumorgānos**. Neārstētas dzemdes un olvadu infekcijas var radīt paliekošus bojājumus, tāpēc negaidiet.\n- Ja pēdējo dienu laikā jūs varētu būt pakļauta **HIV** riskam, piemēram, neaizsargāta dzimumakta vai seksuālas vardarbības dēļ, sazinieties ar neatliekamās palīdzības nodaļu vai seksuālās veselības dienestu **nekavējoties**, jo profilaktiskā ārstēšana iedarbojas vislabāk, kad to sāk agri."
     },
     "stillbirth": {
       "title": "Nedzīvi dzimis mazulis",
@@ -2023,6 +2253,24 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "urinary-incontinence": {
+      "title": "Urīna nesaturēšana",
+      "aliases": [
+        "urīna nesaturēšana",
+        "urīnpūšļa noplūde",
+        "urīna noplūde",
+        "stresa nesaturēšana",
+        "urgentā nesaturēšana",
+        "pārlieku aktīvs urīnpūslis",
+        "urīns iztek, kad klepoju vai šķaudu",
+        "apčurāšanās"
+      ],
+      "glance": "Urīna nesaturēšana ir urīna noplūde, kad jūs to nevēlaties. Tā ir ļoti bieža, īpaši pēc grūtniecības un ap menopauzi, un to var ārstēt.",
+      "overview": "Urīna noplūde ir kas tāds, ar ko daudzas sievietes klusībā dzīvo, taču tā ir bieža, un nekādas apmulsuma nav. Tā var būt no dažiem pilieniem, kad klepojat, līdz pēkšņai, steidzamai vajadzībai urinēt, ko nevar noturēt.\n\nDivi biežākie veidi ir stresa nesaturēšana, kad urīns iztek, ja palielinās spiediens uz urīnpūsli, piemēram, klepojot, šķaudot, smejoties, cilājot vai sportojot, un urgentā nesaturēšana, kad jūs izjūtat pēkšņu, spēcīgu vajadzību urinēt un ne vienmēr paspējat nokļūt tualetē. Dažiem cilvēkiem ir abu veidu kombinācija.\n\nGrūtniecība un dzemdības caur maksti var novājināt iegurņa dibena muskuļus, kas balsta urīnpūsli, un estrogēna līmeņa pazemināšanās ap menopauzi var padarīt audus plānākus un urīnpūsli jutīgāku. Lomu var spēlēt arī liekais svars, ilgstoši aizcietējumi, noturīgs klepus un ģimenes anamnēze. Noplūde ir bieža, taču tā nav tikai neizbēgama novecošanas vai mātes dzīves daļa.",
+      "deep": "Ārstēšana parasti sākas ar vienkāršiem, ķirurģiski neiejaucošiem soļiem, un tie bieži vien rada reālas pārmaiņas. Iegurņa dibena muskuļu treniņš, ko veic regulāri un pareizi, ir galvenais līdzeklis stresa noplūdes gadījumā. Iegurņa veselības fizioterapeits var pārbaudīt, vai jūs savelkat pareizos muskuļus. Urīnpūšļa treniņš, kas nozīmē pakāpeniski pagarināt laiku starp tualetes apmeklējumiem, palīdz pie steidzamas vajadzības.\n\nIkdienas ieradumi, kas var palīdzēt, ir veselīga svara uzturēšana, kofeīna un alkohola samazināšana, ja tie pastiprina steidzamību, nedzert pārāk maz (ļoti koncentrēts urīns var kairināt urīnpūsli), aizcietējuma ārstēšana un neiet uz tualeti „katram gadījumam” pārāk bieži, jo tas var iemācīt urīnpūslim agri justies pilnam. Uzsūcošās ieliekamās var būt noderīgs rezerves variants, kamēr strādājat pie risinājuma.\n\nJa ar to nepietiek, ārsts var runāt par zālēm, maksts estrogēnu pēc menopauzes vai procedūrām un operāciju stresa vai urgentās nesaturēšanas gadījumā. Ārsts bieži lūgs jūs īsu laiku vest dienasgrāmatu par to, ko dzerat un kad urinējat, kas palīdz noteikt veidu.",
+      "when_to_see_doctor": "Ir vērts vērsties pie ģimenes ārsta vai ārsta, ja:\n\n- jums regulāri iztek urīns vai tas ietekmē jūsu pašpārliecinātību, fiziskās aktivitātes, miegu vai sociālo dzīvi\n- jums bieži ir steidzama vai ļoti bieža vajadzība urinēt\n- urīns sāka iztecēt pēc bērna piedzimšanas un tas nav uzlabojies\n- jums šķiet, ka jūs nevarat pilnībā iztukšot urīnpūsli\n- iegurņa dibena vingrinājumi nav palīdzējuši\n\nTā ir pilnīgi ikdienišķa tēma, ko pacelt, un ārstēšana bieži ir efektīva.",
+      "red_flags": "- Vērsieties pie ārsta **nekavējoties**, ja noplūdi pavada **sāpes vai dedzināšana urinējot, asinis urīnā, drudzis vai jauna nespēja urinēt**.\n- Meklējiet steidzamu medicīnisko palīdzību, ja jums ir **nejutīgums starp kājām vai ap tūpli, jauns urīnpūšļa vai zarnu kontroles zudums vai muguras sāpes ar kāju vājumu**."
+    },
     "vaginal-dryness": {
       "title": "Maksts sausums",
       "aliases": [
@@ -2083,6 +2331,21 @@
       "deep": "Nav viena universāla risinājuma, un daudzi izmanto dažādu pieeju kombināciju. Ārsts pajautās par jūsu simptomiem un var pārbaudīt, vai nav infekciju vai ādas slimību, kas varētu izraisīt līdzīgas sāpes. Aprūpē bieži iesaistīti vairāki speciālisti.\n\nĀrsts var pārrunāt zāles, kas nomierina nervu sāpes vai nomāc jutību apvidū, iegurņa dibena fizioterapiju, tamponveida maksts treniņierīces, lai mazinātu diskomfortu, un psiholoģiskās terapijas, piemēram, KBT vai psihoseksuālo terapiju, kas palīdz tikt galā ar dzīvošanas ar sāpēm stresu. Operāciju izmanto reti un tikai tad, ja citas iespējas nav palīdzējušas.\n\nDaži ikdienas ieradumi var palīdzēt izvairīties no kairinājuma: izvēlēties mīkstu, elpojošu apakšveļu, izvairīties no smaržotām ziepēm un līdzekļiem, izvairīties no maksts skalošanas (mazgāšanās maksts iekšpusē), izlaist ļoti karstas vannas un darīt pārtraukumus, ja ilgi sēžat. Ja pierakstāt, kas sāpes mazina vai pastiprina, tas var palīdzēt jūsu ārstam.",
       "when_to_see_doctor": "Ir vērts vērsties pie ģimenes ārsta vai ārsta, ja:\n\n- jums ir vulvas sāpes, dedzināšana vai jutīgums, kas nepāriet vai atkārtojas\n- tas padara tamponu lietošanu, dzimumaktu, riteņbraukšanu vai sēdēšanu neērtu\n- tas ietekmē jūsu miegu, garastāvokli vai attiecības\n\nVarat lūgt ārsti sievieti vai lūgt, lai jums blakus ir kāds cits. Ja pirmajā vizītē nejūtat, ka jūs uzklausa, ir pilnīgi normāli lūgt citu viedokli vai nosūtījumu pie speciālista.",
       "red_flags": "- Nekavējoties vērsieties pie ārsta, ja vulvas sāpēm pievienojas **drudzis, jaunas čūliņas, pūslīši, uztaustāms veidojums, neparasta asiņošana** vai izdalījumi, vai ja apvidus pēkšņi kļūst sarkans un uztūcis, jo tas var norādīt uz kaut ko, kam nepieciešama cita ārstēšana."
+    },
+    "womb-cancer": {
+      "title": "Dzemdes (endometrija) vēzis",
+      "aliases": [
+        "dzemdes vēzis",
+        "endometrija vēzis",
+        "dzemdes gļotādas vēzis",
+        "asiņošana pēc menopauzes",
+        "postmenopauzes asiņošana"
+      ],
+      "glance": "Dzemdes vēzis parasti agri izpaužas kā neparasta asiņošana. Jebkura asiņošana pēc menopauzes jāpārbauda, un bieži tas ir kas cits.",
+      "overview": "Dzemdes vēzis, ko sauc arī par endometrija vēzi, sākas dzemdes gļotādā. Tas ir visbiežāk sastopams pēc menopauzes, taču var skart arī tos cilvēkus, kuriem tā vēl nav iestājusies. Labā ziņa ir tā, ka tas parasti jau agri izraisa pamanāmus simptomus, tāpēc to bieži atrod agrīnā stadijā.\n\nGalvenā pazīme ir asiņošana vai smērēšanās no maksts pēc menopauzes, pat neliela un pat tad, ja tā notiek tikai vienreiz. Pirms menopauzes pazīmes var būt asiņošana starp menstruācijām, menstruācijas, kas ir bagātīgākas nekā jums parasti, vai izmaiņas maksts izdalījumos. Retāk ir sāpes vēdera lejasdaļā vai iegurnī, sāpes dzimumakta laikā vai mezgls iegurnī.\n\nŠie simptomi ir ļoti bieži, un tiem parasti ir citi iemesli, piemēram, maksts gļotādas retināšanās pēc menopauzes, polipi, miomas vai hormonālas izmaiņas. Tos tomēr nepieciešams pārbaudīt, jo tas ir vienīgais veids, kā to uzzināt.",
+      "deep": "Dzemdes gļotādu ietekmē estrogēns. Viss, kas ilgstoši paaugstina estrogēna līmeni, var palielināt risku, tostarp liekais svars, nekad nedzemdēts bērns, vēla menopauza, policistisko olnīcu sindroms un daži hormonterapijas veidi. Citi faktori ir diabēts, dzemdes, olnīcu vai zarnu vēzis ģimenē, iedzimts stāvoklis, ko sauc par Linča sindromu, un dažas agrāk saņemtas ārstēšanas, piemēram, iegurņa staru terapija vai tamoksifēns. Histerektomija, kurā tiek izņemta dzemde, risku novērš.\n\nLai noskaidrotu simptomu cēloni, ārsts var nozīmēt iegurņa ultraskaņu un paņemt nelielu dzemdes gļotādas paraugu izmeklēšanai zem mikroskopa. Tas parasti tiek veikts ambulatori. Cilvēkiem bez simptomiem dzemdes vēža regulāra skrīninga nav, un dzemdes kakla skrīnings to nepārbauda.",
+      "when_to_see_doctor": "Vērsieties pie ārsta vai ģimenes ārsta, ja:\n\n- jums ir jebkāda asiņošana vai smērēšanās pēc menopauzes\n- jums ir asiņošana starp menstruācijām vai menstruācijas kļūst bagātīgākas, nekā jums ir normāli, īpaši, ja esat vecāka par 40 gadiem vai jums ir riska faktori\n- mainās jūsu maksts izdalījumi un šīs izmaiņas saglabājas\n- jums ir ilgstošas sāpes iegurnī vai jaunas sāpes dzimumakta laikā\n\nJa lietojat hormonterapiju un jums rodas negaidīta asiņošana, pastāstiet arī par to.",
+      "red_flags": "- **Asiņošana pēc menopauzes, lai cik neliela vai īslaicīga, ir jāpārbauda, tiklīdz varat saņemt pierakstu.** Negaidiet, vai tā atkārtosies.\n- Meklējiet steidzamu palīdzību, ja asiņošana ir bagātīga un ātri piesūcina higiēniskās paketes vai ja asiņošanu pavada reibonis vai ģībonis."
     }
   },
   "categories": {

@@ -102,6 +102,25 @@
       "when_to_see_doctor": "- Contacta cunha **matroa ou co teu médico/a de familia en canto saibas que estás embarazada** para que os teus coidados comecen cedo, idealmente a tempo para esa primeira cita antes das 10 a 12 semanas, aproximadamente.\n- Tenta acudir a **todas** as túas citas prenatais, aínda que te sintas perfectamente ben: varias revisións están pensadas para detectar a tempo problemas que non dan síntomas.",
       "red_flags": null
     },
+    "anxiety-and-depression": {
+      "title": "Ansiedade e depresión",
+      "aliases": [
+        "ansiedade",
+        "depresión",
+        "ánimo baixo",
+        "sentirse baixa",
+        "pánico",
+        "preocupación constante",
+        "saúde mental",
+        "tristeza antes da regra",
+        "hormonas e ánimo"
+      ],
+      "glance": "A ansiedade e a depresión son comúns, reais e tratables. Os cambios hormonais poden influír, e pedir axuda é un paso de forza.",
+      "overview": "A ansiedade é máis que os nervios normais que sente todo o mundo. Pode significar unha preocupación difícil de apagar, sentirse ao límite, inquieta ou tensa, un corazón acelerado, problemas para durmir e dificultade para concentrarse. A depresión é máis que un mal día. Pode significar un ánimo baixo ou baleiro que dura semanas, perder o interese polo que adoitas gozar, sentirse cansa, sen esperanza ou culpable, e cambios no sono ou no apetito. As dúas adoitan aparecer xuntas.\n\nAs hormonas e as etapas da vida poden influír nalgunhas persoas. O ánimo pode baixar nos días antes da regra e, para unhas poucas persoas, eses cambios son intensos, como no TDPM. O embarazo e os meses despois do parto son un momento no que a ansiedade e a depresión son comúns. A perimenopausa, os anos antes de que desaparezan as regras, tamén pode traer ánimo baixo, ansiedade e peor sono. As hormonas son só unha peza, xunto co estrés, as experiencias pasadas, a saúde, as relacións e os antecedentes familiares, e nada disto é un signo de debilidade.\n\nNon tes que levalo soa. Rexistrar o teu ánimo xunto co ciclo pode axudarvos a ti e a un médico a ver se os teus días baixos seguen un patrón.",
+      "deep": "O apoio funciona, e hai varios camiños. As terapias de conversa, como a terapia cognitivo-conductual, axudan a moitas persoas a comprender e cambiar os pensamentos ansiosos ou tristes. Falar con alguén de confianza, unirte a un grupo de apoio entre iguais, estar ao aire libre, mover o corpo dun xeito que goces, manter un sono regular e comer con regularidade tamén poden axudar. Para algunhas persoas, o médico pode falar de medicación como parte dun plan. É unha conversa que hai que ter co médico, que pode explicarche as opcións e o que che convén.\n\nPedir axuda pode custar. Podes comezar con algo sinxelo como: «Levo unhas semanas sen sentirme eu e gustaríame falar diso». Pode axudar anotar como te sentiches, durante canto tempo e como afecta ao sono, ao traballo e ás relacións. Podes levar alguén contigo. Se a primeira conversa non te convence, non pasa nada por volver tentalo ou pedir outra persoa.\n\nSe alguén a quen queres está pasando un mal momento, escoitar sen xulgar e animala con suavidade a ver un médico é un bo comezo.",
+      "when_to_see_doctor": "Paga a pena falar cun médico, co teu médico/a de familia ou coa matroa se:\n\n- o ánimo baixo, a preocupación ou o medo duran máis dun par de semanas\n- che impide traballar, estudar, relacionarte ou coidar de ti\n- o teu ánimo cambia bruscamente antes de cada regra\n- te sentes baixa de ánimo ou ansiosa durante o embarazo ou despois de ter un bebé\n- usas alcol ou outras substancias para aguantar\n- non sabes se o que sentes é «suficiente» para preguntar por iso. Si o é.",
+      "red_flags": "- Se tes **pensamentos de acabar coa túa vida ou de facerte dano**, ou sentes que os demais estarían mellor sen ti, busca axuda **agora mesmo**: chama ao **{{emergency}}**, vai a urxencias do hospital máis próximo ou contacta cunha liña de atención en crise. Se podes, dillo a alguén preto de ti para non estar soa.\n- Se tes **pensamentos de facerlle dano ao teu bebé**, ou oes ou ves cousas que os demais non, ou te sentes moi confusa ou desconectada da realidade, busca axuda médica urxente de inmediato."
+    },
     "baby-blues": {
       "title": "A tristeza posparto (baby blues)",
       "aliases": [
@@ -587,6 +606,26 @@
       "when_to_see_doctor": "- Pide consello médico axiña se pensas que che drogaron, aínda que te sintas mellor.\n- Pregunta por unha proba de ouriños ou de sangue canto antes, e pola atención se puideches sufrir unha agresión sexual.\n- Acude a un médico ou a unha enfermeira se tes lagoas de memoria e che preocupa o que pasou, ou polas lesións, as infeccións ou un embarazo.",
       "red_flags": "- Se estás en perigo inmediato, contacta con {{emergency}}.\n- Estar moi somnolenta, non poder espertar ou ter unha respiración lenta ou difícil require axuda de urxencia.\n- Convulsións, dor no peito ou latexo moi rápido.\n- Unha amiga que se desmaia ou non pode andar nunca debe quedar soa.\n- Pensas que puideron agredirte mentres estabas drogada."
     },
+    "eating-disorders": {
+      "title": "Trastornos da conduta alimentaria",
+      "aliases": [
+        "trastornos da conduta alimentaria",
+        "TCA",
+        "anorexia",
+        "bulimia",
+        "atracóns",
+        "ARFID",
+        "conduta alimentaria alterada",
+        "restrinxir a comida",
+        "vómitos provocados",
+        "perder a regra por non comer abondo"
+      ],
+      "glance": "Os trastornos da conduta alimentaria son afeccións de saúde mental graves pero tratables, non unha elección nin unha fase. A recuperación é posible, e hai axuda.",
+      "overview": "Un trastorno da conduta alimentaria é unha afección de saúde mental na que a túa relación coa comida, co comer e co teu corpo se volve dolorosa e difícil de controlar. Poden afectar a calquera persoa, de calquera idade, xénero, forma ou orixe. Non teñen que ver coa vaidade e nunca son culpa de ninguén.\n\nHai varios tipos. Na anorexia, unha persoa come moito menos do que o seu corpo precisa, a miúdo cun gran medo a gañar peso. Na bulimia hai ciclos de comer moito e despois tentar desfacelo, por exemplo provocándose o vómito, usando laxantes ou facendo exercicio en exceso. No trastorno por atracón, unha persoa come de forma repetida grandes cantidades, a miúdo sentíndose sen control e con vergoña despois. O ARFID, trastorno de evitación e restrición da inxesta de alimentos, significa comer unha gama ou unha cantidade moi limitada de comida por cousas como a textura, o medo a atragantarse ou a falta de interese, e non pola imaxe corporal. Hai outros patróns que non encaixan ben nun só nome, e son igual de reais.\n\nOs signos poden incluír saltar comidas ou evitar comer con outras persoas, preocupación intensa pola forma do corpo, comprobarse o corpo constantemente, comer en segredo, ir ao baño logo de comer, grandes cambios de ánimo, sentir frío ou cansazo e afastarse dos amigos. Non todas as persoas mostran todos os signos, e moitas parecen estar ben por fóra.",
+      "deep": "Cando o corpo non recibe combustible abondo, protéxese reducindo o que pode prescindir, incluídas as regras. As regras poden volverse irregulares ou desaparecer por completo. Esta é a resposta do corpo á baixa dispoñibilidade de enerxía, e importa porque o mesmo nivel baixo de estróxenos que fai desaparecer as regras tamén pode debilitar os ósos co tempo. Por iso as regras que faltan merecen que as tomes en serio, aínda que te sintas ben. As regras adoitan volver cando o corpo se nutre de novo, aínda que pode levar tempo.\n\nA recuperación é posible, e canto antes se busque apoio, mellor adoita ser o pronóstico. O tratamento adoita ser terapia de conversa con especialistas, a miúdo xunto co apoio dun médico e, ás veces, dun nutricionista, e a familia ou os amigos poden formar parte dela. Moitas persoas recupéranse por completo.\n\nSe estás preocupada por ti, podes comezar contándollo a unha persoa de confianza, ou dicíndolle a un médico: «Estou loitando coa comida e gustaríame recibir axuda». Non tes que estar «o bastante mal» para pedila. Se estás preocupada por outra persoa, escolle un momento tranquilo e privado, di o que notaches con coidado e sen culpar, evita comentarios sobre o seu corpo ou o que come, e escoita. Anímaa a ver un médico e segue ofrecéndolle o teu apoio con suavidade.",
+      "when_to_see_doctor": "Paga a pena falar cun médico ou co teu médico/a de familia se:\n\n- a comida, o comer ou a forma do teu corpo ocupan gran parte dos teus pensamentos, ou che causan angustia\n- restrinxes, fas atracóns, purgas ou fas exercicio en exceso para controlar como te sentes ou como te ves\n- as túas regras se volveron irregulares ou desapareceron\n- te sentes débil, mareada, con frío ou moi cansa a maior parte do tempo\n- estás preocupada por alguén próximo e queres saber como axudar",
+      "red_flags": "- Busca **axuda médica urxente** (chama ao **{{emergency}}** ou vai a urxencias do hospital) se ti ou alguén a quen coidas **se desmaia, ten dor no peito, un latexo moi lento, rápido ou irregular**, ten dificultade para respirar, ou está confuso ou non pode manterse de pé.\n- Se hai **pensamentos de acabar coa vida ou de autolesión**, busca axuda **agora mesmo**: chama ao **{{emergency}}** ou contacta cunha liña de atención en crise, e non te quedes soa."
+    },
     "economic-abuse": {
       "title": "Maltrato económico",
       "aliases": [
@@ -962,6 +1001,63 @@
       "when_to_see_doctor": "Consulta co teu médico/a de familia se:\n\n- as regras abundantes están a afectar a túa vida diaria\n- sangras moito durante moitas horas, ou as túas regras duran moito tempo\n- ademais tes dor menstrual forte, ou dor durante as relacións sexuais, ao ouriñar ou ao facer de ventre\n- tes sangrado entre regras ou despois de manter relacións sexuais\n- adoitas sentirte cansa ou sen alento (pode ser sinal de ferro baixo)\n\nO médico/a de familia pode buscar a causa e falar contigo do que pode axudar.",
       "red_flags": "- Busca axuda médica **urxente** (contacta cun médico ou cun **servizo de garda**, ou chama ao **{{emergency}}** / vai a urxencias do hospital se é grave) se **sangras tanto que empapas por completo unha compresa ou máis cada hora durante unhas poucas horas seguidas**, ou se tes **sensación de desmaio, mareo ou falta de alento**. Poden ser sinais de que estás a perder demasiado sangue."
     },
+    "high-prolactin": {
+      "title": "Prolactina alta (hiperprolactinemia)",
+      "aliases": [
+        "prolactina alta",
+        "hiperprolactinemia",
+        "prolactina elevada",
+        "prolactinoma",
+        "leite nas mamas sen dar de mamar",
+        "galactorrea"
+      ],
+      "glance": "A prolactina é a hormona responsable do leite materno. Os niveis altos fóra do embarazo poden alterar as regras, e normalmente ten tratamento.",
+      "overview": "A prolactina fabrícaa a hipófise, unha pequena glándula na base do cerebro. Os niveis soben de forma natural no embarazo e durante a lactación. Tamén poden subir durante un tempo curto co estrés, o exercicio, o sono ou a estimulación dos mamilos. Os niveis altos noutros momentos chámanse hiperprolactinemia.\n\nDemasiada prolactina pode interferir coas hormonas que desencadean a ovulación. Nas mulleres isto adoita notarse como regras irregulares ou ausentes, dificultade para quedar embarazada, menos desexo sexual ou sequidade vaxinal. Algunhas persoas tamén notan que sae un líquido lácteo das mamas cando non están embarazadas nin dan de mamar, o que se chama galactorrea. Outras non teñen ningún síntoma e descóbrese por casualidade.\n\nSe a causa é un crecemento máis grande na hipófise, tamén pode haber dores de cabeza ou cambios na visión.",
+      "deep": "Hai varias causas posibles. O embarazo é o primeiro que hai que descartar. Outras son os medicamentos, como algúns usados para a saúde mental, as náuseas, a tensión alta ou a dor, unha tiroide hipoactiva, problemas de ril ou de fígado, e un pequeno crecemento non canceroso na hipófise chamado prolactinoma. Ás veces non se atopa ningunha causa.\n\nUn médico adoita comezar cunha análise de sangue da prolactina, a miúdo xunto cunha proba de embarazo e unha revisión da tiroide. Como o estrés e o exercicio recente poden subir a prolactina durante un momento, a proba pode repetirse. Se o nivel segue alto sen unha causa clara, pode pedirse unha resonancia magnética da hipófise. Non deixes ningún medicamento prescrito pola túa conta, e fala co médico que o receitou se pensas que pode ser a causa.\n\nO tratamento depende da causa. Se a causa é un medicamento, quen o receitou pode revisalo. Unha tiroide hipoactiva trátase á parte. Para un prolactinoma, os médicos adoitan usar un medicamento que baixa a prolactina e normalmente reduce o crecemento, e a cirurxía resérvase para os casos que non responden. Moitas persoas recuperan as regras e a fertilidade co tratamento. Se non se trata durante anos, o estróxeno baixo pode afectar á forza dos ósos, e esa é unha das razóns pola que paga a pena revisalo.",
+      "when_to_see_doctor": "Vai ao médico ou ao teu médico/a de familia se:\n\n- as túas regras se volveron irregulares ou desapareceron, e non estás embarazada nin na menopausa\n- che sae un líquido lácteo polos mamilos cando non estás embarazada nin dás de mamar\n- che custa quedar embarazada\n- tes unha dor de cabeza duradeira xunto con calquera dos signos anteriores",
+      "red_flags": "- Busca axuda médica urxente se tes unha **dor de cabeza súbita e intensa, ou cambios súbitos na visión**, sobre todo se che dixeron que tes un crecemento na hipófise.\n- Unha secreción con sangue ou dun só mamilo, ou un bulto novo na mama, hai que revisalos sen demora."
+    },
+    "hormone-blood-tests": {
+      "title": "Análises de sangue das hormonas e da regra",
+      "aliases": [
+        "análise hormonal",
+        "análise de sangue hormonal",
+        "análise de fertilidade",
+        "FSH",
+        "progesterona día 21",
+        "AMH",
+        "análise da tiroide",
+        "TSH",
+        "prolactina",
+        "ferritina",
+        "estradiol",
+        "testosterona",
+        "reserva ovárica"
+      ],
+      "glance": "As análises de sangue poden medir hormonas e marcadores relacionados para axudar a explicar regras irregulares ou dificultade para quedar embarazada. O momento do ciclo adoita importar.",
+      "overview": "Cando as regras son irregulares, non aparecen, son moi abundantes ou o embarazo non chega, un médico pode suxerir análises de sangue. Extráese unha pequena mostra de sangue dunha vea do brazo, normalmente nun centro de saúde ou nunha clínica. Leva un minuto ou dous, e os resultados chegan en poucos días ou máis.\n\nAs probas que escolla o médico dependen dos teus síntomas. As máis comúns son a FSH e a LH, as dúas hormonas sinal do cerebro que activan os ovarios; o estradiol (unha forma de estróxeno); a progesterona, que sobe despois da ovulación; a prolactina, unha hormona que pode alterar as regras cando está alta; as hormonas da tiroide, como a TSH, porque unha tiroide hiperactiva ou hipoactiva pode cambiar o ciclo; a AMH, que dá unha idea aproximada de cantos óvulos quedan; a testosterona e marcadores relacionados, que se miran cando se sospeita unha síndrome do ovario poliquístico; e a ferritina, que mostra as reservas de ferro cando as regras son abundantes.\n\nAs hormonas suben e baixan ao longo do ciclo, así que o momento no que se extrae o sangue pode cambiar o resultado. Unha proba feita no día equivocado pode parecer anormal aínda que todo estea ben.",
+      "deep": "O momento adoita indicarse polo día do ciclo, contando o primeiro día da regra completa como o día un. A FSH, a LH e o estradiol adoitan mirarse ao comezo do ciclo, nos primeiros días da regra. A progesterona adoita mirarse unha semana antes de que che toque a seguinte regra, arredor do día 21 nun ciclo de 28 días, para ver se houbo ovulación. Se o teu ciclo é máis curto, máis longo ou irregular, ese día será outro, e o médico dirache cando ir, e ás veces pedirá que a repitas. Levar o rexistro do ciclo nunha aplicación pode axudarvos a ti e ao médico a escoller o día axeitado. A tiroide, a prolactina, a AMH, a testosterona e a ferritina dependen en xeral menos do día do ciclo, aínda que o médico pode darche unha hora preferida.\n\nOs medicamentos poden cambiar os resultados. Os anticonceptivos hormonais, incluídos a píntula, o parche, o anel, o implante e algúns DIU, normalmente apagan o patrón natural, así que varias destas probas non se poden interpretar ben mentres os usas. Non deixes o anticonceptivo pola túa conta para facer unha proba; pregunta ao médico como proceder.\n\nNingún resultado hormonal por si só é un diagnóstico. Os resultados lense xunto cos teus síntomas, a túa idade, unha exploración e, ás veces, unha ecografía. A AMH, por exemplo, axuda a calcular a reserva de óvulos, pero non predí por si soa se vas quedar embarazada. Un resultado normal pode convivir con síntomas que merecen atención, e un resultado lixeiramente fóra do intervalo habitual adoita non ser un problema. Na perimenopausa os niveis hormonais poden oscilar dun día para outro, así que unha soa proba a miúdo non a pode confirmar; os síntomas adoitan dicir máis. Se algo parece raro, o médico pode repetir a proba ou engadir outra antes de sacar conclusións.",
+      "when_to_see_doctor": "Paga a pena ver un médico ou o teu médico/a de familia, que poderá decidir que probas teñen sentido, se:\n\n- as túas regras se volveron irregulares, ou levan tres meses ou máis sen vir e non estás embarazada\n- tes regras moi abundantes, ou te sentes cansa, mareada ou con falta de aire\n- tes signos como exceso de pelo na cara ou no corpo, acne ou caída do pelo xunto con regras irregulares\n- tes secreción láctea polo mamilo cando non estás a dar de mamar\n- levas un ano tentando quedar embarazada sen conseguilo, ou seis meses se tes 35 anos ou máis\n- tes síntomas que poderían estar relacionados coa tiroide, como cansazo fóra do común, cambios de peso, sentir moita calor ou frío, ou palpitacións\n- tes menos de 40 anos e che desaparecen as regras ou tes fogachos",
+      "red_flags": "- Unha análise hormonal nunca é o camiño correcto ante unha urxencia. Busca axuda **urxente**, ou chama ao **{{emergency}}**, se tes un **sangrado moi abundante que empapa unha compresa cada hora durante varias horas**, **dor intensa na parte baixa do ventre** ou **desmaios**, ou se podes estar embarazada e tes **dor ou sangrado nun lado**."
+    },
+    "hormone-therapy-menopause": {
+      "title": "Terapia hormonal para a menopausa (TH)",
+      "aliases": [
+        "TH",
+        "terapia hormonal",
+        "terapia hormonal substitutiva",
+        "THS",
+        "terapia hormonal da menopausa",
+        "parches de estróxenos",
+        "estróxenos vaxinais",
+        "hormonas para a menopausa"
+      ],
+      "glance": "A TH repón as hormonas que baixan coa menopausa. Pode aliviar os síntomas e protexer os ósos; os riscos dependen do tipo, da idade e da saúde.",
+      "overview": "Arredor da perimenopausa e da menopausa, os ovarios producen menos estróxenos, o que pode causar fogachos, suores nocturnos, mal sono, ánimo baixo, sequidade vaxinal e síntomas urinarios. A terapia hormonal, coñecida como TH ou THS, repón parte deses estróxenos. Se aínda tes útero, tamén se che dá un proxestáxeno, que protexe o revestimento do útero. Se che fixeron unha histerectomía, adoita bastar cos estróxenos sós.\n\nPreséntase en varias formas: comprimidos, parches na pel, xeles e pulverizadores, e estróxenos vaxinais en dose baixa en cremas, comprimidos ou aneis, que tratan sobre todo síntomas locais como a sequidade e a dor. O tipo axeitado depende dos teus síntomas, de se aínda tes regras, de se tes útero e da túa propia historia de saúde.\n\nA TH é moi eficaz para os fogachos e os suores nocturnos e a miúdo axuda co ánimo, o sono e os síntomas vaxinais. Tamén axuda a protexer a forza dos ósos e reduce a probabilidade de osteoporose. Non é obrigatoria, e é unha decisión persoal, non algo que teñas que facer si ou si.",
+      "deep": "O panorama do risco non é un só número, e depende do tipo de TH, da túa idade e de canto tempo a tomes. Segundo as orientacións médicas habituais, para a maioría das mulleres sas de menos de 60 anos con síntomas molestos, é probable que os beneficios superen os riscos.\n\nA TH combinada (estróxenos con proxestáxeno) está ligada a un pequeno aumento do risco de cancro de mama que crece co uso máis longo e baixa despois de deixala. A TH só con estróxenos supón pouco ou ningún risco engadido de cancro de mama. Os comprimidos de TH aumentan lixeiramente o risco de coágulos de sangue e de ictus, mentres que os parches, os xeles e os pulverizadores non parece que o fagan, e por iso se prefiren a miúdo as formas na pel para quen ten máis risco de coágulos. Os estróxenos vaxinais actúan sobre todo de forma local e en xeral considéranse de risco baixo.\n\nA TH pode non ser axeitada se tiveches cancro de mama, tes sangrado vaxinal sen explicación, tiveches coágulos de sangue ou certos problemas de fígado, ou tes un risco alto deles. O teu médico repasará a túa historia. O sangrado non previsto nos primeiros meses é común e a miúdo remata por calmarse.\n\nSe prefires non tomar hormonas, ou non podes, hai outras opcións: a terapia cognitivo-conductual, algúns medicamentos non hormonais con receita para os fogachos, hidratantes e lubricantes vaxinais, e hábitos saudables como o exercicio regular, durmir ben e non fumar. Os remedios de herbas teñen pouca evidencia e poden interaccionar con outros medicamentos.\n\nA TH non se debe poñer e esquecer. Unha revisión co teu médico aproximadamente unha vez ao ano axuda a comprobar que che segue convindo, se hai que axustar o tipo e cando che gustaría deixala.",
+      "when_to_see_doctor": "Paga a pena ver o teu médico/a de familia ou un médico se:\n\n- os síntomas da menopausa afectan ao teu sono, ao teu ánimo, ao teu traballo ou ás túas relacións e queres falar da TH\n- tes menos de 45 anos e che desapareceron as regras ou se volveron moi irregulares\n- xa tomas TH e tes efectos secundarios, sangrado que non se calma, ou queres cambiala ou deixala\n- tes antecedentes de cancro de mama, coágulos de sangue ou outras afeccións e queres saber que che convén",
+      "red_flags": "- Busca axuda médica urxente se tes **dor súbita no peito, falta de aire, unha perna dolorosa e inchada, ou signos de ictus** (como a cara caída, debilidade nun brazo ou fala pouco clara), tomes ou non TH.\n- Vai ao médico sen demora se notas **un bulto na mama ou un cambio na pel, ou un sangrado vaxinal abundante, prolongado ou novo** despois de que as regras desapareceran."
+    },
     "hpv": {
       "title": "VPH (virus do papiloma humano)",
       "aliases": [
@@ -1039,6 +1135,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lichen-sclerosus": {
+      "title": "Liquen escleroso",
+      "aliases": [
+        "liquen escleroso",
+        "liquen escleroso vulvar",
+        "manchas brancas na vulva",
+        "comezón na vulva",
+        "picazón vulvar",
+        "afección da pel da vulva"
+      ],
+      "glance": "O liquen escleroso é unha afección crónica da pel que causa manchas brancas, con comezón e dor, na vulva. Non é unha infección nin é contaxioso, e o tratamento axuda.",
+      "overview": "O liquen escleroso é unha afección da pel que afecta con máis frecuencia á pel arredor da vulva e do ano. A pel pode verse branca, fina, lisa ou engurrada, e pode ter comezón, dor, danarse con facilidade ou ter tendencia a pequenas fendas e sangrado. Pode aparecer a calquera idade, tamén en nenas, pero é máis común despois da menopausa.\n\nNon se sabe exactamente que o causa. Pode estar relacionado cunha reacción do sistema inmunitario contra a pel. O que está claro é que non é unha infección, non se lle pode pasar a unha parella e non ten nada que ver cunha mala hixiene.\n\nComo pode parecerse e sentirse coma a candidíase ou outros problemas da pel, é fácil tratar o que non é durante meses. O diagnóstico dun médico importa, e tamén tratalo, porque co tempo o liquen escleroso sen tratar pode causar cicatrices que cambian a forma da vulva e fan doloroso o sexo, ouriñar ou facer de ventre.",
+      "deep": "Polo de agora non hai cura, pero o tratamento funciona ben para a maioría das persoas. O primeiro paso habitual é unha pomada de corticoide potente, receitada, que se usa con regularidade durante un tempo; despois, o médico pode suxerir unha crema máis suave para manter as cousas tranquilas. É importante usalas exactamente como as explique o teu médico ou farmacéutico. Algunhas persoas son derivadas a un especialista en pel ou en ximecoloxía, e ás veces tómase unha pequena mostra de pel (unha biopsia) para estar seguros do diagnóstico.\n\nOs coidados do día a día poden aliviar os síntomas: lavarse cun xel sen xabón ou cun emoliente, secarse a toquetes en vez de fregar, levar roupa interior solta e suave, usar unha pomada barreira, usar lubricante nas relacións sexuais e tentar non rascar. Deixar de fumar tamén pode axudar.\n\nHai un pequeno risco a longo prazo: o liquen escleroso aumenta lixeiramente a probabilidade de cancro de pel da vulva. O risco é baixo e a maioría das persoas nunca o desenvolven, pero é a razón pola que importan as revisións regulares. Coñecer como se ve e se sente normalmente a túa vulva axúdache a detectar os cambios cedo.",
+      "when_to_see_doctor": "Paga a pena ver o teu médico/a de familia ou un médico se:\n\n- tes comezón, dor ou manchas brancas ou pálidas na vulva ou arredor do ano que non desaparecen\n- che trataron a candidíase máis dunha vez e non axudou\n- o sexo, ouriñar ou facer de ventre se volveu doloroso, ou a pel se rasga ou sangra con facilidade\n- tes diagnóstico e o tratamento non controla os teus síntomas\n- notas que cambia a forma ou a pel da túa vulva\n\nSe che diagnosticaron liquen escleroso, segue indo ás revisións aínda que te sintas ben.",
+      "red_flags": "- Vai ao médico sen demora se notas **un bulto novo, unha ferida ou úlcera que non cura, pel engrosada ou elevada, ou sangrado que non vén dunha fenda nin da regra**. A maioría dos cambios así teñen unha causa menos grave, pero sempre hai que revisalos."
+    },
     "listening-and-support": {
       "title": "Escoitar e dar apoio emocional",
       "aliases": [
@@ -1082,6 +1194,22 @@
       "deep": "A fase lútea adoita ter unha duración algo máis estable que a primeira metade do ciclo, a miúdo arredor de dúas semanas, aínda que hai unha variación normal dunha persoa a outra. Como o seu final está ligado á baixada da proxesterona, a chegada da regra é, en realidade, o sinal visible de que os niveis hormonais baixaron. Rexistrar como te sentes ao longo da fase lútea pode axudarche a distinguir o que é un patrón coñecido para ti do que é novo ou merece unha conversa cun profesional sanitario.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mammogram": {
+      "title": "Cribado de mama (mamografía)",
+      "aliases": [
+        "mamografía",
+        "mamografia",
+        "cribado de mama",
+        "radiografía da mama",
+        "cribado do cancro de mama",
+        "mamo"
+      ],
+      "glance": "A mamografía é unha radiografía das mamas con pouca dose de radiación. O cribado busca detectar o cancro de mama a tempo, antes de que poidas ver ou sentir nada.",
+      "overview": "O cribado de mama usa radiografías das mamas, chamadas mamografías, para buscar cambios demasiado pequenos para notalos co tacto. Ofrécese a persoas que non teñen síntomas nas mamas, como revisión de rutina, co obxectivo de detectar un posible cancro cedo, cando é máis fácil de tratar.\n\nQuen é convidada, e con que frecuencia, depende do lugar onde vivas. En moitos países o cribado ofrécese cada un a tres anos, normalmente a partir dos 40 ou 50 anos e ata os sesenta e tantos ou setenta e poucos. Nalgúns países envían a invitación automaticamente; noutros tes que pedir a cita ti mesma. Se tes un risco máis alto, por exemplo por antecedentes familiares marcados, un médico pode suxerirche comezar antes ou facer probas adicionais. Sempre es ti quen decide se queres ir.\n\nA cita é curta, normalmente de menos de media hora, e as imaxes só levan uns minutos. Desvístete da cintura para arriba en privado. Unha técnica formada, a miúdo unha muller, coloca cada mama no aparello e axústaa con suavidade entre dúas placas durante uns segundos mentres se fai a imaxe. A maioría das persoas séntea incómoda e algunhas dolorosa, pero non dura moito. Podes dicir se che doe e podes pedir que paren en calquera momento.",
+      "deep": "Non precisas prepararte moito. É máis cómodo levar roupa de dúas pezas que un vestido. Algúns servizos piden que o día da proba non uses desodorante, antitranspirante nin po, porque poden aparecer na imaxe. Se xa tiveches unha mamografía dolorosa, se estás nerviosa, se tes implantes, unha faixa ou dificultade para estar de pé, convén avisar ao persoal antes para que o poidan adaptar.\n\nOs resultados adoitan chegar nun par de semanas, a miúdo por carta. A maioría das persoas reciben a noticia de que non se viu nada preocupante. Ás veces pídenche que volvas para facer máis imaxes, unha ecografía ou tomar unha pequena mostra, porque a primeira imaxe non estaba o bastante clara ou mostraba algo que hai que mirar de preto. Que te citen de novo é común, e a maioría das persoas citadas de novo non teñen cancro. Adoita haber unha enfermeira especializada en mama para resolver as túas dúbidas mentres esperas.\n\nO cribado non é perfecto. Pode non detectar algúns cancros e, ás veces, atopa cambios que nunca terían causado dano, e por iso os servizos avalían os beneficios e os inconvenientes para cada grupo de idade. Un resultado normal non significa que poidas deixar de prestar atención ás túas mamas entre citas. Saber o que é normal para ti, como se explica na atención ás mamas, axúdache a notar un cambio axiña. A sensibilidade nas mamas que vai e vén co ciclo é moi común e normalmente non é un signo de cancro.",
+      "when_to_see_doctor": "O cribado é para persoas sen síntomas. Se notas un cambio, non esperes á seguinte invitación. Paga a pena ver un médico ou o teu médico/a de familia se:\n\n- notas un bulto novo ou unha zona engrosada nunha mama ou na axila\n- a pel dunha mama ten aspecto de casca de laranxa, engurrada, vermella ou escamosa\n- o mamilo se mete cara a dentro, cambia de forma ou ten unha erupción ou costras\n- tes algunha secreción polo mamilo que é nova, con sangue ou só dun lado\n- tes unha dor nova e persistente nunha mama que non vai e vén co ciclo\n- tes antecedentes familiares de cancro de mama ou de ovario e queres falar do teu propio risco\n- che dá medo o cribado e queres que che o expliquen\n\nA maioría dos cambios na mama acaban sendo causados por algo menos grave, pero sempre convén que os revisen.",
+      "red_flags": "- Vai ao médico **sen demora**, sen esperar a unha cita de cribado, se notas un **bulto novo**, unha **secreción co mamilo con sangue** ou un **cambio na forma ou na pel dunha mama**. Se un médico te deriva para facer máis probas, non atrases a cita."
     },
     "mastitis": {
       "title": "Mastite",
@@ -1223,6 +1351,21 @@
       "when_to_see_doctor": "- Un médico de familia ou un orientador pode axudarche se o acoso está afectando ao teu sono, ao teu ánimo, ao teu apetito ou á túa sensación de seguridade.\n- Unha liña de axuda ou un servizo de apoio local pode falar das túas opcións, ao teu ritmo.\n- A policía pode aconsellarte se te ameazaron ou se compartiron o teu enderezo.",
       "red_flags": "- Se estás en perigo inmediato, contacta con {{emergency}}.\n- Ameazas de matarte, de facerte dano a ti ou á túa familia, ou de ir á túa casa.\n- Compartiron o teu enderezo, o teu lugar de traballo ou a escola dos teus fillos.\n- Un patrón que suxire unha persoa coñecida, como unha parella ou un ex.\n- Sentirte sen esperanza, ou pensamentos de facerte dano.\n- Imaxes íntimas compartidas ou ameazas de compartilas, ou maltrato durante o embarazo."
     },
+    "ovarian-cancer": {
+      "title": "Cancro de ovario",
+      "aliases": [
+        "cancro de ovario",
+        "cancro dos ovarios",
+        "inchazo que non desaparece",
+        "cancro silencioso",
+        "BRCA"
+      ],
+      "glance": "O cancro de ovario pode comezar con signos vagos como inchazo ou saciarse axiña. Normalmente é outra cousa, pero convén revisar os síntomas frecuentes.",
+      "overview": "O cancro de ovario comeza nos ovarios ou nas trompas de Falopio próximas. É raro e detéctase máis a miúdo en persoas que pasaron a menopausa, aínda que pode darse a calquera idade. Como os primeiros signos se poden atribuír facilmente á dixestión, ao estrés ou a facerse maior, adoita notarse tarde.\n\nOs signos que convén coñecer son os que son novos para ti, aparecen a miúdo e non se calman. Inclúen un ventre inchado ou distendido, sentirse chea axiña ou perder o apetito, dor ou molestia no ventre ou na pelve, e ter ganas de ouriñar con máis urxencia ou con máis frecuencia. Outros signos posibles son a indixestión, un cambio no hábito intestinal, dor de costas, cansazo continuo, perder peso sen querer e sangrado vaxinal raro.\n\nCada un destes signos é común e normalmente ten unha explicación corrente, como a síndrome do colon irritable, unha infección de ouriños ou cambios hormonais. O que importa é o patrón: os síntomas que volven unha e outra vez, ou que duran tres semanas ou máis, merecen unha revisión.",
+      "deep": "O risco aumenta coa idade. Tamén o aumenta ter un familiar próximo con cancro de ovario ou de mama, ou un cambio herdado en xenes como BRCA1 ou BRCA2 (ou o cambio xenético ligado á síndrome de Lynch). Outros factores que poden influír son a endometriose, ter tido cancro de mama ou de intestino, unha menopausa tardía, non ter estado nunca embarazada, o sobrepeso, fumar e algúns tipos de terapia hormonal despois da menopausa. Moitas persoas con cancro de ovario non teñen ningún destes factores, e moitas que os teñen nunca o desenvolven.\n\nA diferenza do cribado do colo do útero ou da mama, non hai unha proba de rutina fiable que detecte o cancro de ovario en persoas sen síntomas. O cribado do colo do útero non o detecta. Por iso, coñecer o que é normal no teu corpo e actuar ante os cambios é a principal protección. Se un médico o sospeita, os primeiros pasos adoitan ser unha análise de sangue e unha ecografía, e despois outras probas se fan falta.\n\nSe hai cancro na túa familia, dío ao teu médico. É posible que te poida derivar a un servizo de xenética para falar do teu risco e de se ten sentido facer unha proba.",
+      "when_to_see_doctor": "Vai ao médico ou ao teu médico/a de familia se:\n\n- tes a miúdo inchazo, sensación de saciedade axiña, dor no ventre ou na pelve, ou ganas de ouriñar máis do normal\n- estes síntomas son novos para ti e duran 3 semanas ou máis, ou aparecen a maioría dos días\n- xa te revisaron pero os síntomas non desapareceron, empeoran ou aparecen con máis frecuencia\n- tes sangrado vaxinal raro, sobre todo despois da menopausa\n- varios familiares próximos tiveron cancro de ovario, de mama, de intestino ou de útero\n\nNon pasa nada por volver e dicir «isto segue sen estar ben».",
+      "red_flags": "- **Calquera sangrado vaxinal despois da menopausa** hai que revisalo sen demora.\n- Busca axuda médica urxente se tes **dor intensa e súbita no ventre ou na pelve, vómitos que non paran, un ventre que se incha rapidamente ou dificultade para respirar.**"
+    },
     "ovarian-cysts": {
       "title": "Quistes de ovario",
       "aliases": [
@@ -1317,6 +1460,59 @@
       "deep": "**Outras cousas que axudan.** Escoller exercicio de menor impacto como o Pilates, contraer o chan pélvico antes de levantar algo pesado, tratar o estreñimento pronto en vez de facer esforzo, manter unha ingestión constante de líquidos e reducir a cafeína e o alcol poden reducir as perdas. Non fumar tamén axuda, porque a tose persistente forza os músculos.\n\n**Fisioterapeutas de saúde pélvica.** Se non podes sentir os músculos traballar, non estás segura de facer ben os exercicios ou non melloras, unha fisioterapeuta especializada no chan pélvico pode valorarte e adaptar un programa. O teu médico/a de familia pode derivarte.\n\n**Despois do parto.** Os exercicios suaves do chan pélvico e dos músculos profundos do abdome poden comezar cedo na recuperación, e podes pedir axuda na túa revisión posparto. Perder ouriño despois do parto é frecuente, pero convén que o revisen se continúa.",
       "when_to_see_doctor": "- Vai ao teu médico/a de familia se perdes ouriño, sexa do tipo que sexa. Un profesional sanitario pode atopar a causa e suxerir opcións, incluída a fisioterapia.\n- Vai ao teu médico/a de familia se tes dificultade para controlar o intestino, unha sensación de peso ou un bulto na vaxina, ou dor durante as relacións sexuais.\n- Pide axuda se as perdas non melloran despois duns meses de exercicios regulares.\n- Se notas sangue no ouriño, ardor ao ouriñar ou non podes baleirar a bexiga, vai axiña ao médico.",
       "red_flags": "- Se de súpeto non podes ouriñar, ou tes unha dor intensa na parte baixa das costas ou no ventre con febre, contacta cun médico de garda ou vai a urxencias."
+    },
+    "pelvic-inflammatory-disease": {
+      "title": "Enfermidade inflamatoria pélvica (EIP)",
+      "aliases": [
+        "EIP",
+        "enfermidade inflamatoria pélvica",
+        "infección pélvica",
+        "infección do útero e das trompas",
+        "salpingite",
+        "complicacións da clamidia"
+      ],
+      "glance": "A EIP é unha infección do útero e das trompas, a miúdo por unha ITS sen tratar. Pode tratarse, e tratala cedo protexe a túa fertilidade.",
+      "overview": "A enfermidade inflamatoria pélvica é unha infección da parte alta do aparello reprodutor feminino: o útero, as trompas de Falopio e, ás veces, os ovarios. Adoita comezar cando as bacterias suben desde a vaxina e o colo do útero. Na maioría dos casos proceden dunha ITS como a clamidia ou a gonorrea, pero ás veces tamén a poden causar as bacterias habituais da vaxina, sobre todo despois dun parto, un aborto espontáneo, un aborto provocado ou un procedemento que pasa polo colo do útero, como colocar un DIU.\n\nAlgunhas persoas non teñen ningún síntoma. Cando os hai, poden ser dor na parte baixa do ventre ou na pelve, dor nas relacións sexuais, fluxo vaxinal raro (ás veces con mal cheiro), sangrado entre regras ou despois do sexo, regras máis abundantes ou máis dolorosas e ardor ao ouriñar. Tamén poden aparecer febre ou sensación xeral de malestar.\n\nComo os signos son moi variados e poden parecerse a outras cousas, é fácil que pasen desapercibidos. Se pensas que puideches estar exposta a unha ITS, unha proba é a forma rápida de saber.",
+      "deep": "A EIP adoita tratarse cun curso de antibióticos, a miúdo unha mestura de dous ou tres, e ás veces cunha soa inxección. O médico decidirá o que che convén e debes rematar o curso completo aínda que te atopes mellor. Os analxésicos poden aliviar as molestias. Se tes un DIU, o médico pode falar contigo de se debe seguir colocado.\n\nTratar a EIP cedo importa de verdade. Se non se trata, a infección pode deixar cicatrices nas trompas de Falopio. Esas cicatrices poden dificultar quedar embarazada, poden causar dor pélvica duradeira e aumentan a probabilidade de embarazo ectópico, no que o embarazo medra fóra do útero.\n\nCando a EIP está ligada a unha ITS, as túas parellas sexuais recentes tamén deben facerse a proba e recibir tratamento, aínda que non teñan síntomas. Se non, a infección pode pasar dun a outro unha e outra vez. Unha clínica de saúde sexual pode axudar niso e pode contactar coas parellas por ti sen dar o teu nome. Adoita aconsellarse evitar o sexo ata que ti e as túas parellas rematedes o tratamento. Usar preservativos e facerse probas con regularidade reduce a probabilidade de EIP.",
+      "when_to_see_doctor": "Vai ao médico, ao teu médico/a de familia ou a unha clínica de saúde sexual se:\n\n- tes dor pélvica ou na parte baixa do ventre que non se calma, ou dor nas relacións sexuais que é nova\n- notas fluxo raro, ou sangrado despois do sexo ou entre regras\n- tiveches sexo con alguén que ten unha ITS, ou unha parella che di que a ten\n- te trataron por EIP e os síntomas non melloraron ao cabo duns días",
+      "red_flags": "- **Busca axuda médica urxente se tes dor intensa na pelve ou no ventre, febre alta, vómitos repetidos ou sensación de desmaio ou de caer redonda.**\n- Unha dor aguda e súbita nun lado, sobre todo se podes estar embarazada ou che faltou unha regra, pode ser un embarazo ectópico e precisa atención de urxencia."
+    },
+    "pelvic-organ-prolapse": {
+      "title": "Prolapso de órganos pélvicos",
+      "aliases": [
+        "prolapso de órganos pélvicos",
+        "prolapso",
+        "prolapso do útero",
+        "prolapso uterino",
+        "prolapso da vexiga",
+        "cistocele",
+        "rectocele",
+        "bulto na vaxina",
+        "sensación de peso",
+        "algo que baixa"
+      ],
+      "glance": "O prolapso de órganos pélvicos é cando o útero, a vexiga ou o intestino baixan cara á vaxina. É común, a miúdo leve, e hai moitas formas de controlalo.",
+      "overview": "O útero, a vexiga e o intestino mantéñense no seu sitio polos músculos do chan pélvico e os tecidos que os rodean. Se estes se debilitan ou se estiran, un ou máis órganos poden baixar e empurrar cara á vaxina. Isto chámase prolapso. É común, e moitas persoas teñen un leve sen sabelo.\n\nCando hai síntomas, adoitan incluír unha sensación de peso ou de tirón na pelve ou na vaxina, a sensación dun bulto dentro da vaxina ou que sae dela, molestias nas relacións sexuais, dificultade para baleirar por completo a vexiga ou o intestino, ganas de ouriñar a miúdo ou perdas de ouriños. Os síntomas adoitan ser peores ao final do día ou despois de estar moito tempo de pé, e mellores despois de deitarse.\n\nAs causas e os factores de risco máis comúns son o embarazo e o parto vaxinal, a caída dos estróxenos despois da menopausa, facerse maior, esforzarse durante moito tempo polo estreñimento, a tose persistente, levantar peso, o sobrepeso e unha cirurxía pélvica previa, como unha histerectomía. Algunhas persoas son máis propensas por natureza debido a un tecido conxuntivo máis laxo.",
+      "deep": "Se un prolapso non che molesta, é posible que non precises ningún tratamento. Cando si, hai varias opcións e moitas persoas o levan ben sen cirurxía.\n\nO adestramento dos músculos do chan pélvico, idealmente guiado por un fisioterapeuta de saúde pélvica, pode aliviar os síntomas e, ás veces, evitar que o prolapso empeore. Os hábitos saudables tamén axudan: manter un peso saudable, evitar o estreñimento e o esforzo, tratar unha tose de longa duración, levantar peso con coidado e non fumar. Despois da menopausa, o médico pode falar de estróxenos vaxinais para axudar aos tecidos.\n\nUn pesario é un dispositivo brando e extraíble que se coloca na vaxina para sostener os órganos. Colócao un profesional sanitario e é unha opción moi popular, tamén para quen prefire evitar ou atrasar a cirurxía. Para prolapsos máis grandes ou cando as outras opcións non funcionaron, a cirurxía pode reparar ou sostener os tecidos. O médico pode explicarche os beneficios e os riscos de cada opción, e a axeitada depende dos teus síntomas e dos teus plans, incluído se queres máis fillos.",
+      "when_to_see_doctor": "Paga a pena ver o teu médico/a de familia ou un médico se:\n\n- notas un bulto dentro da vaxina ou na súa entrada\n- tes unha sensación de peso ou de tirón na pelve\n- tes dificultade para baleirar a vexiga ou o intestino, ou perdes ouriños\n- o sexo se volveu incómodo\n- tiveches un bebé hai pouco e a sensación non mellora\n\nÉ algo corrente de preguntar, e podes pedir unha médica.",
+      "red_flags": "- Busca axuda médica sen demora se **non podes ouriñar, non podes facer de ventre ou tes dor intensa**.\n- Vai ao médico sen demora se un bulto se volve **doloroso, con úlceras, con sangrado, ou se ve escuro ou descolorido**, ou se tes **sangrado ou fluxo raros**."
+    },
+    "pelvic-ultrasound": {
+      "title": "Ecografía pélvica",
+      "aliases": [
+        "ecografía pélvica",
+        "ecografía transvaxinal",
+        "ecografía interna",
+        "eco vaxinal",
+        "eco do útero",
+        "eco dos ovarios",
+        "ecografía ximecolóxica"
+      ],
+      "glance": "A ecografía pélvica usa ondas de son para facer unha imaxe do útero e dos ovarios. Para a maioría das persoas non doe e non usa radiación.",
+      "overview": "Unha ecografía usa ondas de son de alta frecuencia, demasiado agudas para oírse, para formar unha imaxe en directo nunha pantalla. A ecografía pélvica mira o útero, os ovarios e a zona que os rodea. Como usa son en vez de raios X, non hai radiación.\n\nUn médico pode suxerila para estudar regras abundantes ou dolorosas, sangrado entre regras, dor pélvica ou un bulto. Pode mostrar miomas, quistes nos ovarios, o revestimento do útero e o aspecto típico dos ovarios en afeccións como a síndrome do ovario poliquístico. Tamén se usa cando tentas quedar embarazada e, no comezo do embarazo, para comprobar onde está medrando.\n\nHai dúas formas habituais de facela. Na ecografía abdominal, esténdese xel na parte baixa do ventre e pásase por riba da pel unha sonda lisa; pode que che pidan beber auga antes para ter a vexiga chea, o que fai a imaxe máis clara. Na ecografía transvaxinal, tamén chamada ecografía interna, introdúcese un pouco na vaxina unha sonda fina cuberta cunha funda protectora limpa e lubricante, normalmente coa vexiga baleira. Dá unha vista máis próxima e nítida do útero e dos ovarios. Pode que che fagan unha das dúas ou as dúas.",
+      "deep": "Para unha ecografía transvaxinal normalmente te desvistes da cintura para abaixo detrás dun biombo e deitas nunha camilla cunha sábana para cubrirte. A sonda ten máis ou menos o groso dun dedo ou un pouco máis. Moitas persoas senten algo de presión ou unha molestia leve, e algunhas séntenna incómoda; non debería doer de forma aguda. Toda a cita dura entre 10 e 45 minutos. Se tes alerxia ao látex, dío, porque se pode usar outra funda.\n\nTi tes o control. Podes pedir unha persoa acompañante durante a exploración, alguén que coñezas ou un membro do persoal, e podes pedir que a ecografía a faga unha muller se o prefires. Podes pedir que che expliquen cada paso antes de facelo. Podes dicir que paren en calquera momento e a ecografía deterase. Isto é especialmente importante se tes vaxinismo, dor nas relacións sexuais, experiencias traumáticas pasadas ou simplemente te sentes ansiosa. Algunhas persoas poden introducir a sonda elas mesmas se así lles resulta máis fácil, e está ben pedilo. Normalmente non se fan ecografías durante un sangrado abundante a non ser que o médico o pida, pero non pasa nada por ir durante a regra se non podes cambiar a cita.\n\nÉ posible que a persoa que fai a ecografía non che poida dar unha explicación completa no momento. Adoita ser un especialista quen mira as imaxes, e os resultados van ao médico que pediu a proba. Atopar un quiste ou un mioma é moi común e non significa necesariamente que algo vaia mal nin que precise tratamento. A ecografía é unha peza do crebacabezas, e o teu médico xuntarao cos teus síntomas e con outras probas.",
+      "when_to_see_doctor": "Paga a pena falar cun médico ou co teu médico/a de familia se:\n\n- tes regras moi abundantes, moi dolorosas ou que cambiaron de forma notable\n- sangras entre regras, despois das relacións sexuais ou despois da menopausa\n- tes dor pélvica continua ou dor nas relacións sexuais\n- notas un bulto ou un inchazo na parte baixa do ventre\n- levas tempo tentando quedar embarazada sen conseguilo\n- che preocupa facer unha ecografía e queres falar das túas opcións",
+      "red_flags": "- Busca axuda médica **urxente**, ou chama ao **{{emergency}}** / vai a urxencias do hospital, se tes **dor pélvica ou na parte baixa do ventre súbita e intensa**, sobre todo con **desmaio, mareo ou dor na punta do ombro**, ou se podes estar embarazada e tes **dor ou sangrado nun só lado**. Poden ser signos dun embarazo ectópico ou dun quiste roto ou torcido, e hai que velos axiña."
     },
     "perimenopause": {
       "title": "Perimenopausa",
@@ -1782,6 +1978,24 @@
       "when_to_see_doctor": "- Se un test dá positivo, contacta cunha **matroa ou co teu médico/a de familia** para empezar cedo os coidados do embarazo (prenatais).\n- Se a regra se atrasa e os tests dan negativo pero os síntomas continúan, paga a pena consultar co teu médico/a de familia para ver que máis pode estar a pasar.",
       "red_flags": null
     },
+    "sleep-and-your-cycle": {
+      "title": "O sono e o teu ciclo",
+      "aliases": [
+        "sono",
+        "durmir mal",
+        "insomnio",
+        "non podo durmir",
+        "sono e regra",
+        "insomnio da regra",
+        "suores nocturnos e sono",
+        "cansazo antes da regra"
+      ],
+      "glance": "O teu sono pode cambiar co ciclo e coa etapa da vida. Os hábitos pequenos e constantes adoitan axudar, e se durmir mal dura, paga a pena falar co médico.",
+      "overview": "Moitas persoas notan que durmen de forma diferente en certos momentos do mes. Nos días antes da regra, algunhas teñen máis dificultade para durmirse, espértanse máis veces ou séntense cansas de máis durante o día. A dor, os calambres e un fluxo abundante tamén poden interromper o descanso da noite durante a regra. Estes cambios adoitan estar ligados á forma en que as hormonas suben e baixan ao longo do ciclo, e normalmente aliviánse cando a regra xa está en marcha.\n\nAs etapas da vida tamén importan. Na perimenopausa, os anos previos á menopausa, os fogachos e os suores nocturnos poden espertarte, e os cambios de ánimo ou a preocupación poden facer máis difícil volver durmirse. O embarazo e os meses despois do parto traen as súas propias noites rotas. Se o teu sono cambiou e non sabes por que, anotalo xunto co teu ciclo nun diario pode amosarche un patrón.\n\nDurmir mal non é só cansazo. Pode facer que o ánimo, a concentración, a dor e o estrés sexan máis difíciles de levar, e á súa vez o ánimo baixo ou a ansiedade poden empeorar o sono. Coidar o teu sono é unha parte real de coidar a túa saúde.",
+      "deep": "Algúns hábitos poden axudar ao teu corpo a acougar. Deitarte e levantarte máis ou menos á mesma hora, mesmo os días de descanso, axuda ao teu reloxo corporal. Unha rutina para desconectar, como un baño morno, estiramentos suaves ou ler en calma, indícalle ao corpo que o día remata. Un cuarto escuro, tranquilo e fresco adoita ser o mellor para durmir, e isto pode axudar sobre todo se tes suores nocturnos, por exemplo con roupa de cama lixeira e transpirable.\n\nTamén pode axudar reducir a cafeína pola tarde e pola noite, evitar comidas copiosas e alcol preto da hora de deitarse, e manter as pantallas fóra da última hora antes de durmir. O movemento regular durante o día e algo de luz natural tamén favorecen un mellor sono. Se levas moito tempo espertas na cama, levantarte e facer algo tranquilo ata que teñas sono pode ser mellor que mirar o reloxo.\n\nSe os teus problemas de sono parecen ligados ao ciclo, a un patrón de fogachos ou a preocupacións que non podes soltar, un médico pode repasar contigo as opcións. Pode preguntarche polo ciclo, a dor, o ánimo e a rutina diaria, e suxerirche enfoques que che veñan ben.",
+      "when_to_see_doctor": "Paga a pena falar cun médico ou co teu médico/a de familia se:\n\n- os problemas para durmir duran semanas ou meses, ou volven unha e outra vez\n- afectan ao teu ánimo, ao teu traballo, á túa seguridade (por exemplo, somnolencia ao conducir) ou á túa vida diaria\n- os suores nocturnos ou os fogachos te espertan con regularidade\n- o ánimo ou a dor premenstruais moi fortes che estragan o sono\n- roncas moito, espértaste sen aire ou te sentes esgotada mesmo despois dunha noite completa\n- tamén te sentes moi baixa de ánimo ou ansiosa",
+      "red_flags": "- Busca axuda urxente se durmir mal vén con **pensamentos de facerte dano ou de acabar coa túa vida**: chama ao **{{emergency}}** ou a unha liña de atención en crise agora mesmo.\n- Vai ao médico sen demora se tes **suores nocturnos que empapan a cama con perda de peso sen explicación, febre ou un bulto novo**, porque hai que revisalos."
+    },
     "sleep-with-a-newborn": {
       "title": "O sono cun recén nacido",
       "aliases": [
@@ -1847,6 +2061,24 @@
       "deep": null,
       "when_to_see_doctor": "- Contacta coa **policía** para denunciar o acoso, e cunha liña de axuda contra a violencia ou o acoso para recibir apoio e consello (en Italia, o **1522** atende a violencia **e** o acoso).\n- Gardar probas e facer un plan de seguridade, coa axuda dun servizo especializado, poden marcar unha diferenza real.",
       "red_flags": "- Se te sentes en **perigo inmediato**, contacta agora cos servizos de emerxencia: o **112** na UE (incluída Italia), o **999** no Reino Unido e o **911** nos Estados Unidos e no Canadá.\n- En Italia, o **1522** (gratuíto, as 24 horas do día, anónimo e multilingüe) pode axudarte por teléfono ou por chat."
+    },
+    "sti-testing": {
+      "title": "Probas de ITS",
+      "aliases": [
+        "proba de ITS",
+        "proba de ETS",
+        "cribado de ITS",
+        "revisión de saúde sexual",
+        "proba da clamidia",
+        "proba do VIH",
+        "kit de ITS para a casa",
+        "clínica de saúde sexual"
+      ],
+      "glance": "As probas de ITS son unha revisión rápida e confidencial: ouriños, un hisopo ou sangue. Moitas infeccións non dan síntomas, así que facer a proba é a única forma de saber.",
+      "overview": "As infeccións de transmisión sexual (ITS) son comúns e moitas non causan ningún síntoma. Podes ter unha e sentirte perfectamente ben, e podes transmitila sen sabelo. Facer a proba é a única forma de estar segura, e a maioría das ITS son fáciles de tratar ou controlar unha vez detectadas.\n\nFacerse a proba é unha parte sensata e rutineira de coidar a túa saúde, non un xuízo. Paga a pena consideralo se tes unha parella nova, máis dunha parella, unha parella que estivo con outra persoa, un preservativo que se rompeu ou que non se usou, ou calquera síntoma como un fluxo raro, dor ao ouriñar, comezón, feridas, bultos, erupcións ou sangrado despois das relacións sexuais. Moitos servizos suxiren unha revisión regular se tes menos de 25 anos e es sexualmente activa, ou cando cambias de parella. Algunhas persoas tamén se fan a proba antes de deixar os preservativos cunha parella estable.\n\nAs probas son sinxelas. Segundo a infección, podes dar unha mostra de ouriños, tomar un hisopo ti mesma ou que o tome unha enfermeira (da vaxina, da gorxa ou do ano), ou que che extraian unha pequena mostra de sangue. Non todas as probas son necesarias para todas as persoas. O profesional preguntarache polo tipo de sexo que tiveches para escoller as axeitadas. Pregúntallo a todo o mundo, sexa cal for o seu xénero ou a súa sexualidade, e non hai por que sentir vergoña.",
+      "deep": "O momento importa. Despois de contraer unha infección, hai un intervalo, chamado período de xanela, antes de que unha proba a poida detectar con fiabilidade. Para algunhas infeccións son un par de semanas; para outras, incluídos o VIH e a sífilis, pode ser máis longo, ata varias semanas ou arredor de tres meses para o resultado máis fiable. Se te fas a proba pouco despois do sexo, unha clínica pode dicirche que probas son útiles agora e se hai que repetir algunha máis tarde. Se estás preocupada despois dun risco recente, sobre todo polo VIH, pregunta nunha clínica polo medicamento preventivo de urxencia, que hai que empezar poucas horas despois do risco, normalmente nas primeiras 72 horas. Ata que te revisen e, se é preciso, te traten, usa preservativos ou láminas finas de látex para o sexo oral (dental dams).\n\nAs clínicas de saúde sexual adoitan ser gratuítas ou de baixo custo, segundo o país, e son confidenciais. En moitos lugares non precisas derivación nin cita, non tes que dar o teu nome real e a túa visita non se comparte co teu médico de familia a non ser que ti o pidas. A miúdo podes pedir que te atenda unha muller ou un home. O teu médico habitual tamén che pode facer as probas. Moitas zonas ofrecen kits para a casa que pides, recolles unha mostra e envías a un laboratorio, con resultados por mensaxe, teléfono ou en liña. Son cómodos e privados, aínda que non sempre hai kits para todas as infeccións, así que mira o que cobren e segue ben as instrucións para que a mostra sexa válida.\n\nSe unha proba mostra unha infección, o tratamento depende de cal sexa. Moitas curanse cun curso curto de antibióticos; outras, como o herpes e o VIH, controlanse con medicamentos que manteñen os síntomas e o virus baixo control. É importante avisar ás parellas recentes para que tamén se fagan a proba, e evitar o sexo ata que ti e as túas parellas rematedes o tratamento. Se esa conversa che resulta difícil, unha clínica a miúdo pode contactar coas parellas por ti sen dar o teu nome. O cribado do colo do útero é unha revisión á parte e non detecta outras ITS.",
+      "when_to_see_doctor": "Pensa en ir a unha clínica de saúde sexual ou ao médico se:\n\n- tes algún síntoma, como un fluxo raro, dor ao ouriñar, comezón, feridas, ampolas, verrugas ou unha erupción\n- tes sangrado entre regras ou despois das relacións sexuais\n- unha parella che di que ten unha ITS, ou pensas que puideches estar exposta\n- tiveches sexo sen protección, un preservativo roto ou sexo cunha parella nova\n- estás embarazada ou planeas un embarazo e non te fixeches a proba\n- sufriches unha agresión sexual, teñas ou non síntomas; hai servizos para axudarche ao teu ritmo e sen xulgarte",
+      "red_flags": "- Busca axuda médica **urxente**, ou chama ao **{{emergency}}** / vai a urxencias do hospital, se tes **dor intensa na parte baixa do ventre con febre**, **sangrado moi abundante ou raro** ou **dor intensa e súbita ou inchazo nos xenitais**. As infeccións do útero e das trompas sen tratar poden causar danos duradeiros, así que non esperes.\n- Se puideches estar exposta ao **VIH** nos últimos días, por exemplo por sexo sen protección ou unha agresión sexual, contacta **de inmediato** cun servizo de urxencias ou de saúde sexual, porque o medicamento preventivo funciona mellor canto antes se empeza."
     },
     "stillbirth": {
       "title": "Morte fetal",
@@ -2058,6 +2290,24 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "urinary-incontinence": {
+      "title": "Incontinencia urinaria",
+      "aliases": [
+        "incontinencia urinaria",
+        "perdas de ouriños",
+        "perder ouriños",
+        "incontinencia de esforzo",
+        "incontinencia de urxencia",
+        "vexiga hiperactiva",
+        "perder ouriños ao toser ou ao estarnudar",
+        "mexarse"
+      ],
+      "glance": "A incontinencia urinaria é perder ouriños sen querer. É moi común, sobre todo despois do embarazo e arredor da menopausa, e ten tratamento.",
+      "overview": "Perder ouriños é algo co que moitas mulleres viven en silencio, pero é común e non hai por que sentir vergoña. Pode ir desde unhas gotas ao toser ata unhas ganas súbitas e urxentes de ir ao baño que non podes aguantar.\n\nOs dous tipos máis comúns son a incontinencia de esforzo, na que se perden ouriños cando aumenta a presión sobre a vexiga, por exemplo ao toser, estarnudar, rir, levantar peso ou facer exercicio, e a incontinencia de urxencia, na que sentes unhas ganas súbitas e fortes de ouriñar e non sempre chegas ao baño a tempo. Algunhas persoas teñen unha mestura das dúas.\n\nO embarazo e o parto vaxinal poden debilitar os músculos do chan pélvico que sosteñen a vexiga, e a caída dos estróxenos arredor da menopausa pode facer os tecidos máis finos e a vexiga máis irritable. O sobrepeso, o estreñimento de longa duración, a tose persistente e os antecedentes familiares tamén poden influír. Perder ouriños é común, pero non é simplemente algo inevitable da idade nin da maternidade.",
+      "deep": "O tratamento adoita comezar con pasos sinxelos, sen cirurxía, e a miúdo fan unha diferenza real. O adestramento dos músculos do chan pélvico, feito con regularidade e correctamente, é o principal para as perdas de esforzo. Un fisioterapeuta de saúde pélvica pode comprobar que estás contraendo os músculos correctos. O adestramento da vexiga, que consiste en ir alongando pouco a pouco o tempo entre visitas ao baño, axuda coa urxencia.\n\nEntre os hábitos do día a día que poden axudar están manter un peso saudable, reducir a cafeína e o alcol se empeoran a urxencia, non beber demasiado pouco (os ouriños moi concentrados poden irritar a vexiga), tratar o estreñimento e non ir ao baño «por se acaso» con demasiada frecuencia, porque iso pode ensinar á vexiga a sentirse chea cedo. As compresas absorbentes poden ser un apoio útil mentres traballas niso.\n\nSe isto non chega, o médico pode falar de medicamentos, de estróxenos vaxinais despois da menopausa, ou de procedementos e cirurxía para a incontinencia de esforzo ou de urxencia. O médico adoita pedirche que leves un breve diario do que bebes e de cando ouriñas, o que axuda a descubrir o tipo.",
+      "when_to_see_doctor": "Paga a pena ver o teu médico/a de familia ou un médico se:\n\n- perdes ouriños con regularidade, ou isto afecta á túa confianza, ao exercicio, ao sono ou á túa vida social\n- tes a miúdo ganas urxentes de ouriñar ou ouriñas con moita frecuencia\n- perdiches ouriños despois de ter un bebé e non melloraron\n- sentes que non podes baleirar a vexiga por completo\n- os exercicios do chan pélvico non axudaron\n\nÉ algo moi corrente de comentar, e o tratamento adoita ser eficaz.",
+      "red_flags": "- Vai ao médico sen demora se as perdas veñen con **dor ou ardor ao ouriñar, sangue nos ouriños, febre ou unha incapacidade nova para ouriñar**.\n- Busca axuda médica urxente se tes **durmenza entre as pernas ou arredor do ano, perda nova do control da vexiga ou do intestino, ou dor de costas con debilidade nas pernas**."
+    },
     "vaginal-dryness": {
       "title": "Secura vaxinal",
       "aliases": [
@@ -2120,6 +2370,21 @@
       "deep": "Non hai unha solución única, e moitas persoas usan unha combinación de enfoques. O médico preguntarache polos síntomas e pode comprobar se hai infeccións ou afeccións da pel que poidan causar unha dor semellante. A atención adoita implicar a máis dun tipo de especialista.\n\nEntre o que pode comentar un médico están medicamentos que calman a dor nerviosa ou adormecen a zona, a fisioterapia do chan pélvico, dilatadores vaxinais con forma de tampón para aliviar a molestia e terapias psicolóxicas como a TCC ou a terapia psicosexual, que axudan co estrés de vivir con dor. A cirurxía úsase poucas veces e só se outras opcións non axudaron.\n\nAlgúns hábitos cotiáns poden axudar a evitar a irritación: escoller roupa interior suave e transpirable, evitar xabóns e produtos perfumados, evitar as duchas vaxinais (lavar por dentro da vaxina), evitar baños moi quentes e facer pausas se pasas moito tempo sentada. Anotar o que fai que a dor mellore ou empeore pode axudar ao teu médico.",
       "when_to_see_doctor": "Paga a pena consultar co teu médico/a de familia ou cun médico se:\n\n- tes dor, ardor ou molestia na vulva que non desaparece ou segue volvendo\n- fai incómodo usar tampóns, ter relacións sexuais, ir en bicicleta ou estar sentada\n- está afectando ao teu sono, ao teu ánimo ou ás túas relacións\n\nPodes pedir unha médica ou que te acompañe alguén. Se a primeira cita non te deixa coa sensación de ter sido escoitada, está ben pedir outra opinión ou unha derivación a un especialista.",
       "red_flags": "- Vai ao médico axiña se a dor na vulva vén con **febre, feridas novas, ampolas, un bulto, sangrado pouco habitual** ou fluxo, ou se a zona se ve de súpeto vermella e inchada, porque poden apuntar a algo que precisa un tratamento diferente."
+    },
+    "womb-cancer": {
+      "title": "Cancro de útero (endometrio)",
+      "aliases": [
+        "cancro de útero",
+        "cancro de endometrio",
+        "cancro uterino",
+        "sangrado despois da menopausa",
+        "sangrado posmenopáusico"
+      ],
+      "glance": "O cancro de útero adoita mostrarse cedo como un sangrado raro. Calquera sangrado despois da menopausa hai que revisalo, e a miúdo é outra cousa.",
+      "overview": "O cancro de útero, tamén chamado cancro de endometrio, comeza no revestimento do útero. É máis común despois da menopausa, pero tamén pode afectar a mulleres que aínda non a pasaron. A boa noticia é que adoita causar síntomas evidentes cedo, e por iso a miúdo se detecta nunha fase temperá.\n\nO signo principal é un sangrado ou unhas manchas de sangue pola vaxina despois da menopausa, aínda que sexa pouco e aínda que só pase unha vez. Antes da menopausa, os signos poden ser sangrado entre regras, regras máis abundantes do habitual para ti ou un cambio no fluxo vaxinal. Con menos frecuencia hai dor na parte baixa do ventre ou na pelve, dor nas relacións sexuais ou un bulto na pelve.\n\nEstes síntomas son moi comúns e normalmente teñen outras causas, como o adelgazamento do revestimento vaxinal despois da menopausa, pólipos, miomas ou cambios hormonais. Aínda así hai que revisalos, porque é a única forma de saber.",
+      "deep": "O revestimento do útero está influído polos estróxenos. Todo o que leve a niveis de estróxenos máis altos co paso do tempo pode aumentar o risco, incluídos o sobrepeso, non ter tido nunca un fillo, unha menopausa tardía, a síndrome do ovario poliquístico e algúns tipos de terapia hormonal. Outros factores son a diabetes, antecedentes familiares de cancro de útero, de ovario ou de intestino, unha afección herdada chamada síndrome de Lynch e algúns tratamentos pasados como a radioterapia pélvica ou o tamoxifeno. Unha histerectomía que extirpe o útero elimina o risco.\n\nPara estudar os síntomas, un médico pode pedir unha ecografía da pelve e tomar unha pequena mostra do revestimento do útero para miralo ao microscopio. Isto adoita facerse de forma ambulatoria. Non hai cribado de rutina do cancro de útero en persoas sen síntomas, e o cribado do colo do útero non o comproba.",
+      "when_to_see_doctor": "Vai ao médico ou ao teu médico/a de familia se:\n\n- tes calquera sangrado ou manchas de sangue despois da menopausa\n- sangras entre regras, ou as túas regras se volven máis abundantes do que é normal para ti, sobre todo se tes máis de 40 anos ou factores de risco\n- che cambia o fluxo vaxinal e o cambio persiste\n- tes dor pélvica continua ou dor nas relacións sexuais que é nova\n\nSe tomas terapia hormonal e tes un sangrado inesperado, menciónao tamén.",
+      "red_flags": "- **O sangrado despois da menopausa, por pouco ou breve que sexa, hai que revisalo en canto consigas unha cita.** Non esperes a ver se volve.\n- Busca axuda urxente se tes un sangrado abundante que empapa as compresas rapidamente, ou un sangrado con mareo ou desmaio."
     }
   },
   "categories": {

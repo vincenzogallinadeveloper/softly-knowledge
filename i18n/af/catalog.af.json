@@ -103,6 +103,25 @@
       "when_to_see_doctor": "- Kontak 'n **vroedvrou of huisdokter sodra jy uitvind dat jy swanger is**, sodat jou sorg vroeg kan begin, verkieslik betyds vir daardie eerste afspraak voor ongeveer 10 tot 12 weke.\n- Probeer om **al** jou voorgeboorte-afsprake na te kom, selfs as jy heeltemal gesond voel: verskeie ondersoeke is ontwerp om stil probleme vroeg op te spoor.",
       "red_flags": null
     },
+    "anxiety-and-depression": {
+      "title": "Angs en depressie",
+      "aliases": [
+        "angs",
+        "depressie",
+        "lae gemoed",
+        "neerslagtig voel",
+        "paniek",
+        "gedurige bekommernis",
+        "geestesgesondheid",
+        "hartseer voor maandstonde",
+        "hormone en gemoed"
+      ],
+      "glance": "Angs en depressie kom algemeen voor, is werklik en is behandelbaar. Hormoonveranderinge kan 'n rol speel, en om hulp te vra is 'n sterk stap.",
+      "overview": "Angs is meer as die gewone senuweeagtigheid wat almal voel. Dit kan beteken bekommernis wat moeilik is om af te skakel, gespanne, rusteloos of op die kantlyn voel, 'n jaende hart, slaapprobleme, en moeite om te konsentreer. Depressie is meer as 'n slegte dag. Dit kan beteken 'n lae of leë gemoed wat weke duur, belangstelling verloor in dinge wat jy gewoonlik geniet, moeg, hopeloos of skuldig voel, en veranderinge in slaap of eetlus. Die twee kom dikwels saam voor.\n\nHormone en lewensfases kan by sommige mense 'n rol speel. Gemoed kan in die dae voor 'n maandstonde daal, en by 'n paar mense is daardie veranderinge erg, soos by PMDS. Swangerskap en die maande ná die geboorte is 'n tyd waarin angs en depressie algemeen voorkom. Perimenopouse, die jare voor maandstondes stop, kan ook lae gemoed, angs en swakker slaap bring. Hormone is net een stukkie, saam met stres, vorige ervarings, gesondheid, verhoudings en familiegeskiedenis, en niks hiervan is 'n teken van swakheid nie.\n\nJy hoef nie alleen klaar te kom nie. Om jou gemoed saam met jou siklus by te hou kan jou en 'n dokter help om te sien of jou lae dae 'n patroon volg.",
+      "deep": "Ondersteuning werk, en daar is verskeie roetes. Praatterapieë, soos kognitiewe gedragsterapie, help baie mense om angstige of neerslagtige gedagtes te verstaan en te verskuif. Om met iemand te praat wat jy vertrou, by 'n portuurondersteuningsgroep aan te sluit, buite te wees, jou liggaam te beweeg op maniere wat jy geniet, gereelde slaap te hou en gereeld te eet, kan almal ook help. Vir sommige mense kan 'n dokter medikasie as deel van 'n plan bespreek. Dit is 'n gesprek om met 'n dokter te voer, wat die keuses kan verduidelik en wat by jou pas.\n\nOm hulp te vra kan moeilik voel. Jy kan met iets eenvoudigs begin soos: “Ek het vir 'n paar weke nie soos myself gevoel nie, en ek wil daaroor praat.” Dit kan help om neer te skryf hoe jy gevoel het, hoe lank, en hoe dit slaap, werk en verhoudings raak. Jy kan iemand saambring. As die eerste gesprek nie reg voel nie, is dit reg om weer te probeer of vir 'n ander persoon te vra.\n\nAs iemand vir wie jy lief is sukkel, is dit 'n goeie plek om te begin om sonder oordeel te luister en hulle saggies aan te moedig om 'n dokter te sien.",
+      "when_to_see_doctor": "Dit is die moeite werd om met 'n dokter, huisdokter óf vroedvrou te praat as:\n\n- lae gemoed, bekommernis óf vrees langer as 'n paar weke duur\n- dit in die pad staan van werk, studie, verhoudings óf om na jouself om te sien\n- jou gemoed skerp verander voor elke maandstonde\n- jy neerslagtig óf angstig voel tydens swangerskap óf ná die geboorte van 'n baba\n- jy alkohol óf ander middels gebruik om te kan hanteer\n- jy nie seker is óf wat jy voel “genoeg” is om daaroor te vra nie. Dit is.",
+      "red_flags": "- As jy **gedagtes het om jou lewe te beëindig of jouself seer te maak**, of voel dat ander beter af sou wees sonder jou, kry hulp **nou dadelik**: bel **{{emergency}}**, gaan na die naaste noodafdeling, of kontak 'n krisishulplyn. As jy kan, sê dit vir iemand naby jou sodat jy nie alleen is nie.\n- As jy **gedagtes het om jou baba seer te maak**, of jy dinge hoor of sien wat ander nie doen nie, of baie verward of van die werklikheid afgesny voel, soek dadelik dringende mediese hulp."
+    },
     "baby-blues": {
       "title": "Die baba-blues",
       "aliases": [
@@ -591,6 +610,26 @@
       "when_to_see_doctor": "- Soek gou mediese advies as jy dink jy is gedwelm, selfs al voel jy beter.\n- Vra so vroeg as moontlik oor 'n urine- óf bloedtoets, en oor sorg as jy dalk seksueel aangerand kan wees.\n- Gaan na 'n dokter óf verpleegkundige as jy geheueleemtes het en bekommerd voel oor wat gebeur het, óf oor beserings, infeksie óf swangerskap.",
       "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Om baie slaperig te wees, nie wakker gemaak te kan word nie, of stadige of moeilike asemhaling het noodhulp nodig.\n- Stuiptrekkings, borspyn of 'n baie vinnige hartklop.\n- 'n Vriendin wat flou word of nie kan loop nie, moet nooit alleen gelaat word nie.\n- Jy dink jy is dalk aangerand terwyl jy gedwelm was."
     },
+    "eating-disorders": {
+      "title": "Eetversteurings",
+      "aliases": [
+        "eetversteurings",
+        "anoreksie",
+        "boelimie",
+        "vreetbuie",
+        "ARFID",
+        "ontwrigte eetgewoontes",
+        "kos beperk",
+        "uitsuiwering",
+        "eetprobleme",
+        "maandstondes verloor omdat ek nie genoeg eet nie"
+      ],
+      "glance": "Eetversteurings is ernstige maar behandelbare geestesgesondheidstoestande, nie 'n keuse nie en nie 'n fase nie. Herstel kan gebeur, en hulp bestaan.",
+      "overview": "'n Eetversteuring is 'n geestesgesondheidstoestand waarin jou verhouding met kos, eet en jou liggaam pynlik en moeilik om te beheer word. Dit kan enigiemand raak, van enige ouderdom, geslag, lyfsbou of agtergrond. Dit gaan nie oor ydelheid nie, en dit is nooit iemand se skuld nie.\n\nDaar is verskeie soorte. By anoreksie eet 'n persoon baie minder as wat hul liggaam nodig het, dikwels met 'n sterk vrees om gewig op te tel. By boelimie is daar siklusse van baie eet en dan probeer om dit ongedaan te maak, byvoorbeeld deur jouself te laat opgooi, lakseermiddels te gebruik, of te veel te oefen. By vreetbui-eetversteuring eet 'n persoon herhaaldelik groot hoeveelhede, en voel dikwels daarna buite beheer en skaam. ARFID, vermydende beperkende kosinnamingsversteuring, beteken om 'n baie beperkte reeks of hoeveelheid kos te eet weens dinge soos tekstuur, vrees vir verstikking of gebrek aan belangstelling, en nie weens liggaamsbeeld nie. Daar is ander patrone wat nie netjies by enige een naam inpas nie, en hulle is net so werklik.\n\nTekens kan insluit om maaltye oor te slaan of te vermy om saam met ander te eet, sterk bekommernis oor liggaamsvorm, gedurige liggaamskontrole, in die geheim eet, kort ná eet badkamer toe gaan, groot gemoedsveranderinge, koud of moeg voel, en van vriende wegtrek. Nie almal toon elke teken nie, en baie mense lyk van buite gesond.",
+      "deep": "Wanneer die liggaam nie genoeg brandstof kry nie, beskerm dit homself deur dinge te vertraag waarsonder dit kan klaarkom, insluitend maandstondes. Maandstondes kan onreëlmatig word of heeltemal stop. Dit is die liggaam se reaksie op lae energiebeskikbaarheid, en dit maak saak omdat dieselfde lae estrogeen wat maandstondes stop ook bene mettertyd kan verswak. Uitgebliewe maandstondes is dus die moeite werd om ernstig op te neem, selfs al voel jy goed. Maandstondes keer gewoonlik terug soos die liggaam weer gevoed word, hoewel dit tyd kan neem.\n\nHerstel is moontlik, en hoe vroeër iemand ondersteuning kry, hoe beter is die vooruitsigte gewoonlik. Behandeling is gewoonlik praatterapie by spesialiste, dikwels saam met ondersteuning van 'n dokter en soms 'n dieetkundige, en familie of vriende kan deel daarvan wees. Baie mense herstel ten volle.\n\nAs jy oor jouself bekommerd is, kan jy begin deur een persoon wat jy vertrou te vertel, of vir 'n dokter te sê: “Ek sukkel met kos en ek wil hulp hê.” Jy hoef nie “siek genoeg” te wees om te vra nie. As jy oor iemand anders bekommerd is, kies 'n kalm, private oomblik, sê met sorg eerder as blaam wat jy opgemerk het, vermy kommentaar oor hul liggaam of wat hulle eet, en luister. Moedig hulle aan om 'n dokter te sien, en bly saggies jou ondersteuning aanbied.",
+      "when_to_see_doctor": "Dit is die moeite werd om met 'n dokter of huisdokter te praat as:\n\n- kos, eet of jou liggaamsvorm 'n groot deel van jou denke inneem, of nood veroorsaak\n- jy beperk, vreetbuie het, jouself uitsuiwer of te veel oefen om te beheer hoe jy voel of lyk\n- jou maandstondes onreëlmatig geword het of gestop het\n- jy die meeste van die tyd swak, duiselig, koud of baie moeg voel\n- jy oor iemand naby jou bekommerd is en wil weet hoe om te help",
+      "red_flags": "- Kry **dringende mediese hulp** (bel **{{emergency}}** óf gaan na die noodafdeling) as jy óf iemand vir wie jy omgee **floute kry, borspyn het, 'n baie stadige, vinnige óf onreëlmatige hartklop** het, asemhalingsprobleme het, óf verward is óf nie kan staan nie.\n- As daar **gedagtes is om jou lewe te beëindig óf jouself seer te maak**, kry hulp **nou dadelik**: bel **{{emergency}}** óf kontak 'n krisishulplyn, en bly nie alleen nie."
+    },
     "economic-abuse": {
       "title": "Ekonomiese mishandeling",
       "aliases": [
@@ -975,6 +1014,63 @@
       "when_to_see_doctor": "Gaan na 'n huisdokter as:\n\n- swaar maandstondes jou alledaagse lewe raak\n- jy vir baie ure swaar bloei, of jou maandstondes lank duur\n- jy ook erge menstruasiepyn het, of pyn tydens seks, wanneer jy piepie of wanneer jy 'n stoelgang het\n- jy tussen maandstondes of ná seks bloei\n- jy dikwels moeg of kortasem voel (dit kan 'n teken van 'n lae ystervlak wees)\n\n'n Huisdokter kan na 'n oorsaak soek en met jou deurpraat wat kan help.",
       "red_flags": "- Kry **dringend** mediese hulp (kontak 'n dokter of 'n **na-uurse diens**, of bel **{{emergency}}** / gaan na die hospitaal se noodafdeling as dit ernstig is) as jy **so swaar bloei dat jy elke uur 'n maandverband of meer heeltemal deurweek, 'n paar uur agtereenvolgens**, of as jy **voel jy gaan flou word, duiselig voel of kortasem is**. Dit kan tekens wees dat jy te veel bloed verloor."
     },
+    "high-prolactin": {
+      "title": "Hoë prolaktien (hiperprolaktinemie)",
+      "aliases": [
+        "hoë prolaktien",
+        "hiperprolaktinemie",
+        "verhoogde prolaktien",
+        "prolaktinoom",
+        "melk uit borste terwyl jy nie borsvoed nie",
+        "galaktoree"
+      ],
+      "glance": "Prolaktien is die hormoon agter borsmelk. Hoër vlakke buite swangerskap kan jou maandstondes ontwrig, en dit is gewoonlik behandelbaar.",
+      "overview": "Prolaktien word deur die pituïtêre klier gemaak, 'n klein klier aan die onderkant van die brein. Vlakke styg natuurlik tydens swangerskap en terwyl jy borsvoed. Dit kan ook vir 'n kort tydjie styg met stres, oefening, slaap of tepelstimulasie. Hoë vlakke op ander tye word hiperprolaktinemie genoem.\n\nTe veel prolaktien kan inmeng met die hormone wat ovulasie aan die gang sit. By vroue wys dit dikwels as onreëlmatige of uitblywende maandstondes, probleme om swanger te raak, laer seksdrang of vaginale droogheid. Sommige mense merk ook melkerige vloeistof wat uit die borste lek wanneer hulle nie swanger is of borsvoed nie, wat galaktoree genoem word. Ander het glad nie simptome nie en dit word toevallig gevind.\n\nAs die oorsaak 'n groter gewas in die pituïtêre klier is, kan jy ook hoofpyn of veranderinge in jou sig kry.",
+      "deep": "Daar is verskeie moontlike oorsake. Swangerskap is die eerste ding om uit te sluit. Ander sluit in medisyne, soos sommige wat vir geestesgesondheid, naarheid, hoë bloeddruk of pyn gebruik word, 'n onderaktiewe skildklier, nier- of leweprobleme, en 'n klein, nie-kankeragtige gewas op die pituïtêre klier genaamd 'n prolaktinoom. Soms word geen oorsaak gevind nie.\n\n'n Dokter sal gewoonlik begin met 'n bloedtoets vir prolaktien, dikwels saam met 'n swangerskapstoets en 'n skildkliernagaan. Omdat stres en onlangse oefening prolaktien kortliks kan laat styg, kan die toets herhaal word. As die vlak hoog bly sonder 'n duidelike oorsaak, kan 'n MRI-skandering van die pituïtêre klier gereël word. Moenie enige voorgeskrewe medisyne op jou eie staak nie, en praat met die voorskrywer as jy dink dit kan die oorsaak wees.\n\nBehandeling hang af van die oorsaak. As 'n medisyne verantwoordelik is, kan die voorskrywer dit hersien. 'n Onderaktiewe skildklier word afsonderlik behandel. By 'n prolaktinoom gebruik dokters dikwels 'n medisyne wat prolaktien verlaag en die gewas gewoonlik laat krimp, en chirurgie word gereserveer vir gevalle wat nie reageer nie. Baie mense sien hul maandstondes en vrugbaarheid met behandeling terugkeer. As dit jare lank onbehandeld bly, kan lae estrogeen beenstrukture beïnvloed, en dit is een rede waarom dit die moeite werd is om dit na te gaan.",
+      "when_to_see_doctor": "Sien 'n dokter of huisdokter as:\n\n- jou maandstondes onreëlmatig geword het, of gestop het, en jy nie swanger is of in menopouse is nie\n- jy melkerige vloeistof uit jou tepels lek wanneer jy nie swanger is of borsvoed nie\n- jy dit moeilik vind om swanger te raak\n- jy 'n aanhoudende hoofpyn het saam met enige van die bogenoemde tekens",
+      "red_flags": "- Kry dringende mediese hulp vir 'n **skielike, erge hoofpyn, of skielike veranderinge in sig**, veral as jy vertel is dat jy 'n gewas op die pituïtêre klier het.\n- 'n Bloederige of eensydige afskeiding uit 'n enkele tepel, of 'n nuwe borsknop, moet dadelik nagegaan word."
+    },
+    "hormone-blood-tests": {
+      "title": "Hormoon- en maandstondebloedtoetse",
+      "aliases": [
+        "hormoontoets",
+        "hormoonbloedtoets",
+        "vrugbaarheidsbloedtoets",
+        "FSH-toets",
+        "dag 21-progesteroon",
+        "AMH-toets",
+        "skildkliertoets",
+        "TSH",
+        "prolaktientoets",
+        "ferritientoets",
+        "estradioltoets",
+        "testosterontoets",
+        "eierstokreservetoets"
+      ],
+      "glance": "Bloedtoetse kan hormone en verwante merkers meet om onreëlmatige maandstondes of probleme om swanger te raak te help verklaar. Die tydsberekening in jou siklus maak dikwels saak.",
+      "overview": "Wanneer maandstondes onreëlmatig is, uitbly of baie swaar is, of swangerskap nie gebeur nie, kan 'n dokter bloedtoetse voorstel. 'n Klein monster bloed word uit 'n aar in jou arm geneem, gewoonlik by 'n kliniek of spreekkamer. Dit neem 'n minuut of twee, en uitslae kom binne 'n paar dae of langer.\n\nDie toetse wat 'n dokter kies, hang af van jou simptome. Algemene toetse is FSH en LH, die twee seinhormone van die brein wat die eierstokke aandryf; estradiol (’n vorm van estrogeen); progesteroon, wat ná ovulasie styg; prolaktien, 'n hormoon wat maandstondes kan ontwrig as dit hoog is; skildklierhormone soos TSH, omdat 'n oor- of onderaktiewe skildklier jou siklus kan verander; AMH, wat 'n growwe idee gee van hoeveel eiers oor is; testosteroon en verwante merkers, wat nagegaan word as polisistiese eierstoksindroom vermoed word; en ferritien, wat jou ystervoorraad wys as maandstondes swaar is.\n\nHormone styg en daal oor die siklus, so wanneer die bloed geneem word kan die uitslag verander. 'n Toets op die verkeerde dag kan abnormaal lyk terwyl alles reg is.",
+      "deep": "Die tydsberekening word dikwels per siklusdag gegee, met die eerste dag van 'n volle maandstonde as dag een. FSH, LH en estradiol word gewoonlik vroeg in die siklus nagegaan, in die eerste paar dae van 'n maandstonde. Progesteroon word gewoonlik ongeveer 'n week voor jou volgende maandstonde verwag nagegaan, rondom dag 21 in 'n 28-dae-siklus, om te sien of ovulasie plaasgevind het. As jou siklus korter, langer of onreëlmatig is, sal daardie dag anders wees, en 'n dokter sal vir jou sê wanneer om te gaan, soms met 'n versoek om dit te herhaal. Om jou siklus in 'n toepassing by te hou kan jou en jou dokter help om die regte dag te kies. Skildklier, prolaktien, AMH, testosteroon en ferritien is oor die algemeen minder aan die siklusdag gekoppel, hoewel jou dokter steeds 'n voorkeurtyd kan gee.\n\nMedisyne kan die uitslae verander. Hormonale voorbehoeding, insluitend die pil, kleefmiddel, ring, inplanting en sommige spiraaltjies, skakel gewoonlik die natuurlike patroon af, so verskeie van hierdie toetse kan nie behoorlik gelees word terwyl jy dit gebruik nie. Moenie op jou eie ophou met voorbehoeding om 'n toets te doen nie; vra die dokter hoe om dit te hanteer.\n\nGeen enkele hormoonuitslag is 'n diagnose nie. Uitslae word saam met jou simptome, jou ouderdom, 'n ondersoek en soms 'n ultraklank gelees. AMH help byvoorbeeld om eiervoorraad te skat, maar dit voorspel nie alleen of jy swanger sal raak nie. 'n Normale uitslag kan steeds saam met simptome bestaan wat aandag nodig het, en 'n uitslag effens buite die gewone reeks is dikwels nie 'n probleem nie. In perimenopouse kan hormoonvlakke van dag tot dag swaai, so 'n enkele toets kan dit dikwels nie bevestig nie; simptome vertel gewoonlik meer. As iets ongewoon lyk, kan jou dokter die toets herhaal of nog een byvoeg voordat enige gevolgtrekkings gemaak word.",
+      "when_to_see_doctor": "Dit is die moeite werd om 'n dokter óf huisdokter te sien, wat kan besluit watter toetse sin maak, as:\n\n- jou maandstondes onreëlmatig geword het, óf drie maande óf langer gestop het en jy nie swanger is nie\n- jy baie swaar maandstondes het, óf jy moeg, duiselig óf kortasem voel\n- jy tekens het soos oortollige gesigs- óf liggaamshaar, aknee óf dunner word van hare saam met onreëlmatige maandstondes\n- jy melkerige tepelafskeiding het terwyl jy nie borsvoed nie\n- jy al 'n jaar probeer swanger raak sonder sukses, óf ses maande as jy 35 óf ouer is\n- jy simptome het wat met die skildklier verband kan hou, soos ongewone moegheid, gewigsverandering, baie warm óf koud voel, óf hartklop wat jaag\n- jy onder 40 is en jou maandstondes stop óf jy warmwordings het",
+      "red_flags": "- 'n Hormoontoets is nooit die regte roete vir 'n noodgeval nie. Kry **dringende** hulp, of bel **{{emergency}}**, as jy **baie swaar bloeding het wat 'n verband elke uur vir 'n paar ure deurweek**, **erge onderbuikpyn** of **floutes** het, of as jy dalk swanger is en **pyn of bloeding aan een kant** het."
+    },
+    "hormone-therapy-menopause": {
+      "title": "Hormoonterapie vir menopouse (HVT)",
+      "aliases": [
+        "HVT",
+        "HRT",
+        "hormoonvervangingsterapie",
+        "menopousale hormoonterapie",
+        "hormoonterapie",
+        "estrogeenpleisters",
+        "vaginale estrogeen",
+        "hormone vir menopouse"
+      ],
+      "glance": "HVT (hormoonvervangingsterapie) vervang hormone wat by menopouse daal. Dit kan simptome verlig en bene beskerm; risiko's hang af van tipe, ouderdom en gesondheid.",
+      "overview": "Rondom perimenopouse en menopouse maak die eierstokke minder estrogeen, wat warmwordings, nagsweet, swak slaap, lae gemoed, vaginale droogheid en urinêre simptome kan veroorsaak. Hormoonterapie, bekend as HVT, vervang van daardie estrogeen. As jy nog 'n baarmoeder het, kry jy ook 'n progestogeen, wat die baarmoedervoering beskerm. As jy 'n histerektomie gehad het, is estrogeen alleen gewoonlik genoeg.\n\nDit kom in verskeie vorme: tablette, velpleisters, jels en sprays, en lae-dosis vaginale estrogeen as room, tablette of ringe, wat hoofsaaklik plaaslike simptome soos droogheid en seerheid behandel. Die regte tipe hang af van jou simptome, of jy nog maandstondes het, of jy 'n baarmoeder het en jou eie gesondheidsgeskiedenis.\n\nHVT is baie doeltreffend vir warmwordings en nagsweet en help dikwels met gemoed, slaap en vaginale simptome. Dit help ook om beensterkte te beskerm en verlaag die kans op osteoporose. Dit is nie verpligtend nie, en dit is 'n persoonlike keuse eerder as 'n moet.",
+      "deep": "Die risikobeeld is nie een enkele syfer nie, en dit hang af van die soort HVT, jou ouderdom en hoe lank jy dit neem. Soos die NHS verduidelik, is dit by die meeste gesonde vroue onder 60 met lastige simptome waarskynlik dat die voordele swaarder weeg as die risiko's.\n\nGekombineerde HVT (estrogeen met progestogeen) word gekoppel aan 'n klein toename in borskankerrisiko wat met langer gebruik groei en daal nadat jy ophou. HVT met estrogeen alleen dra min of geen bykomende borskankerrisiko nie. HVT-tablette verhoog die risiko van bloedklonte en beroerte effens, terwyl pleisters, jels en sprays dit nie blyk te doen nie, en daarom word velvorme dikwels verkies by mense met 'n hoër klonterisiko. Vaginale estrogeen werk meestal plaaslik en word oor die algemeen as lae risiko beskou.\n\nHVT is dalk nie geskik as jy borskanker gehad het, onverklaarbare vaginale bloeding het, bloedklonte of sekere leweprobleme gehad het, of 'n hoë risiko daarvoor loop nie. Jou dokter sal deur jou geskiedenis gaan. Onbeplande bloeding in die eerste maande kom algemeen voor en bedaar dikwels.\n\nAs jy liewer nie hormone wil neem nie, of nie kan nie, is daar ander opsies: kognitiewe gedragsterapie, sekere nie-hormonale voorskrifmedisyne vir warmwordings, vaginale bevogtigers en glyfmiddels, en gesonde gewoontes soos gereelde oefening, goeie slaap en nie rook nie. Kruiemiddels het min bewyse en kan met ander medisyne in wisselwerking tree.\n\nHVT moet nie gestel en vergeet word nie. 'n Hersiening met jou dokter ongeveer een keer per jaar help om na te gaan of dit jou nog pas, of die tipe aangepas moet word, en wanneer jy dalk wil ophou.",
+      "when_to_see_doctor": "Dit is die moeite werd om 'n huisdokter of dokter te sien as:\n\n- menopousesimptome jou slaap, gemoed, werk of verhoudings raak en jy oor HVT wil praat\n- jy onder 45 is en jou maandstondes gestop het of baie onreëlmatig geword het\n- jy reeds HVT gebruik en newe-effekte het, bloeding wat nie bedaar nie, of wil verander of ophou\n- jy 'n geskiedenis van borskanker, bloedklonte of ander toestande het en wil weet wat reg is vir jou",
+      "red_flags": "- Kry dringende mediese hulp as jy **skielike borspyn, kortasemheid, 'n pynlike geswelde been, of tekens van 'n beroerte** (soos 'n hangende gesig, armswakheid of verwarde spraak) het, ongeag of jy HVT gebruik.\n- Sien dadelik 'n dokter as jy **'n borsknop of velverandering, of swaar, langdurige of nuwe vaginale bloeding** opmerk nadat jou maandstondes gestop het."
+    },
     "hpv": {
       "title": "MPV (menslike papillomavirus)",
       "aliases": [
@@ -1055,6 +1151,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lichen-sclerosus": {
+      "title": "Lichen sclerosus",
+      "aliases": [
+        "lichen sclerosus",
+        "vulva lichen sclerosus",
+        "wit kolle op die vulva",
+        "jeukerige vulva",
+        "vulvajeuk",
+        "vulva-velsiekte"
+      ],
+      "glance": "Lichen sclerosus is 'n langtermyn-velsiekte wat jeukerige, seer, wit kolle op die vulva veroorsaak. Dit is nie 'n infeksie nie en nie aansteeklik nie, en behandeling help.",
+      "overview": "Lichen sclerosus is 'n velsiekte wat meestal die vel rondom die vulva en die anus raak. Die vel kan wit, dun, glad of gekreukel lyk, en dit kan jeuk, seer wees, maklik beskadig raak of geneig wees tot klein skeurtjies en bloeding. Dit kan op enige ouderdom voorkom, ook by kinders, maar dit kom die meeste voor ná menopouse.\n\nNiemand weet presies wat dit veroorsaak nie. Dit hang dalk saam met die immuunstelsel wat teen die vel reageer. Wat duidelik is, is dat dit nie 'n infeksie is nie, dit nie aan 'n maat oorgedra kan word nie, en dit niks met swak higiëne te doen het nie.\n\nOmdat dit soos spruw of ander velprobleme kan lyk en voel, is dit maklik om maande lank die verkeerde ding te behandel. 'n Dokter se diagnose maak saak, en so ook om dit behandel te kry, want onbehandelde lichen sclerosus kan mettertyd littekens veroorsaak wat die vorm van die vulva verander en seks, piepie of stoelgang pynlik maak.",
+      "deep": "Daar is tans geen genesing nie, maar behandeling werk goed vir die meeste mense. Die gewone eerste stap is 'n sterk voorgeskrewe steroïedsalf wat gereeld vir 'n tydperk gebruik word, waarna 'n dokter 'n sagter room kan voorstel om dinge kalm te hou. Dit is belangrik om dit presies te gebruik soos jou dokter of apteker verduidelik. Sommige mense word na 'n vel- of ginekologiespesialis verwys, en 'n klein velmonster (’n biopsie) word soms geneem om seker te maak van die diagnose.\n\nAlledaagse sorg kan simptome verlig: was met 'n seepvrye wasmiddel of versagmiddel, droogdep eerder as om te vryf, dra los, sagte onderklere, gebruik 'n versperringssalf, gebruik glyfmiddel tydens seks, en probeer om nie te krap nie. Om op te hou rook kan ook help.\n\nDaar is 'n klein langtermynrisiko: lichen sclerosus verhoog die kans op velkanker van die vulva effens. Die risiko is laag, en die meeste mense ontwikkel dit nooit nie, maar dit is die rede waarom gereelde kontroles saak maak. As jy leer ken hoe jou vulva gewoonlik lyk en voel, help dit om veranderinge vroeg raak te sien.",
+      "when_to_see_doctor": "Dit is die moeite werd om 'n huisdokter of dokter te sien as:\n\n- jy jeuk, seerheid of wit of bleek kolle op die vulva of rondom die anus het wat nie verdwyn nie\n- jy al meer as een keer vir spruw behandel is en dit nie gehelp het nie\n- seks, piepie of stoelgang pynlik geword het, of die vel maklik skeur of bloei\n- jy gediagnoseer is en jou behandeling nie jou simptome onder beheer hou nie\n- jy opmerk dat die vorm of vel van jou vulva verander\n\nAs jy gediagnoseer is, gaan voort om opvolgafsprake by te woon, selfs as jy gesond voel.",
+      "red_flags": "- Sien dadelik 'n dokter as jy **'n nuwe knop, 'n seer of sweer wat nie genees nie, verdikte of verhewe vel, of bloeding wat nie van 'n skeurtjie of maandstonde kom nie** opmerk. Die meeste veranderinge soos hierdie het 'n minder ernstige oorsaak, maar hulle moet altyd nagegaan word."
+    },
     "listening-and-support": {
       "title": "Luister en emosionele ondersteuning",
       "aliases": [
@@ -1100,6 +1212,22 @@
       "deep": "Die luteale fase is geneig om effens meer bestendig in lengte te wees as die eerste helfte van die siklus, en duur dikwels iewers in die omgewing van ongeveer twee weke, hoewel daar normale variasie van persoon tot persoon bestaan. Omdat die einde daarvan gekoppel is aan die daling in progesteroon, is die koms van 'n maandstonde eintlik die sigbare teken dat hormoonvlakke gedaal het. Om dop te hou hoe jy deur die luteale fase voel, kan jou help om te onderskei tussen wat vir jou 'n bekende patroon is en wat nuut is of die moeite werd is om met 'n klinikus te bespreek.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mammogram": {
+      "title": "Borssifting (mammogram)",
+      "aliases": [
+        "mammogram",
+        "mammografie",
+        "borssifting",
+        "borsröntgen",
+        "borskankersifting",
+        "mammo"
+      ],
+      "glance": "'n Mammogram is 'n lae-dosis X-straal van die borste. Sifting wil borskanker vroeg opspoor, voordat jy iets kan sien of voel.",
+      "overview": "Borssifting gebruik X-straalbeelde van die borste, genaamd mammogramme, om na veranderinge te soek wat te klein is om te voel. Dit word aangebied aan mense sonder borssimptome, as 'n roetinekontrole, met die doel om enige kanker vroeg te vind, wanneer dit makliker is om te behandel.\n\nWie genooi word, en hoe gereeld, hang af van waar jy woon. In baie lande word sifting elke een tot drie jaar aangebied, gewoonlik vanaf tussen 40 en 50 jaar oud tot in die laat sestigs of sewentigs. Sommige lande stuur outomaties 'n uitnodiging; in ander maak jy self 'n afspraak. As jy 'n hoër risiko het, byvoorbeeld weens 'n sterk familiegeskiedenis, kan 'n dokter voorstel dat jy vroeër begin of ekstra toetse doen. Dit is altyd jou keuse of jy gaan.\n\nDie afspraak is kort, gewoonlik minder as 'n halfuur, en die foto's self neem net 'n paar minute. Jy trek in privaatheid van die middel op uit. 'n Opgeleide tegnikus, dikwels 'n vrou, plaas elke bors op die masjien en druk dit liggies plat tussen twee plate vir 'n paar sekondes terwyl die foto geneem word. Meeste mense vind dit ongemaklik, en sommige vind dit seer, maar dit duur nie lank nie. Jy kan sê as dit seer maak en jy kan enige tyd vra dat daar gestop word.",
+      "deep": "Jy hoef nie veel voor te berei nie. 'n Tweedelige uitrusting is makliker as 'n rok. Sommige dienste vra dat jy op die dag nie deodorant, sweetversperder of poeier gebruik nie, omdat dit op die foto kan wys. As jy al voorheen 'n mammogram gehad het wat seer was, as jy senuweeagtig is, of as jy inplantings, 'n bandjie of probleme met staan het, help dit om die personeel vooraf te sê sodat hulle kan aanpas.\n\nUitslae kom gewoonlik binne 'n paar weke, dikwels per brief. Die meeste mense word meegedeel dat niks kommerwekkend gesien is nie. Soms word jy gevra om terug te kom vir meer foto's, 'n ultraklank of 'n klein monster, omdat die eerste beeld nie duidelik genoeg was nie of iets gewys het wat van nader bekyk moet word. Om teruggeroep te word kom algemeen voor, en die meeste mense wat teruggeroep word, blyk nie kanker te hê nie. 'n Borsversorgingsverpleegster is gewoonlik beskikbaar om vrae te beantwoord terwyl jy wag.\n\nSifting is nie perfek nie. Dit kan sekere kankers mis, en dit kan soms veranderinge vind wat nooit skade sou gedoen het nie, en daarom weeg dienste die voordele en nadele vir elke ouderdomsgroep teen mekaar op. 'n Normale uitslag beteken nie dat jy tussen afsprake nie meer op jou borste hoef te let nie. Om te weet wat vir jou normaal is, soos beskryf in borsbewustheid, help jou om 'n verandering gou op te merk. Borssensitiwiteit wat met jou siklus kom en gaan, is baie algemeen en is gewoonlik nie 'n teken van kanker nie.",
+      "when_to_see_doctor": "Sifting is vir mense sonder simptome. Moet asseblief nie wag vir jou volgende uitnodiging as jy 'n verandering opmerk nie. Dit is die moeite werd om 'n dokter of huisdokter te sien as:\n\n- jy 'n nuwe knop of verdikte area in 'n bors of oksel vind\n- die vel van 'n bors ingedeuk, gerimpel, rooi of skilferig lyk\n- jou tepel na binne draai, van vorm verander, of 'n uitslag of kors het\n- jy enige afskeiding uit 'n tepel het wat nuut is, bloederig is, of net uit een kant kom\n- jy 'n nuwe, aanhoudende pyn in een bors het wat nie met jou siklus kom en gaan nie\n- jy 'n familiegeskiedenis van bors- of eierstokkanker het en oor jou eie risiko wil praat\n- jy senuweeagtig is oor sifting en dit verduidelik wil hê\n\nDie meeste borsveranderinge blyk deur iets minder ernstigs veroorsaak te word, maar dit is altyd die moeite werd om dit te laat nagaan.",
+      "red_flags": "- Sien **dadelik** 'n dokter, sonder om vir 'n siftingsafspraak te wag, as jy 'n **nuwe knop**, 'n **bloederige tepelafskeiding**, of 'n **verandering in die vorm of vel van 'n bors** opmerk. As 'n dokter jou vir verdere toetse verwys, moenie die afspraak uitstel nie."
     },
     "mastitis": {
       "title": "Mastitis",
@@ -1246,6 +1374,21 @@
       "when_to_see_doctor": "- 'n Huisdokter óf berader kan help as teistering jou slaap, gemoed, eetlus óf gevoel van veiligheid raak.\n- 'n Hulplyn óf plaaslike ondersteuningsdiens kan jou opsies deurpraat, teen jou eie pas.\n- Die polisie kan adviseer as jy gedreig is óf jou adres gedeel is.",
       "red_flags": "- As jy in onmiddellike gevaar verkeer, kontak {{emergency}}.\n- Dreigemente om jou dood te maak, om jou óf jou gesin seer te maak, óf om by jou huis te kom.\n- Jou adres, werkplek óf kinders se skool is gedeel.\n- 'n Patroon wat dui op iemand wat jy ken, soos 'n maat óf gewese maat.\n- Jy voel hopeloos, óf dink daaraan om jouself seer te maak.\n- Intieme beelde gedeel óf mee gedreig, óf mishandeling tydens swangerskap."
     },
+    "ovarian-cancer": {
+      "title": "Eierstokkanker",
+      "aliases": [
+        "eierstokkanker",
+        "kanker van die eierstok",
+        "opgeblasenheid wat nie weggaan nie",
+        "stil kanker",
+        "BRCA"
+      ],
+      "glance": "Eierstokkanker kan met vae tekens begin, soos 'n opgeblase gevoel of gou vol voel. Gewoonlik is dit iets anders, maar laat gereelde simptome nagaan.",
+      "overview": "Eierstokkanker begin in die eierstokke of die nabygeleë eierleiers. Dit is skaars, en dit word meestal gevind by mense wat verby menopouse is, hoewel dit op enige ouderdom kan gebeur. Omdat die vroeë tekens maklik aan spysvertering, stres of ouer word toegeskryf word, word dit dikwels laat opgemerk.\n\nDie tekens om te ken is dié wat nuut is vir jou, gereeld voorkom en nie bedaar nie. Dit sluit in 'n geswelde of opgeblase maag, gou vol voel of jou eetlus verloor, pyn of seerheid in die maag of bekken, en dringender of gereelder moet piepie. Ander moontlike tekens is slegte spysvertering, 'n verandering in stoelgangpatrone, rugpyn, aanhoudende moegheid, gewigsverlies sonder om dit te probeer en ongewone vaginale bloeding.\n\nElkeen hiervan kom algemeen voor en het gewoonlik 'n gewone verklaring, soos prikkelbare dermsindroom, 'n blaasinfeksie of hormoonveranderinge. Wat saak maak, is die patroon: simptome wat telkens terugkom, of drie weke of langer duur, verdien 'n ondersoek.",
+      "deep": "Risiko neem toe met ouderdom. 'n Naby familielid met eierstok- of borskanker, of 'n oorgeërfde verandering in gene soos BRCA1 of BRCA2 (of die geenverandering wat met Lynch-sindroom verband hou), verhoog dit ook. Ander faktore wat 'n rol kan speel, sluit in endometriose, om borskanker of dermkanker gehad te het, 'n laat menopouse, om nooit swanger te wees nie, oorgewig, rook en sekere soorte hormoonterapie ná menopouse. Baie mense met eierstokkanker het nie een hiervan nie, en baie mense wat dit het, ontwikkel dit nooit nie.\n\nAnders as servikale of borssifting, bestaan daar geen betroubare roetinetoets wat eierstokkanker by mense sonder simptome opspoor nie. Servikale sifting (die baarmoedernektoets) sien dit nie raak nie. Dit is hoekom dit die belangrikste beskerming is om te weet wat vir jou liggaam normaal is en op veranderinge op te tree. As 'n dokter dit vermoed, is die eerste stappe gewoonlik 'n bloedtoets en 'n ultraklankskandering, en dan verdere toetse indien nodig.\n\nAs kanker in jou familie voorkom, sê dit vir jou dokter. Hulle kan jou dalk na 'n genetikadiens verwys om jou risiko te bespreek en te kyk of toetsing sin maak.",
+      "when_to_see_doctor": "Sien 'n dokter of huisdokter as:\n\n- jy gereeld opgeblasenheid, gou vol voel, maag- of bekkenpyn, of meer as gewoonlik moet piepie, ervaar\n- hierdie simptome nuut is vir jou en 3 weke of langer duur, of op die meeste dae voorkom\n- jy reeds nagegaan is maar die simptome nie weggegaan het nie, erger word of al hoe meer gebeur\n- jy ongewone vaginale bloeding het, veral ná menopouse\n- verskeie naby familielede eierstok-, bors-, derm- of baarmoederkanker gehad het\n\nDit is reg om terug te gaan en te sê: “dit voel steeds nie reg nie”.",
+      "red_flags": "- **Enige vaginale bloeding ná menopouse** moet dadelik nagegaan word.\n- Kry dringende mediese hulp vir **skielike erge maag- of bekkenpyn, braking wat nie ophou nie, 'n maag wat vinnig swel, of asemhalingsprobleme.**"
+    },
     "ovarian-cysts": {
       "title": "Eierstokkiste",
       "aliases": [
@@ -1343,6 +1486,59 @@
       "deep": "**Ander dinge wat help.** Laer-impak-oefening soos Pilates kies, die bekkenbodem saamtrek voordat jy iets swaar optel, hardlywigheid vroeg behandel eerder as om te druk, 'n bestendige vloeistofinname handhaaf, en kafeïen en alkohol verminder, kan almal lekkasie verminder. Om nie te rook nie help ook, want aanhoudende hoes span die spiere.\n\n**Bekkengesondheid-fisioterapeute.** As jy nie kan voel dat die spiere werk nie, nie seker is jy doen die oefeninge reg nie, of nie beter word nie, kan 'n fisioterapeut wat in die bekkenbodem spesialiseer jou beoordeel en 'n program vir jou aanpas. Jou huisdokter kan jou verwys.\n\n**Ná geboorte.** Sagte bekkenbodem- en diep buikoefeninge kan vroeg in herstel begin, en jy kan by jou nageboorte-ondersoek om hulp vra. Lekkasie ná geboorte kom algemeen voor, maar dit loon die moeite om dit te laat nagaan as dit voortduur.",
       "when_to_see_doctor": "- Sien jou huisdokter as jy urine lek, watter soort ook al. 'n Klinikus kan die oorsaak vind en opsies voorstel, insluitend fisioterapie.\n- Sien jou huisdokter as jy moeilik jou dermbeweging kan beheer, 'n gevoel van swaarheid of 'n bult in die vagina het, of pyn tydens seks.\n- Vra hulp as lekkasie nie na 'n paar maande van gereelde oefeninge verbeter nie.\n- As jy bloed in jou urine opmerk, brand wanneer jy piepie, of nie jou blaas kan leegmaak nie, sien gou 'n dokter.",
       "red_flags": "- As jy skielik nie urine kan uitskei nie, of erge laerugpyn of buikpyn met koors het, kontak 'n na-ure-dokter of gaan na die noodafdeling."
+    },
+    "pelvic-inflammatory-disease": {
+      "title": "Bekkenontsteking (BOS)",
+      "aliases": [
+        "BOS",
+        "bekkenontsteking",
+        "bekkeninfeksie",
+        "infeksie van die baarmoeder en buise",
+        "salpingitis",
+        "chlamydia-komplikasies"
+      ],
+      "glance": "Bekkenontsteking is 'n infeksie van die baarmoeder en buise, dikwels van 'n onbehandelde seksueel oordraagbare infeksie. Dit is behandelbaar, en vroeë behandeling beskerm jou vrugbaarheid.",
+      "overview": "Bekkenontsteking is 'n infeksie van die boonste vroulike voortplantingstelsel: die baarmoeder, die eierleiers en soms die eierstokke. Dit begin gewoonlik wanneer bakterieë van die vagina en serviks opwaarts beweeg. Meestal kom dit van 'n seksueel oordraagbare infeksie soos chlamydia of gonorree, maar alledaagse vaginale bakterieë kan dit soms veroorsaak, veral ná 'n bevalling, 'n miskraam, 'n aborsie, of 'n prosedure wat deur die servikale kanaal gaan, soos die inbring van 'n spiraaltjie.\n\nSommige mense het glad nie simptome nie. Wanneer daar simptome is, kan dit pyn laag in die maag of bekken insluit, pyn tydens seks, ongewone vaginale afskeiding (soms met 'n slegte reuk), bloeding tussen maandstondes of ná seks, swaarder of pynliker maandstondes, en brand wanneer jy piepie. Koors of 'n algemene siek gevoel kan ook voorkom.\n\nOmdat die tekens so uiteenlopend is en soos ander dinge kan lyk, word dit maklik gemis. As jy dink jy was dalk aan 'n seksueel oordraagbare infeksie blootgestel, is 'n toets 'n vinnige manier om uit te vind.",
+      "deep": "Bekkenontsteking word gewoonlik met 'n kuur antibiotika behandel, dikwels 'n mengsel van twee of drie, en soms 'n enkele inspuiting. 'n Dokter sal besluit wat reg is, en jy moet die volle kuur voltooi al voel jy beter. Pynverligting kan die ongemak versag. As jy 'n spiraaltjie het, kan die dokter met jou praat oor of dit moet bly.\n\nOm bekkenontsteking vroeg te behandel, maak regtig saak. As dit onbehandeld bly, kan die infeksie die eierleiers met littekens laat. Daardie littekens kan dit moeiliker maak om swanger te raak, kan langdurige bekkenpyn veroorsaak, en verhoog die kans op 'n buitelivige swangerskap, waar 'n swangerskap buite die baarmoeder groei.\n\nWanneer bekkenontsteking met 'n seksueel oordraagbare infeksie verband hou, moet jou onlangse seksmaats ook getoets en behandel word, selfs al het hulle geen simptome nie. Anders kan jy die infeksie heen en weer oordra. 'n Seksuelegesondheidskliniek kan hiermee help en kan maats namens jou kontak sonder om jou naam te deel. Dit word gewoonlik aangeraai om seks te vermy totdat jy en jou maats behandeling voltooi het. Kondome gebruik en gereeld toets verlaag die kans op bekkenontsteking.",
+      "when_to_see_doctor": "Sien 'n dokter, huisdokter of seksuelegesondheidskliniek as:\n\n- jy bekken- of onderbuikpyn het wat nie bedaar nie, of nuwe pyn tydens seks\n- jy ongewone afskeiding, of bloeding ná seks of tussen maandstondes, opmerk\n- jy seks gehad het met iemand wat 'n seksueel oordraagbare infeksie het, of 'n maat jou vertel dat hulle een het\n- jy vir bekkenontsteking behandel is en simptome ná 'n paar dae nie verbeter het nie",
+      "red_flags": "- **Kry dringende mediese hulp vir erge bekken- of maagpyn, hoë koors, herhaalde braking, of om flou te voel of in duie te sak.**\n- Skielike skerp pyn aan een kant, veral as jy dalk swanger is of 'n maandstonde misgeloop het, kan 'n buitelivige swangerskap wees en benodig noodsorg."
+    },
+    "pelvic-organ-prolapse": {
+      "title": "Bekkenorgaanprolaps",
+      "aliases": [
+        "bekkenorgaanprolaps",
+        "prolaps",
+        "baarmoederprolaps",
+        "uterusprolaps",
+        "blaasprolaps",
+        "sistokele",
+        "rektokele",
+        "bult in die vagina",
+        "trekgevoel",
+        "iets sak af"
+      ],
+      "glance": "Bekkenorgaanprolaps is wanneer die baarmoeder, blaas óf derm in die vagina afsak. Dit kom algemeen voor, en daar is baie maniere om dit te hanteer.",
+      "overview": "Jou baarmoeder, blaas en derm word deur die bekkenbodemspiere en omliggende weefsels op hul plek gehou. As hierdie verswak of rek, kan een of meer van die organe afsak en teen die vagina druk. Dit word 'n prolaps genoem. Dit kom algemeen voor, en baie mense het 'n ligte een sonder om dit te weet.\n\nWanneer daar simptome is, sluit dit dikwels in 'n gevoel van swaarte of trekking in die bekken of vagina, 'n gevoel van 'n knop of bult in of uit die vagina, ongemak tydens seks, moeite om die blaas of derm ten volle leeg te maak, gereeld moet piepie, of urine lek. Simptome is dikwels erger aan die einde van die dag of ná lank staan, en beter ná lê.\n\nAlgemene oorsake en risikofaktore sluit in swangerskap en vaginale geboorte, die daling in estrogeen ná menopouse, ouer word, langtermynsukkel met verstopping, 'n aanhoudende hoes, swaar optel, oorgewig, en vorige bekkenchirurgie soos 'n histerektomie. Sommige mense is van nature meer geneig daartoe weens slapper bindweefsel.",
+      "deep": "As 'n prolaps jou nie pla nie, het jy dalk geen behandeling nodig nie. Wanneer dit wel pla, is daar verskeie opsies en baie mense kom goed klaar sonder chirurgie.\n\nBekkenbodemspieroefeninge, idealiter onder leiding van 'n bekkengesondheidsfisioterapeut, kan simptome verlig en soms keer dat 'n prolaps erger word. Gesonde gewoontes help ook: 'n gesonde gewig hou, verstopping en sukkel vermy, 'n langtermynhoes behandel, versigtig optel en nie rook nie. Ná menopouse kan 'n dokter vaginale estrogeen bespreek om die weefsels te help.\n\n'n Pessarium is 'n sagte, verwyderbare vaginale steunapparaat wat in die vagina geplaas word om die organe te ondersteun (dit is nie 'n medisyne nie). Dit word deur 'n gesondheidswerker aangepas en is 'n gewilde keuse, ook vir mense wat chirurgie eerder wil vermy of uitstel. Vir groter prolapse of wanneer ander opsies nie gewerk het nie, kan chirurgie die weefsels herstel of ondersteun. 'n Dokter kan die voordele en risiko's van elke opsie verduidelik, en die regte een hang af van jou simptome en jou planne, insluitend of jy nog kinders wil hê.",
+      "when_to_see_doctor": "Dit is die moeite werd om 'n huisdokter of dokter te sien as:\n\n- jy 'n knop of bult in of by die opening van die vagina kan voel\n- jy 'n swaar of trekgevoel in die bekken het\n- jy sukkel om jou blaas of derm leeg te maak, of jy urine lek\n- seks ongemaklik geword het\n- jy onlangs 'n baba gehad het en die gevoel nie verbeter nie\n\nDit is 'n gewone ding om oor te vra, en jy kan 'n vroulike dokter versoek.",
+      "red_flags": "- Kry dadelik mediese hulp as jy **nie urine kan uitskei nie, nie jou derm kan oopmaak nie, of erge pyn het**.\n- Sien dadelik 'n dokter as 'n bult **seer raak, 'n sweer kry, bloei, of donker of verkleurd lyk**, of as jy **ongewone bloeding of afskeiding** het."
+    },
+    "pelvic-ultrasound": {
+      "title": "Bekken-ultraklankskandering",
+      "aliases": [
+        "bekken-ultraklank",
+        "transvaginale ultraklank",
+        "inwendige ultraklank",
+        "vaginale skandering",
+        "baarmoederskandering",
+        "bekkenskandering",
+        "eierstokskandering"
+      ],
+      "glance": "'n Bekken-ultraklank gebruik klankgolwe om 'n beeld van jou baarmoeder en eierstokke te maak. Dit is vir die meeste mense pynloos en gebruik geen straling nie.",
+      "overview": "'n Ultraklankskandering gebruik hoëfrekwensie-klankgolwe, te hoog om te hoor, om 'n lewendige beeld op 'n skerm te bou. 'n Bekken-ultraklank kyk na die baarmoeder (uterus), die eierstokke en die area daaromheen. Omdat dit klank eerder as X-strale gebruik, is daar geen straling nie.\n\n'n Dokter kan een voorstel om swaar of pynlike maandstondes, bloeding tussen maandstondes, bekkenpyn of 'n knop te ondersoek. Dit kan fibroïede, siste op die eierstokke, die voering van die baarmoeder, en die tipiese voorkoms van eierstokke by toestande soos polisistiese eierstoksindroom wys. Dit word ook gebruik as jy probeer swanger raak, en vroeg in swangerskap om na te gaan waar 'n swangerskap groei.\n\nDaar is twee algemene maniere om dit te doen. By 'n buikskandering word jel op jou onderbuik gesmeer en 'n gladde sonde oor die vel beweeg; jy word dalk gevra om vooraf water te drink sodat jou blaas vol is, wat die beeld duideliker maak. By 'n transvaginale skandering, ook 'n inwendige skandering genoem, word 'n dun sonde met 'n skoon beskermende oortreksel en smeermiddel 'n kort entjie in die vagina ingebring, gewoonlik met 'n leë blaas. Dit gee 'n nader, skerper kyk na die baarmoeder en eierstokke. Jy kan een of albei hê.",
+      "deep": "Vir 'n transvaginale skandering trek jy gewoonlik agter 'n skerm van die middel af af uit en lê op 'n bed met 'n laken om jou te bedek. Die sonde is ongeveer so dik soos 'n vinger of effens dikker. Baie mense voel druk of ligte ongemak, en 'n paar vind dit ongemaklik; dit behoort nie skerp seer te wees nie. Die hele afspraak neem ongeveer 10 tot 45 minute. As jy 'n lateksallergie het, sê dit, want 'n alternatiewe oortreksel kan gebruik word.\n\nJy is in beheer. Jy kan vra vir 'n chaperone (iemand wat tydens die ondersoek in die kamer bly), óf iemand wat jy ken óf 'n personeellid, en jy kan vra dat 'n vrou die skandering doen as jy dit verkies. Jy kan die persoon wat dit doen vra om elke stap te verduidelik voordat dit gebeur. Jy kan enige tyd sê hou op, en die skandering sal stop. Dit is veral belangrik as jy vaginisme, pyn met seks of vorige trauma het, of net angstig voel. Sommige mense kan die sonde self inbring as hulle dit makliker sou vind, en dit is reg om te vra. Skanderings word gewoonlik nie tydens swaar bloeding gedoen nie, tensy jou dokter dit vra, maar dit is reg om tydens jou maandstonde te kom as jy nie kan herskeduleer nie.\n\nDie persoon wat skandeer kan dalk nie dadelik 'n volledige verduideliking gee nie. Die foto's word dikwels deur 'n spesialis bekyk, en die uitslae gaan na die dokter wat die skandering aangevra het. Om 'n sist of fibroïed te vind kom baie algemeen voor en beteken nie noodwendig dat iets verkeerd is of behandeling nodig het nie. 'n Skandering is een stukkie van die legkaart, en jou dokter sal dit saam met jou simptome en ander toetse bymekaar sit.",
+      "when_to_see_doctor": "Dit is die moeite werd om met 'n dokter of huisdokter te praat as:\n\n- jou maandstondes baie swaar, baie pynlik is, of merkbaar verander het\n- jy tussen maandstondes, ná seks of ná menopouse bloei\n- jy aanhoudende bekkenpyn het, of pyn tydens seks\n- jy 'n knop of swelling in jou onderbuik voel\n- jy al 'n rukkie probeer swanger raak sonder sukses\n- jy bekommerd is oor 'n skandering en jou opsies wil bespreek",
+      "red_flags": "- Kry **dringende** mediese hulp, óf bel **{{emergency}}** / gaan na die noodafdeling, as jy **skielike, erge bekken- óf onderbuikpyn** het, veral met **floutes, duiseligheid óf pyn in die skouerpunt**, óf as jy dalk swanger is en **pyn óf bloeding aan een kant** het. Dit kan tekens wees van 'n buitelivige swangerskap óf 'n gebarste óf gedraaide sist en moet vinnig gesien word."
     },
     "perimenopause": {
       "title": "Perimenopouse",
@@ -1819,6 +2015,24 @@
       "when_to_see_doctor": "- As 'n toets positief is, kontak 'n **vroedvrou of huisdokter** om jou swangerskapsorg (voorgeboortesorg) vroeg te begin.\n- As jou maandstonde laat is en toetse negatief is, maar simptome aanhou, loon dit om by 'n huisdokter te gaan hoor wat anders dalk aan die gang is.",
       "red_flags": null
     },
+    "sleep-and-your-cycle": {
+      "title": "Slaap en jou siklus",
+      "aliases": [
+        "slaap",
+        "swak slaap",
+        "slapeloosheid",
+        "kan nie slaap nie",
+        "slaap en maandstonde",
+        "slapeloosheid met maandstonde",
+        "nagsweet en slaap",
+        "moeg voor maandstonde"
+      ],
+      "glance": "Jou slaap kan verskuif met jou siklus en jou lewensfase. Klein, bestendige gewoontes help dikwels, en aanhoudende swak slaap is die moeite werd om met 'n dokter te bespreek.",
+      "overview": "Baie mense merk dat hulle op sekere tye van die maand anders slaap. In die dae voor 'n maandstonde vind sommige dit moeiliker om aan die slaap te raak, word meer gereeld wakker, of voel ongewoon moeg bedags. Pyn, krampe en 'n swaar vloei kan ook 'n nag se rus tydens 'n maandstonde onderbreek. Hierdie veranderinge hou dikwels verband met die manier waarop hormone oor die siklus styg en daal, en hulle verlig gewoonlik sodra die maandstonde aan die gang is.\n\nLewensfases maak ook saak. In perimenopouse, die jare voor menopouse, kan warmwordings en nagsweet jou wakker maak, en gemoedsveranderinge of bekommernis kan dit moeiliker maak om weer aan die slaap te raak. Swangerskap en die maande ná die geboorte bring hul eie gebroke nagte. As jou slaap verander het en jy nie seker is hoekom nie, kan dit wys as jy dit saam met jou siklus in 'n dagboek aanteken dat daar 'n patroon is.\n\nSwak slaap is nie net moegheid nie. Dit kan gemoed, konsentrasie, pyn en stres moeiliker maak om te hanteer, en 'n lae gemoed of angs kan op sy beurt slaap erger maak. Om na jou slaap om te sien is 'n werklike deel van na jou gesondheid omsien.",
+      "deep": "Sekere gewoontes kan help dat jou liggaam tot rus kom. Om omtrent dieselfde tyd te gaan slaap en op te staan, selfs op vrye dae, help jou liggaamsklok. 'n Afwikkelroetine, soos 'n warm bad, sagte rekoefeninge of stil lees, laat jou liggaam weet dat die dag tot 'n einde kom. 'n Slaapkamer wat donker, stil en koel is, pas gewoonlik die beste by slaap, en dit kan veral nuttig wees as jy nagsweet kry, byvoorbeeld met ligte, asemende beddegoed.\n\nDit kan ook help om kafeïen in die middag en aand te verminder, groot maaltye en alkohol naby slaaptyd te vermy, en skerms uit die laaste uur voor slaap te hou. Gereelde beweging bedags en 'n bietjie daglig ondersteun ook beter slaap. As jy lank wakker lê, kan dit beter wees om op te staan en iets kalms te doen totdat jy slaperig voel, eerder as om die horlosie dop te hou.\n\nAs jou slaapprobleme aan jou siklus, 'n warmwordingspatroon, of aan bekommernisse wat jy nie kan neerlê nie, gekoppel lyk, kan 'n dokter opsies saam met jou deurgaan. Hulle kan vra oor jou siklus, pyn, gemoed en daaglikse roetine, en kan benaderings voorstel wat by jou pas.",
+      "when_to_see_doctor": "Dit is die moeite werd om met 'n dokter óf huisdokter te praat as:\n\n- slaapprobleme weke óf maande duur, óf aanhou terugkom\n- dit jou gemoed, werk, veiligheid (byvoorbeeld slaperigheid tydens bestuur) óf daaglikse lewe raak\n- nagsweet óf warmwordings jou gereeld wakker maak\n- baie slegte premenstruele gemoed óf pyn jou slaap verwoes\n- jy hard snork, snakkend wakker word, óf uitgeput voel selfs ná 'n volle nag\n- jy ook baie neerslagtig óf angstig voel",
+      "red_flags": "- Kry dringende hulp as swak slaap gepaard gaan met **gedagtes om jouself seer te maak of jou lewe te beëindig**: bel **{{emergency}}** of 'n krisishulplyn nou.\n- Sien dadelik 'n dokter vir **deurweekte nagsweet met onverklaarde gewigsverlies, koors, of 'n nuwe knop**, want dit moet nagegaan word."
+    },
     "sleep-with-a-newborn": {
       "title": "Slaap met 'n pasgebore baba",
       "aliases": [
@@ -1884,6 +2098,25 @@
       "deep": null,
       "when_to_see_doctor": "- Kontak die **polisie** om agtervolging aan te meld, en 'n hulplyn teen geweld of agtervolging vir ondersteuning en raad (in Italië is **1522** vir geweld **en** agtervolging).\n- Om bewyse te bewaar en 'n veiligheidsplan te maak, met hulp van 'n gespesialiseerde diens, kan albei 'n werklike verskil maak.",
       "red_flags": "- As jy voel jy is in **onmiddellike gevaar**, kontak nou die nooddienste: **112** in die EU (insluitend Italië), **999** in die VK, **911** in die VSA en Kanada.\n- In Italië kan **1522** (gratis, 24 uur per dag, anoniem, veeltalig) per telefoon of klets help."
+    },
+    "sti-testing": {
+      "title": "Toetse vir seksueel oordraagbare infeksies",
+      "aliases": [
+        "SOI-toets",
+        "STI-toets",
+        "SOS-toets",
+        "seksuele gesondheidskontrole",
+        "seksuele gesondheidsondersoek",
+        "chlamydiatoets",
+        "MIV-toets",
+        "tuis-SOI-stel",
+        "seksuelegesondheidskliniek"
+      ],
+      "glance": "SOI-toetse is 'n vinnige, vertroulike kontrole: urine, 'n depper of bloed. Baie infeksies het geen simptome nie, so toetse is die enigste manier om te weet.",
+      "overview": "Seksueel oordraagbare infeksies (SOI's) kom algemeen voor, en baie van hulle veroorsaak glad nie simptome nie. Jy kan een hê en heeltemal gesond voel, en jy kan dit oordra sonder om dit te weet. Toetse is die enigste manier om seker te wees, en die meeste SOI's is maklik om te behandel of te hanteer sodra hulle gevind word.\n\nOm getoets te word is 'n verstandige, roetine-deel van na jou gesondheid omsien, nie 'n oordeel nie. Dit is die moeite werd om te oorweeg as jy 'n nuwe maat het, meer as een maat, 'n maat wat by iemand anders was, 'n kondoom wat gebreek het of nie gebruik is nie, of enige simptome soos ongewone afskeiding, pyn met piepie, jeuk, seertjies, knoppe, 'n uitslag, of bloeding ná seks. Baie dienste stel 'n gereelde kontrole voor as jy onder 25 en seksueel aktief is, of wanneer jy van maat verander. Sommige mense toets ook voordat hulle by 'n langtermynmaat ophou om kondome te gebruik.\n\nDie toetse is eenvoudig. Afhangend van die infeksie kan jy 'n urinemonster gee, self 'n depper neem of een deur 'n verpleegster laat neem (uit die vagina, keel of agterwerk), of 'n klein bloedmonster laat neem. Nie almal het elke toets nodig nie. Die klinikus sal vra watter soort seks jy gehad het, om die regte toetse te kies. Hulle vra almal, ongeag geslag of seksualiteit, en daar is geen rede om verleë te voel nie.",
+      "deep": "Tydsberekening maak saak. Nadat 'n infeksie opgedoen is, is daar 'n gaping, die vensterperiode genoem, voordat 'n toets dit betroubaar kan vind. Vir sommige infeksies is dit 'n paar weke; vir ander, insluitend MIV en sifilis, kan dit langer wees, tot etlike weke of ongeveer drie maande vir die betroubaarste uitslag. As jy kort ná seks toets, kan 'n kliniek vir jou sê watter toetse nou nuttig is en of sommige later herhaal moet word. As jy bekommerd is ná 'n onlangse risiko, veral vir MIV, vra 'n kliniek oor noodvoorkomende medisyne, wat binne 'n kort tyd ná die risiko begin moet word, gewoonlik binne 72 uur. Totdat jy nagegaan en, indien nodig, behandel is, gebruik kondome of tandheelkundige damme (dun lateksvelletjies vir orale seks), ook vir orale seks.\n\nSeksuelegesondheidsklinieke is gewoonlik gratis of goedkoop, afhangend van die land, en hulle is vertroulik. In baie plekke het jy nie 'n verwysing of afspraak nodig nie, hoef jy nie jou regte naam te gee nie, en jou besoek word nie met jou huisdokter gedeel nie, tensy jy dit vra. Jy kan dikwels vra om 'n vrou of 'n man te sien. Jou gewone dokter kan jou ook toets. Baie gebiede bied tuisstelle aan wat jy bestel, 'n monster mee neem en na 'n laboratorium stuur, met uitslae per teksboodskap, foon of aanlyn. Dit is gerieflik en privaat, hoewel stelle nie altyd vir elke infeksie beskikbaar is nie, so kyk wat gedek word, en volg die instruksies noukeurig sodat die monster bruikbaar is.\n\nAs 'n toets 'n infeksie wys, hang behandeling af van watter een dit is. Baie word met 'n kort kuur antibiotika genees, ander, soos herpes en MIV, word hanteer met medisyne wat simptome en die virus onder beheer hou. Dit is belangrik om onlangse maats te vertel sodat hulle ook getoets kan word, en om seks te vermy totdat jy en enige maats behandeling voltooi het. As jy daardie gesprek moeilik vind, kan 'n kliniek dikwels maats namens jou kontak sonder om jou naam te gee. Servikale sifting (die baarmoedernektoets) is 'n aparte kontrole en toets nie vir ander SOI's nie.",
+      "when_to_see_doctor": "Oorweeg 'n besoek aan 'n seksuelegesondheidskliniek óf dokter as:\n\n- jy enige simptome het, soos ongewone afskeiding, pyn met piepie, jeuk, seertjies, blasies, vratte óf 'n uitslag\n- jy tussen maandstondes óf ná seks bloei\n- 'n maat jou vertel hulle het 'n SOI, óf jy dink jy is dalk blootgestel\n- jy onbeskermde seks, 'n gebreekte kondoom, óf seks met 'n nuwe maat gehad het\n- jy swanger is óf 'n swangerskap beplan en nie getoets is nie\n- jy seksueel aangerand is, óf jy simptome het óf nie; dienste is beskikbaar om jou in jou eie tyd en sonder oordeel te help",
+      "red_flags": "- Kry **dringende** mediese hulp, of bel **{{emergency}}** / gaan na die noodafdeling, as jy **erge onderbuikpyn met koors**, **baie swaar of ongewone bloeding**, of **skielike erge pyn of swelling in die geslagsdele** het. Onbehandelde infeksies van die baarmoeder en buise kan blywende skade veroorsaak, so moenie wag nie.\n- As jy in die laaste paar dae aan **MIV** blootgestel kon gewees het, byvoorbeeld deur onbeskermde seks of seksuele aanranding, kontak dadelik 'n noodafdeling of seksuelegesondheidsdiens **sonder versuim**, omdat voorkomende medisyne die beste werk as dit vroeg begin word."
     },
     "stillbirth": {
       "title": "Doodgeboorte",
@@ -2097,6 +2330,24 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "urinary-incontinence": {
+      "title": "Urine-inkontinensie",
+      "aliases": [
+        "urine-inkontinensie",
+        "blaaslekkasie",
+        "urine lek",
+        "stres-inkontinensie",
+        "drang-inkontinensie",
+        "oormatig aktiewe blaas",
+        "lek as ek hoes of nies",
+        "myself natmaak"
+      ],
+      "glance": "Urine-inkontinensie beteken urine lek wanneer jy dit nie wil hê nie. Dit kom baie algemeen voor, veral ná swangerskap en rondom menopouse, en dit is behandelbaar.",
+      "overview": "Urine lek is iets waarmee baie vroue stilweg leef, maar dit kom algemeen voor en daar is geen rede om verleë te wees nie. Dit kan wissel van 'n paar druppels wanneer jy hoes tot 'n skielike, dringende drang om te gaan wat jy nie kan hou nie.\n\nDie twee algemeenste tipes is stres-inkontinensie, waar urine lek wanneer die druk op die blaas toeneem, byvoorbeeld wanneer jy hoes, nies, lag, optel of oefen, en drang-inkontinensie, waar jy 'n skielike, sterk drang kry om te piepie en nie altyd betyds by die toilet kan kom nie. Sommige mense het 'n mengsel van albei.\n\nSwangerskap en vaginale geboorte kan die bekkenbodemspiere wat die blaas ondersteun verswak, en die daling in estrogeen rondom menopouse kan die weefsels dunner en die blaas meer geïrriteerd maak. Oorgewig, langtermynverstopping, 'n aanhoudende hoes en familiegeskiedenis kan ook 'n rol speel. Lek kom algemeen voor, maar dit is nie net 'n onvermydelike deel van veroudering of moederskap nie.",
+      "deep": "Behandeling begin gewoonlik met eenvoudige, nie-chirurgiese stappe, en dit maak dikwels 'n werklike verskil. Bekkenbodemspieroefeninge, gereeld en korrek gedoen, is die belangrikste vir stres-lekkasies. 'n Bekkengesondheidsfisioterapeut kan nagaan of jy die regte spiere saamtrek. Blaasopleiding, wat beteken om die tyd tussen toiletbesoeke geleidelik te rek, help met drang.\n\nAlledaagse gewoontes wat kan help, sluit in om 'n gesonde gewig te hou, kafeïen en alkohol te verminder as dit die drang vererger, nie te min te drink nie (baie gekonsentreerde urine kan die blaas irriteer), verstopping te behandel, en nie te dikwels “net ingeval” te gaan nie, want dit kan die blaas leer om vroeg vol te voel. Absorberende verbande kan 'n nuttige rugsteun wees terwyl jy daaraan werk.\n\nAs dit nie genoeg is nie, kan 'n dokter medisyne, vaginale estrogeen ná menopouse, of prosedures en chirurgie vir stres- of drang-inkontinensie bespreek. 'n Dokter sal dikwels vra dat jy 'n kort dagboek hou van wat jy drink en wanneer jy urineer, wat help om die tipe uit te werk.",
+      "when_to_see_doctor": "Dit is die moeite werd om 'n huisdokter of dokter te sien as:\n\n- jy gereeld urine lek, of dit jou selfvertroue, oefening, slaap of sosiale lewe raak\n- jy dikwels dringend of baie gereeld moet piepie\n- jy ná die geboorte van 'n baba gelek het en dit nie verbeter het nie\n- jy voel jy kan nie jou blaas ten volle leegmaak nie\n- bekkenbodemoefeninge nie gehelp het nie\n\nDit is 'n baie gewone ding om te noem, en behandeling is dikwels doeltreffend.",
+      "red_flags": "- Sien dadelik 'n dokter as lekkasie gepaard gaan met **pyn of brand wanneer jy piepie, bloed in jou urine, koors, of 'n nuwe onvermoë om urine uit te skei**.\n- Kry dringende mediese hulp as jy **gevoelloosheid tussen jou bene of rondom jou agterwerk, nuwe verlies van blaas- of dermbeheer, of rugpyn met beenswakheid** het."
+    },
     "vaginal-dryness": {
       "title": "Vaginale droogheid",
       "aliases": [
@@ -2161,6 +2412,22 @@
       "deep": "Daar is nie een enkele oplossing nie, en baie mense gebruik 'n mengsel van benaderings. 'n Dokter sal na jou simptome vra en kan vir infeksies of velsiektes kyk wat soortgelyke pyn kan veroorsaak. Sorg behels dikwels meer as een soort spesialis.\n\nDinge wat 'n dokter kan bespreek, sluit in medisyne wat senuweepyn kalmeer of die area verdoof, bekkenbodemfisioterapie, tampoonvormige vaginale oefenstaafies om ongemak te verlig, en sielkundige terapieë soos KGT of psigoseksuele terapie, wat help met die stres van lewe met pyn. Chirurgie word selde gebruik en net as ander opsies nie gehelp het nie.\n\nSommige alledaagse gewoontes kan help om irritasie te vermy: kies sagte, lugdeurlatende onderklere, vermy riekende seep en produkte, vermy spoeling (om binne die vagina te was), slaan baie warm baddens oor, en neem pouses as jy lank sit. As jy aanteken wat die pyn beter of erger maak, kan dit jou dokter help.",
       "when_to_see_doctor": "Dit loon die moeite om 'n huisdokter te sien as:\n\n- jy vulvapyn, brand of seerheid het wat nie weggaan nie, of aanhoudend terugkom\n- dit tampongebruik, seks, fietsry of sit ongemaklik maak\n- dit jou slaap, gemoed of verhoudings raak\n\nJy kan vra vir 'n vroulike dokter, of dat iemand by jou is. As die eerste afspraak nie vir jou laat voel dat daar na jou geluister is nie, is dit reg om 'n tweede mening of 'n verwysing na 'n spesialis te vra.",
       "red_flags": "- Sien gou 'n dokter as vulvapyn saam met **koors, nuwe seerplekke, blase, 'n knop, ongewone bloeding** of afskeiding kom, of as die area skielik rooi en geswel lyk, want dit kan op iets dui wat ander behandeling nodig het."
+    },
+    "womb-cancer": {
+      "title": "Baarmoederkanker (endometriumkanker)",
+      "aliases": [
+        "baarmoederkanker",
+        "endometriumkanker",
+        "uteruskanker",
+        "kanker van die baarmoeder",
+        "bloeding ná menopouse",
+        "postmenopousale bloeding"
+      ],
+      "glance": "Baarmoederkanker wys gewoonlik vroeg as ongewone bloeding. Enige bloeding ná menopouse moet nagegaan word, en dit is dikwels iets anders.",
+      "overview": "Baarmoederkanker, ook endometriumkanker genoem, begin in die voering van die baarmoeder. Dit kom die meeste voor ná menopouse, maar dit kan ook mense raak wat nog nie daardeur is nie. Die goeie nuus is dat dit gewoonlik vroeg merkbare simptome veroorsaak, en daarom word dit dikwels in 'n vroeë stadium gevind.\n\nDie belangrikste teken is bloeding of kolle uit die vagina ná menopouse, selfs 'n klein bietjie, en selfs as dit net een keer gebeur. Voor menopouse kan tekens bloeding tussen maandstondes insluit, maandstondes wat swaarder as gewoonlik vir jou is, of 'n verandering in vaginale afskeiding. Minder dikwels is daar pyn in die onderbuik of bekken, pyn tydens seks, of 'n knop in die bekken.\n\nHierdie simptome kom baie algemeen voor en het gewoonlik ander oorsake, soos verdunning van die vaginale voering ná menopouse, poliepe, fibroïede of hormoonveranderinge. Hulle moet steeds nagegaan word, want dit is die enigste manier om te weet.",
+      "deep": "Die voering van die baarmoeder word deur estrogeen beïnvloed. Enigiets wat mettertyd tot hoër estrogeenvlakke lei, kan die risiko verhoog, insluitend oorgewig, om nooit 'n baba gehad het nie, 'n laat menopouse, polisistiese eierstoksindroom en sekere soorte hormoonterapie. Ander faktore is diabetes, 'n familiegeskiedenis van baarmoeder-, eierstok- of dermkanker, 'n oorgeërfde toestand genaamd Lynch-sindroom, en sekere vorige behandelings soos bekkenbestraling of tamoksifeen. 'n Histerektomie wat die baarmoeder verwyder, neem die risiko weg.\n\nOm simptome te ondersoek, kan 'n dokter 'n ultraklankskandering van die bekken reël en 'n klein monster van die baarmoedervoering neem om onder 'n mikroskoop te bekyk. Dit word gewoonlik as 'n buitepasiënt gedoen. Daar is geen roetinesifting vir baarmoederkanker by mense sonder simptome nie, en servikale sifting (die baarmoedernektoets) toets nie daarvoor nie.",
+      "when_to_see_doctor": "Sien 'n dokter of huisdokter as:\n\n- jy enige bloeding of kolle ná menopouse het\n- jy tussen maandstondes bloei, of jou maandstondes swaarder word as wat vir jou normaal is, veral as jy bo 40 is of risikofaktore het\n- jou vaginale afskeiding verander en die verandering aanhou\n- jy aanhoudende bekkenpyn of nuwe pyn tydens seks het\n\nAs jy hormoonterapie neem en onverwagte bloeding het, noem dit ook.",
+      "red_flags": "- **Bloeding ná menopouse, hoe lig of kort ook al, moet nagegaan word sodra jy 'n afspraak kan kry.** Moenie wag om te sien of dit terugkom nie.\n- Kry dringende hulp vir swaar bloeding wat verbande vinnig deurweek, of bloeding met duiseligheid of floutes."
     }
   },
   "categories": {
