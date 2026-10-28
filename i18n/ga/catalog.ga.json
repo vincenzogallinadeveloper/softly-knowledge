@@ -54,6 +54,21 @@
       "when_to_see_doctor": "- Déan teagmháil le **cnáimhseach nó le dochtúir teaghlaigh (GP) a luaithe a gheobhaidh tú amach go bhfuil tú torrach** ionas gur féidir le do chúram tosú go luath — go hidéalach in am don chéad choinne sin roimh thart ar 10 go 12 seachtain.\n- Déan iarracht freastal ar **gach ceann** de do choinní réamhbhreithe, fiú má bhraitheann tú go breá ar fad — tá roinnt seiceálacha ceaptha chun fadhbanna nach dtugann aon siomptóim a aimsiú go luath.",
       "red_flags": null
     },
+    "baby-blues": {
+      "title": "Na “baby blues” (brón tar éis breithe)",
+      "aliases": [
+        "baby blues",
+        "brón iarbhreithe",
+        "deora tar éis breithe",
+        "athruithe giúmair tar éis breithe",
+        "caoineadh tar éis breithe"
+      ],
+      "glance": "Tá na “baby blues” an-choitianta: cúpla lá de mhothú deorach, imníoch nó íseal tar éis breithe. Imíonn siad de ghnáth laistigh de thart ar dhá sheachtain.",
+      "overview": "Mothaíonn go leor tuismitheoirí nua go bhfuil siad ísle, deorach, imníoch nó cantalach sna chéad laethanta tar éis breithe. Is minic a thugtar na **baby blues** air seo. Tá sé an-choitianta, agus ní tinneas é ná comhartha nach bhfuil tú in ann déileáil leis.\n\nBíonn claonadh ag na blues teacht chun cinn sa chéad seachtain, go páirteach mar gheall ar athruithe móra hormóin, an-bheagán codlata, agus méid an rud a tharla. D'fhéadfá a bheith ag caoineadh gan fhios agat cén fáth, mothú róbhuartha nóiméad amháin agus sásta an chéad nóiméad eile, nó a bheith buartha faoi do leanbh. De ghnáth maolaíonn sé seo leis féin laistigh de thart ar dhá sheachtain.\n\nIs séimh den chuid is mó an rud a chabhraíonn: scíth a ligean nuair is féidir, cabhair phraiticiúil a ghlacadh, ithe agus ól, agus a rá le duine cén chaoi a mothaíonn tú i ndáiríre. Is minic a éadromaíonn sé labhairt le do pháirtí, le cara nó le do chnáimhseach.",
+      "deep": "**An chaoi a bhfuil sé difriúil ó dhúlagar iarbhreithe.** Bíonn na baby blues éadrom, tosaíonn siad sna chéad laethanta, agus imíonn siad leo féin laistigh de thart ar dhá sheachtain. Tá dúlagar iarbhreithe níos doimhne agus maireann sé níos faide. Is féidir leis tosú le linn toirchis, go luath tar éis breithe, nó ag am ar bith sa chéad bhliain. D'fhéadfadh giúmar íseal nach n-éiríonn a bheith ann, caillteanas suime sna rudaí a thaitníonn leat de ghnáth, mothú gan dóchas nó ciontach, deacracht codlata fiú nuair a chodlaíonn do leanbh, imní leanúnach, nó deacracht cheangail le do leanbh. Murab ionann agus na blues, de ghnáth bíonn tacaíocht de dhíth air agus cóireáil go minic, agus feabhsaíonn sé go maith le cabhair.\n\nMura bhfuil tú in ann a rá cé acu atá ort, tá sé ceart go leor. Ní gá duit é a oibriú amach i d'aonar. Is féidir le do chnáimhseach, d'altra sláinte poiblí nó do dhochtúir teaghlaigh (GP) é a phlé leat.",
+      "when_to_see_doctor": "- Labhair le do dhochtúir teaghlaigh (GP), le do chnáimhseach nó le d'altra sláinte poiblí má mhaireann na mothúcháin níos mó ná thart ar dhá sheachtain, má théann siad in olcas, nó má thosaíonn siad níos déanaí ná na chéad seachtainí.\n- Téigh i dteagmháil leo má tá sé deacair duit déileáil leis, aire a thabhairt duit féin nó do do leanbh, nó taitneamh a bhaint as aon rud.\n- Is féidir le páirtithe a bheith íseal tar éis breithe freisin, agus is féidir leo cabhair a iarraidh ar an mbealach céanna.",
+      "red_flags": "- Go hannamh, sna chéad laethanta nó seachtainí tar éis breithe, féadann tinneas tromchúiseach darb ainm **síceóis iarbhreithe** tosú go tobann: rudaí a fheiceáil nó a chloisteáil nach bhfuil ann, creidimh nach dócha a bheith fíor, mothú an-ard nó ró-ghníomhach, nó an-mhearbhall. Is éigeandáil leighis é: cuir glao ar {{emergency}} nó téigh chuig an roinn éigeandála láithreach. D'fhéadfadh páirtí nó gaol é a thabhairt faoi deara ar dtús.\n- Má bhíonn smaointe agat tú féin nó do leanbh a ghortú, nó má mhothaíonn tú go mbeadh daoine eile níos fearr as gan tú, faigh cabhair láithreach: cuir glao ar {{emergency}} nó téigh chuig an roinn éigeandála. Is féidir leis na smaointe seo a bheith mar chuid de thinneas agus tá cabhair phráinneach ar fáil."
+    },
     "babys-movements": {
       "title": "Gluaiseachtaí do linbh",
       "aliases": [
@@ -86,6 +101,21 @@
       "when_to_see_doctor": "Déan teagmháil le do **dhochtúir teaghlaigh (GP) nó le do chnáimhseach** go pras má tá do phian droma:\n\n- **dian**, nó má thosaíonn sí sa **dara nó sa tríú ráithe** (uaireanta is comhartha í ar shaothar luath)\n- in éineacht le **fiabhras, fuiliú faighne, nó pian nuair a dhéanann tú mún**\n- **i do thaobh (nó i do dhá thaobh), faoi d'easnacha**",
       "red_flags": "- Cuir glao ar **{{emergency}} nó téigh chuig roinn éigeandála an ospidéil** má **chailleann tú an mothú i do chosa, i do mhásaí, nó i do bhaill ghiniúna**, nó má chailleann tú smacht ar do lamhnán nó ar do phutóga. Is annamh a tharlaíonn sé seo, ach teastaíonn cúram éigeandála uaidh."
     },
+    "bacterial-vaginosis": {
+      "title": "Vaginosis baictéarach (BV)",
+      "aliases": [
+        "vaginosis baictéarach",
+        "BV",
+        "boladh éisc",
+        "sceitheadh le boladh éisc",
+        "boladh faighne"
+      ],
+      "glance": "Athrú coitianta ar na baictéir sa fhaighin is ea BV a d'fhéadfadh sceitheadh le boladh éisc a chur faoi deara. Ní galar gnéasach é, agus is féidir é a chóireáil.",
+      "overview": "Tarlaíonn vaginosis baictéarach, nó BV, nuair a athraíonn cothromaíocht nádúrtha na mbaictéar sa fhaighin. Ní thuigeann saineolaithe go hiomlán cén fáth a dtosaíonn sé. Tá sé an-choitianta, agus ní chiallaíonn sé go bhfuil tú salach.\n\nIs é an príomhchomhartha athrú ar an sceitheadh: d'fhéadfadh sé a bheith níos tanaí, bán-liath, agus boladh láidir éisc a bheith air, rud a bhíonn níos follasaí tar éis gnéis uaireanta. De ghnáth ní bhíonn tochas ná tinneas mar chuid de BV. Níl comharthaí ar bith ar go leor daoine.\n\nNíl BV rangaithe mar ionfhabhtú a tharchuirtear go gnéasach, agus is féidir le daoine nár bhain gnéas amach riamh é a fháil. D'fhéadfadh gnéas é a spreagadh fós, agus is féidir é a tharchur idir páirtithe a bhfuil faighne acu. D'fhéadfadh páirtí nua, IUD (corna), nó táirgí cumhra sa fhaighin nó timpeall uirthi an seans a mhéadú.",
+      "deep": "Is féidir le BV é a dhéanamh níos éasca ionfhabhtú a tharchuirtear go gnéasach a fháil, mar go bhfuil cosaintí na faighne níos laige. Bíonn claonadh ann freisin teacht ar ais, laistigh de chúpla mí go minic. Má thagann sé ar ais arís agus arís eile, is féidir le cliniceoir cabhrú leat patrúin a aimsiú, mar shampla nasc le gnéas nó le do mhíostrú, agus bealaí chun é a bhainistiú a phlé.\n\nLe linn toirchis, tá seans beag breise ann go dtiocfaidh deacrachtaí chun cinn le BV, mar shampla breith roimh am nó ceann a chailleadh. Ní théann BV i bhfeidhm ar fhormhór na dtoircheasa, ach is fiú é a sheiceáil agus a chóireáil.",
+      "when_to_see_doctor": "Féach ar do dhochtúir teaghlaigh (GP) nó ar chlinic sláinte gnéasaí má cheapann tú go bhfuil BV ort. Ní héigeandáil é, ach is fiú é a chóireáil. De ghnáth cuirfidh cliniceoir cúpla ceist ort, scrúdóidh sé thú, agus d'fhéadfadh sé swab a thógáil chun BV a dheimhniú agus ionfhabhtuithe a bhfuil cuma chosúil orthu a chur as an áireamh. Is gnách go mbíonn cúrsa antaibheathach i gceist leis an gcóireáil, agus míneoidh cliniceoir duit é.\n\nBí cinnte go bhfaighidh tú seiceáil go háirithe más rud é:\n\n- go bhfuil tú torrach agus go bhfuil do sceitheadh athraithe\n- go dtagann na comharthaí ar ais arís agus arís eile\n- go bhfuil pian i do bholg íochtarach agat freisin, pian le linn gnéis, nó fuiliú idir míostruithe",
+      "red_flags": null
+    },
     "basal-body-temperature": {
       "title": "Teocht bhunúsach an choirp",
       "aliases": [
@@ -117,6 +147,23 @@
       "when_to_see_doctor": "- **Déan teagmháil le d'aonad máithreachais i gcónaí** (nó, má tá tú faoi 20 seachtain nó mura bhfuil a n-uimhir agat, le haonad luath-thoirchis nó le **dochtúir lasmuigh d'uaireanta**) má bhíonn **aon** fhuiliú faighne agat le linn toirchis, fiú spotáil éadrom — ionas gur féidir an chúis a sheiceáil.",
       "red_flags": "- Cuir glao ar **{{emergency}} nó téigh chuig roinn éigeandála an ospidéil** má bhíonn **fuiliú trom** agat — mar shampla, ceap sláintíochta maothaithe go hiomlán go gairid tar éis duit é a chur ort — go háirithe má bhíonn **pian dhian sa bholg nó pian i mbarr na gualainne ort, masmas ort, má bhraitheann tú go bhfuil tú ar tí titim i laige, má bhíonn meadhrán ort, nó má théann tú gan aithne.** Teastaíonn cúram éigeandála uaidh seo."
     },
+    "body-image": {
+      "title": "Íomhá choirp",
+      "aliases": [
+        "íomhá choirp",
+        "muinín sa chorp",
+        "dysmorfia choirp",
+        "tú féin a chur i gcomparáid",
+        "na meáin shóisialta agus an corp",
+        "féinmheas",
+        "imní faoi bhia"
+      ],
+      "glance": "Is é íomhá choirp an chaoi a bhfeiceann tú do chorp agus a mhothaíonn tú faoi. Tá amhras coitianta, agus is féidir le nósanna cineálta agus tacaíocht cabhrú.",
+      "overview": "Is é íomhá choirp an chaoi a bhfeiceann tú do chorp, cad a cheapann agus a mhothaíonn tú faoi, agus cad a dhéanann tú mar gheall ar na smaointe sin. Ní chiallaíonn íomhá choirp shláintiúil go bhfuil grá agat do gach cuid i gcónaí. Ciallaíonn sé do chorp a ghlacadh fiú nuair nach é go díreach an rud a roghnófá é, agus fios a bheith agat gur i bhfad níos mó thú ná an chaoi a bhfuil cuma ort.\n\nMothaíonn beagnach gach duine míshásta le cuid dá gcorp uaireanta. Is nóiméad coitianta é caithreachas leis seo, mar go n-athraíonn an corp go tapa agus go nádúrtha, agus is féidir leis na mothúcháin teacht ar ais níos déanaí de réir mar a leanann do chorp ag athrú, le haois agus le himeachtaí saoil. Tá sé i ndán do chorp athrú.\n\nIs féidir leis na meáin shóisialta agus fógraíocht é a dhéanamh níos deacra. Tugann sruth íomhánna snasta, eagarthóireachta nó suite go cúramach cuireadh do chomparáid leanúnach, agus is minic nach léiríonn na híomhánna sin fíorchorp. Is féidir leis cabhrú ceist a chur ar a bhfeiceann tú, cuntais a chiúnú nó a dhíleanúint a fhágann tú níos measa, agus tabhairt faoi deara cad a dhéanann do chorp duit seachas an chaoi a bhfuil cuma air amháin. Athraíonn fíorchorp go mór, lena n-áirítear codanna nach bhfeicimid go minic, ar nós an vulva, áit a bhfuil cruth gach duine difriúil.",
+      "deep": "Roinnt nósanna beaga a mbíonn go leor daoine cabhrach:\n\n- Caith am le daoine a fhágann go mothaíonn tú go maith fút féin.\n- Labhair leat féin mar a labhródh tú le cara.\n- Roghnaigh éadaí compordacha agus gníomhaíochtaí a thaitníonn leat, seachas cinn atá dírithe ar do chruth a athrú.\n- Tóg sosanna ó na meáin shóisialta, nó cóirigh do chuid fothaí.\n- Roinn an chaoi a mothaíonn tú le duine a bhfuil muinín agat as.",
+      "when_to_see_doctor": "- Labhair le do dhochtúir teaghlaigh (GP) nó le dochtúir má tá sé deacair déileáil le himní faoi do chorp, má fhágann siad go mothaíonn tú íseal nó imníoch, nó má chuireann siad bac ar ghnáthrudaí ar nós gléasadh, ithe, nó am a chaitheamh le daoine eile.\n- Lorg cabhair má thugann tú faoi deara nósanna ithe nó aclaíochta ag athrú mar gheall ar an gcuma atá ort, ar nós béilí a scipeáil, calraí a chomhaireamh, bianna a sheachaint, nó aclaíocht a dhéanamh go mór gan scíth. D'fhéadfadh siad seo a bheith ina gcomharthaí luatha fadhb ithe, atá inchóireáilte, agus is éasca tacaíocht a fháil go luath.\n- Mura féidir leat stopadh de bheith ag smaoineamh ar chuid de do chorp, nó má sheachnaíonn tú scátháin nó cásanna sóisialta, inis do dhochtúir. D'fhéadfadh sé seo a bheith ina riocht inchóireáilte.",
+      "red_flags": "- Má bhíonn smaointe agat tú féin a ghortú nó d'anam a chur ar ceal, téigh i dteagmháil le {{emergency}} nó le duine a bhfuil muinín agat as anois díreach. Níl tú i d'aonar agus tá cabhair ar fáil."
+    },
     "breast-awareness": {
       "title": "Feasacht chíche",
       "aliases": [
@@ -133,6 +180,22 @@
       "when_to_see_doctor": "Téigh chuig dochtúir teaghlaigh (GP) má thugann tú faoi deara aon athrú nach gnáth duitse, mar shampla:\n\n- cnapán nó at i do chíoch, i do chliabhrach, nó i d'ascaill\n- athrú sa chraiceann, cosúil le logáin (is féidir go mbeidh cuma craiceann oráiste air) nó deargadh\n- athrú i méid nó i gcruth cíche amháin nó an dá chíoch\n- sileadh ón sine (mura bhfuil tú torrach nó ag beathú cíche), a bhféadfadh fuil a bheith ann\n- athrú ar chuma do shine, mar shampla í ag casadh isteach\n- pian i do chíoch nó i d'ascaill nach n-imíonn\n\nNí ailse iad formhór na n-athruithe cíche agus is gan dochar a bhíonn siad sa deireadh — ach is fiú i gcónaí athrú a bheith seiceáilte ag dochtúir go pras, mar má bhíonn aird de dhíth ar rud éigin, cabhraíonn sé é a aimsiú go luath.",
       "red_flags": null
     },
+    "breast-pain": {
+      "title": "Pian cíche",
+      "aliases": [
+        "pian cíche",
+        "cíocha tinne",
+        "cíocha íogaire",
+        "íogaireacht cíche",
+        "mastalgia",
+        "pian cíche timthriallach"
+      ],
+      "glance": "Tá pian cíche coitianta agus bíonn baint aige le do thimthriall de ghnáth. De ghnáth, ní dócha gur comhartha ailse é leis féin.",
+      "overview": "Tá cíocha tinne, troma nó íogaire an-choitianta. Is é an phian is minice ná ceann timthriallach, rud a chiallaíonn go leanann sé do thimthriall míostrúil. Féadann sé tosú suas le dhá sheachtain roimh mhíostrú, méadú, agus ansin maolú nuair a thosaíonn do mhíostrú. Mothaíonn sé maol, trom nó pianmhar de ghnáth, bíonn tionchar aige ar an mbeirt chíoch go minic, agus is féidir leis scaipeadh go dtí an ghabhal.\n\nIs pian neamhthimthriallach í pian nach leanann patrún. Is féidir léi teacht ón gcíoch féin, mar shampla ó ionfhabhtú ar nós mastaíteas, nó ó limistéir in aice láimhe, mar gur féidir matán strusctha muiníl, gualainne nó droma a mhothú sa chíoch. Is féidir le roinnt cógas, lena n-áirítear roinnt piollaí frithghiniúna agus frithdhúlagráin, toircheas, agus athruithe hormóin timpeall an menopause í a chur faoi deara freisin.\n\nNí dócha gur comhartha ailse é pian cíche leis féin. Ina ainneoin sin, is nóiméad maith é chun a fhios a bheith agat conas a fheictear agus a mhothaítear do chíocha de ghnáth, ionas go dtabharfaidh tú athruithe eile faoi deara.",
+      "deep": "Is féidir le rudaí simplí cabhrú: brasaire tacaíochta a oireann go maith i rith an lae agus ceann bog san oíche, agus faoiseamh pian thar an gcuntar nó glóthach faoisimh phian, mar a thabharfaidh cógaiseoir comhairle. Is beag fianaise go ndéanann forlíontaí ar nós vitimín E nó ola tráthnóna primrose difríocht.\n\nMá d'fhéadfá a bheith torrach, is féidir le cíocha tinne a bheith ina gcomhartha luath, mar sin d'fhéadfadh sé a bheith fiúntach tástáil toirchis a dhéanamh sula bhfeiceann tú dochtúir.",
+      "when_to_see_doctor": "Déan coinne le do dhochtúir teaghlaigh (GP) nó le dochtúir más rud é:\n\n- nach bhfuil an phian ag feabhsú, nó nach bhfuil faoiseamh pian ag cabhrú\n- go bhfuil sí ag cur isteach ar chodladh, ar obair nó ar an saol laethúil\n- go bhfuil stair teaghlaigh agat d'ailse chíche agus gur mhaith leat é a phlé\n- go gceapann tú go bhféadfá a bheith torrach",
+      "red_flags": "Faigh comhairle go pras ó dhochtúir nó ó sheirbhís lasmuigh d'uaireanta má tá pian cíche agat in éineacht le:\n\n- teocht ard, nó mothú te, fuar agus creathach\n- cíoch atá dearg, te nó ata\n- cnapán crua nach bhfuil ag gluaiseacht thart\n- sceitheadh ó fhínín, a d'fhéadfadh a bheith stiallta le fuil\n- athrú ar chruth do chíche, craiceann dimpleáilte, gríos fínín, nó fínín ag casadh isteach"
+    },
     "breastfeeding": {
       "title": "Beathú cíche",
       "aliases": [
@@ -148,6 +211,24 @@
       "deep": null,
       "when_to_see_doctor": "- Iarr cabhair go luath ar do **chnáimhseach nó ar an altra sláinte poiblí** má bhíonn an beathú pianmhar nó deacair, nó má bhíonn imní ort nach bhfuil go leor á fháil ag do leanbh — is féidir le tacaíocht difríocht mhór a dhéanamh.\n- Is cinneadh pearsanta é an chaoi a mbeathaíonn tú do leanbh, agus tá tacaíocht ar fáil cibé rogha a dhéanann tú; is é an rud atá tábhachtach ná go bhfuil tú féin agus do leanbh go maith.",
       "red_flags": null
+    },
+    "breastfeeding-challenges": {
+      "title": "Dúshláin an chíche a thabhairt",
+      "aliases": [
+        "finíní tinne",
+        "finíní scoilte",
+        "greim cíche",
+        "cíoch ataithe",
+        "soláthar bainne íseal",
+        "gan go leor bainne",
+        "fadhbanna cíche a thabhairt",
+        "cabhair le cíoch a thabhairt"
+      ],
+      "glance": "Is scil é an chíoch a thabhairt a fhoghlaimíonn tú féin agus do leanbh le chéile. Tá finíní tinne, cíocha lána agus imní faoin soláthar coitianta, agus tá cabhair ar fáil.",
+      "overview": "Tá an chíoch a thabhairt nádúrtha, ach níl sé éasca i gcónaí ar dtús. Ní chiallaíonn streachailt go bhfuil tú ag déanamh rud éigin mícheart. Is féidir an chuid is mó de na fadhbanna luatha a fheabhsú, le hathruithe beaga agus beagán cabhrach praiticiúla go minic.\n\nIs minic **finíní tinne nó scoilte** mar gheall ar an gcaoi a bhfuil do leanbh suite nó ceangailte leis an gcíoch. Is féidir le cur suas leis an bpian é a dhéanamh níos measa, mar sin is fiú cabhair a iarraidh go luath. Ba cheart pian atá ag leanúint, nó tochas agus athruithe ar chuma do fhínín, a sheiceáil.\n\nIs éard is **ataitheacht** ann ná nuair a éiríonn do chíocha an-lán, crua agus íogair. Tá sé coitianta sna chéad laethanta nuair a thagann do bhainne isteach, nó nuair a bhíonn beathúcháin spásáilte. Socraíonn sé de ghnáth nuair a mheaitseálann do sholáthar an méid atá ag teastáil ó do leanbh. Moltar go coitianta beathú go minic agus beagán sileadh láimhe, díreach go leor chun an brú a mhaolú.\n\nTá **imní faoin soláthar** an-choitianta. Cabhraíonn beathú aon uair a theastaíonn ó do leanbh, an dá chíoch a thairiscint, agus neart teagmhála craicinn le craiceann chun do chorp a spreagadh chun bainne a dhéanamh. Má tá imní ort nach bhfuil do leanbh ag fáil go leor, labhair le duine atá in ann beathú a fheiceáil. I measc na gcomharthaí go bhfuil rudaí ag dul go maith tá slogadh is féidir leat a chloisteáil, leanbh socair tar éis formhór na mbeathúchán, méadú seasta meáchain, agus neart clúidíní fliucha agus salacha tar éis na chéad chúpla lá.",
+      "deep": "**Greim.** D'fhéadfadh beathú pianmhar, nó leanbh a bhfuil an chuma air go bhfuil ocras air fós ina dhiaidh, a chiallú go bhfuil gá an greim (an chaoi a nglacann do leanbh an chíoch) a choigeartú. Is féidir le duine oilte suíomhanna agus greamanna a thaispeáint duit a oibríonn díbh beirt.\n\n**Teanga-cheangal.** Uaireanta bíonn an stiall craicinn faoi theanga an linbh gearr agus cuireann sí teorainn lena ghluaiseacht, rud a fhágann go bhfuil beathú níos deacra. Is féidir le gairmí sláinte é a sheiceáil agus, más gá, a mhíniú cad is féidir a dhéanamh.\n\n**Rudaí eile le fios.** Is féidir le duchán bainne blocáilte cnapán íogair a chur faoi deara, agus is féidir le hionfhabhtú fungasach ar nós tuar pian i bhfínín nó i gcíoch a chur faoi deara. Is fiú iad araon a scrúdú. Mura bhfuil duchán blocáilte ag feabhsú, is féidir leis mastaíteas a chur faoi deara.\n\n**Cá bhfaighidh tú cabhair.** Tosaigh le do chnáimhseach nó d'altra sláinte poiblí. Tá speisialtóirí cíche a thabhairt, tacadóirí piaraí agus línte cabhrach teileafóin i go leor ceantar. Is féidir le do dhochtúir teaghlaigh (GP) cabhrú freisin. Is cúis bhailí é freisin modhanna beathaithe a chomhcheangal, nó stopadh, chun tacaíocht a iarraidh. Is leatsa na roghanna beathaithe, agus is é an rud atá tábhachtach ná go bhfuil tusa agus do leanbh go maith.",
+      "when_to_see_doctor": "- Féach ar do chnáimhseach, d'altra sláinte poiblí nó do dhochtúir teaghlaigh (GP) mura n-imíonn pian cíche nó fínín.\n- Lorg comhairle maidir le tochas, nó athruithe ar chuma do fhínín nó do chíche.\n- Lorg comhairle má cheapann tú nach bhfuil do leanbh ag fáil go leor bainne, mar shampla níos lú clúidíní fliucha nó salach ná mar a bhíothas ag súil leo, nó drochmhéadú meáchain.\n- Má tá cíoch te, ata agus pianmhar le comharthaí cosúil leis an bhfliú, téigh i dteagmháil le do dhochtúir teaghlaigh (GP), go háirithe mura bhfuil tú ag feabhsú laistigh de 12 go 24 uair an chloig.\n- Is féidir le deacrachtaí beathaithe a bheith an-deacair go mothúchánach. Inis do do chnáimhseach, d'altra sláinte poiblí nó do dhochtúir teaghlaigh (GP) má mhothaíonn tú íseal nó róbhuartha.",
+      "red_flags": "- Má tá cuma an-tinn ar do leanbh nó má tá sé deacair é a dhúiseacht, téigh i dteagmháil le dochtúir lasmuigh d'uaireanta nó téigh chuig an roinn éigeandála. Má tá do leanbh ag streachailt le hanáil, cuir glao ar {{emergency}}."
     },
     "brown-discharge": {
       "title": "Sileadh donn",
@@ -328,6 +409,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "contraception-after-birth": {
+      "title": "Frithghiniúint tar éis breithe",
+      "aliases": [
+        "frithghiniúint tar éis leanbh a bheith agat",
+        "frithghiniúint iarbhreithe",
+        "rialú breithe tar éis breithe",
+        "frithghiniúint agus cíoch á tabhairt",
+        "LAM",
+        "aimineoireacht lachtach"
+      ],
+      "glance": "Is féidir leat a bheith torrach arís ó thart ar thrí seachtaine tar éis breithe, fiú agus cíoch á tabhairt agat. Tá go leor modhanna oiriúnach, agus is féidir le cliniceoir cabhrú leat ceann a roghnú.",
+      "overview": "Is féidir le torthúlacht filleadh níos luaithe ná mar a bhíonn súil ag formhór na ndaoine. Is féidir leat a bheith torrach ó thart ar thrí seachtaine tar éis breithe, fiú má tá tú ag tabhairt cíche agus nach bhfuil do mhíostruithe tagtha ar ais, mar go ndéanann tú ubhsceitheadh roimh do chéad mhíostrú. Mura bhfuil toircheas eile uait go fóill, beidh frithghiniúint de dhíth ort ón am sin ar aghaidh.\n\nNí gá duit fanacht le do sheiceáil iarbhreithe chun tosú. Labhróidh do chnáimhseach de ghnáth faoi na roghanna tar éis na breithe, agus is féidir leat labhairt le do dhochtúir teaghlaigh (GP), d'altra sláinte poiblí, nó le clinic sláinte gnéasaí ag am ar bith. Molann seirbhísí sláinte de ghnáth fanacht bliain ar a laghad roimh an chéad toircheas eile, mar go bhféadfadh bearnaí gearra rioscaí sláinte áirithe a mhéadú.\n\nBraitheann na modhanna a oireann duit ar an uainiú, ar cibé an bhfuil tú ag tabhairt cíche, ar do stair sláinte, agus ar do rogha féin. Is chun é a phlé le cliniceoir atá gach rud thíos. Ní comhairle phearsanta é.",
+      "deep": "**Cad atá ar fáil go coitianta agus cathain.** Déanann seirbhísí sláinte cur síos ar na hamanna seo:\n\n- **Díreach tar éis breithe, lena n-áirítear nuair atá cíoch á tabhairt:** an ionchlannán, an instealladh, an piolla progastaigine amháin, agus coiscíní.\n- **Corna (IUD nó IUS):** is féidir é a chur isteach laistigh de 48 uair an chloig tar éis breithe. Mura dtarlaíonn sé sin, cuirtear isteach é de ghnáth ó thart ar cheithre seachtaine.\n- **Modhanna le estrigin (piolla comhcheangailte, fáinne faighne, paiste):** mheastar iad seo de ghnáth ó thart ar thrí seachtaine mura bhfuil cíoch á tabhairt agat agus go bhfuil cliniceoir tar éis do riosca téachtáin fola a sheiceáil. Má tá cíoch á tabhairt agat, is é an gnáthchomhairle fanacht go dtí sé seachtaine ar a laghad agus é a phlé ar dtús.\n- **Diafram nó caipín:** de ghnáth ó thart ar sé seachtaine. Má d'úsáid tú ceann roimhe seo, d'fhéadfadh sé a bheith le hathfheistiú le haghaidh méide.\n\n**Cíoch a thabhairt mar fhrithghiniúint (LAM).** Braitheann an modh aimineoireachta lachtaí ar chíoch a thabhairt chun ubhsceitheadh a mhoilliú. Ní oibríonn sé ach amháin nuair atá do leanbh faoi bhun sé mhí, nach bhfuil do mhíostruithe tagtha ar ais (áirítear spotadh éadrom), agus go bhfuil tú ag beathú i bpatrún an-minic, rialta, agus an leanbh gan aon rud ach bainne cíche. Stopann sé a bheith iontaofa má éiríonn beathú níos annamha, má stopann beathú san oíche, má thagann diúilicín, foirmle nó bianna soladacha isteach, nó má chuireann tú bainne i bhfeidhm in ionad beathú. Nuair a athraíonn aon cheann díobh seo, tá sé in am aistriú go modh eile.\n\n**Má théann rud éigin mícheart.** Má bhí gnéas agat gan chosaint, tá frithghiniúint éigeandála ar fáil. Is féidir le cógaiseoir nó cliniceoir a rá cad atá oiriúnach duit tar éis breithe agus cíoch á tabhairt agat.",
+      "when_to_see_doctor": "- Iarr ar do chnáimhseach, do dhochtúir teaghlaigh (GP), d'altra sláinte poiblí nó ar chlinic sláinte gnéasaí faoi fhrithghiniúint go luath, sula dtosaíonn tú ag déanamh gnéis arís má theastaíonn uait toircheas a sheachaint.\n- Tarraing aird air ag do sheiceáil iarbhreithe, ina gcuimsítear frithghiniúint de ghnáth.\n- Labhair le cliniceoir má tá aon stair téachtáin fola, ardbhrú fola, nó riochtaí eile agat, sula n-úsáideann tú modhanna le estrigin.",
+      "red_flags": null
+    },
     "contraception-and-weight": {
       "title": "Frithghiniúint agus meáchan",
       "aliases": [
@@ -374,6 +471,22 @@
       "deep": null,
       "when_to_see_doctor": "- Téigh chuig dochtúir teaghlaigh (GP) má éiríonn do mhíostruithe neamhrialta, má stopann siad, nó má athraíonn siad ar bhealach nach gnáth duit — uaireanta is féidir le hathruithe leanúnacha a bheith ina gcomhartha ar rud éigin ar fiú é a scrúdú.\n- Is fiú comhrá a bheith agat freisin má tá fadhbanna míostraithe ag cur isteach ar do shaol laethúil, ionas gur féidir leat tacaíocht a fháil seachas cur suas leo.",
       "red_flags": null
+    },
+    "cystitis": {
+      "title": "Cistíteas (ionfhabhtú na lamhnáin)",
+      "aliases": [
+        "cistíteas",
+        "ionfhabhtú lamhnáin",
+        "UTI",
+        "ionfhabhtú conair na mún",
+        "ionfhabhtú mún",
+        "loscadh agus mún á dhéanamh"
+      ],
+      "glance": "Ionfhabhtú coitianta sa lamhnán is ea cistíteas a fhágann go bhfuil pian ort agus mún á dhéanamh agat. Is minic go bhfuil sé éasca a chóireáil, ach tá cásanna ann a bhfuil dochtúir ag teastáil go tapa iontu.",
+      "overview": "Athlasadh ar an lamhnán is ea cistíteas, ionfhabhtú baictéarach is cúis leis go minic. D'fhéadfá ionfhabhtú conair na mún, nó UTI, a thabhairt air freisin. Tá sé an-choitianta, agus ní chiallaíonn sé go raibh tú míchúramach nó salach.\n\nIs iad na gnáthchomharthaí ná pian nó loscadh agus mún á dhéanamh agat, agus gá le dul níos minice nó níos tobann ná mar is gnách, san oíche uaireanta. D'fhéadfadh do mhún a bheith scamallach, níos dorcha, nó boladh láidir a bheith air, agus d'fhéadfadh fuil a bheith ann. D'fhéadfadh tinneas a bheith ort íseal i do bholg freisin.\n\nD'fhéadfadh cásanna éadroma maolú laistigh de chúpla lá, agus is féidir le go leor leachtanna a ól ionas go bhfanann do mhún éadrom cabhrú le linn duit fanacht. Tá roinnt gnáthnósanna bainteach le níos lú ionfhabhtuithe: glanadh ón tosach go dtí an cúl, do lamhnán a fholmhú go hiomlán, gan cur suas le fanacht nuair is gá duit dul, agus mún a dhéanamh go luath tar éis gnéis. D'fhéadfadh sé cabhrú freisin gallúnach chumhra agus táirgí cumhra a sheachaint thart ar na horgáin ghiniúna. Baineann roinnt daoine triail as cranberries nó táirgí den chineál sin, ach tá an fhianaise orthu teoranta.",
+      "deep": "Uaireanta féadann an t-ionfhabhtú taisteal aníos ón lamhnán go dtí na duáin. Is mó tromchúis atá le hionfhabhtú duánach agus tá cúram leighis go pras de dhíth air, agus is é sin an fáth nár cheart fiabhras, creathán fuachta, ná pian sa droim díreach faoi na easnacha a chur i leataobh riamh.\n\nD'fhéadfadh cistíteas cuma dhifriúil a bheith air i roinnt daoine. I bpáistí óga d'fhéadfadh sé teacht chun cinn mar fhiabhras, cantalacht, nó drochchothú. In daoine scothaosta, nó i ndaoine a bhfuil cataitéar mún acu, d'fhéadfadh sé teacht chun cinn mar mearbhall nua nó rialú lamhnáin ag dul in olcas. Bíonn ionfhabhtuithe arís agus arís eile ag roinnt daoine, agus is féidir le cliniceoir cúiseanna a lorg agus bealaí chun iad a laghdú a phlé.",
+      "when_to_see_doctor": "Téigh i dteagmháil le do dhochtúir teaghlaigh (GP) go pras, nó le cógaiseoir sna háiteanna ina bhfuil an tseirbhís sin ar fáil duit, más rud é:\n\n- go gceapann tú go bhfuil cistíteas ort agus go bhfuil tú torrach\n- gur fear, páiste, nó duine scothaosta thú\n- go bhfuil diaibéiteas ort, córas imdhíonachta lag, nó cataitéar mún\n- go bhfeiceann tú fuil i do mhún\n- go bhfuil pian i do bholg íochtarach nó i do dhroim agat\n- go bhfuil do chomharthaí ag dul in olcas go tapa nó nár tháinig feabhas orthu tar éis cúpla lá\n- go bhfaigheann tú ionfhabhtuithe arís agus arís eile, mar shampla dhá cheann laistigh de shé mhí\n\nIn áiteanna áirithe, féadann cógaiseoir ionfhabhtú simplí a mheas agus cabhrú le mná fásta nach bhfuil torrach. Fiafraigh cad atá ar fáil san áit a bhfuil cónaí ort.",
+      "red_flags": "- Faigh cúnamh leighis práinneach, ó dhochtúir lasmuigh d'uaireanta nó ón roinn éigeandála, má tá **teocht ard, creathán fuachta, nó pian i do dhroim nó i do thaobh** ort in éineacht le comharthaí sa chonair mún. D'fhéadfadh siad a bheith ina gcomharthaí ionfhabhtaithe duánaigh.\n- Cuir glao ar **{{emergency}}** nó téigh chuig an roinn éigeandála má tá **mearbhall, codlatacht mhór, nó deacracht cainte** ort féin nó ar dhuine atá in éineacht leat."
     },
     "economic-abuse": {
       "title": "Mí-úsáid eacnamaíoch",
@@ -497,6 +610,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "fibroids": {
+      "title": "Fibroidí",
+      "aliases": [
+        "fibroidí",
+        "fibroidí útaracha",
+        "fibroidí broinne",
+        "leiomyoma",
+        "myoma"
+      ],
+      "glance": "Fásanna coitianta neamhailseacha sa bhroinn nó timpeall uirthi is ea fibroidí. Níl aon chomharthaí ar go leor daoine; bíonn míostruithe troma nó pianmhara ag daoine eile.",
+      "overview": "Fásanna déanta de mhatáin is ea fibroidí a fhoirmíonn sa bhroinn (an t-útaras) nó timpeall uirthi. Tá siad an-choitianta, tá siad neamhailseach beagnach i gcónaí, agus bíonn tionchar acu den chuid is mó ar dhaoine nach bhfuil an menopause bainte amach acu go fóill. D'fhéadfadh ceann amháin nó roinnt acu a bheith ann, agus bíonn siad ó bheith an-bheag go bheith sách mór.\n\nNí bhíonn a fhios ag go leor daoine go bhfuil fibroidí acu. Nuair a bhíonn comharthaí orthu, is iad míostruithe troma nó pianmhara is coitianta. I measc na gcinn eile tá pian sa bholg íochtarach nó san droim íochtarach, mothú lánachta nó brú sa pheilvis, gá le mún a dhéanamh níos minice, iatacht (ceangal), at, agus pian le linn gnéis.\n\nNí fios go beacht cad is cúis le fibroidí. Is dóichí go mbeidh siad ort má tá gaol gar agat a bhfuil siad aige, má tá róthrom ort, má tá ardbhrú fola nó diaibéiteas ort, nó má tá cúlra Dubh nó Áiseach agat. Ní gá cóireáil a dhéanamh orthu i gcónaí.",
+      "deep": "Féadann fibroidí brú ar orgáin in aice láimhe. Má bhíonn brú ar an lamhnán, d'fhéadfadh gá le dul go dtí an leithreas níos minice nó níos tobann. Má bhíonn brú ar an putóg, d'fhéadfadh iatacht nó míchompord a bheith mar thoradh air. D'fhéadfadh fibroidí an-mhór cuma níos mó a chur ar an mbolg íochtarach.\n\nIs fiú míostruithe troma a ghlacadh dáiríre, mar go bhféadfadh cailleadh mór fola le himeacht ama ainéime easnaimh iarainn a chur faoi deara, rud a thugann tuirse agus easpa anála. Uaireanta faightear fibroidí freisin nuair a bhíonn scanadh á dhéanamh ar chúis eile.\n\nFiafróidh dochtúir de do chomharthaí agus d'fhéadfadh sé do bholg agus do pheilvis a scrúdú. Is é scanadh ultrafhuaime an chéad chéim eile de ghnáth, agus taispeánann sé cé mhéad fibroid atá ann, cé chomh mór atá siad agus cá bhfuil siad.\n\nBraitheann an chóireáil ar do chomharthaí, ar mhéid agus ar shuíomh na bhfibroidí, agus ar cibé an bhfuil súil agat a bheith torrach. Mura bhfuil aon chomharthaí ort, b'fhéidir nach mbeidh aon chóireáil de dhíth. I measc na rudaí a phléifidh dochtúir tá painéaslaigh, cógais nó modhanna hormónacha chun an fuiliú a éadromú, nós imeachta a stopann soláthar fola na bhfibroidí ionas go dtéann siad i laghad, agus máinliacht chun na fibroidí nó an bhroinn a bhaint. D'fhéadfadh roinnt cóireálacha dul i bhfeidhm ar thorthúlacht, mar sin cabhraíonn sé do phleananna maidir le páistí a roinnt.",
+      "when_to_see_doctor": "Is fiú dochtúir teaghlaigh (GP) nó dochtúir a fheiceáil más rud é:\n\n- go bhfuil míostruithe troma nó pianmhara ort, nó comharthaí eile a d'fhéadfadh a bheith ina bhfibroidí\n- go dtéann na comharthaí i bhfeidhm ar do shaol laethúil, ar d'obair nó ar do chaidrimh\n- nach bhfuil painéaslaigh ag cabhrú\n- go mothaíonn tú tuirse nó easpa anála go minic, rud a d'fhéadfadh a bheith ina chomhartha d'iarann íseal\n- go bhfuil deacracht agat éirí torrach, nó go bhfuil tú torrach agus go bhfuil a fhios agat go bhfuil fibroidí agat",
+      "red_flags": "- Faigh cúnamh leighis **práinneach** — téigh i dteagmháil le dochtúir nó le **seirbhís lasmuigh d'uaireanta**, nó cuir glao ar **{{emergency}}** / téigh chuig an roinn éigeandála má tá sé tromchúiseach — má tá tú **ag cailleadh an oiread sin fola go ndéanann tú ceap sláintíochta nó níos mó a fhliuchadh gach uair an chloig ar feadh roinnt uaireanta an chloig**, nó má tá **pian peilvise tobann, dian** ort, nó má mhothaíonn tú **lag, meadhrán nó easpa anála**."
+    },
     "first-period": {
       "title": "Tús na míostraithe (an chéad mhíostrú)",
       "aliases": [
@@ -511,6 +639,22 @@
       "overview": "Is é do chéad mhíostrú — ar a dtugtar menarche uaireanta — an uair a thosaíonn an timthriall míosta den chéad uair. Tosaíonn formhór na ndaoine timpeall aois 12, ach is gnáth aon aois ó thart ar 8 go 17. Is minic a thagann sé thart ar dhá bhliain tar éis do chíocha tosú ag forbairt.\n\nBíonn comharthaí ann de ghnáth roimhe: gruaig ag fás faoi na hascaillí agus sa limistéar púbach, agus sileadh beag glé nó bán sna míonna roimhe. Má tá a fhios agat go bhfuil siad seo ag teacht, féadann an chéad mhíostrú a bheith níos lú tobann.\n\nAg an tús, is minic a bhíonn míostruithe neamhrialta — féadann na bearnaí a bheith fada nó gearr, agus féadann sé roinnt míonna a thógáil ar do chorp, fiú cúpla bliain, socrú isteach i rithim níos seasta. Nuair a dhéanann sé sin, is gnách go dtagann míostruithe timpeall gach 23 go 35 lá agus go maireann siad thart ar 2 go 7 lá. Is gnáth an neamhrialtacht luath agus ní ábhar imní í.",
       "deep": null,
       "when_to_see_doctor": "- Téigh chuig dochtúir teaghlaigh (GP) **mura bhfuil na míostruithe tosaithe faoi aois 15**, nó faoi **13 mura bhfuil aon chomharthaí eile caithreachais ann** (cosúil le forbairt na gcíoch nó gruaig choirp). Níl anseo ach seiceáil go bhfuil rudaí ag forbairt mar a bhíothas ag súil — de ghnáth bíonn gach rud i gceart.",
+      "red_flags": null
+    },
+    "first-time-sex": {
+      "title": "An chéad uair a bhíonn gnéas agat",
+      "aliases": [
+        "an chéad uair",
+        "maighdeanas a chailleadh",
+        "maighdeanas",
+        "an chéad ghnéas",
+        "hímin",
+        "réidh le haghaidh gnéis"
+      ],
+      "glance": "Níl aon am ceart ná aon bhealach ceart chun gnéas a bheith agat den chéad uair. Ba cheart gur do rogha é, go mbeadh sé ag teastáil ón uile dhuine, agus go mbeadh sé cosanta.",
+      "overview": "Níl aon aois shocraithe ná nóiméad ann nuair ba “cheart” duit gnéas a bheith agat den chéad uair. Is é an t-aon chúis mhaith ná go bhfuil tú ag iarraidh é, agus go bhfuil an duine eile ag iarraidh freisin. Tá sé nádúrtha a bheith neirbhíseach. Má mhothaíonn tú brúite, éiginnte nó faoi strus, tá sé ceart go leor moilliú nó fanacht. Fanann go leor daoine, agus is rogha ar fad sláintiúil é sin.\n\nTá toiliú tábhachtach ón tús agus an bealach ar fad. Ciallaíonn sé go n-aontaíonn gach duine go saor, gan brú. Ní chiallaíonn sea a rá uair amháin sea a rá le gach rud, agus is féidir leat d'intinn a athrú ag aon nóiméad, fiú tar éis do rudaí tosú. Níl gnéas dlite d'aon duine, pé rud a tharla roimhe nó pé caidreamh atá ann. Athraíonn aois an toilithe ó thír go tír, mar sin is fiú an dlí a bhfuil cónaí ort ann a fhios.\n\nIs fiú cúpla rud a fhios roimh ré. Is féidir leis an gcéad uair a bheith beagán corrach nó míchompordach, ach níor cheart go mbeadh sé an-phianmhar. Cailleann roinnt daoine beagán fola an chéad uair agus ní chailleann a lán, tá an dá cheann gnáth, agus is féidir leis an filleadh tanaí craicinn ag bealach isteach na faighne (an hímin) síneadh ar go leor bealaí, lena n-áirítear le spórt nó tampóin. Ní “cruthúnas” é ar rud ar bith. Is fiú labhairt le dochtúir faoi phian láidir nó phian a tharlaíonn arís agus arís eile.\n\nIs féidir leat a bheith torrach agus ionfhabhtú a tharchuirtear go gnéasach (STI) a fháil an chéad uair, díreach mar a dhéanann tú aon uair eile. Cabhraíonn coiscíní le cosaint i gcoinne an dá cheann. Má sciorrann coiscín nó má tharla gnéas gan chosaint, is féidir le frithghiniúint éigeandála cabhrú le toircheas a sheachaint má úsáidtear í go luath go leor, agus is smaoineamh maith é seiceáil STI.",
+      "deep": "Roimh do chéad uair, d'fhéadfadh sé cabhrú smaoineamh ar chúpla ceist. An bhfuil mé ag iarraidh é seo, nó an bhfuil mé á dhéanamh mar gheall ar bhrú ó pháirtí, ó chairde, nó ó na rudaí a fheicim ar líne? An mothaím go bhfuil mé in ann stad a rá? Ar labhair muid faoi chosaint? Tá frithghiniúint agus coiscíní saor in aisce agus faoi rún ó sheirbhísí sláinte gnéasaí i go leor áiteanna, lena n-áirítear do dhaoine óga.\n\nMá tharla rud ar bith nár theastaigh uait, nó mura bhfuil tú cinnte, ní hiad do locht é. Tá tacaíocht ar fáil aon uair a mhothaíonn tú réidh, agus ní gá duit aon rud a chinneadh láithreach.",
+      "when_to_see_doctor": "- Féach ar do dhochtúir nó ar chlinic sláinte gnéasaí má tá gnéas pianmhar, nó mura maolaíonn an phian le himeacht ama, scíth, agus dul go mall.\n- Lorg comhairle má bhí gnéas gan chosaint agat nó má theip ar choiscín: oibríonn frithghiniúint éigeandála is fearr mar is túisce a úsáidtear í, agus d'fhéadfaí seiceáil le haghaidh STIanna a mholadh.\n- Labhair le duine a bhfuil muinín agat as, le do dhochtúir, nó le seirbhís tacaíochta áitiúil má mhothaigh tú brúite nó má tharla aon rud gan d'aontú.",
       "red_flags": null
     },
     "folic-acid": {
@@ -621,6 +765,22 @@
       "when_to_see_doctor": "- Má deirtear leat go n-iompraíonn tú streipteacocas grúpa B — anois nó i dtoircheas roimhe seo — **cuir in iúl do do chnáimhseach nó don fhoireann mháithreachais**, ionas gur féidir antaibheathaigh le linn an tsaothair a phleanáil. Céim shimplí í a dhéanann fíordhifríocht.",
       "red_flags": null
     },
+    "healthy-relationships": {
+      "title": "Caidrimh shláintiúla",
+      "aliases": [
+        "caidreamh sláintiúil",
+        "caidreamh neamhshláintiúil",
+        "bratacha dearga i gcaidrimh",
+        "éad",
+        "páirtí smachtaithe",
+        "caidreamh tocsaineach"
+      ],
+      "glance": "I gcaidreamh sláintiúil mothaíonn tú slán, measúil, agus saor chun a bheith tú féin. Is comharthaí rabhaidh iad eagla, smacht agus aonrú.",
+      "overview": "Tá caidreamh sláintiúil, cibé acu rómánsúil, gnéasach nó cairdeas é, bunaithe ar chumarsáid oscailte, macántacht, muinín, comhionannas agus meas. Is féidir leat taitneamh a bhaint as am le chéile agus am óna chéile. Roinntear cinntí móra, agus tá an chomhfhreagracht chéanna ag gach duine. Is féidir leat easaontú, agus fiú argóint a dhéanamh, gan eagla, agus gan a bheith á ísliú.\n\nTá sé gnáth freisin go mbíonn dea-laethanta agus drochlaethanta ag caidrimh. Is é an rud tábhachtach ná an chaoi a gcaitear leat agus an chaoi a mothaíonn tú: slán, luachmhar, agus saor chun “níl” a rá den chuid is mó, chun do chairde agus spéiseanna féin a bheith agat, agus chun a bheith tú féin.\n\nIs comharthaí rabhaidh roinnt iompraíochtaí. I measc seo tá páirtí atá an-éadmhar nó a sheiceálann i gcónaí cá bhfuil tú, a léann do theachtaireachtaí, nó a rianaíonn do ghuthán; a ísligh thú nó a chuireann an milleán ort as an gcaoi a n-iompraíonn siad; a dhéanann iarracht tú a ghearradh amach ó chairde agus ó theaghlach; a rialaíonn d'airgead, d'éadaí nó do roghanna; a bhrúnn ort gnéas a bheith agat; nó a bhagraíonn ort nó a ghortaíonn thú. Comhartha eile is ea eagla a bheith ort roimh do pháirtí, nó athrú a dhéanamh ar an gcaoi a n-iompraíonn tú chun a bhfreagra a sheachaint.\n\nIs féidir leis na patrúin seo tógáil go mall agus a bheith measctha le cineáltas agus leithscéalta, rud a fhágann go bhfuil sé deacair iad a fheiceáil ón taobh istigh. Níl aon chineál mí-úsáide inghlactha, pé acu do ghnéas, do ghnéasacht nó d'aois, agus ní hé do locht riamh é.",
+      "deep": "Má aithníonn tú cuid de seo, ní gá duit a bheith cinnte nó “fianaise” a bheith agat sula nglaoigh tú ar chabhair. Is féidir leat labhairt le cara, le duine fásta a bhfuil muinín agat as, le dochtúir nó altra, nó le seirbhís tacaíochta áitiúil, ar do luas féin. Tá tacaíocht ann do dhaoine de gach gnéas agus gnéasacht, agus do dhaoine atá buartha faoina n-iompar féin agus ar mhaith leo athrú.",
+      "when_to_see_doctor": "- Labhair le do dhochtúir nó le d'altra faoi rún má tá caidreamh ag dul i bhfeidhm ar do shláinte, do chodladh, do ghiúmar nó do shábháilteacht, nó má gortaíodh thú. Is féidir leo gortuithe a chóireáil agus tú a nascadh le tacaíocht speisialaithe.\n- Is féidir le seirbhís tacaíochta áitiúil nó líne chabhrach cabhrú leat smaoineamh ar rudaí gan aon bhrú cinneadh a dhéanamh.",
+      "red_flags": "- Má tá tú féin nó duine eile i mbaol láithreach, téigh i dteagmháil le {{emergency}}.\n- Is comharthaí riosca tromchúiseach iad bagairtí tú a ghortú nó a mharú, tachtadh nó plúchadh, a bheith leanta nó stalcaithe, nó eagla ar do pháistí. Lorg cabhair go práinneach agus léigh níos mó faoi “Cá bhfaighfear cabhair”."
+    },
     "heartburn-in-pregnancy": {
       "title": "Dó croí agus mídhíleá le linn toirchis",
       "aliases": [
@@ -652,6 +812,37 @@
       "when_to_see_doctor": "Téigh chuig dochtúir teaghlaigh (GP) sna cásanna seo:\n\n- tá míostruithe troma ag cur isteach ar do shaol laethúil\n- tá tú ag fuiliú go trom ar feadh go leor uaireanta, nó maireann do mhíostruithe tamall fada\n- tá pian mhíosta dhian ort freisin, nó pian le linn gnéis, nuair a dhéanann tú mún, nó nuair a dhéanann tú cac\n- bíonn fuiliú agat idir míostruithe nó tar éis gnéis\n- is minic a bhraitheann tú tuirseach nó gearr san anáil (féadann sé seo a bheith ina chomhartha ar iarann íseal)\n\nFéadann dochtúir teaghlaigh (GP) cúis a lorg agus labhairt leat faoina bhféadfadh cabhrú.",
       "red_flags": "- Faigh cabhair leighis **phráinneach** — déan teagmháil le dochtúir nó le **seirbhís lasmuigh d'uaireanta**, nó cuir glao ar **{{emergency}}** / téigh chuig roinn éigeandála an ospidéil má tá sé dian — má tá tú **ag fuiliú chomh trom sin go maothaíonn tú ceap sláintíochta amháin nó níos mó go hiomlán gach uair an chloig, ar feadh cúpla uair an chloig as a chéile**, nó má bhraitheann tú **go bhfuil tú ar tí titim i laige, meadhránach, nó gearr san anáil**. Féadann siad seo a bheith ina gcomharthaí go bhfuil barraíocht fola á cailleadh agat."
     },
+    "hpv": {
+      "title": "HPV (víreas papaloma daonna)",
+      "aliases": [
+        "HPV",
+        "víreas papaloma daonna",
+        "foilmhíní giniúna",
+        "vacsaín HPV",
+        "cosc ar ailse cheirbheacsach"
+      ],
+      "glance": "Is víreas an-choitianta é HPV a imíonn leis féin de ghnáth. Cuireann roinnt cineálacha foilmhíní faoi deara nó, go hannamh, ailse cheirbheacsach; cosnaíonn an vacsaín agus an scagadh thú.",
+      "overview": "Is grúpa an-choitianta víreas é an víreas papaloma daonna (HPV), le breis agus 100 cineál. Scaipeann sé trí theagmháil craicinn le craiceann sa limistéar giniúna, lena n-áirítear gnéas faighne, anais agus béil agus roinnt bréagán gnéis. Ní gá treá, agus buaileann formhór na ndaoine atá gníomhach go gnéasach le HPV ag pointe éigin. De ghnáth ní chuireann sé aon chomharthaí faoi deara, mar sin is annamh a bhíonn a fhios ag daoine go bhfuil sé acu, agus i bhformhór na gcásanna glanann an corp é laistigh de thart ar dhá bhliain.\n\nCuireann roinnt cineálacha foilmhíní giniúna faoi deara, atá ina gcnapáin nó ina bhfásanna gan phian timpeall na n-orgán giniúna nó an tóna. Féadann cineálacha “ardriosca” eile, thar go leor blianta, athruithe cille a chur faoi deara a d'fhéadfadh a bheith ina n-ailse mura bhfaightear iad. Is é HPV is cúis le beagnach gach ailse cheirbheacsach, agus tá sé bainteach le roinnt ailsí den vulva, den fhaighin, den tón, den bhod, den bhéal agus den scornach freisin. Is é sin an fáth go dtógtar an t-ionfhabhtú dáiríre, cé go bhfuil ailse neamhchoitianta agus go bhforbraíonn sé go mall.\n\nTá dhá chosaint láidre agat. Cosnaíonn an vacsaín HPV i gcoinne na gcineálacha atá taobh thiar d'fhormhór na bhfoilmhíní giniúna agus na n-ailsí ceirbheacsacha, agus tairgtear í i go leor tíortha do dhéagóirí óga, le hathghabháil do roinnt grúpaí níos sine. Agus seiceálann scagadh ceirbheacsach le haghaidh HPV ardriosca agus athruithe cille ionas gur féidir aon fhadhb a chóireáil go luath. Teastaíonn scagadh fós ó dhaoine vacsaínithe, mar nach gclúdaíonn an vacsaín gach cineál.",
+      "deep": "Níl aon tástáil fola le haghaidh HPV ann. Aimsítear é trí scagadh ceirbheacsach, a thairgtear ó do 20í nó do lár-20í do dhaoine a bhfuil ceirbheacs acu, ag brath ar an áit a bhfuil cónaí ort. Laghdaíonn coiscíní an seans go bhfaighidh tú HPV ach ní chlúdaíonn siad an craiceann ar fad, mar sin ní chosnaíonn siad go hiomlán. Cabhraíonn gan caitheamh tobac freisin, mar go lagaíonn caitheamh tobac cumas an chórais imdhíonachta an víreas a ghlanadh. Má deirtear leat go bhfuil HPV agat, ní comhartha é ar mhí-chúirtéis: is féidir leis an víreas fanacht ciúin sa chorp ar feadh blianta.",
+      "when_to_see_doctor": "- Glac le cuirí chuig scagadh ceirbheacsach, agus fiafraigh de do dhochtúir mura bhfuil tú cinnte an bhfuil tú dlite.\n- Fiafraigh de do dhochtúir nó de sheirbhís sláinte do scoile faoin vacsaín HPV mura bhfuil sí agat agus nach bhfuil tú cinnte an bhfuil tú incháilithe.\n- Féach ar chlinic sláinte gnéasaí nó ar do dhochtúir má thugann tú cnapáin nó fásanna faoi deara timpeall na n-orgán giniúna nó an tóna.\n- Féach ar dhochtúir faoi fhuiliú idir míostruithe, tar éis gnéis, nó tar éis an menopause, nó sceitheadh neamhghnách.",
+      "red_flags": null
+    },
+    "iron-deficiency-anaemia": {
+      "title": "Ainéime easnaimh iarainn",
+      "aliases": [
+        "ainéime easnaimh iarainn",
+        "ainéime",
+        "iarann íseal",
+        "tuirse",
+        "easpa iarainn",
+        "ainéimeach"
+      ],
+      "glance": "Ciallaíonn ainéime easnaimh iarainn nach bhfuil go leor iarainn i do chuid fola chun ocsaigin a iompar go maith. Is cúiseanna coitianta iad míostruithe troma agus toircheas.",
+      "overview": "Úsáideann do chorp iarann chun haemaglóibin a dhéanamh, an chuid de do chealla dearga fola a iompraíonn ocsaigin timpeall. Mura bhfuil go leor iarainn agat, d'fhéadfadh ainéime (líon íseal cealla dearga fola) a bheith ort. Is é an cineál ainéime is coitianta é.\n\nIs iad na comharthaí is coitianta ná tuirse, fuinneamh íseal, easpa anála, croí ag bualadh go láidir nó creathach, tinneas cinn, agus craiceann atá níos báine ná mar is gnách. Níos annamha, d'fhéadfadh teanga thinn, caillteanas gruaige, tairní briosc nó cuasach, nó mianta rudaí nach bhfuil bia a ithe, mar shampla oighear nó ithir, a bheith ann. Is minic a thosaíonn na comharthaí go mall, mar sin tá sé éasca iad a chur ar dhícheall saoil ghnóthaigh.\n\nIs iad míostruithe troma agus toircheas, nuair a theastaíonn níos mó iarainn ón gcorp, dhá cheann de na cúiseanna is coitianta i mná. D'fhéadfadh fuiliú in áit éigin sa chóras díleá é a chur faoi deara freisin, mar shampla ó roinnt cógais pian nó ó ghoiríní boilg, agus is é sin ceann de na cúiseanna gur fiú an chúis a aimsiú seachas buille faoi thuairim a thabhairt.",
+      "deep": "De ghnáth fiafróidh do dhochtúir de do mhíostruithe, de do réim bia agus de do stair sláinte, agus eagróidh sé tástáil fola ar a dtugtar comhaireamh iomlán fola, a sheiceálann do chealla dearga fola. Mura bhfuil an chúis soiléir, d'fhéadfadh siad fuil fholaithe a sheiceáil i sampla stóil nó tú a atreorú chuig speisialtóir. Má tá míostruithe troma taobh thiar de, is féidir leo cabhrú iad a chóireáil, mar sin luaigh cé chomh trom atá do mhíostruithe.\n\nMura gcóireáiltear é, féadann ainéime strus a chur ar an gcroí, agus le linn toirchis féadann sé rioscaí a mhéadú maidir leis an mbreith, mar sin is fiú é a sheiceáil.",
+      "when_to_see_doctor": "Déan coinne neamhphráinneach le do dhochtúir teaghlaigh (GP) nó le dochtúir má bhíonn tuirse, easpa anála, nó cuma bhán ort go minic, go háirithe má tá do mhíostruithe trom nó má tá tú torrach nó ag pleanáil toirchis. Ná tosaigh ar forlíontaí iarainn leat féin roimh thástáil, mar is féidir le dochtúir seiceáil cad atá i ndáiríre taobh thiar de do chomharthaí.",
+      "red_flags": "- Lorg cúnamh leighis práinneach, ó dhochtúir lasmuigh d'uaireanta nó ón roinn éigeandála, má tá **pian i do chliabhrach, lagachar, nó easpa anála dhian** ort. Cuir glao ar **{{emergency}}** má tá sé dian."
+    },
     "lh": {
       "title": "Hormón lúitéinitheach (LH)",
       "aliases": [
@@ -682,6 +873,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lochia": {
+      "title": "Fuiliú tar éis breithe (lóicia)",
+      "aliases": [
+        "lóicia",
+        "fuiliú iarbhreithe",
+        "fuiliú tar éis breithe",
+        "fuiliú tar éis breith linbh",
+        "sceitheadh tar éis breithe"
+      ],
+      "glance": "Is é lóicia an fuiliú agus an sceitheadh tar éis breithe. Éadromaíonn sé go mall thar roinnt seachtainí, ach teastaíonn seiceáil má bhíonn fuiliú trom, fiabhras nó drochbholadh ann.",
+      "overview": "Tar éis duit breith a thabhairt, glanann do chorp líneáil na broinne agus an limistéar inar tháinig an placenta ceangailte. Tagann sé seo amach mar fhuiliú agus sceitheadh ón bhfaighin, ar a dtugtar **lóicia**. Tarlaíonn sé tar éis breithe faighne agus tar éis gearradh Caesarach.\n\nDe ghnáth bíonn sé trom agus dearg geal ar dtús, agus d'fhéadfá roinnt téachtáin bheaga a chaitheamh. Sna laethanta agus sna seachtainí ina dhiaidh sin bíonn claonadh ann éirí níos éadroime agus dath a athrú, ag dul trí bándearg nó donn go sceitheadh uachtarach nó buí. De ghnáth stopann sé laistigh de thart ar sé go hocht seachtaine, cé go bhféadfadh sé leanúint beagán níos faide. Is minic a thagann agus a imíonn sé seachas a bheith ag éirí níos éadroime i líne dhíreach.\n\nD'fhéadfá níos mó fuiliú a thabhairt faoi deara nuair a bhí tú níos gníomhaí, nó nuair a thugann tú cíoch, mar go ndéanann beathú an bhroinn a theannadh. D'fhéadfadh an teannadh sin mothú cosúil le crampaí míostrúla, ar a dtugtar iar-phianta uaireanta. Úsáidtear pillíní de ghnáth le linn na tréimhse seo.",
+      "deep": null,
+      "when_to_see_doctor": "Téigh i dteagmháil le do chnáimhseach, d'altra sláinte poiblí nó do dhochtúir teaghlaigh (GP) má tá fuiliú agus aon cheann de seo ort:\n\n- teocht os cionn 38C\n- lóicia le boladh neamhghnách nó míthaitneamhach\n- pian bhoilg atá ag dul in olcas\n- fuiliú atá ag éirí níos troime nó nach maolaíonn\n- téachtáin fola, go háirithe cinn mhóra\n- pian atá ag méadú idir do fhaighin agus do thón\n\nD'fhéadfadh siad seo a bheith ina gcomharthaí ionfhabhtaithe nó nach bhfuil an bhroinn ag leigheas mar ba cheart, agus de ghnáth is féidir iad a chóireáil nuair a fhaightear go luath iad. Má thagann fuiliú ar ais go trom tar éis dó a bheith beagnach stoptha, is fiú glao a chur freisin.",
+      "red_flags": "- Fuiliú atá go tobann an-trom, nó má mhothaíonn tú lag, meadhrán, nó do chroí ag preabadh go láidir: cuir glao ar {{emergency}} nó téigh chuig an roinn éigeandála láithreach. D'fhéadfadh sé a bheith ina fhuiliú trom tar éis breithe agus tá cúram práinneach ag teastáil."
+    },
     "luteal-phase": {
       "title": "An chéim lúitéach",
       "aliases": [
@@ -695,6 +901,21 @@
       "deep": "Is gnách go mbíonn fad na céime seo beagán níos seasta ná an chéad leath den timthriall, agus is minic a mhaireann sí thart ar dhá sheachtain, cé go mbíonn gnátheagsúlacht ann ó dhuine go duine. Toisc go bhfuil a deireadh ceangailte leis an titim i bprogeistéarón, is é teacht an mhíostraithe an comhartha infheicthe i ndáiríre go bhfuil leibhéil na hormón tite. Féadann rianú na slí a mbraitheann tú le linn na céime seo cabhrú leat idirdhealú a dhéanamh idir patrún atá aithnidiúil duit agus rud atá nua nó ar fiú é a phlé le cliniceoir.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mastitis": {
+      "title": "Mastaíteas",
+      "aliases": [
+        "ionfhabhtú cíche",
+        "cíoch te tinn",
+        "athlasadh cíche",
+        "duchán bainne blocáilte",
+        "ionfhabhtú agus cíoch á tabhairt"
+      ],
+      "glance": "Is cíoch ata, te, pianmhar é mastaíteas, is minic agus cíoch á tabhairt. Maolaíonn go leor cásanna le beathú agus scíth, ach teastaíonn antaibheathaigh ó chuid acu.",
+      "overview": "Ciallaíonn mastaíteas athlasadh na cíche, agus ionfhabhtú uaireanta. Is coitianta é i ndaoine atá ag tabhairt cíche, go minic nuair a bhailíonn bainne i gcuid den chíoch, mar shampla ó dhuchán bainne blocáilte nó ó leanbh nach bhfuil ag folmhú na cíche go maith. Is féidir leis tarlú freisin nuair nach bhfuil tú ag tabhairt cíche.\n\nDe ghnáth bíonn tionchar aige ar chíoch amháin agus féadann sé teacht go tapa. D'fhéadfá limistéar te, íogair, ata a thabhairt faoi deara, paiste crua tríchosach, pian loiscthe, nó deirge (is féidir a bheith níos deacra a fheiceáil ar chraiceann níos dorcha). Mothaíonn roinnt daoine mar a bheadh an fliú orthu, le pianta, creathán fuachta, fiabhras agus tuirse.\n\nI measc na rudaí séimhe a mholtar go coitianta tá leanúint ar aghaidh ag beathú nó ag sileadh ionas go bhfolmhaítear an chíoch, suíomh agus ceangal an linbh a sheiceáil, scíth, brollach compordach a chaitheamh, agus comhbhrú fuar a úsáid idir beathúcháin. Is féidir le stopadh go tobann cíoch a thabhairt é a dhéanamh níos measa. Ní chabhraíonn suathadh trom ná brú crua ar an gcíoch. Is féidir le cógaiseoir nó cliniceoir comhairle a thabhairt ar fhaoiseamh pian a oireann duit agus tú ag tabhairt cíche.",
+      "deep": "Mura bhfuil mastaíteas ag feabhsú, nó mura gcóireáiltear é, is féidir leis uaireanta a bheith ina chúis le cnapán angaidh (abscess) sa chíoch, bailiúchán angaidh a bhféadfadh gá a bheith lena dhraenáil. De ghnáth is féidir leanúint ar aghaidh ag tabhairt cíche le linn na cóireála. Nuair a theastaíonn antaibheathaigh, is féidir le cliniceoir cinn a roghnú atá oiriúnach agus cíoch á tabhairt.\n\nMá thagann mastaíteas ar ais arís agus arís eile, d'fhéadfadh sé a bheith bainteach leis an gcaoi a bhfuil do leanbh suite nó ceangailte ag an gcíoch. Is féidir le cnáimhseach, altra sláinte poiblí nó speisialtóir cíche a thabhairt beathú a fheiceáil agus cabhrú.",
+      "when_to_see_doctor": "- Féach ar do dhochtúir teaghlaigh (GP) nó ar dhochtúir mura bhfuil feabhas tagtha ar do chomharthaí tar éis 12 go 24 uair an chloig de aire a thabhairt duit féin, nó má mhothaíonn tú níos measa ag aon phointe.\n- Féach orthu má tá comharthaí agat nach bhfeabhsaíonn thart ar 48 uair an chloig tar éis tosú ar antaibheathaigh.\n- Féach orthu má tá comharthaí mastaíteas ort agus nach bhfuil tú ag tabhairt cíche.\n- Iarr cabhair ar do chnáimhseach, ar d'altra sláinte poiblí nó ar speisialtóir cíche a thabhairt má thagann sé ar ais.",
+      "red_flags": "- Má mhothaíonn tú an-tinn, faigh cabhair phráinneach ó dhochtúir lasmuigh d'uaireanta nó ón roinn éigeandála. Má tá tú an-lag nó ag streachailt le hanáil, cuir glao ar {{emergency}}."
     },
     "menopause": {
       "title": "Sos míostraithe",
@@ -756,6 +977,23 @@
       "when_to_see_doctor": "- Déan teagmháil le do dhochtúir teaghlaigh (GP), le do chnáimhseach, nó leis an aonad luath-thoirchis (nó le dochtúir lasmuigh d'uaireanta) má bhíonn **fuiliú faighne nó spotáil agat le linn toirchis**, fiú más éadrom atá sé agus gan mórán pian nó gan aon phian — ionas gur féidir é a sheiceáil.\n- Fiafraigh cá bhfuil an **t-aonad luath-thoirchis** is gaire duit, atá curtha ar bun go díreach chuige seo.",
       "red_flags": "- Cuir glao ar **{{emergency}} nó téigh chuig roinn éigeandála an ospidéil** más rud é, le linn toirchis, go bhfuil **pian dhian sa bholg ort, pian i mbarr na gualainne, fuiliú trom, nó go mbraitheann tú go bhfuil tú ar tí titim i laige nó an-tinn**. Féadann siad seo a bheith ina gcomharthaí ar fhadhb thromchúiseach, mar thoircheas eachtópach, a dteastaíonn cúram práinneach uaithi."
     },
+    "missed-periods": {
+      "title": "Míostruithe caillte nó déanach",
+      "aliases": [
+        "míostrú caillte",
+        "míostrú déanach",
+        "míostrú in moill",
+        "gan míostrú",
+        "míostruithe as láthair",
+        "aimineoré",
+        "stop an míostrú"
+      ],
+      "glance": "Tá go leor cúiseanna féideartha le míostrú déanach nó caillte, ó thoircheas agus strus go hormóin. Is minic gur neamhdhíobhálach é, ach is fiú é a sheiceáil má leanann sé de tarlú.",
+      "overview": "Ní ritheann timthriallta mar chlog. D'fhéadfadh míostrú teacht cúpla lá roimh am nó déanach, agus tá sé sin gnáth. Is míostrú caillte é ceann nach dtagann nuair a bhí súil agat leis, agus tá go leor cúiseanna leis.\n\nIs é toircheas an chúis is coitianta, mar sin is céim chiallmhar ar dtús é tástáil toirchis má bhí gnéas agat. I measc na gcúiseanna coitianta eile tá strus, a lán meáchain a chailleadh nó a fháil, aclaíocht an-dian, agus cíoch a thabhairt. Is féidir le frithghiniúint hormónach ar nós an phiolla, an instealladh, nó corna hormónach míostruithe a dhéanamh níos éadroime, neamhrialta, nó iad a stopadh ar fad.\n\nFéadann riochtaí hormónacha ar nós PCOS (siondróm ubhagán polaicisteach) míostruithe a dhéanamh annamh nó as láthair. I lár do cheathracha agus níos faide, d'fhéadfadh míostruithe éirí neamhrialta de réir mar a théann tú isteach sa perimenopause, na blianta roimh an menopause.",
+      "deep": null,
+      "when_to_see_doctor": "Labhair le do dhochtúir teaghlaigh (GP) nó le dochtúir más rud é:\n\n- gur chaill tú trí mhíostrú as a chéile\n- nach raibh do chéad mhíostrú agat faoi thart ar aois 15\n- gur chaill tú míostrú agus go bhfuil an tástáil toirchis diúltach\n- go bhfuil do mhíostruithe tar éis éirí neamhrialta agus nach bhfuil sé soiléir cén fáth\n- go dtugann tú tuirse, athruithe meáchain, fás gruaige breise ar an aghaidh, nó athruithe i do chraiceann faoi deara freisin\n\nIs féidir le dochtúir cúis a lorg agus do roghanna a phlé. Tá míostruithe caillte coitianta agus is minic go bhfuil siad éasca a mhíniú, mar sin ní gá a bheith buartha faoi fhiafraí.",
+      "red_flags": "- Má d'fhéadfá a bheith torrach agus **pian dhian bholg ar thaobh amháin, pian ag barr na gualainne, nó fuiliú trom** a bheith ort, faigh cabhair phráinneach ón roinn éigeandála nó cuir glao ar **{{emergency}}**. D'fhéadfadh siad seo a bheith ina gcomharthaí toirchis lasmuigh den bhroinn."
+    },
     "morning-sickness": {
       "title": "Tinneas maidine",
       "aliases": [
@@ -771,6 +1009,21 @@
       "deep": null,
       "when_to_see_doctor": "Déan teagmháil le do chnáimhseach, le do dhochtúir teaghlaigh (GP), nó le dochtúir lasmuigh d'uaireanta sna cásanna seo:\n\n- ní féidir leat aon bhia ná deoch a choinneáil síos ar feadh 24 uair an chloig — cuireann tú gach rud aníos arís\n- tá d'fhual an-dorcha, nó ní dhearna tú mún le níos mó ná 8 n-uaire an chloig\n- braitheann tú an-lag, meadhránach, nó ar tí titim i laige nuair a sheasann tú suas\n- tá pian bhoilg ort, fiabhras, nó tá tú ag caitheamh aníos fola\n- tá tú ag cailleadh meáchain",
       "red_flags": "- Mura féidir leat aon deoch a choinneáil síos — má chuireann tú gach rud aníos arís — agus fual an-dorcha agat nó gan aon fhual, féadann sé a chiallú go bhfuil tú ag éirí díhiodráitithe (tinneas toirchis dian) — **déan teagmháil le do chnáimhseach, le do dhochtúir teaghlaigh (GP) nó le dochtúir lasmuigh d'uaireanta an lá céanna**, mar b'fhéidir go mbeidh cóireáil de dhíth ort chun é a stopadh ó dhul in olcas."
+    },
+    "ovarian-cysts": {
+      "title": "Cistí ubhagáin",
+      "aliases": [
+        "cistí ubhagáin",
+        "cist ar an ubhagán",
+        "cist feidhmiúil",
+        "cist com-aille",
+        "cist sa bholg"
+      ],
+      "glance": "Málaí líonta le leacht ar ubhagán nó taobh istigh de is ea cistí ubhagáin. Tá an chuid is mó acu neamhdhíobhálach agus imíonn siad as féin, ach teastaíonn cabhair phráinneach má bhíonn pian thobann dhian ort.",
+      "overview": "Mála líonta le leacht is ea cist ubhagáin a fhoirmíonn ar ubhagán nó taobh istigh de. Tá siad an-choitianta, agus ní bhíonn a fhios ag formhór na ndaoine a bhfuil cist orthu go bhfuil ceann acu.\n\nIs é an cineál is coitianta ná cist fheidhmiúil. Foirmíonn siad seo mar chuid ghnáth den timthriall míostrúil, mar shampla nuair nach n-osclaíonn an mála beag ina bhfuil ubh mar a bhíothas ag súil leis. Is gnách go mbíonn siad neamhdhíobhálach agus gearr-shaolach, agus imíonn siad go minic laistigh de chúpla mí. Foirmíonn cistí nach bhfuil chomh coitianta ar chúiseanna eile, mar shampla endiméadrióis. Tá líon an-bheag ailseach, agus is dóichí é seo tar éis an menopause.\n\nNuair a bhíonn comharthaí ar chistí, d'fhéadfadh pian mhaol nó brú a bheith ann sa bholg íochtarach ar thaobh amháin, at nó mothú lán go tapa, pian le linn gnéis, gá le mún a dhéanamh níos minice, nó athruithe ar do mhíostruithe. De ghnáth ní théann cist i bhfeidhm ar thorthúlacht.",
+      "deep": "Is minic a aimsítear cistí de thaisme, le linn scanadh ar chúis eile. Má tá amhras ar dhochtúir faoi cheann, is scanadh ultrafhuaime an gnáthbhealach chun súil a chaitheamh ar a mhéid agus ar a chuma.\n\nBraitheann an chéad chéim eile ar an gcist, ar do chomharthaí agus ar cibé an bhfuil an menopause curtha díot agat. Is minic gurb é an plean ach fanacht agus an scanadh a athdhéanamh tar éis cúpla mí, mar go dtéann go leor cistí i laghad leo féin. Tar éis an menopause, d'fhéadfadh dochtúir scanadh agus tástálacha fola a mholadh thar thréimhse níos faide. D'fhéadfadh máinliacht a bheith de dhíth má tá cist mór, má chuireann sí comharthaí faoi deara nó má bhíonn cuma neamhghnách uirthi, agus déanann máinlianna iarracht torthúlacht a chosaint aon áit is féidir.\n\nIs é an pian a thagann go tobann an rud le faire air. Féadann cist pléasctha (rupture), rud a chuireann pian ghéar thobann faoi deara agus fuiliú istigh uaireanta. Féadann cist a bheith trom go leor chun an t-ubhagán a chasadh, rud a ghearrann amach a sholáthar fola agus a chuireann pian dhian faoi deara, le nausea nó urlacan go minic. Teastaíonn cúram leighis go pras don dá chás.",
+      "when_to_see_doctor": "Is fiú dochtúir teaghlaigh (GP) nó dochtúir a fheiceáil más rud é:\n\n- go bhfuil pian leanúnach agat sa pheilvis nó sa bholg íochtarach, at, nó mothú lánachta\n- go n-athraíonn do mhíostruithe ar bhealach atá nua duit\n- go bhfuil pian nua agat le linn gnéis nó agus tú ag úsáid an leithris\n- go ndúirt duine leat go bhfuil cist ort agus go bhfuil do chomharthaí ag dul in olcas\n\nIarr coinne phráinneach nó dochtúir lasmuigh d'uaireanta má tá **pian peilvise tobann, dian** ort, nó pian bhoilg le nausea nó urlacan.",
+      "red_flags": "- Faigh cúnamh leighis **práinneach** — cuir glao ar **{{emergency}}** nó téigh chuig an roinn éigeandála — má tá **pian bholg nó peilvise tobann, dian** ort, **pian le fiabhras nó urlacan**, nó má mhothaíonn tú **lag, meadhrán, laige nó go bhfuil tú ag análú go tapa**. D'fhéadfadh siad seo a bheith ina gcomharthaí go bhfuil cist pléasctha nó casta."
     },
     "ovulation": {
       "title": "Ubhsceitheadh",
@@ -836,6 +1089,23 @@
       "when_to_see_doctor": "Is fiú dul chuig dochtúir teaghlaigh (GP) má thugann tú faoi deara rudaí a oireann don phictiúr thuas, go háirithe má tá siad ag dul i bhfeidhm ar an gcaoi a mbraitheann tú ó lá go lá:\n\n- míostruithe atá neamhrialta, an-annamh, nó atá stoptha\n- i bhfad níos mó fáis gruaige ar an aghaidh nó ar an gcorp, aicne leanúnach, nó gruaig ag tanú ar an gceann\n- deacracht éirí torrach tar éis a bheith ag iarraidh ar feadh tamaill\n- meáchan a chuaigh suas agus atá deacair a chailleadh, in éineacht le siomptóim eile\n\nFéadann dochtúir teaghlaigh (GP) fiosrú a dhéanamh ar a bhfuil ag tarlú, a dhearbhú an PCOS nó rud éigin eile atá ann, agus plean a oireann duit a phlé leat. Tá baint ag PCOS freisin le giúmar íseal agus imní — má tá tú ag streachailt leis an gcaoi a mbraitheann tú, inis do do dhochtúir teaghlaigh (GP) freisin; is cuid den phictiúr é sin agus tá tacaíocht ar fáil.",
       "red_flags": null
     },
+    "pelvic-floor": {
+      "title": "Urlár na peilvise",
+      "aliases": [
+        "matáin urlár na peilvise",
+        "cleachtaí urlár na peilvise",
+        "kegels",
+        "sceitheadh lamhnáin",
+        "easpa smachta mún le strus",
+        "sceitheadh agus mé ag casacht",
+        "urlár peilvise lag"
+      ],
+      "glance": "Is crochadán matán é urlár na peilvise a thacaíonn le do lamhnán, do phutóg agus do bhroinn. Is féidir le cleachtaí é a neartú, agus tá sceitheadh coitianta agus inchóireáilte.",
+      "overview": "Is grúpa matán é **urlár na peilvise** a shíneann cosúil le crochadán ó do chnámh pubach ag an tosach go dtí bun do dhroma ag an gcúl. Tacaíonn sé le do lamhnán, do bhroinn agus do phutóg, agus cabhraíonn sé leat smacht a bheith agat ar cathain a dhéanann tú mún, cac agus gaoth a ligean. Tá páirt aige i ngnéas freisin.\n\nCosúil le matáin ar bith, is féidir le hurlár na peilvise lagú. Is féidir le toircheas, breith faighne, meáchan breise, casacht fhadtéarmach, iatacht agus streachailt, agus dul in aois brú a chur air. Is comhartha coitianta é beagán mún a sceitheadh agus tú ag casacht, ag sraothartach, ag gáire nó ag aclaíocht, ar a dtugtar **easpa smachta mún le strus**. Comhartha eile is ea fonn láidir tobann mún a dhéanamh atá deacair a choinneáil. Ní rud é ceachtar acu a chaithfidh tú cur suas leis.\n\nMoltar cleachtaí urlár na peilvise go forleathan do gach duine, ní hamháin tar éis breithe. Chun na matáin a aimsiú, samhlaigh go bhfuil tú ag iarraidh stop a chur leat féin ag ligean gaoithe nó stopadh sreabhadh an mhúin, agus mothaigh brú agus ardú séimh istigh. Bain triail as brúnna gearra, tapa agus coinneálacha níos moille, níos faide, scaoil go hiomlán idir gach ceann, lean ort ag análú go gnáth, agus tóg suas go mall. Is gnách go mbíonn gá iad a dhéanamh go rialta thar chúpla mí sula dtugann tú athrú faoi deara.",
+      "deep": "**Rudaí eile a chabhraíonn.** Is féidir le haclaíocht ísealtionchair ar nós Pilates a roghnú, urlár na peilvise a theannadh sula n-ardaíonn tú rud trom, iatacht a chóireáil go luath seachas streachailt, iontógáil leachtanna chothrom a choinneáil, agus caiféin agus alcól a laghdú sceitheadh a laghdú. Cabhraíonn gan caitheamh tobac freisin, mar go gcuireann casacht leanúnach strus ar na matáin.\n\n**Fisiteiripeoirí sláinte peilvise.** Mura féidir leat na matáin ag obair a mhothú, mura bhfuil tú cinnte go bhfuil na cleachtaí á ndéanamh i gceart agat, nó mura bhfuil tú ag feabhsú, is féidir le fisiteiripeoir atá speisialaithe in urlár na peilvise tú a mheas agus clár a oiriúnú. Is féidir le do dhochtúir teaghlaigh (GP) tú a atreorú.\n\n**Tar éis breithe.** Is féidir cleachtaí séimhe d'urlár na peilvise agus do mhatáin dhoimhne bholg a thosú go luath sa téarnamh, agus is féidir leat cabhair a iarraidh ag do sheiceáil iarbhreithe. Tá sceitheadh tar éis breithe coitianta, ach is fiú é a sheiceáil má leanann sé.",
+      "when_to_see_doctor": "- Féach ar do dhochtúir teaghlaigh (GP) má sceitheann tú mún, pé cineál é. Is féidir le cliniceoir an chúis a aimsiú agus roghanna a mholadh, lena n-áirítear fisiteiripe.\n- Féach ar do dhochtúir teaghlaigh (GP) má tá deacracht agat do phutóg a rialú, mothú troime nó bolgáin sa fhaighin, nó pian le linn gnéis.\n- Iarr cabhair mura bhfuil sceitheadh ag feabhsú tar éis cúpla mí de chleachtaí rialta.\n- Má thugann tú fuil i do mhún, loscadh agus mún á dhéanamh agat, nó mura féidir leat do lamhnán a fholmhú faoi deara, féach ar dhochtúir go pras.",
+      "red_flags": "- Mura féidir leat mún a dhéanamh go tobann, nó má tá pian dhian íochtair droma nó boilg agat le fiabhras, téigh i dteagmháil le dochtúir lasmuigh d'uaireanta nó téigh chuig an roinn éigeandála."
+    },
     "perimenopause": {
       "title": "Réamhshos míostraithe (perimenopause)",
       "aliases": [
@@ -882,6 +1152,38 @@
       "deep": null,
       "when_to_see_doctor": "- Má tá **riocht sláinte fadtéarmach** ort nó má ghlacann tú **cógais go rialta**, téigh chuig do dhochtúir teaghlaigh (GP) sula dtosaíonn tú ag iarraidh — teastaíonn pleanáil i gcás riochtaí agus cógas áirithe. **Ná stop aon chógas ar oideas** gan labhairt le do dhochtúir ar dtús.\n- Féadann dochtúir teaghlaigh (GP) comhairle a thabhairt freisin faoi aigéad fólach (lena n-áirítear an bhfuil dáileog níos airde de dhíth ort) agus faoi mheáchan sláintiúil a bhaint amach roimh thoircheas.",
       "red_flags": null
+    },
+    "pleasure-and-orgasm": {
+      "title": "Pléisiúr agus orgasm",
+      "aliases": [
+        "orgasm",
+        "clitoris",
+        "vulva",
+        "buaic ghnéasach",
+        "ní féidir orgasm a bhaint amach",
+        "pléisiúr gnéasach",
+        "easpa orgasm",
+        "corraí gnéasach"
+      ],
+      "glance": "Is cuid ghnáth de shláinte ghnéasach é an pléisiúr. Tá corp gach duine difriúil, ní tharlaíonn orgasm do gach duine gach uair, agus tá sé sin coitianta.",
+      "overview": "Is mó ná galar nó toircheas a sheachaint atá i gceist le sláinte ghnéasach. Déanann Eagraíocht Dhomhanda na Sláinte cur síos uirthi mar rud lena n-áirítear an deis taithí phléisiúrtha agus shábháilte a bheith agat, saor ó bhrú, idirdhealú agus mí-úsáid. Is cuid ghnáth shláintiúil den saol é an pléisiúr, agus is ortsa atá sé cé chomh mór agus a theastaíonn uait é, agus cén sórt bealaí.\n\nCabhraíonn beagán anatamaíochta. Is é an **vulva** taobh amuigh na n-orgán giniúna: na liopaí amuigh agus istigh (labia), an clitoris, agus oscailtí an úiréitre (an áit a dtagann mún amach) agus na faighne. Is é an **fhaighin** an pasáiste istigh a théann go dtí an ceirbheacs. Tá an **clitoris** an-íogair agus lán de chríochnaithe néaróg, agus is é an pléisiúr a chuspóir. Ní fheictear ach cuid bheag, cnapán beag in aice le barr an vulva faoi chochall cosanta craicinn, ón taobh amuigh; suíonn an chuid eile taobh istigh den chorp agus is féidir é a bheith thart ar 10 cm ar fad. Tagann vulvas i go leor cruthanna, méideanna agus dathanna, agus tá siad seo go léir gnáth.\n\nIs buaic phléisiúir agus scaoileadh teannais bailithe é orgasm. Faigheann go leor daoine gurb é teagmháil lasmuigh den fhaighin, timpeall an chlitoris, an rud is mó a chabhraíonn leo, agus nach mbaintear amach i gcónaí é trí threá amháin. Tá sé an-choitianta go dtógann orgasm am, go mbraitheann sé ar cé chomh scíthe nó slán a mhothaíonn tú, nó nach dtarlaíonn sé ar chor ar bith uaireanta. Is féidir le strus, tuirse, giúmar íseal, roinnt cógas agus imní faoi fheidhmíocht ar fad bac a chur air.",
+      "deep": "Is bealach gnáth é foghlaim cad a mhothaíonn go maith duit, i d'aonar nó le páirtí, chun aithne a chur ar do chorp. Tá sé i bhfad níos cabhrach a rá le páirtí cad is maith leat, i bhfocail nó trí iad a threorú, ná a bheith ag súil go ndéanfaidh siad buille faoi thuairim. Níor cheart d'aon duine brú a mhothú orgasm a bheith acu, agus is féidir le gnéas a bheith go maith gan ceann.",
+      "when_to_see_doctor": "- Féach ar do dhochtúir teaghlaigh (GP) nó ar dhochtúir má chuireann deacracht le corraí nó le horgasm isteach ort, nó má tá athrú tobann tagtha. Is féidir leo cúiseanna leighis a sheiceáil, lena n-áirítear cógais, agus d'fhéadfadh siad teiripe cainte a mholadh le speisialtóir i ndeacrachtaí gnéasacha.\n- Lorg comhairle maidir le pian, fuiliú, tinneas, gríos nó sceitheadh neamhghnách i limistéar an vulva.",
+      "red_flags": null
+    },
+    "pmdd": {
+      "title": "PMDD (neamhord dysfóracha réamhmhíostrúil)",
+      "aliases": [
+        "pmdd",
+        "neamhord dysfóracha réamhmhíostrúil",
+        "PMS dian",
+        "siondróm réamhmhíostrúil dian"
+      ],
+      "glance": "Cineál i bhfad níos déine de PMS is ea PMDD, le comharthaí láidre giúmair sna laethanta roimh mhíostrú. Tá sé fíor, agus tá cabhair ar fáil.",
+      "overview": "Is ionann PMDD agus neamhord dysfóracha réamhmhíostrúil. Is cineál dian de shiondróm réamhmhíostrúil (PMS) é. Tá na comharthaí cosúil le PMS, ach tá siad i bhfad níos láidre, agus féadann siad dul i bhfeidhm go mór ar obair, ar staidéar agus ar chaidrimh. Ní théann sé i bhfeidhm ach ar líon beag daoine a bhfuil míostrú acu.\n\nIs minic gurb é an taobh mothúchánach is follasaí: imní dhian, fearg nó cantalacht, mothú an-íseal, nó fiú smaointe nach bhfuil tú ag iarraidh a bheith anseo. D'fhéadfadh comharthaí fisiciúla ar nós tinneas cinn, pianta sna hailt nó sna matáin, fadhbanna codlata agus róbhia a bheith ann freisin. Is é an leid is tábhachtaí ná an t-am. Méadaíonn na comharthaí sna laethanta roimh do mhíostrú agus maolaíonn siad nuair a thagann sé.\n\nNí soiléir go hiomlán an chúis. Is cosúil go bhfuil baint aige leis an gcaoi a bhfreagraíonn do chorp agus d'inchinn go híogair d'athruithe gnáth hormóin an timthrialla, agus uaireanta le géinte a fhaigheann tú le hoidhreacht. Ní laige é, agus ní rud é atá á cumadh agat.",
+      "deep": "Mar go bhfuil an t-am chomh tábhachtach, is é taifead comharthaí an uirlis is úsáidí. Má scríobhann tú síos do ghiúmar agus do chomharthaí eile gach lá ar feadh dhá thimthriall ar a laghad, taispeánann sé an leanann siad do thimthriall. Faigheann go leor daoine go n-oibríonn aip rianaithe nó féilire go maith. Is féidir leat an taifead seo a thabhairt leat chuig do choinne.\n\nBeidh dochtúir ag iarraidh a bheith cinnte freisin nach riocht eile iad na comharthaí, mar shampla dúlagar nó imní, atá ag dul in olcas roimh mhíostruithe. Is cúis eile é seo gur cabhair é taifead soiléir.\n\nI measc na rudaí a phléifidh dochtúir tá bearta laethúla ar nós aclaíocht rialta, béilí cothromaithe, codladh maith agus bealaí chun strus a mhaolú. Mura leor iad sin, d'fhéadfadh roghanna a bheith ann ar nós roinnt frithghiniúna hormónaí, teiripe cainte ar nós teiripe chognaíoch iompraíochta (CBT), nó cógais frithdhúlagair. I gcásanna a mhaireann níos faide, d'fhéadfadh dochtúir tú a atreorú chuig speisialtóir. Níl mórán fianaise ar fhorlíontaí agus ar theiripí comhlántacha, mar sin seiceáil le dochtúir nó le cógaiseoir sula dtosaíonn tú ar cheann ar bith, go háirithe má ghlacann tú cógais eile.",
+      "when_to_see_doctor": "Is fiú do dhochtúir teaghlaigh (GP) nó dochtúir a fheiceáil más rud é:\n\n- go bhfuil do chomharthaí réamhmhíostrúla, go háirithe giúmar íseal, imní nó fearg, láidir go leor chun cur isteach ar do shaol laethúil\n- nár chabhraigh athruithe laethúla\n- go dtugann tú faoi deara go dtagann an patrún ar ais gach timthriall\n\nTabhair do thaifead comharthaí leat má tá ceann agat. Tá tú tuillte a bheith glactha dáiríre.",
+      "red_flags": "- Má tá comharthaí PMDD ort agus **go bhfuil smaointe féinmharaithe agat, nó go gceapann tú nach féidir leat tú féin a choinneáil slán**, faigh cabhair láithreach: **cuir glao ar {{emergency}} nó téigh chuig an roinn éigeandála.** Ná tiomáin tú féin. Iarr ar dhuine tú a thabhairt ann, nó iarr otharcharr. Más féidir leat, tabhair do chógais leat."
     },
     "postnatal-depression": {
       "title": "Dúlagar iarbhreithe",
@@ -963,6 +1265,22 @@
       "when_to_see_doctor": "- Cuir glao ar do **chnáimhseach nó ar an aonad máithreachais** ag am ar bith agus tú **faoi 37 seachtain** agus in amhras nó buartha — bíonn sé ceart go leor i gcónaí seiceáil.",
       "red_flags": "Déan teagmháil le do **chnáimhseach nó leis an aonad máithreachais láithreach** — de lá nó d'oíche — má bhíonn aon cheann díobh seo agat **roimh 37 seachtain**:\n\n- **crapthaí nó teannadh** rialta sa bholg, nó pianta cosúil le pianta míosta\n- **rith tobann nó sruthlín sreabháin** ón bhfaighin (na huiscí ag briseadh)\n- **pian droma** nach gnáth duit, nó mothú brú in íochtar na peilvise"
     },
+    "premature-ovarian-insufficiency": {
+      "title": "Easpa ubhagáin roimh am",
+      "aliases": [
+        "poi",
+        "easpa ubhagáin roimh am",
+        "teip ubhagáin roimh am",
+        "menopause roimh am",
+        "menopause luath",
+        "easpa ubhagáin phríomhúil"
+      ],
+      "glance": "Ciallaíonn easpa ubhagáin roimh am (POI) go stopann na hubhagáin ag obair mar is gnách roimh aois 40. Cosnaíonn diagnóis do chnámha agus do chroí.",
+      "overview": "Is éard is easpa ubhagáin roimh am, nó POI, ann ná nuair a stopann na hubhagáin ag obair mar a bhíothas ag súil leis roimh aois 40. Déanann na hubhagáin níos lú estrigin, agus éiríonn ubhsceitheadh neamhrialta nó stopann sé. D'fhéadfadh do mhíostruithe a bheith neamhrialta, nó stopadh. D'fhéadfá menopause roimh am a thabhairt air freisin, cé go bhféadfadh na hubhagáin leanúint ag obair anois is arís le POI.\n\nI measc na gcomharthaí tá míostruithe caillte nó neamhrialta, bruthanna te, allas oíche, tirimeacht faighne, fadhbanna codlata, giúmar íseal nó imní, ainmhian ghnéis níos ísle, agus deacracht le cuimhne nó le díriú aird. Is iad seo na hathruithe céanna a fheictear ag an menopause, ach i bhfad níos luaithe ná mar a bhíothas ag súil leo.\n\nUaireanta tá cúis shoiléir ann, mar shampla cóireáil ailse, máinliacht ar na hubhagáin, nó stair teaghlaigh. D'fhéadfadh baint a bheith ag riochtaí uathimdhíonachta áirithe, nuair a théann cosaintí an choirp i bhfeidhm ar na hubhagáin. Is minic nach bhfaightear aon chúis. Ní rud ar bith a rinne tú is cúis leis.",
+      "deep": "Cén fáth a bhfuil diagnóis tábhachtach? Cabhraíonn estrigin le cnámha a choinneáil láidir agus tacaíonn sé leis an gcroí. Má théann tú go leor blianta gan é, méadaíonn sé an seans go gcaillfear cnámh (oistéapóróis) agus go dtiocfaidh galar croí. Is rud é an hormón atá ar iarraidh a athsholáthar, mar shampla le teiripe athsholáthair hormóin nó cineálacha áirithe frithghiniúna, a d'fhéadfadh dochtúir a phlé leat, agus meastar de ghnáth go bhfuil sé tábhachtach nuair a thagann an menopause chomh luath seo, mura bhfuil cúis leighis gan é a dhéanamh. Cabhraíonn fanacht gníomhach agus bianna a bhfuil cailciam iontu le cnámha freisin.\n\nTosaíonn diagnóis de ghnáth le comhrá faoi do mhíostruithe agus do chomharthaí, ansin tástálacha fola, a athdhéantar go minic. I measc na dtástálacha seo tá hormóin ar nós FSH a sheiceáil, a bhíonn ard de ghnáth nuair a bhíonn na hubhagáin ag moilliú. D'fhéadfadh dochtúir cúiseanna féideartha eile a lorg freisin, lena n-áirítear fadhbanna tíoróide.\n\nIs cuid mhór de seo an torthúlacht. D'fhéadfadh toircheas a bheith níos deacra, agus do go leor daoine is foinse bróin dháiríre é. Éiríonn le líon beag daoine a bhfuil POI orthu a bheith torrach fós, mar sin labhair le dochtúir faoi fhrithghiniúint mura bhfuil tú ag iarraidh a bheith torrach. Má tá súil agat clann a bheith agat, is féidir le speisialtóir torthúlachta roghanna a phlé, lena n-áirítear uibheacha deontóra a úsáid. Is féidir le comhairleoireacht agus grúpaí tacaíochta cabhrú leat tríd an taobh mothúchánach.",
+      "when_to_see_doctor": "Is fiú dochtúir teaghlaigh (GP) nó dochtúir a fheiceáil más rud é:\n\n- go n-éiríonn do mhíostruithe neamhrialta nó go stopann siad agus go bhfuil tú faoi 45 (agus go háirithe faoi 40)\n- go bhfuil comharthaí cosúil leis an menopause ort, mar shampla bruthanna te nó allas oíche, ag aois óg\n- go bhfuil tú ag iarraidh a bheith torrach le tamall agus go bhfuil míostruithe neamhrialta nó gan aon mhíostrú agat\n- go raibh cóireáil ailse nó máinliacht ubhagáin agat agus go dtugann tú faoi deara na hathruithe seo\n\nIs minic gur céim thosaigh chiallmhar é tástáil toirchis má stopann míostruithe, agus is féidir le dochtúir na tástálacha eile a eagrú.",
+      "red_flags": "- Faigh cúnamh leighis práinneach — cuir glao ar **{{emergency}}** nó téigh chuig an roinn éigeandála — má bhíonn **smaointe agat tú féin a ghortú nó má mhothaíonn tú nach féidir leat tú féin a choinneáil slán** riamh. Tá meáchan mothúchánach an diagnóis seo fíor, agus tá tacaíocht ar fáil."
+    },
     "premenstrual-syndrome": {
       "title": "PMS (siondróm réamh-mhíostraithe)",
       "aliases": [
@@ -1027,6 +1345,22 @@
       "when_to_see_doctor": "- Féadann tú labhairt le duine éigin faoi rún aon uair a bheidh tú réidh — dochtúir teaghlaigh (GP) nó altra, ionad frithfhoréigin, nó líne chabhrach (san Iodáil, **1522**, saor in aisce agus ag am ar bith). Ní gá duit cruthúnas, plean ná cinneadh a bheith agat ar dtús; bíonn siad ann chun éisteacht agus chun cabhrú leat do roghanna a thuiscint.\n- Féadann gairmí sláinte aon ghortuithe a chóireáil freisin agus tú a chur i dteagmháil go ciúin le tacaíocht speisialtóra.",
       "red_flags": "- Má tá tú i **mbaol láithreach**, déan teagmháil leis na seirbhísí éigeandála anois: **112** san AE (an Iodáil san áireamh), **999** sa Ríocht Aontaithe, **911** sna Stáit Aontaithe agus i gCeanada.\n- San Iodáil, tá **1522** — an líne chabhrach náisiúnta saor in aisce in aghaidh foréigin agus stalcaireachta — ar fáil 24 uair an chloig sa lá, gan ainm, ar an bhfón nó trí chomhrá ar líne, i roinnt teangacha."
     },
+    "recovery-after-birth": {
+      "title": "Téarnamh tar éis breithe",
+      "aliases": [
+        "téarnamh iarbhreithe",
+        "téarnamh tar éis breithe",
+        "tar éis breith linbh",
+        "seiceáil sé seachtaine",
+        "seiceáil iarbhreithe",
+        "an ceathrú trimester"
+      ],
+      "glance": "Tógann sé seachtainí ar do chorp leigheas tar éis breithe. Tá fuiliú, tuirse agus athruithe giúmair coitianta, agus tá seiceáil ag sé go hocht seachtaine ann duitse.",
+      "overview": "Is imeacht mór fisiciúil é breith a thabhairt, agus tógann an leigheas am. Sna chéad laethanta agus seachtainí d'fhéadfadh fuiliú ón bhfaighin a bheith ort, crampaí agus an bhroinn ag crapadh ar ais, tinneas má bhí cuimilt, greamanna nó gearradh Caesarach agat, agus an-chuid tuirse. Féadann do mhothúcháin athrú go mór freisin. Tá seo go léir coitianta.\n\nDe ghnáth aistrítear do chúram ó do chnáimhseach go dtí altra sláinte poiblí thart ar dhá sheachtain. Idir na cuairteanna sin, tá sé ceart go leor fiafraí faoi rud ar bith a mhothaíonn buartha, pé chomh beag is atá sé. Is féidir leat fiafraí de do dhochtúir teaghlaigh (GP) nó d'altra sláinte poiblí faoi fhadhb fhisiciúil ag am ar bith, ní hamháin ag seiceáil sceidealaithe.\n\nBíonn matáin do bholg scoilte beagán le linn toirchis go minic. De ghnáth dúnann an bhearna thart ar ocht seachtaine. Is féidir le cleachtaí séimhe d'urlár na peilvise agus do mhatán doimhin an bholg cabhrú, agus is fearr suí suas, planc, ardú trom agus aclaíocht ardtionchair a fhágáil go dtí go mbeidh do sheiceáil agat. Tá sceitheadh beagán mún nuair a chasachtann nó a gháireann tú coitianta freisin, agus tá rudaí ann a chabhraíonn.",
+      "deep": "**An seiceáil sé seachtaine.** Thart ar sé go hocht seachtaine tar éis na breithe, ba cheart seiceáil a thairiscint duit, ar leith ó sheiceáil do linbh (is féidir iad a bheith ar an lá céanna). Is féidir leat ceann a iarraidh freisin mura bhfuil sé tairgthe. De ghnáth clúdaíonn sé an chaoi a mothaíonn tú i d'intinn agus i do ghiúmar, aon fhuiliú nó sceitheadh, cibé an bhfuil do mhíostruithe tagtha ar ais, an chaoi a bhfuil aon ghreamanna nó scoilteanna ag leigheas, frithghiniúint, beathú, agus uaireanta brú fola má bhí fadhbanna agat le linn toirchis nó tar éis na breithe. Is é an t-am freisin é chun fadhbanna lamhnáin nó putóige, nó pian le linn gnéis, a lua.\n\n**Déan liosta.** Cabhraíonn sé do chuid ceisteanna a scríobh síos roimh ré. Níl aon rud rómhaith beag ná ró-chorrach le tabhairt chun cinn, lena n-áirítear brón, buartha nó sceitheadh.\n\n**Torthúlacht.** Is féidir leat a bheith torrach arís ó thart ar thrí seachtaine tar éis breithe, fiú má tá tú ag tabhairt cíche agus nach bhfuil do mhíostruithe tagtha ar ais. Má theastaíonn uait toircheas a sheachaint, is fiú smaoineamh ar fhrithghiniúint go luath.",
+      "when_to_see_doctor": "- Is féidir le do dhochtúir teaghlaigh (GP), do chnáimhseach nó d'altra sláinte poiblí cabhrú le haon bhuairt fhisiciúil nó mhothúchánach tar éis breithe. Ní gá duit fanacht le do sheiceáil.\n- Inis dóibh má tá fiabhras ort, fuiliú atá ag éirí níos troime nó a bhfuil boladh neamhghnách air, pian bholg atá ag dul in olcas, nó pian atá ag méadú idir do fhaighin agus do thón. D'fhéadfadh siad seo a bheith ina gcomharthaí ionfhabhtaithe.\n- Inis dóibh má mhothaíonn tú íseal, imníoch nó nach bhfuil tú in ann déileáil, nó mura n-éiríonn na mothúcháin tar éis thart ar dhá sheachtain.\n- Má mhothaíonn an bhearna i do mhatáin bholg follasach go fóill thart ar ocht seachtaine, fiafraigh de do dhochtúir teaghlaigh (GP), a fhéadfaidh tú a atreorú chuig fisiteiripeoir.",
+      "red_flags": "- Fuiliú atá go tobann an-trom, nó má mhothaíonn tú lag, meadhrán nó do chroí ag preabadh go láidir: cuir glao ar {{emergency}} nó téigh chuig an roinn éigeandála.\n- Má bhíonn smaointe agat tú féin nó do leanbh a ghortú, faigh cabhair láithreach: cuir glao ar {{emergency}} nó téigh chuig an roinn éigeandála."
+    },
     "respect-not-control": {
       "title": "Meas, ní smacht",
       "aliases": [
@@ -1044,6 +1378,22 @@
       "when_to_see_doctor": null,
       "red_flags": "Comharthaí rabhaidh d'iompar rialaithe nó maslach — is fiú iad a ghlacadh dáiríre ionat féin nó i gcaidreamh:\n\n- **Faire nó aonrú**: a fón a sheiceáil, a suíomh a rianú, nó í a scoitheadh ó chairde agus ó theaghlach.\n- **Smacht ar roghanna**: airgead, a gcaitheann sí, cá dtéann sí, cé a fheiceann sí.\n- **Éad á chur i láthair mar ghrá**, líomhaintí de shíor, nó gá le fios a bheith agat cá bhfuil sí i gcónaí.\n- **Maslaí, milleán, nó í a chur ag mothú eaglach**, ciontach, nó amhail is go bhfuil sí “ag siúl ar bhlaoscanna uibhe”.\n- **Brú nó bagairtí** faoi ghnéas, faoi scaradh, nó faoi fhéindochar chun go ngéillfidh sí.\n- **Aon fhórsa fisiceach, imeaglú, nó eagla.** Má tá sé seo i láthair, mí-úsáid atá ann — téigh i dteagmháil leis an gcabhair thuas. Níl leithscéal ann riamh, agus ní uirthi atá an locht riamh."
     },
+    "safer-sex": {
+      "title": "Gnéas níos sábháilte",
+      "aliases": [
+        "gnéas sábháilte",
+        "cosaint",
+        "dental dam",
+        "coiscín istigh",
+        "STIanna a sheachaint",
+        "cosaint ghnéasach"
+      ],
+      "glance": "Ciallaíonn gnéas níos sábháilte go laghdaíonn tú do sheans ionfhabhtaithe agus toirchis gan phleanáil: bacainní ar nós coiscíní, tástáil rialta, agus caint ionraic.",
+      "overview": "Ciallaíonn “gnéas níos sábháilte” na céimeanna a laghdaíonn an seans go bhfaighidh tú nó go dtarchuirfidh tú ionfhabhtú a tharchuirtear go gnéasach (STI), agus go mbeidh toircheas gan phleanáil agat. Ní chosnaíonn aon chéim amháin i gcoinne gach rud, mar sin is meascán de chúpla ceann de ghnáth é.\n\nIs iad coiscíní an príomhuirlis. Téann siad ar roimh theagmháil ghiniúna ar bith agus ba cheart iad a úsáid le haghaidh gnéis faighne, anais agus béil. Úsáid ceann nua gach uair, seiceáil an dáta úsáide, agus úsáid ach coiscín amháin ag an am. Oibríonn coiscíní istigh (a chaitear taobh istigh den fhaighin) freisin. Is féidir bacainn thanaí darb ainm dental dam (leathán tanaí laitéise le haghaidh gnéis bhéil) a úsáid le haghaidh gnéis bhéil. Le coiscíní laitéise, roghnaigh bealaitheoir uisce-bhunaithe nó sileacóin, mar go bhféadfadh táirgí ola-bhunaithe laitéis a mhilleadh. Má scoilteann coiscín nó má sciorrann sé de, faigh comhairle go tapa ó chógaiseoir nó ó chlinic sláinte gnéasaí: d'fhéadfadh frithghiniúint éigeandála agus tástáil STI a bheith de dhíth.\n\nCabhraíonn frithghiniúint eile, ar nós an phiolla, an ionchlannáin nó an instealladh, le toircheas a sheachaint ach ní chosnaíonn sí i gcoinne STIanna. Ní chlúdaíonn coiscíní an craiceann go léir timpeall na n-orgán giniúna, mar sin laghdaíonn siad an riosca ó roinnt ionfhabhtuithe, ar nós HPV, gan é a bhaint. Cuireann vacsaíní i gcoinne HPV agus heipitíteas B cosaint leis.\n\nTá tástáil mar chuid de ghnéas níos sábháilte freisin. Ní chuireann go leor STIanna aon chomharthaí faoi deara, mar sin is rud cúramach duit féin agus do do pháirtithe é seiceáil tar éis páirtí nua, nó má theip coiscín. Tá clinicí faoi rún agus saor in aisce de ghnáth.",
+      "deep": "Cabhraíonn sé labhairt faoi chosaint roimh ghnéas, ní i lár an nóiméid. Is féidir leat a rá “ba mhaith liom go n-úsáidfimis coiscíní” nó “ar cheart dúinn beirt a bheith tástáilte?” mar ráitis shimplí, chúramacha. Glacfaidh duine ar bith a bhfuil meas aige ort leis sin dáiríre. Is féidir le bheith ar meisce nó faoi thionchar drugaí é a dhéanamh níos deacra thú féin a chosaint, agus níor cheart d'aon duine brú a chur ort cosaint a scipeáil.",
+      "when_to_see_doctor": "- Tabhair cuairt ar chlinic sláinte gnéasaí nó ar do dhochtúir má bhí gnéas agat gan chosaint, má theip ar choiscín, nó má deir páirtí leat go bhfuil STI acu.\n- Faigh seiceáil má thugann tú sceitheadh neamhghnách, cneácha, cnapáin, tochas, loscadh agus mún á dhéanamh agat, nó pian faoi deara, cé nach gcuireann go leor ionfhabhtuithe aon cheann díobh seo faoi deara.\n- Más mian leat frithghiniúint nó coiscíní, is féidir le clinic nó dochtúir na roghanna a phlé leat.",
+      "red_flags": null
+    },
     "safety-plan": {
       "title": "Plean sábháilteachta a dhéanamh",
       "aliases": [
@@ -1059,6 +1409,21 @@
       "deep": null,
       "when_to_see_doctor": "- Déan teagmháil le hionad frithfhoréigin nó le líne chabhrach (san Iodáil, **1522**) chun plean a dhéanamh a oireann do do chás — déanann siad é seo gach lá, faoi rún, agus féadann siad cabhrú le céimeanna praiticiúla, dlíthiúla agus mothúchánacha.\n- Má tá taifead de chineál ar bith á choinneáil agat ar a bhfuil ag tarlú, coinnigh é in áit phríobháideach shábháilte.",
       "red_flags": "- Má tá tú i **mbaol láithreach**, déan teagmháil leis na seirbhísí éigeandála anois: **112** san AE (an Iodáil san áireamh), **999** sa Ríocht Aontaithe, **911** sna Stáit Aontaithe agus i gCeanada.\n- San Iodáil, féadann **1522** — saor in aisce, 24 uair an chloig sa lá, gan ainm, ilteangach — cabhrú ar an bhfón nó trí chomhrá ar líne, lena n-áirítear le pleanáil sábháilteachta phráinneach."
+    },
+    "sex-after-birth": {
+      "title": "Gnéas tar éis breithe",
+      "aliases": [
+        "gnéas tar éis leanbh a bheith agat",
+        "dlúthchaidreamh tar éis breithe",
+        "gnéas iarbhreithe",
+        "gnéas pianmhar tar éis breithe",
+        "ainmhian íseal tar éis linbh"
+      ],
+      "glance": "Níl aon am socraithe ann chun tosú arís. Téigh nuair a mhothaíonn tú réidh, téigh go séimh, agus bíodh a fhios agat go bhfuil tinneas, tirimeacht agus ainmhian íseal coitianta agus go maolaíonn siad de ghnáth.",
+      "overview": "Níl aon rialacha ann maidir le cathain a bheidh gnéas agat arís tar éis linbh. Mothaíonn roinnt daoine réidh laistigh de sheachtainí, tógann daoine eile míonna, agus tá an dá cheann gnáth. D'fhéadfá a bheith tinn nó an-tuirseach, agus d'fhéadfadh nach mbeadh fonn ort ar feadh tamaill. Níl gá deifir a dhéanamh. Is féidir le dlúthchaidreamh agus gean ar bhealaí eile a bheith chomh brí-iomlán sin idir an dá linn.\n\nIs féidir le hathruithe hormóin tar éis breithe, go háirithe agus cíoch á tabhairt, an fhaighin a dhéanamh níos tirime ná mar is gnách. Is féidir le bealaitheoir uisce-bhunaithe rudaí a dhéanamh níos compordaí. Má ghortaíonn treá, tá sé ceart go leor stopadh agus a rá le do pháirtí. Is féidir leat cineálacha eile dlúthchaidrimh a iniúchadh go dtí go mothaíonn sé níos fearr, agus is féidir le dul go mall, b'fhéidir ag tosú le do mhéara féin, cabhrú leat a aimsiú cad atá compordach.\n\nD'fhéadfadh d'ainmhian athrú freisin. Is féidir le tuirse, corp atá ag athrú, imní faoi thoircheas eile, nó faoi tú féin a ghortú páirt a ghlacadh. Cabhraíonn labhairt go hoscailte le do pháirtí faoin gcaoi a mothaíonn sibh beirt níos mó ná ciúnas go minic.",
+      "deep": "**Pian.** Tá roinnt tinneas coitianta, go háirithe má bhí cuimilt, greamanna nó scar gearradh Caesarach agat. Is fiú pian nach maolaíonn, nó pian idir an fhaighin agus an tón, a lua le cliniceoir. Is féidir le cleachtaí urlár na peilvise agus, más gá, fisiteiripeoir atá speisialaithe i sláinte na peilvise cabhrú.\n\n**Frithghiniúint.** Is féidir leat a bheith torrach arís ó thart ar thrí seachtaine tar éis breithe, fiú má tá tú ag tabhairt cíche agus nach bhfuil do mhíostruithe tagtha ar ais. Mura bhfuil toircheas eile uait go fóill, tá frithghiniúint de dhíth gach uair a bhíonn gnéas agat. Is féidir le do chliniceoir na roghanna a phlé leat.\n\n**Toiliú.** Is do chinneadh féin é a bheith réidh, agus tabharfaidh páirtí grámhar meas ar “níl go fóill”.",
+      "when_to_see_doctor": "- Inis do do dhochtúir teaghlaigh (GP), do chnáimhseach nó d'altra sláinte poiblí má fhanann gnéas pianmhar, mura bhfeabhsaíonn an phian le himeacht ama, nó má tá pian agat idir do fhaighin agus do thón.\n- Luaigh tirimeacht, fuiliú tar éis gnéis, sceitheadh, nó imní faoin gcaoi a mothaíonn do chorp. Tá siad seo coitianta agus chuala cliniceoirí iad go minic.\n- Is deis mhaith é do sheiceáil iarbhreithe thart ar sé go hocht seachtaine aon cheann de seo a ardú.\n- Má tá giúmar íseal nó imní ag dul i bhfeidhm ar do chaidreamh nó ar do shaol, abair é. Tá tacaíocht ar fáil.",
+      "red_flags": null
     },
     "sex-during-your-period": {
       "title": "Gnéas le linn do mhíostraithe",
@@ -1092,6 +1457,22 @@
       "when_to_see_doctor": "- Labhair le do **chnáimhseach nó le do dhochtúir** mura bhfuil tú cinnte go bhfuil gnéas sábháilte duit, nó má tá imní faoi ghnéas nó faoi do chaidreamh ag cur isteach ort.\n- Má bhíonn **aon fhuiliú** agat le linn toirchis, bíodh sé seiceáilte ag dochtúir sula mbíonn gnéas agat arís — déan teagmháil le do chnáimhseach, le do dhochtúir nó leis an aonad máithreachais.\n- Téigh chuig **clinic sláinte gnéis** má d'fhéadfadh STI a bheith ort féin nó ar do pháirtí.",
       "red_flags": "- Déan teagmháil le d'**aonad máithreachais** láithreach má cheapann tú go bhfuil **na huiscí briste**, agus ná bíodh gnéas agat go dtí go bhfeicfear thú.\n- Cuir glao ar **{{emergency}} nó téigh chuig roinn éigeandála an ospidéil** má bhíonn **fuiliú trom** agat, go háirithe le **pian dhian sa bholg** nó má bhraitheann tú go bhfuil tú ar tí titim i laige."
     },
+    "sexual-desire": {
+      "title": "Ainmhian ghnéasach (libido)",
+      "aliases": [
+        "libido",
+        "mian ghnéasach",
+        "libido íseal",
+        "libido caillte",
+        "ainmhian íseal",
+        "ainmhian mhíchomhoiriúnach"
+      ],
+      "glance": "Éiríonn agus titeann ainmhian ghnéasach (libido) go nádúrtha tríd an saol. Tá athruithe coitianta, agus tá cabhair ann má chuireann siad isteach ort.",
+      "overview": "Is é ainmhian ghnéasach, ar a dtugtar libido nó mian ghnéasach freisin, an spéis a mhothaíonn tú i ngnéas agus i smaointe gnéasacha. Treoraíonn an inchinn é, agus tá sé difriúil do gach duine. Níl aon mhéid “gnáth” ann. Is féidir leis athrú ó sheachtain go seachtain agus thar na blianta freisin, agus tá paiste ciúin an-choitianta.\n\nIs féidir le go leor rudaí an ainmhian a ardú nó a ísliú. Is cúiseanna coitianta iad strus, tuirse, giúmar íseal, imní agus buairt chaidrimh. Cuireann athruithe hormóin le freisin, mar shampla thart ar thoircheas agus ag tabhairt aire do leanbh nuabheirthe, nó le linn an menopause, nuair a d'fhéadfadh leibhéil hormóin atá ag titim ainmhian a laghdú agus tirimeacht a chur faoi deara. Is féidir le roinnt cógais, lena n-áirítear frithdhúlagráin áirithe agus roinnt cóireálacha brú fola, agus roinnt frithghiniúint hormónach dul i bhfeidhm air. Is féidir le húsáid throm alcóil agus riochtaí sláinte fadtéarmacha dul i bhfeidhm air freisin. Bogann hormóin trí thimthriall na míostrúaithe freisin, mar sin tugann roinnt daoine faoi deara go n-éiríonn agus go dtiteann a n-ainmhian leis, agus ní thugann daoine eile aon rud faoi deara ar chor ar bith.\n\nTá sé an-choitianta freisin go dteastaíonn gnéas ó dhá pháirtí ag amanna difriúla nó i méideanna difriúla. Ní comhartha é sin go bhfuil rud éigin cearr le ceachtar agaibh. Cabhraíonn labhairt go hoscailte, gan milleán, faoi na rudaí atá uait beirt agus faoi na rudaí a mhothaíonn go maith níos mó ná ligean ort nó an t-ábhar a sheachaint. Ní gá go gciallódh dlúthchaidreamh gnéas, agus ní gá duit aontú le gnéas nach dteastaíonn uait riamh.",
+      "deep": null,
+      "when_to_see_doctor": "- Féach ar do dhochtúir teaghlaigh (GP) nó ar dhochtúir má chuireann athrú ar an ainmhian isteach ort, nó má tháinig sé le pian, tirimeacht, nó giúmar íseal.\n- Luaigh é má cheapann tú go bhféadfadh cógas nó do fhrithghiniúint a bheith bainteach. Ná stop cógas ort féin; is féidir le dochtúir na roghanna a phlé.\n- Iarr comhairle mura bhfuil an ainmhian tagtha ar ais go dtí do ghnáthleibhéal i bhfad tar éis linbh a bheith agat.\n- Is féidir le dochtúir féachaint ar chúiseanna féideartha agus d'fhéadfadh teiripe cainte a mholadh le duine atá oilte i ndeacrachtaí gnéasacha (teiripe síceagnéasach uaireanta). D'fhéadfadh amanna feithimh le haghaidh seirbhísí speisialtóra a bheith fada, mar sin is fiú fiafraí go luath.",
+      "red_flags": null
+    },
     "sexual-violence": {
       "title": "Foréigean gnéasach agus toiliú",
       "aliases": [
@@ -1108,6 +1489,25 @@
       "deep": null,
       "when_to_see_doctor": "- Féadann tú dul chuig **seirbhís sláinte, ospidéal, nó seirbhís speisialaithe um ionsaí gnéasach**, ar féidir leo aire a thabhairt duit, aon ghortuithe a chóireáil, agus — más mian leat — cabhrú le tuairisciú agus le fianaise a choinneáil.\n- Tá **teorainn ama** le roinnt céimeanna sláinte — mar shampla frithghiniúint éigeandála, nó ionfhabhtú a chosc — mar sin féadann sé cabhrú teagmháil a dhéanamh **go luath**. Ach níl aon teorainn ama le tacaíocht a fháil, agus is fútsa i gcónaí atá sé an dtuairisceoidh tú é.",
       "red_flags": "- Má tá tú i **mbaol láithreach**, déan teagmháil leis na seirbhísí éigeandála anois: **112** san AE (an Iodáil san áireamh), **999** sa Ríocht Aontaithe, **911** sna Stáit Aontaithe agus i gCeanada.\n- Tar éis ionsaí le déanaí, **féadann ospidéal nó seirbhís speisialaithe cabhrú go práinneach**. San Iodáil, féadann **1522** (saor in aisce, 24/7, gan ainm, ilteangach — fón nó comhrá) tú a threorú chuig an gcúram ceart."
+    },
+    "sexually-transmitted-infections": {
+      "title": "Ionfhabhtuithe a tharchuirtear go gnéasach (STIanna)",
+      "aliases": [
+        "STIanna",
+        "STDanna",
+        "galair a tharchuirtear go gnéasach",
+        "clamaidia",
+        "gonaré",
+        "heirpéas",
+        "sifilis",
+        "tríocamóinias",
+        "tástáil STI"
+      ],
+      "glance": "Is ionfhabhtuithe coitianta iad STIanna a tharchuirtear trí ghnéas. Ní chuireann go leor acu comharthaí faoi deara, mar sin is é tástáil an t-aon bhealach le fáil amach, agus is féidir formhór acu a chóireáil.",
+      "overview": "Is ionfhabhtuithe iad ionfhabhtuithe a tharchuirtear go gnéasach (STIanna) a théann ó dhuine go duine trí theagmháil ghnéasach, lena n-áirítear gnéas faighne, anais agus béil agus teagmháil dhlúth craicinn le craiceann uaireanta. I measc na gcinn choitianta tá clamaidia, gonaré, tríocamóinias, heirpéas giniúna, foilmhíní giniúna, sifilis, HPV agus VEID. Ní insíonn ceann a bheith agat aon rud faoi do luach ná faoi do charachtar. Tá siad an-choitianta agus is féidir le duine ar bith a bhfuil gnéas aige ceann a fháil.\n\nIs é an rud is tábhachtaí le fios ná nach gcuireann go leor STIanna aon chomharthaí faoi deara ar chor ar bith, nó ach cinn éadroma a bhfuil sé éasca iad a mheas mar rud eile, ar nós tuar nó ionfhabhtú mún. Is féidir STI a bheith agat agus é a tharchur gan a fhios agat. Mar sin is é an t-aon bhealach le bheith cinnte ná tástáil. Nuair a thagann comharthaí chun solais, féadann siad sceitheadh neamhghnách, cneácha nó cnapáin, tochas, pian agus mún á dhéanamh agat nó le linn gnéis, nó pian peilvise a chuimsiú.\n\nIs féidir go leor STIanna a leigheas, le hantaibheathaigh go minic, agus is féidir cinn eile a bhainistiú go maith le cógas. Mura gcóireáiltear iad, féadann roinnt acu, ar nós clamaidia agus gonaré, fadhbanna fadtéarmacha a chur faoi deara lena n-áirítear deacracht a bheith torrach, mar sin is fearr go luath.",
+      "deep": "Is simplí an tástáil de ghnáth: sampla mún, swab, nó tástáil fola, agus kit baile a sheoltar chuig saotharlann uaireanta. Mura bhfuil aon chomharthaí agat, is iontaofa an tástáil de ghnáth roinnt seachtainí tar éis an ghnéis i gceist, mar sin comhairleoidh clinic faoin uainiú. Is clinic sláinte gnéasaí an gnáthionad chun dul ann sláinte gnéasaí. Is minic nach bhfuil gá le hatreorú ó do dhochtúir teaghlaigh (GP), agus is féidir leat cliniceoir de ghnéas áirithe a iarraidh. Bíonn cuairteanna faoi rún, agus ní insíonn an clinic do do dhochtúir teaghlaigh (GP) gan do chead. Is saor in aisce de ghnáth an tástáil agus an chóireáil nuair a bhíonn clinicí sláinte gnéasaí poiblí ar fáil, agus is minic go bhfuil coiscíní saor in aisce ansin freisin. Is féidir le clinicí cabhrú le páirtithe san am a chuaigh thart a chur ar an eolas gan tú a ainmniú.\n\nLaghdaíonn coiscíní agus, le haghaidh gnéis bhéil, dental dams an riosca ó fhormhór na STIanna. Tá vacsaíní ann i gcoinne HPV agus heipitíteas B. Ní chosnaíonn frithghiniúint ar nós an phiolla i gcoinne STIanna.",
+      "when_to_see_doctor": "- Faigh tástáil tar éis páirtí nua, tar éis gnéis gan choiscín, má theip ar choiscín, nó má deir páirtí leat go bhfuil STI acu.\n- Féach ar chlinic sláinte gnéasaí nó ar do dhochtúir má thugann tú sceitheadh neamhghnách, cneácha, cnapáin, tochas, loscadh agus mún á dhéanamh agat, pian le linn gnéis, nó fuiliú tar éis gnéis faoi deara.\n- Ná fan le comharthaí. Is cuid ghnáth, chiallmhar d'aire a thabhairt duit féin iad seiceálacha rialta.",
+      "red_flags": "- Teastaíonn cúram leighis práinneach le pian dhian peilvise nó bolg íochtarach, go háirithe le fiabhras nó mothú an-tinn.\n- Má d'fhéadfá a bheith torrach agus pian nó fuiliú ar thaobh amháin a bheith ort, lorg cúram práinneach.\n- I gcás éigeandála, téigh i dteagmháil le {{emergency}}."
     },
     "signs-of-labour": {
       "title": "Comharthaí saothair",
@@ -1140,6 +1540,23 @@
       "deep": null,
       "when_to_see_doctor": "- Má bhíonn tástáil dearfach, déan teagmháil le **cnáimhseach nó le dochtúir teaghlaigh (GP)** chun tús a chur le do chúram toirchis (réamhbhreithe) go luath.\n- Má tá do mhíostrú déanach agus má bhíonn tástálacha diúltach ach go leanann siomptóim ar aghaidh, is fiú dul i gcomhairle le dochtúir teaghlaigh (GP) chun féachaint cad eile a d'fhéadfadh a bheith ag tarlú.",
       "red_flags": null
+    },
+    "sleep-with-a-newborn": {
+      "title": "Codladh agus leanbh nuabheirthe agat",
+      "aliases": [
+        "codladh linbh nuabheirthe",
+        "tuirse tar éis breithe",
+        "tuismitheoir nua traochta",
+        "codladh briste",
+        "beathúcháin oíche",
+        "codladh slán",
+        "bás tobann linbh"
+      ],
+      "glance": "Is cuid ghnáth den saol le leanbh nuabheirthe iad oícheanta briste agus feabhsaíonn siad. Déan scíth nuair is féidir, roinn an t-ualach, agus iarr cabhair má tá tú ag streachailt.",
+      "overview": "Codlaíonn leanaí nuabheirthe i dtréimhsí gearra ó lá go hoíche, mar sin briseann do chodladh féin freisin. Tá sé an-choitianta a bheith traochta, agus ní comhartha é go bhfuil tú ag déanamh rud ar bith mícheart. Tá sé sealadach freisin: codlaíonn leanaí tréimhsí níos faide de réir mar a fhásann siad.\n\nD'fhéadfadh cúpla rud na seachtainí a dhéanamh níos éasca. Déan scíth nuair a dhéanann do leanbh scíth, agus smaoinigh ar chlog aláraim a shocrú má tá imní ort go gcodlóidh tú an iomarca. Má tá páirtí nó cúntóir eile agat, roinn an tseal oíche: d'fhéadfadh siad clúidíní a dhéanamh, an leanbh a shocrú, nó buidéal de bhainne sílte a thabhairt nuair a bhíonn an chíoch a thabhairt ag dul go maith, ionas go bhfaighidh tú bloc codlata níos faide. Is féidir le cairde agus teaghlach an leanbh a choinneáil agus tú ag tabhairt néal. Is féidir le siúlóid ghearr lasmuigh, fiú go dtí na siopaí, tuirse a thógáil níos mó ná mar a cheapfá.\n\nIs féidir le fadhbanna codlata a bheith ina gcomhartha freisin. Mura féidir leat codladh fiú nuair a chodlaíonn do leanbh, nó má mhothaíonn tú íseal, gan dóchas, nó má chaill tú suim sna rudaí a thaitníonn leat de ghnáth, d'fhéadfadh sé a bheith ina chomhartha ar dhúlagar iarbhreithe, atá coitianta agus inchóireáilte.",
+      "deep": "**Meabhrúchán gairid faoi chodladh slán do do leanbh.** Cuireann tuirse nósanna codlata slán níos tábhachtaí, ní níos lú. Comhairlíonn seirbhísí sláinte:\n\n- Cuir do leanbh ar a dhroim chun codladh, na cosa i dtreo bun an chliabhán nó an chliabhán Mhaoise.\n- Úsáid tocht daingean, cothrom, gan pilliúir, pluideanna, bumpers, blaincéid scaoilte, bréagáin bhoga, pods ná neadacha.\n- Coinnigh cliabhán nó ciseán do linbh i do sheomra do gach codladh, ar feadh sé mhí ar a laghad.\n- Ná téigh a chodladh riamh le do leanbh ar tolg nó ar chathaoir ghéaga.\n- Coinnigh an seomra compordach fionnuar, agus úsáid cóir leapa éadrom nó mála codlata linbh.\n- Coinnigh deatach ar shiúl ó do leanbh.\n- Tá codladh sa leaba chéanna níos contúirtí má rugadh do leanbh go luath nó beag, nó má chaitheann tú féin nó do pháirtí tobac, má bhí alcól agat, nó má ghlac tú drugaí nó cógas a fhágann codlatach thú.\n\nMá cheapann tú go bhféadfá néal a thabhairt agus tú ag beathú san oíche, pleanáil roimh ré áit shlán do do leanbh, agus fiafraigh de chnáimhseach nó d'altra sláinte poiblí faoi.",
+      "when_to_see_doctor": "- Labhair le do dhochtúir teaghlaigh (GP) nó le d'altra sláinte poiblí má tá tuirse ort an t-am ar fad, má tá tú ag streachailt le déileáil, nó mura féidir leat codladh fiú nuair atá deis agat.\n- Inis dóibh má mhothaíonn tú íseal, gan dóchas nó má chaill tú suim i rudaí.\n- Tá línte tacaíochta do thuismitheoirí agus do theaghlaigh ann do leanaí atá ag caoineadh nó neamhshocair. Is féidir le hailtra sláinte poiblí cinn i do cheantar a mholadh.",
+      "red_flags": "- Má bhíonn smaointe agat tú féin nó do leanbh a ghortú, faigh cabhair láithreach: cuir glao ar {{emergency}} nó téigh chuig an roinn éigeandála.\n- Má stopann do leanbh ag análú, mura ndúisíonn sé, nó má tá sé ag streachailt le hanáil, cuir glao ar {{emergency}} láithreach."
     },
     "smoking-in-pregnancy": {
       "title": "Tobac le linn toirchis",
@@ -1252,6 +1669,22 @@
       "when_to_see_doctor": "- Spreag iad (gan brú) chun teagmháil a dhéanamh le líne chabhrach nó le hionad frithfhoréigin, ar féidir leo treoir a thabhairt don bheirt agaibh faoina bhfuil le déanamh ina dhiaidh sin. Féadann tú cabhrú leo an glao a dhéanamh nó an uimhir a aimsiú.\n- Má tá siad gortaithe, féadann dochtúir teaghlaigh (GP) nó ospidéal cabhrú — agus iad a chur i dteagmháil le seirbhísí tacaíochta.",
       "red_flags": "- Má tá siad i **mbaol láithreach**, cuir glao ar na seirbhísí éigeandála: **112** san AE (an Iodáil san áireamh), **999** sa Ríocht Aontaithe, **911** sna Stáit Aontaithe agus i gCeanada.\n- San Iodáil, féadann **1522** (saor in aisce, 24/7, gan ainm, ilteangach — fón nó comhrá) comhairle a thabhairt duitse freisin faoi conas cabhrú le duine."
     },
+    "talking-about-sex-and-needs": {
+      "title": "Caint faoi ghnéas, faoi riachtanais agus faoi theorainneacha",
+      "aliases": [
+        "cumarsáid",
+        "teorainneacha",
+        "níl a rá",
+        "toiliú",
+        "iarr an rud atá uait",
+        "cumarsáid ghnéasach"
+      ],
+      "glance": "Is féidir leat a rá cad atá uait agus cad nach bhfuil. Is é toiliú sea saor a d'fhéadfadh athrú ag aon nóiméad, agus níl gnéas dlite d'aon duine.",
+      "overview": "Tá dlúthchaidreamh maith bunaithe ar chomhrá macánta. Áirítear leis sin a rá cad a thaitníonn leat, cad ba mhaith leat triail a bhaint as, cad nach bhfuil tú cinnte faoi, agus cad is diúltú daingean ann. Cabhraíonn cumarsáid leis an mbeirt a bheith compordach, agus tá sé ar cheann de na bealaí is iontaofa chun gnéas a dhéanamh níos taitneamhaí agus níos sábháilte. Tá sé nádúrtha a bheith corrach faoi; éiríonn sé níos éasca le cleachtadh.\n\nCiallaíonn toiliú aontú go saor leis an rud atá ag tarlú, gan aon bhrú. Ní toiliú é a bheith i do chodladh, ar meisce nó faoi thionchar drugaí, ná fanacht ciúin ná sea a bheith ráite agat roimhe. Ní chiallaíonn a bheith i gcaidreamh, nó pósta, go bhfuil toiliú tugtha. Tá toiliú leanúnach freisin: is féidir é a tharraingt siar ag aon am, fiú i lár rudaí, agus ní chiallaíonn sea le rud amháin sea le gach rud. Is freagra iomlán é “níl” soiléir, nó “nílim cinnte” leisciúil.\n\nIs leatsa do theorainneacha. Níl cúis de dhíth ort, agus ní gá duit míniú a thabhairt. Éistfidh agus stopfaidh páirtí a bhfuil meas aige ort. Má bhíonn duine ag spochadh, ag ciontú, ag bagairt, nó ag leanúint ar aghaidh ag brú tar éis “níl”, is brú é sin, ní toiliú.",
+      "deep": "Bealaí chun an comhrá a thosú:\n\n- **Roghnaigh nóiméad socair** ar shiúl ón seomra leapa, nuair nach bhfuil aon duine faoi dheifir nó trína chéile.\n- **Úsáid ráitis “mise”:** “Is maith liom é nuair...”, “Níl mé réidh do...”, “Bheadh mé níos sábháilte dá n-úsáidfimis coiscín.”\n- **Seiceáil isteach le linn gnéis** le ceisteanna simplí ar nós “An bhfuil sé seo ceart go leor?” agus tabhair faoi deara teanga choirp freisin.\n- **Abair stop aon uair is mian leat.** Is leor focail; ní gá duit iad a chosaint riamh.\n- **Éist le freagraí do pháirtí** gan tú féin a chosaint. Tá an meas céanna tuillte ag a dteorainneacha agus atá ag do chuid féin.\n\nD'fhéadfadh do riachtanais agus riachtanais do pháirtí a bheith difriúil, agus tá sé sin ceart go leor. Ní hé an aidhm aontú ar gach rud, ach rudaí a aimsiú a mhothaíonn sibh beirt go maith fúthu.",
+      "when_to_see_doctor": "- Má tá gnéas pianmhar, nó má tá imní ort faoi ainmhian, faoi chorraí nó faoi orgasm, is féidir le dochtúir nó le clinic sláinte gnéasaí cabhrú, gan breithiúnas.\n- Má tharla rud éigin gan do thoiliú, níl an locht ortsa. Is féidir leat labhairt le do dhochtúir, le seirbhís sláinte gnéasaí, nó le seirbhís tacaíochta áitiúil nuair a mhothaíonn tú réidh, agus níl aon teorainn ama ann.\n- Má mhothaíonn tú neamhshábháilte anois, téigh i dteagmháil le {{emergency}}.",
+      "red_flags": null
+    },
     "the-coil": {
       "title": "An fheiste ionútarach (IUD agus IUS)",
       "aliases": [
@@ -1284,6 +1717,39 @@
       "deep": "Na rudaí a chabhraíonn i ndáiríre sna laethanta seo:\n\n- **Laghdaigh a hualach.** Glac cúraimí tí, cócaráil, nó an liosta meabhrach rudaí le déanamh ort féin gan iarraidh ort.\n- **Sólás, ní ceartú.** Tairg teas, scíth, buidéal uisce te, an bia is fearr léi — agus lig di a mothaíonn sí a mhothú.\n- **Éist ar dtús.** Má tá sí trína chéile, is fearr i gcónaí “is cosúil go bhfuil sé sin an-deacair” ná “socraigh síos”.\n- **Ná coinnigh cuntas.** Ní fiach é lá níos deacra atá le híoc leat níos déanaí.\n- **Fiafraigh cad a theastaíonn uaithi** — bíonn gaireacht ag teastáil ó chuid, spás ó chuid eile. Tá an dá rud ceart go leor; bíodh meas agat ar a freagra.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "thrush": {
+      "title": "Tuar (ionfhabhtú giosta faighne)",
+      "aliases": [
+        "tuar",
+        "tuar faighne",
+        "ionfhabhtú giosta",
+        "candida",
+        "candaidiasis",
+        "sceitheadh tochaisach"
+      ],
+      "glance": "Ionfhabhtú coitianta giosta is ea tuar a chuireann tochas agus sceitheadh tiubh bán faoi deara. Ní galar gnéasach é agus is gnách go bhfuil sé éasca a chóireáil.",
+      "overview": "Is giosta darb ainm Candida is cúis le tuar, a mhaireann ar do chorp go gnáth gan trioblóid. Uaireanta fásann sé níos mó ná mar is gnách, go háirithe in áiteanna te, taise, agus ansin tugann tú comharthaí faoi deara. Tá sé an-choitianta agus níl aon rud le náire faoi.\n\nSa fhaighin agus sa bhrollach faighne, de ghnáth bíonn tochas agus greannú ann, agus sceitheadh tiubh bán a dtugtar cáis bhogtha air go minic agus nach mbíonn boladh air de ghnáth. D'fhéadfadh gnéas nó mún a dhéanamh a bheith ag tinn nó nimhneach. Níl aon chomharthaí ar chuid de dhaoine.\n\nI measc na rudaí a d'fhéadfadh tuar a dhéanamh níos dóichí tá antaibheathaigh, toircheas, diaibéiteas nach bhfuil á rialú go maith, córas imdhíonachta lag, agus craiceann greannaithe. Níl tuar rangaithe mar ionfhabhtú a tharchuirtear go gnéasach, cé go bhféadfadh gnéas é a spreagadh nó a tharchur uaireanta.",
+      "deep": "Is féidir le tuar mothú cosúil le riochtaí eile, mar sin tá sé éasca buille faoi thuairim mhícheart a thabhairt. De ghnáth cuireann vaginosis baictéarach (BV) sceitheadh tanaí, liath faoi deara le boladh éisc agus beag tochais go minic, ach bíonn tuar tochasach le sceitheadh tiubh gan boladh. Is féidir le roinnt ionfhabhtuithe a tharchuirtear go gnéasach sceitheadh agus míchompord a chur faoi deara freisin. Mar go bhfuil siad ag forluí, d'fhéadfadh cliniceoir swab a thógáil chun a sheiceáil cad atá ar siúl.\n\nDeirtear go bhfuil tuar athfhillteach nuair a thagann sé ar ais níos mó ná ceithre huaire in aghaidh na bliana. Má tharlaíonn sé sin, is fiú dochtúir a fheiceáil, ar féidir leis cúiseanna ar nós do mhíostrú nó gnéas a lorg agus cúrsa cóireála níos faide a phlé.",
+      "when_to_see_doctor": "Féach ar do dhochtúir teaghlaigh (GP) nó ar dhochtúir más rud é:\n\n- gurb é seo an chéad uair a bhí na comharthaí seo ort\n- go bhfuil tú faoi 16 nó os cionn 60\n- go bhfuil tú torrach nó ag beathú cíche\n- go bhfuil diaibéiteas ort nó córas imdhíonachta lag\n- nár oibrigh cóireáil, nó go dtagann an tuar ar ais arís agus arís eile\n- nach bhfuil tú cinnte gur tuar atá ann, mar shampla má tá boladh láidir ar an sceitheadh\n\nMá diagnóisíodh tuar ort roimhe seo agus go n-aithníonn tú na comharthaí, is féidir le cógaiseoir na roghanna a mhíniú duit. Má tá cuma ort go bhfuil cóireáil de dhíth ort go minic, téigh i dteagmháil le cógaiseoir nó le dochtúir seachas é a athdhéanamh leat féin. Is áit mhaith eile clinic sláinte gnéasaí.",
+      "red_flags": null
+    },
+    "thyroid-and-periods": {
+      "title": "An tíoróid agus do mhíostruithe",
+      "aliases": [
+        "tíoróid",
+        "tíoróid tearc-ghníomhach",
+        "tíoróid ró-ghníomhach",
+        "hipitíoróideachas",
+        "hipertíoróideachas",
+        "tíoróid agus míostruithe",
+        "tíoróid agus torthúlacht"
+      ],
+      "glance": "Cabhraíonn an tíoróid, faireog bheag i do mhuineál, le do thimthriall a threorú. D'fhéadfadh barraíocht nó easpa hormóin thíoróide do mhíostruithe agus do thorthúlacht a athrú.",
+      "overview": "Faireog bheag i gcruth féileacáin is ea do thíoróid ag tosach do mhuineál. Déanann sí hormóin a shocraíonn luas úsáid fuinnimh do chorp, agus cabhraíonn siad le do thimthriall míostrúil a rialú freisin. Nuair a oibríonn an tíoróid ró-mhall (tearc-ghníomhach) nó ró-thapa (ró-ghníomhach), féadann do mhíostruithe athrú.\n\nLe tíoróid tearc-ghníomhach, is dóichí go mbeidh míostruithe trom nó neamhrialta. Le tíoróid ró-ghníomhach, d'fhéadfadh siad éirí níos éadroime nó níos annamha. I gcás an dá cheann, uaireanta féadann míostruithe stopadh ar feadh tamaill. Féadann fadhbanna tíoróide cur isteach ar ubhsceitheadh freisin, rud a fhéadfaidh é a dhéanamh níos deacra a bheith torrach.\n\nTá na riochtaí seo coitianta, aimsítear iad le tástáil fola shimplí, agus is féidir iad a bhainistiú. Is féidir le hathruithe i do thimthriall a bheith ar cheann de na leideanna is luaithe, agus is é sin an fáth go bhfuil sé úsáideach iad a thabhairt faoi deara.",
+      "deep": "De ghnáth méadaíonn comharthaí a léiríonn tíoróid tearc-ghníomhach go mall: tuirse mhór, mothú fuar, meáchan a fháil, iatacht, giúmar íseal, craiceann agus gruaig thirim, gruaig ag tanú, deacracht díriú, agus guth garbh.\n\nI measc na gcomharthaí a léiríonn tíoróid ró-ghníomhach tá mothú neirbhíseach, imníoch nó cantalach, deacracht codlata, mothú te, allas, lámha creathacha, croí ag bualadh go tapa nó go neamhrialta, agus meáchan a chailleadh gan iarracht.\n\nTá cúiseanna eile le go leor de na comharthaí seo, mar sin ní féidir leo a rá leat leo féin cad atá ar siúl. Is féidir le dochtúir fiafraí de do chomharthaí agus do thíoróid a sheiceáil le tástáil fola. Má aimsítear riocht tíoróide, is féidir le dochtúir na roghanna cóireála a phlé leat. Má tá tú torrach nó ag pleanáil toirchis, is fiú go háirithe é a insint dóibh, mar go bhfuil leibhéil tíoróide tábhachtach don toircheas agus d'fhéadfadh seiceáil níos dlúithe a bheith de dhíth.\n\nTá roinnt riochtaí tíoróide uathimdhíonachta, rud a chiallaíonn go dtargaideann cosaintí an choirp an fhaireog trí dhearmad. I roinnt daoine féadann na hubhagáin a bheith buailte ar an mbealach céanna, agus is é sin ceann de na cúiseanna a mbreathnaíonn dochtúirí ar an bpictiúr iomlán.",
+      "when_to_see_doctor": "Is fiú dochtúir teaghlaigh (GP) nó dochtúir a fheiceáil más rud é:\n\n- go bhfuil do mhíostruithe níos troime, níos éadroime, neamhrialta, nó stoptha go suntasach agus nach bhfuil a fhios agat cén fáth\n- go bhfuil sé deacair duit a bheith torrach\n- go bhfuil roinnt comharthaí cosúil le tíoróid agat le chéile, mar shampla tuirse neamhghnách, mothú fuar nó te, athruithe meáchain, giúmar íseal nó imní, nó croí ag rásaíocht\n- go dtugann tú at faoi deara ag tosach do mhuineál\n- go bhfuil riocht tíoróide ar eolas agat agus go bhfuil tú torrach nó ag pleanáil a bheith",
+      "red_flags": "- Faigh cúnamh leighis **práinneach** — cuir glao ar **{{emergency}}** nó téigh chuig an roinn éigeandála — má tá **croí an-tapa nó neamhrialta agat le pian cíche nó deacracht análaithe**, nó má mhothaíonn tú **thar a bheith tinn, mearbhall nó codlatach** agus riocht tíoróide ort."
     },
     "twin-pregnancy": {
       "title": "Toircheas cúpla agus iolrach",
@@ -1349,6 +1815,37 @@
       "deep": null,
       "when_to_see_doctor": "Téigh chuig dochtúir teaghlaigh (GP) nó chuig clinic sláinte gnéis má thugann tú faoi deara:\n\n- athrú ar do shileadh — a dhath, a bholadh, nó a uigeacht, nó i bhfad níos mó ná mar is gnách\n- tochas, goirteamas, nó greannú timpeall na faighne nó an vulva\n- fuiliú idir míostruithe nó tar éis gnéis\n- pian nuair a dhéanann tú mún, nó pian íseal idir do bholg agus do cheathrúna (pian sa pheilvis)\n\nTá siad seo coitianta agus is minic gur furasta iad a chóireáil — féadann athrú ar shileadh a chiallú nach bhfuil ann ach ionfhabhtú éadrom cosúil le candaidiasis faighne (ionfhabhtú giosta). Is é seiceáil ag dochtúir an bealach le fios a bheith agat, seachas buille faoi thuairim.",
       "red_flags": null
+    },
+    "vaginismus": {
+      "title": "Vaginismus",
+      "aliases": [
+        "vaginismus",
+        "spasm faighne",
+        "treá phianmhar",
+        "ní féidir tampóin a úsáid",
+        "teannas urlár na peilvise"
+      ],
+      "glance": "Is éard is vaginismus ann ná nuair a theannaíonn na matáin timpeall na faighne leo féin agus rud á chur isteach. Níl sé i do cheann, agus is féidir é a chóireáil.",
+      "overview": "Ciallaíonn vaginismus go dteannann na matáin timpeall na faighne go neamhdheonach nuair atá rud ar tí a chur isteach. Ciallaíonn “neamhdheonach” nach bhfuil tú á dhéanamh d'aon ghnó agus nach féidir leat é a stopadh le toil amháin. Is frithluail chosanta uathoibríoch é.\n\nIs féidir le vaginismus gnéas treáite a dhéanamh pianmhar nó dodhéanta a bhraitheann. Is féidir leis tarlú freisin le tampón a úsáid, le scagadh cheirbheacsach nó scrúduithe eile, nó fiú nuair a bhíonn treá ag teacht. Is minic a chuirtear síos ar an bpian mar loscadh nó greadadh. Is minic a thugtar faoi deara é ó dheireadh na ndéagóirí go dtí tús na dtríochaidí, ach féadann sé dul i bhfeidhm ar aon duine a bhfuil faighne acu.\n\nIs minic nach bhfuil an chúis soiléir. D'fhéadfadh baint a bheith aige le heagla nó imní faoi ghnéas nó pian, taithí phianmhar nó chorraitheach san am atá caite, scrúdú leighis deacair nó breith, ionsaí gnéasach nó mí-úsáid, nó riocht pianmhar ar nós tuar. Ní chomhartha é go bhfuil rud éigin cearr leat, agus ní chiallaíonn sé nach féidir leat ainmhian a mhothú nó taitneamh a bhaint as cineálacha eile dlúthachta.",
+      "deep": "An dea-scéal ná go bhfuil vaginismus inchóireáilte. Díríonn an chóireáil ar eagla roimh threá a mhaolú agus compord a thógáil céim ar chéim, ar do luas féin. I measc na rudaí a phléifidh dochtúir nó teiripeoir tá:\n\n- teiripe síceagnéasach, cineál teiripe cainte faoi ghnéas agus dlúthchaidreamh\n- teicnící scíthe ar nós análú mall, aireachas agus teagmháil shéimh leat féin\n- foghlaim faoi scíth a ligean do mhatáin urlár na peilvise agus é a chleachtadh\n- traenálaithe faighne, sraith rudaí mín céimnithe is féidir leat a úsáid chun a bheith cleachta ar chur isteach, ar do luas féin\n- cleachtaí chun dlúthachas agus scíth a atógáil le páirtí, má tá ceann agat agus má theastaíonn uait iad a chur san áireamh\n\nTosóidh dochtúir teaghlaigh (GP) de ghnáth trí fhiafraí de do chomharthaí agus d'fhéadfadh sé cúis eile a sheiceáil, mar shampla ionfhabhtú. Tá tú i gceannas: is féidir leat dochtúir baineann a iarraidh, duine a bhfuil muinín agat as a thabhairt leat, nó iarraidh stopadh ag am ar bith. Atreoraítear go leor daoine chuig speisialtóir ar nós teiripeoir gnéis.\n\nMá tá vaginismus bainteach le rud trámach, is féidir leat an oiread nó an méid is mian leat a rá. Tá tacaíocht ann nuair a theastaíonn sí uait.",
+      "when_to_see_doctor": "Is fiú do dhochtúir teaghlaigh (GP) a fheiceáil nó cuairt a thabhairt ar chlinic sláinte gnéasaí más rud é:\n\n- nach féidir leat tampóin a úsáid, gnéas a dhéanamh, nó scrúdú a fháil mar gheall ar theannadh nó pian\n- go bhfuil treá pianmhar nó go bhfuil eagla ort roimhe\n- go bhfuil sé ag dul i bhfeidhm ar do chaidreamh, ar do mhuinín nó ar do ghiúmar\n\nNí gá duit fanacht go dtí go mbeidh sé “dona go leor.” Feiceann cliniceoirí é seo go minic agus tá siad ann chun cabhrú, ní chun breithniú.",
+      "red_flags": "- Faigh cúnamh leighis go luath má tá an phian dian nó má thagann **fiabhras, sceitheadh neamhghnách nó fuiliú** léi, mar go bhféadfadh sé seo a léiriú cúis eile ar gá í a chóireáil."
+    },
+    "vulvodynia": {
+      "title": "Vulvodynia",
+      "aliases": [
+        "vulvodynia",
+        "pian bhrollach faighne",
+        "pian na vulva",
+        "vestibulodynia",
+        "vulva ag loscadh",
+        "pian vulva ainsealach"
+      ],
+      "glance": "Is éard is vulvodynia ann ná pian leanúnach sa vulva gan cúis shoiléir. Tá sé fíor, tá sé níos coitianta ná mar a cheapann daoine, agus tá rudaí ann a chabhraíonn.",
+      "overview": "Is é an vulva an chuid sheachtrach de na horgáin ghiniúna baineanna, timpeall oscailt na faighne. Ciallaíonn vulvodynia pian ansin a mhaireann 3 mhí ar a laghad, gan aon rud follasach le feiceáil de ghnáth, agus gan cúis shoiléir ar nós ionfhabhtaithe.\n\nD'fhéadfadh an phian mothú mar loscadh, greadadh, tinn, preabach nó amh. D'fhéadfadh sé a bheith leanúnach, nó teacht agus imeacht. Is féidir leis dul i bhfeidhm ar an vulva iomlán nó ar áit amháin, agus uaireanta scaipeann sé go dtí na sliastáin istigh nó an limistéar timpeall na tóna. I roinnt daoine ní bhíonn sé le feiceáil ach nuair a dhéantar teagmháil leis an gceantar, mar shampla le tampón, le linn gnéis, le héadaí docht nó nuair a shuíonn tú ar feadh tréimhsí fada.\n\nNí fios fós do dhochtúirí go beacht cad is cúis leis. I measc na bhfachtóirí féideartha tá néaróga greannaithe nó ró-íogair, ionfhabhtuithe san am atá caite, athruithe hormóin agus matáin theanna nó lag urlár na peilvise. Is féidir leis dul i bhfeidhm ar chodladh, ar chnuasach, ar ghiúmar agus ar chaidrimh, agus is tábhachtach go mór go gcreidfí thú.",
+      "deep": "Níl aon réiteach amháin ann, agus úsáideann go leor daoine meascán de chur chuige. Fiafróidh dochtúir de do chomharthaí agus d'fhéadfadh sé ionfhabhtuithe nó riochtaí craicinn a sheiceáil a d'fhéadfadh pian den chineál céanna a chur faoi deara. Is minic nach gcuimsíonn cúram ach aon chineál speisialtóra amháin.\n\nI measc na rudaí a phléifidh dochtúir tá cógais a chiúnaíonn pian néarach nó a dhéanann an ceantar a mhaolú, fisiteiripe urlár na peilvise, traenálaithe faighne i gcruth tampóin chun míchompord a mhaolú, agus teiripí síceolaíochta ar nós CBT nó teiripe síceagnéasach, a chabhraíonn le strus maireachtála le pian. Is annamh a úsáidtear máinliacht agus ach amháin mura bhfuil roghanna eile cabhrach.\n\nD'fhéadfadh roinnt gnáthnósanna cabhrú le greannú a sheachaint: fo-éadaí bog, análaithe a roghnú, gallúnach agus táirgí cumhra a sheachaint, douching (an fhaighin a ní ón taobh istigh) a sheachaint, folctha an-te a scipeáil, agus sosanna a thógáil má shuíonn tú ar feadh i bhfad. Is féidir le nóta a choinneáil de na rudaí a fhágann an phian níos fearr nó níos measa cabhrú le do dhochtúir.",
+      "when_to_see_doctor": "Is fiú dochtúir teaghlaigh (GP) nó dochtúir a fheiceáil más rud é:\n\n- go bhfuil pian, loscadh nó tinneas vulva agat nach n-imíonn nó a thagann ar ais\n- go ndéanann sé tampóin a úsáid, gnéas, rothaíocht nó suí míchompordach\n- go bhfuil sé ag dul i bhfeidhm ar do chodladh, ar do ghiúmar nó ar do chaidrimh\n\nIs féidir leat dochtúir baineann a iarraidh nó duine a bheith leat. Mura bhfágann an chéad choinne go bhfuil tú cloiste, tá sé ceart go leor dara tuairim nó atreorú chuig speisialtóir a iarraidh.",
+      "red_flags": "- Féach ar dhochtúir go pras má thagann **fiabhras, cneácha nua, bolgáin, cnapán, fuiliú neamhghnách** nó sceitheadh leis an bpian vulva, nó má bhíonn an ceantar go tobann dearg agus ataithe, mar go bhféadfadh siad seo pointe a thabhairt do rud a bhfuil cóireáil dhifriúil de dhíth air."
     }
   },
   "categories": {

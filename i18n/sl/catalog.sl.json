@@ -56,6 +56,21 @@
       "when_to_see_doctor": "- **Takoj, ko ugotovite, da ste noseči**, se obrnite na **babico ali osebnega zdravnika**, da se bo vaša oskrba lahko začela zgodaj – po možnosti pravočasno za prvi pregled, ki naj bi bil opravljen pred približno 10. do 12. tednom.\n- Poskusite se udeležiti **vseh** predporodnih pregledov, tudi če se počutite popolnoma zdravi – več pregledov je namreč namenjenih zgodnjemu odkrivanju težav, ki še ne povzročajo simptomov.",
       "red_flags": null
     },
+    "baby-blues": {
+      "title": "Poporodna otožnost (baby blues)",
+      "aliases": [
+        "baby blues",
+        "poporodna otožnost",
+        "jokavost po porodu",
+        "nihanje razpoloženja po porodu",
+        "jok po porodu"
+      ],
+      "glance": "Poporodna otožnost je zelo pogosta: nekaj dni solzavosti, tesnobe ali potrtosti po porodu. Običajno mine v približno dveh tednih.",
+      "overview": "Mnogi novi starši se v prvih dneh po porodu počutijo potrte, solzave, tesnobne ali razdražljive. Temu pogosto rečemo **baby blues** ali poporodna otožnost. Je zelo pogosta in ni bolezen ali znak, da ne zmorete.\n\nOtožnost se običajno pojavi v prvem tednu, deloma zaradi velikih hormonskih sprememb, zelo malo spanja in samega obsega tega, kar se je zgodilo. Morda boste jokali, ne da bi vedeli zakaj, v eni minuti se počutili preobremenjeno, v naslednji pa srečno, ali pa vas bo skrbelo za otroka. Običajno se to samo od sebe umiri v približno dveh tednih.\n\nPomaga predvsem nežen pristop: počivajte, ko lahko, sprejmite praktično pomoč, jejte in pijte ter nekomu povejte, kako se zares počutite. Pogovor s partnerjem, prijateljico ali babico pogosto olajša breme.",
+      "deep": "**Kako se razlikuje od poporodne depresije.** Poporodna otožnost je blaga, začne se v prvih dneh in sama izzveni v približno dveh tednih. Poporodna depresija je globlja in traja dlje. Lahko se začne med nosečnostjo, kmalu po porodu ali kadar koli v prvem letu. Lahko prinese potrtost, ki ne popusti, izgubo zanimanja za stvari, ki jih sicer radi počnete, občutek brezupa ali krivde, težave s spanjem, tudi ko otrok spi, stalno tesnobo ali težave pri navezovanju stika z otrokom. Za razliko od otožnosti običajno potrebuje podporo in pogosto zdravljenje, s pomočjo pa se dobro izboljša.\n\nČe ne veste, katera od obeh je vaša, je to povsem v redu. Tega vam ni treba ugotavljati sami. Babica, patronažna medicinska sestra ali osebni zdravnik se lahko o tem pogovorijo z vami.",
+      "when_to_see_doctor": "- Obrnite se na osebnega zdravnika, babico ali patronažno medicinsko sestro, če občutki trajajo dlje kot približno dva tedna, se slabšajo ali se začnejo šele po prvih tednih.\n- Poiščite pomoč, če se težko spopadate z vsakdanjim življenjem, skrbjo zase ali za otroka ali ne uživate v ničemer.\n- Tudi partnerji so lahko po porodu potrti in lahko zaprosijo za pomoč na enak način.",
+      "red_flags": "- Redko se v prvih dneh ali tednih po porodu nenadoma lahko začne huda bolezen, imenovana **poporodna psihoza**: videnje ali slišanje stvari, ki jih ni, prepričanja, ki verjetno niso resnična, občutek velike vzhičenosti ali prekomerne dejavnosti ali huda zmedenost. To je nujno medicinsko stanje: pokličite {{emergency}} ali takoj pojdite v urgentni center. Prvi jo lahko opazi partner ali kdo od sorodnikov.\n- Če imate misli, da bi poškodovali sebe ali otroka, ali menite, da bi bilo drugim brez vas bolje, takoj poiščite pomoč: pokličite {{emergency}} ali pojdite v urgentni center. Te misli so lahko del bolezni, nujna pomoč pa je na voljo."
+    },
     "babys-movements": {
       "title": "Gibi vašega otroka",
       "aliases": [
@@ -89,6 +104,21 @@
       "when_to_see_doctor": "Čim prej se obrnite na **osebnega zdravnika ali babico**, če je bolečina v hrbtu:\n\n- **močna** ali se pojavi v **drugem ali tretjem trimesečju** (včasih je lahko znak prezgodnjega poroda)\n- se pojavi skupaj z **vročino, krvavitvijo iz nožnice ali bolečino pri uriniranju**\n- **ob strani (ali ob obeh straneh), pod rebri**",
       "red_flags": "- Pokličite **{{emergency}} ali pojdite v urgentni center**, če **izgubite občutek v nogah, zadnjici ali spolovilu** ali če izgubite nadzor nad mehurjem ali črevesjem. To je redko, vendar zahteva nujno zdravniško pomoč."
     },
+    "bacterial-vaginosis": {
+      "title": "Bakterijska vaginoza (BV)",
+      "aliases": [
+        "bakterijska vaginoza",
+        "BV",
+        "vonj po ribah",
+        "izcedek z vonjem po ribah",
+        "vonj iz nožnice"
+      ],
+      "glance": "BV je pogosta sprememba bakterij v nožnici, ki lahko povzroči izcedek z vonjem po ribah. Ni spolno prenosljiva okužba in jo je mogoče zdraviti.",
+      "overview": "Bakterijska vaginoza ali BV nastane, ko se naravno ravnovesje bakterij v nožnici premakne. Strokovnjaki ne vedo povsem, zakaj se začne. Zelo pogosta je in ne pomeni, da si nečista.\n\nGlavni znak je sprememba izcedka: lahko postane redkejši, sivkasto bel in ima močan vonj po ribah, ki je po spolnem odnosu lahko še bolj opazen. Srbenje in pekoče vnetje običajno nista del BV. Veliko žensk sploh nima simptomov.\n\nBV ne uvrščamo med spolno prenosljive okužbe in zboli lahko tudi ženska, ki še nikoli ni imela spolnih odnosov. Spolni odnos jo lahko vseeno sproži, med partnericama, ki imata nožnico, pa se lahko prenaša. Novi partner, maternični vložek (spirala) ali dišeči izdelki v nožnici ali okoli nje lahko povečajo možnost, da se pojavi.",
+      "deep": "BV lahko olajša okužbo s spolno prenosljivo boleznijo, ker so običajni obrambni mehanizmi nožnice oslabljeni. Prav tako se rada ponovi, pogosto že v nekaj mesecih. Če se vrača, ti lahko zdravnik pomaga poiskati vzorce, na primer povezavo s spolnim odnosom ali menstruacijo, in se z njim pogovoriš o načinih obvladovanja.\n\nV nosečnosti BV nekoliko poveča možnost zapletov, kot sta prezgodnji porod ali splav. Večina nosečnosti z BV ni prizadeta, vendar se je vredno pregledati in zdraviti.",
+      "when_to_see_doctor": "Obišči osebnega zdravnika ali ambulanto za spolno zdravje, če misliš, da imaš BV. Ni nujno stanje, vendar se zdravljenje splača. Zdravnik ti bo običajno postavil nekaj vprašanj, te pregledal in morda vzel bris, da potrdi BV in izključi okužbe, ki so podobne. Zdravljenje je običajno kura antibiotikov, ki ti jo bo zdravnik razložil.\n\nPregled še posebej priporočamo, če:\n\n- si noseča in se ti je izcedek spremenil\n- se simptomi vračajo\n- imaš tudi bolečine v spodnjem delu trebuha, bolečine med spolnim odnosom ali krvavitve med menstruacijama",
+      "red_flags": null
+    },
     "basal-body-temperature": {
       "title": "Bazalna telesna temperatura",
       "aliases": [
@@ -119,6 +149,23 @@
       "when_to_see_doctor": "- **Vedno se obrnite na svoj porodniški oddelek** (ali, če ste v manj kot 20. tednu nosečnosti ali nimate njihove telefonske številke, na oddelek za zgodnjo nosečnost ali na **dežurnega zdravnika**), če med nosečnostjo opazite **kakršno koli** krvavitev iz nožnice, tudi če gre le za rahlo krvavitev – da se lahko ugotovi vzrok.",
       "red_flags": "- Pokličite **{{emergency}} ali pojdite v urgentni center**, če imate **močno krvavitev** – na primer če se vložek kmalu po tem, ko ste ga namestili, popolnoma prepoji –, še posebej če jo spremljajo **močna bolečina v trebuhu, bolečina na vrhu rame ali slabost, občutek, da boste omedleli, vrtoglavica ali izguba zavesti.** To zahteva nujno zdravniško pomoč."
     },
+    "body-image": {
+      "title": "Telesna samopodoba",
+      "aliases": [
+        "telesna samopodoba",
+        "samozavest glede telesa",
+        "telesna dismorfija",
+        "primerjanje s samo seboj",
+        "družbena omrežja in telo",
+        "samospoštovanje",
+        "skrbi glede prehranjevanja"
+      ],
+      "glance": "Telesna samopodoba je to, kako vidite svoje telo in kako se ob njem počutite. Dvomi so pogosti, prijazne navade in podpora pa lahko pomagajo.",
+      "overview": "Telesna samopodoba je to, kako vidite svoje telo, kaj o njem mislite in čutite ter kaj počnete zaradi teh misli. Zdrava telesna samopodoba ne pomeni, da imate radi vsak del vedno. Pomeni, da sprejemate svoje telo, tudi ko ni točno tako, kot bi si izbrali, in da veste, da ste veliko več kot to, kako izgledate.\n\nSkoraj vsi so občasno nezadovoljni z kakšnim delom svojega telesa. Pubertet je pogost trenutek za to, ker se telo hitro in naravno spreminja, občutki pa se lahko vrnejo kasneje, ko se telo še naprej spreminja, s staranjem in življenjskimi dogodki. Telesa so ustvarjena za spreminjanje.\n\nDružbena omrežja in oglaševanje to lahko otežijo. Gledanje toka izglajenih, urejenih ali skrbno postavljenih podob vabi k nenehnemu primerjanju, te podobe pa pogosto ne kažejo resničnih teles. Pomaga lahko, da podvomite o tem, kar vidite, utišate ali prenehate slediti računom, zaradi katerih se počutite slabše, in opazite, kaj vaše telo naredi za vas, ne le, kako izgleda. Resnična telesa se zelo razlikujejo, tudi deli, ki jih redko vidimo, kot je vulva, kjer je oblika vsake osebe drugačna.",
+      "deep": "Nekaj majhnih navad, ki jih mnogi najdejo koristne:\n\n- Preživljajte čas z ljudmi, ob katerih se dobro počutite.\n- Govorite sami s sabo tako, kot bi govorili s prijateljico.\n- Izbirajte udobna oblačila in dejavnosti, v katerih uživate, ne takih, ki so namenjene spreminjanju vaše postave.\n- Naredite premor od družbenih omrežij ali uredite svoje vire.\n- Z nekom, ki mu zaupate, delite, kako se počutite.",
+      "when_to_see_doctor": "- Pogovorite se z osebnim zdravnikom, če se težko spopadate s skrbmi glede telesa, zaradi njih postanete potrti ali tesnobni ali ovirajo vsakdanje stvari, kot so oblačenje, prehranjevanje ali druženje z drugimi.\n- Poiščite pomoč, če opazite, da se prehranjevalne ali vadbene navade spreminjajo zaradi tega, kako izgledate, na primer izpuščanje obrokov, štetje kalorij, izogibanje hrani ali veliko vadbe brez počitka. To so lahko zgodnji znaki motnje hranjenja, ki je ozdravljiva, in podporo je lažje najti zgodaj.\n- Če ne morete nehati misliti na del svojega telesa ali se izogibate ogledalom ali družbenim situacijam, povejte zdravniku. To je lahko ozdravljivo stanje.",
+      "red_flags": "- Če imate misli, da bi si škodovali ali končali življenje, takoj pokličite {{emergency}} ali se obrnite na osebo, ki ji zaupate. Niste sami in pomoč je na voljo."
+    },
     "breast-awareness": {
       "title": "Poznavanje svojih dojk",
       "aliases": [
@@ -136,6 +183,22 @@
       "when_to_see_doctor": "Obrnite se na osebnega zdravnika, če opazite kakršno koli spremembo, ki za vas ni običajna, na primer:\n\n- zatrdlino ali oteklino v dojki, prsnem košu ali pazduhi\n- spremembo kože, na primer vdolbinice (koža je lahko videti kot pomarančna lupina) ali rdečino\n- spremembo velikosti ali oblike ene ali obeh dojk\n- izcedek iz bradavice (če niste noseči in ne dojite), ki je lahko krvav\n- spremembo videza bradavice, na primer da se uvleče navznoter\n- bolečino v dojki ali pazduhi, ki ne mine\n\nVečina sprememb v dojkah ni rak in se izkaže za nenevarne – vendar se vedno splača, da spremembo čim prej preveri zdravnik, saj zgodnje odkritje pomaga, če je res treba kaj ukrepati.",
       "red_flags": null
     },
+    "breast-pain": {
+      "title": "Bolečina v prsih",
+      "aliases": [
+        "bolečina v prsih",
+        "boleče dojke",
+        "občutljive dojke",
+        "občutljivost prsi",
+        "mastalgija",
+        "ciklična bolečina v prsih"
+      ],
+      "glance": "Bolečina v prsih je pogosta in je običajno povezana z ciklom. Sama po sebi je malo verjetno znak raka.",
+      "overview": "Boleče, težke ali občutljive dojke so zelo pogoste. Najpogosteje je bolečina ciklična, kar pomeni, da sledi menstrualnemu ciklu. Lahko se začne do dva tedna pred menstruacijo, narašča in popusti, ko se menstruacija začne. Običajno je topa, težka ali boleča, praviloma prizadene obe dojki in se lahko širi v pazduho.\n\nBolečina, ki ne sledi vzorcu, se imenuje neciklična. Lahko izvira iz same dojke, na primer zaradi okužbe, kot je mastitis, ali iz sosednjih območij, saj se lahko napeta mišica vratu, rame ali hrbta čuti v dojki. Povzročijo jo lahko tudi nekatera zdravila, vključno z nekaterimi kontracepcijskimi tabletami in antidepresivi, nosečnost in hormonske spremembe okoli menopavze.\n\nBolečina v prsih sama po sebi malo verjetno pomeni raka. Vseeno je dober trenutek, da spoznate, kako dojke običajno izgledajo in se počutijo, da lahko opazite druge spremembe.",
+      "deep": "Pomagajo preproste stvari: dobro prilegajoč se nedrček z oporo čez dan in mehak ponoči ter protibolečinska zdravila brez recepta ali protibolečinski gel, kot lahko svetuje lekarnar. Dokazov, da dodatki, kot sta vitamin E ali olje večernega ptičjega jezička, kaj spremenijo, je malo.\n\nČe ste morda noseči, so lahko boleče dojke zgodnji znak, zato je morda smiselno narediti test nosečnosti, preden obiščete zdravnika.",
+      "when_to_see_doctor": "Dogovorite se za pregled pri osebnem zdravniku, če:\n\n- se bolečina ne izboljšuje ali protibolečinska zdravila ne pomagajo\n- vam ovira spanje, delo ali vsakdanje življenje\n- imate v družini raka dojke in se želite o tem pogovoriti\n- menite, da ste morda noseči",
+      "red_flags": "Takoj poiščite nasvet zdravnika ali dežurne službe, če imate bolečino v prsih skupaj z:\n\n- visoko temperaturo ali občutkom vročine, mraza in drgetanja\n- dojko, ki je rdeča, vroča ali otekla\n- trdo zatrdlino, ki se ne premika\n- izcedkom iz bradavice, ki je lahko pomešan s krvjo\n- spremembo oblike dojke, vdrtino na koži, izpuščajem na bradavici ali bradavico, ki se vdira navznoter"
+    },
     "breastfeeding": {
       "title": "Dojenje",
       "aliases": [
@@ -151,6 +214,23 @@
       "deep": null,
       "when_to_see_doctor": "- Če je dojenje boleče ali težavno ali vas skrbi, da otrok ne dobi dovolj mleka, čim prej prosite za pomoč **babico ali patronažno medicinsko sestro** – podpora lahko resnično veliko spremeni.\n- Kako boste hranili otroka, je vaša osebna odločitev, in podporo boste dobili ne glede na to, kaj izberete; pomembno je, da ste vi in vaš otrok dobro.",
       "red_flags": null
+    },
+    "breastfeeding-challenges": {
+      "title": "Težave pri dojenju",
+      "aliases": [
+        "boleče bradavice",
+        "razpokane bradavice",
+        "prisesanje",
+        "napetost prsi",
+        "premalo mleka",
+        "težave z dojenjem",
+        "pomoč pri dojenju"
+      ],
+      "glance": "Dojenje je veščina, ki se jo skupaj učita vi in otrok. Boleče bradavice, polne prsi in skrbi glede količine mleka so pogoste, pomoč pa je na voljo.",
+      "overview": "Dojenje je naravno, a na začetku ni vedno lahko. Če se mučite, to ne pomeni, da delate kaj narobe. Večino zgodnjih težav je mogoče izboljšati, pogosto z majhnimi spremembami in malo praktične pomoči.\n\n**Boleče ali razpokane bradavice** najpogosteje povzroči način, kako je otrok položen ali prisesan na prsi. Prenašanje bolečine jo lahko poslabša, zato je smiselno pomoč poiskati zgodaj. Bolečino, ki se nadaljuje, ali srbenje in spremembe videza bradavice je treba pregledati.\n\n**Napetost prsi** pomeni, da so prsi zelo polne, trde in občutljive. Pogosta je v prvih dneh, ko priteče mleko, ali kadar so podoji razmaknjeni. Običajno se umiri, ko se količina mleka uskladi z otrokovimi potrebami. Pogosto dojenje in malo ročnega iztiskanja, le toliko, da se zmanjša pritisk, sta običajno priporočena.\n\n**Skrbi glede količine mleka** so zelo pogoste. Dojenje, kadar koli otrok želi, ponudba obeh prsi in veliko stika koža na kožo pomagajo telesu proizvajati mleko. Če vas skrbi, da otrok ne dobi dovolj, se pogovorite z nekom, ki lahko opazuje podoj. Znaki, da gre vse dobro, so slišno požiranje, miren otrok po večini podojev, enakomerno pridobivanje teže in veliko mokrih in umazanih plenic, ko minejo prvi dnevi.",
+      "deep": "**Prisesanje.** Boleč podoj ali otrok, ki je po njem še vedno videti lačen, lahko pomeni, da je treba popraviti prisesanje (način, kako otrok zajame prsi). Usposobljena oseba vam lahko pokaže položaje in prijeme, ki ustrezajo vama obema.\n\n**Skrajšana podjezična vrvica.** Včasih je kožni trak pod otrokovim jezikom kratek in omejuje gibanje jezika, kar otežuje dojenje. Zdravstveni delavec to lahko pregleda in po potrebi pojasni, kaj je mogoče storiti.\n\n**Druge stvari, ki jih je dobro poznati.** Zamašen mlečni kanalček lahko povzroči občutljivo zatrdlino, glivična okužba, kot je kandidoza, pa bolečino v bradavici ali prsi. Oboje je vredno pokazati zdravniku. Če se zamašen kanalček ne izboljša, lahko privede do mastitisa.\n\n**Kje poiskati pomoč.** Začnite pri babici ali patronažni medicinski sestri. Na mnogih območjih so na voljo svetovalke za dojenje, podporne skupine mamic in telefonske linije za pomoč. Pomaga vam lahko tudi osebni zdravnik. Želja po kombiniranju načinov hranjenja ali po prenehanju dojenja je prav tako upravičen razlog za iskanje podpore. O načinu hranjenja odločate vi, pomembno pa je, da ste dobro vi in otrok.",
+      "when_to_see_doctor": "- Obiščite babico, patronažno medicinsko sestro ali osebnega zdravnika, če bolečina v prsi ali bradavici ne mine.\n- Poiščite nasvet ob srbenju ali spremembah videza bradavice ali prsi.\n- Poiščite nasvet, če menite, da otrok ne dobi dovolj mleka, na primer če je mokrih ali umazanih plenic manj, kot bi jih pričakovali, ali če slabo pridobiva težo.\n- Če so prsi vroče, otekle in boleče, spremljajo pa jih simptomi, podobni gripi, se obrnite na osebnega zdravnika, zlasti če se v 12 do 24 urah ne izboljšate.\n- Težave pri hranjenju so lahko čustveno zelo težke. Povejte babici, patronažni medicinski sestri ali osebnemu zdravniku, če se počutite potrto ali preobremenjeno.",
+      "red_flags": "- Če je otrok videti zelo bolan ali ga je težko zbuditi, se obrnite na dežurnega zdravnika ali pojdite v urgentni center. Če se otrok bori za sapo, pokličite {{emergency}}."
     },
     "brown-discharge": {
       "title": "Rjav izcedek",
@@ -334,6 +414,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "contraception-after-birth": {
+      "title": "Kontracepcija po porodu",
+      "aliases": [
+        "kontracepcija po porodu",
+        "kontracepcija po rojstvu otroka",
+        "poporodna kontracepcija",
+        "zaščita po porodu",
+        "kontracepcija med dojenjem",
+        "LAM"
+      ],
+      "glance": "Spet lahko zanosiš že približno tri tedne po porodu, tudi med dojenjem. Primernih je veliko metod, izbiro pa ti lahko pomaga opraviti zdravnik.",
+      "overview": "Plodnost se lahko vrne prej, kot večina pričakuje. Zanosiš lahko že približno tri tedne po porodu, tudi če dojiš in menstruacija še ni nazaj, ker ovuliraš pred prvo menstruacijo. Če še ne želiš nove nosečnosti, boš od takrat naprej potrebovala kontracepcijo.\n\nNi ti treba čakati na poporodni pregled, da začneš. Babica se bo običajno po porodu pogovorila o možnostih, pogovoriš pa se lahko tudi z osebnim zdravnikom, patronažno medicinsko sestro ali v ambulanti za spolno zdravje kadar koli. Zdravstvene službe na splošno svetujejo, da pred naslednjo nosečnostjo mine vsaj eno leto, saj lahko kratki presledki povečajo nekatera zdravstvena tveganja.\n\nKatere metode ti ustrezajo, je odvisno od časa, ali dojiš, zdravstvene zgodovine in tvojih želja. Vse spodaj je namenjeno pogovoru z zdravnikom. Ni osebni nasvet.",
+      "deep": "**Kaj je običajno na voljo kdaj.** Zdravstvene službe navajajo te časovne okvire:\n\n- **Takoj po porodu, tudi med dojenjem:** vsadek, injekcija, tableta samo z gestagenom in kondomi.\n- **Maternični vložek (spirala):** lahko ga vstavijo v 48 urah po porodu. Če ne, ga običajno vstavijo približno od štirih tednov naprej.\n- **Metode z estrogenom (kombinirana tableta, vaginalni obroč, obliž):** običajno jih razmišljajo od približno treh tednov naprej, če ne dojiš in je zdravnik preveril tveganje za krvne strdke. Če dojiš, je običajen nasvet počakati vsaj šest tednov in se o tem najprej pogovoriti.\n- **Diafragma ali kapica:** običajno od približno šestih tednov. Če si jo uporabljala prej, jo bo morda treba znova prilagoditi velikosti.\n\n**Dojenje kot kontracepcija (LAM).** Metoda laktacijske amenoreje se za zakasnitev ovulacije zanaša na dojenje. Deluje le, kadar je tvoj otrok mlajši od šest mesecev, se menstruacija še ni vrnila (štejejo tudi rahle lise) in dojiš zelo pogosto in redno, pri čemer otrok ne dobi ničesar razen materinega mleka. Ni več zanesljiva, če se obroki redčijo, nočno dojenje preneha, se uvede dudo, umetno mleko ali trdna hrana ali če mleko odceja namesto da bi dojila. Ko se katera od teh stvari spremeni, je čas, da preideš na drugo metodo.\n\n**Če gre kaj narobe.** Če si imela nezaščiten spolni odnos, je na voljo nujna kontracepcija. Farmacevt ali zdravnik ti lahko pove, kaj ti po porodu in med dojenjem ustreza.",
+      "when_to_see_doctor": "- O kontracepciji se zgodaj pogovori z babico, osebnim zdravnikom, patronažno medicinsko sestro ali v ambulanti za spolno zdravje, še preden spet začneš imeti spolne odnose, če se želiš izogniti nosečnosti.\n- Temo odpri na poporodnem pregledu, ki običajno vključuje tudi kontracepcijo.\n- Pogovori se z zdravnikom, če imaš kakršno koli zgodovino krvnih strdkov, visok krvni tlak ali druga stanja, preden uporabiš metode z estrogenom.",
+      "red_flags": null
+    },
     "contraception-and-weight": {
       "title": "Kontracepcija in telesna teža",
       "aliases": [
@@ -381,6 +477,22 @@
       "deep": null,
       "when_to_see_doctor": "- Obrnite se na osebnega zdravnika, če menstruacije postanejo neredne, izostanejo ali se spremenijo na način, ki za vas ni običajen – trajne spremembe lahko včasih kažejo na nekaj, kar je vredno raziskati.\n- Pogovor je smiseln tudi, če težave z menstruacijo vplivajo na vaše vsakdanje življenje, da boste dobili podporo, namesto da bi jih le prenašali.",
       "red_flags": null
+    },
+    "cystitis": {
+      "title": "Cistitis (vnetje mehurja)",
+      "aliases": [
+        "cistitis",
+        "vnetje mehurja",
+        "okužba sečil",
+        "vnetje sečil",
+        "pekoče uriniranje",
+        "pekoč občutek pri uriniranju"
+      ],
+      "glance": "Cistitis je pogosta okužba mehurja, zaradi katere je uriniranje boleče. Pogosto jo je lahko zdraviti, vendar v nekaterih primerih potrebuješ zdravnika hitro.",
+      "overview": "Cistitis je vnetje mehurja, najpogosteje zaradi bakterijske okužbe. Pogosto ji rečejo tudi okužba sečil. Zelo je pogosta in ne pomeni, da si bila nepazljiva ali nečista.\n\nObičajni znaki so bolečina ali pekoč občutek pri uriniranju ter potreba po pogostejšem ali nenadnem uriniranju kot običajno, včasih tudi ponoči. Urin je lahko moten, temnejši ali močno diši, v njem pa je lahko tudi kri. Morda te tišči tudi v spodnjem delu trebuha.\n\nBlaga vnetja lahko popustijo v nekaj dneh, medtem pa ti lahko pomaga, če piješ dovolj tekočine, da je urin svetel. Nekatere vsakdanje navade so povezane z manj okužbami: brisanje od spredaj nazaj, popolno praznjenje mehurja, ne zadrževanje, ko moraš na stranišče, in uriniranje kmalu po spolnem odnosu. Pomaga lahko tudi, če se izogibaš dišečim milom in izdelkom v predelu spolovila. Nekatere poskusijo z brusnicami ali podobnimi izdelki, vendar so dokazi zanje omejeni.",
+      "deep": "Okužba se lahko včasih iz mehurja razširi v ledvici. Okužba ledvic je resnejša in potrebuje hitro zdravniško oskrbo, zato vročine, mrzlice ali bolečine v hrbtu tik pod rebri nikoli ne smeš prezreti.\n\nCistitis je pri nekaterih lahko videti drugače. Pri majhnih otrocih se lahko kaže kot vročina, razdražljivost ali slabo hranjenje. Pri starejših ali pri osebah z urinskim katetrom se lahko pokaže kot nova zmedenost ali slabši nadzor nad mehurjem. Nekatere imajo okužbe vedno znova, zdravnik pa lahko poišče sprožilce in se z njimi pogovori o načinih, kako jih zmanjšati.",
+      "when_to_see_doctor": "Hitro se obrni na osebnega zdravnika ali, kjer taka storitev obstaja, na farmacevta, če:\n\n- misliš, da imaš cistitis, in si noseča\n- si moški, otrok ali starejša oseba\n- imaš sladkorno bolezen, oslabljen imunski sistem ali urinski kateter\n- v urinu vidiš kri\n- imaš bolečine v spodnjem delu trebuha ali v hrbtu\n- se ti simptomi hitro slabšajo ali se po nekaj dneh niso izboljšali\n- imaš okužbe vedno znova, na primer dve v šestih mesecih\n\nNekje lahko farmacevt oceni in pomaga pri preprosti okužbi pri odraslih ženskah, ki niso noseče. Vprašaj, kaj je na voljo tam, kjer živiš.",
+      "red_flags": "- Poišči nujno zdravniško pomoč, pri dežurnem zdravniku ali na urgenci, če imaš skupaj z urinskimi simptomi **visoko vročino, tresenje ali bolečino v hrbtu ali boku**. To so lahko znaki okužbe ledvic.\n- Pokliči **{{emergency}}** ali pojdi na urgenco, če si ti ali oseba ob tebi **zmedena, zelo zaspana ali ima težave z govorom**."
     },
     "economic-abuse": {
       "title": "Ekonomsko nasilje",
@@ -503,6 +615,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "fibroids": {
+      "title": "Miomi",
+      "aliases": [
+        "miomi",
+        "fibroidi",
+        "miomi maternice",
+        "mioma",
+        "leiomiom"
+      ],
+      "glance": "Miomi so pogosti nerakavi izrastki v maternici ali ob njej. Mnoge ženske nimajo nobenih simptomov, nekatere pa imajo obilne ali boleče menstruacije.",
+      "overview": "Miomi so izrastki iz mišičnega tkiva, ki nastanejo v maternici ali ob njej. Zelo so pogosti, skoraj vedno so nerakavi in prizadenejo predvsem ženske pred menopavzo. Lahko je en sam ali jih je več, od drobnih do precej velikih.\n\nMnoge ženske sploh ne vedo, da imajo mioma. Kadar povzročajo simptome, so najpogostejše obilne ali boleče menstruacije. Drugi so bolečina v spodnjem delu trebuha ali križa, občutek polnosti ali pritiska v mali medenici, pogostejše uriniranje, zaprtje, napenjanje in bolečine med spolnim odnosom.\n\nNihče ne ve natančno, kaj povzroča mioma. Verjetnejši so, če jih ima kdo od bližnjih sorodnic, če si čezmerno težka, če imaš visok krvni tlak ali sladkorno bolezen ali če izhajaš iz temnopoltega ali azijskega okolja. Ne potrebujejo vedno zdravljenja.",
+      "deep": "Miomi lahko pritiskajo na sosednje organe. Pritisk na mehur lahko pomeni pogostejše ali nenadno uriniranje. Pritisk na črevo lahko povzroči zaprtje ali neugodje. Zelo veliki miomi lahko povzročijo, da je spodnji del trebuha videti večji.\n\nObilne menstruacije je vredno vzeti resno, saj lahko izguba velike količine krvi sčasoma privede do slabokrvnosti zaradi pomanjkanja železa, ki povzroča utrujenost in težko dihanje. Mioma včasih odkrijejo tudi naključno, ko ti iz drugega razloga opravijo ultrazvok.\n\nZdravnik te bo vprašal o simptomih in morda pregledal trebuh in malo medenico. Naslednji korak je običajno ultrazvok, ki pokaže, koliko miomov je, kako veliki so in kje ležijo.\n\nZdravljenje je odvisno od simptomov, velikosti in lege miomov ter od tega, ali si želiš zanositi. Če nimaš simptomov, morda zdravljenja ne potrebuješ. Zdravnik se bo morda pogovoril o protibolečinskih zdravilih, zdravilih ali hormonskih metodah za zmanjšanje krvavitve, posegu, ki zapre dotok krvi do miomov, da se skrčijo, ter operaciji, s katero odstranijo mioma ali maternico. Nekatera zdravljenja lahko vplivajo na plodnost, zato je koristno, da zdravniku poveš, ali želiš imeti otroke.",
+      "when_to_see_doctor": "Obisk osebnega zdravnika je smiseln, če:\n\n- imaš obilne ali boleče menstruacije ali druge simptome, ki bi lahko bili posledica miomov\n- simptomi vplivajo na tvoje vsakdanje življenje, delo ali odnose\n- ti protibolečinska zdravila ne pomagajo\n- si pogosto utrujena ali ti zmanjkuje sapo, kar je lahko znak pomanjkanja železa\n- težko zanosiš ali pa si noseča in veš, da imaš mioma",
+      "red_flags": "- Poišči **nujno** zdravniško pomoč – obrni se na zdravnika ali **dežurno službo**, če pa je stanje hudo, pokliči **{{emergency}}** oziroma pojdi na urgenco – če **krvaviš tako močno, da več ur zapored vsako uro prepojiš vložek ali več**, če imaš **nenadne hude bolečine v mali medenici** ali če se ti **vrti, se počutiš omotično ali ti zmanjkuje sapo**."
+    },
     "first-period": {
       "title": "Prva menstruacija",
       "aliases": [
@@ -517,6 +644,22 @@
       "overview": "Prva menstruacija – imenovana tudi menarha – je trenutek, ko se menstrualni cikel začne prvič. Večina deklet jo dobi okoli 12. leta, vendar je normalno kar koli med približno 8. in 17. letom. Pogosto pride približno dve leti po tem, ko se začnejo razvijati prsi.\n\nPred tem se navadno pokažejo znaki: začnejo rasti dlake pod pazduho in sramne dlake, v mesecih pred prvo menstruacijo pa se pojavi tudi malo prozornega ali belega izcedka. Če veste, da to prihaja, se vam prva menstruacija morda ne bo zdela tako nenadna.\n\nNa začetku so menstruacije pogosto neredne – presledki med njimi so lahko dolgi ali kratki in telo lahko potrebuje več mesecev, celo nekaj let, da se ustali v bolj enakomeren ritem. Ko se to zgodi, menstruacija navadno pride približno vsakih 23 do 35 dni in traja od 2 do 7 dni. Nerednost na začetku je normalna in ni razlog za skrb.",
       "deep": null,
       "when_to_see_doctor": "- Obrnite se na osebnega zdravnika, če se menstruacija **do 15. leta še ni začela** ali **do 13. leta, če ni drugih znakov pubertete** (na primer razvoja prsi ali dlak na telesu). To je le zato, da preverijo, ali se vse razvija, kot je pričakovano – navadno je vse v redu.",
+      "red_flags": null
+    },
+    "first-time-sex": {
+      "title": "Vaš prvi spolni odnos",
+      "aliases": [
+        "prvič",
+        "izguba nedolžnosti",
+        "nedolžnost",
+        "prvi spolni odnos",
+        "deviški kožnik",
+        "pripravljenost na spolni odnos"
+      ],
+      "glance": "Ni pravega časa ali pravega načina za prvi spolni odnos. Biti mora vaša odločitev, želena z obeh strani in zaščitena.",
+      "overview": "Ni določene starosti ali trenutka, ko bi »morali« imeti prvi spolni odnos. Edini dober razlog je, da to želite vi in da to želi tudi druga oseba. Živčnost je običajna. Če se počutite pod pritiskom, negotovo ali pod stresom, je povsem v redu upočasniti ali počakati. Mnogi ljudje čakajo, in to je povsem zdrava odločitev.\n\nPrivolitev je pomembna od začetka do konca. Pomeni, da se vsi prostovoljno strinjajo, brez pritiska. Ko rečete da, to ne pomeni da za vse, in premislite se lahko kadar koli, tudi ko se je že začelo. Nihče nikomur ni dolžan spolnega odnosa, ne glede na to, kaj se je zgodilo prej ali kakšen je odnos. Starost za privolitev se med državami razlikuje, zato je dobro poznati zakon, ki velja tam, kjer živite.\n\nNekaj stvari je dobro vedeti vnaprej. Prvič se lahko počutite nekoliko neroden ali neprijetno, a ne bi smelo biti zelo boleče. Nekatere ob prvem odnosu malo krvavijo, mnoge ne; oboje je običajno, tanka guba kože ob vhodu v nožnico (deviški kožnik) pa se lahko raztegne na več načinov, tudi pri športu ali uporabi tamponov. Ni »dokaz« za nič. Če je bolečina huda ali se ponavlja, se o njej splača pogovoriti z zdravnikom.\n\nZanosite lahko in spolno prenosljivo okužbo (SPO) lahko dobite že prvič, tako kot vsakič. Kondomi pomagajo zaščititi pred obojim. Če kondom zdrsne ali se je spolni odnos zgodil brez zaščite, lahko nujna kontracepcija pomaga preprečiti nosečnost, če jo vzamete dovolj zgodaj, priporočljiv pa je tudi pregled na SPO.",
+      "deep": "Pred prvim spolnim odnosom je koristno premisliti o nekaj vprašanjih. Ali si to želim ali to počnem zaradi pritiska partnerja, prijateljev ali tistega, kar vidim na spletu? Ali se počutim sposobna reči stop? Ali sva se pogovorila o zaščiti? Kontracepcija in kondomi so v mnogih krajih brezplačni in zaupni v službah za spolno zdravje, tudi za mlade.\n\nČe se je zgodilo karkoli, česar niste želeli, ali niste prepričani, to ni vaša krivda. Podpora je na voljo, kadar boste pripravljeni, in nič vam ni treba odločiti takoj.",
+      "when_to_see_doctor": "- Obiščite zdravnika ali ambulanto za spolno zdravje, če je spolni odnos boleč ali če bolečina ne popusti s časom, sproščanjem in počasnostjo.\n- Poiščite nasvet, če ste imeli nezaščiten spolni odnos ali je kondom odpovedal: nujna kontracepcija deluje bolje, čim prej jo vzamete, priporočljiv pa je lahko tudi pregled na SPO.\n- Pogovorite se z nekom, ki mu zaupate, z zdravnikom ali z lokalno podporno službo, če ste se počutili pod pritiskom ali se je kaj zgodilo brez vašega soglasja.",
       "red_flags": null
     },
     "folic-acid": {
@@ -623,6 +766,22 @@
       "when_to_see_doctor": "- Če vam povedo, da ste nosilka streptokoka skupine B – zdaj ali v pretekli nosečnosti –, **o tem obvestite svojo babico ali porodniški tim**, da se lahko načrtuje dajanje antibiotikov med porodom. To je preprost ukrep, ki resnično pomaga.",
       "red_flags": null
     },
+    "healthy-relationships": {
+      "title": "Zdravi odnosi",
+      "aliases": [
+        "zdrav odnos",
+        "nezdrav odnos",
+        "opozorilni znaki v odnosih",
+        "ljubosumje",
+        "nadzorujoč partner",
+        "strupen odnos"
+      ],
+      "glance": "V zdravem odnosu se počutite varno, spoštovano in prosto, da ste svoji. Strah, nadzor in osamitev so opozorilni znaki.",
+      "overview": "Zdrav odnos, bodisi romantičen, spolni ali prijateljski, temelji na odprti komunikaciji, iskrenosti, zaupanju, enakosti in spoštovanju. Lahko uživate v skupnem času in v času narazen. Velike odločitve so skupne in vsak ima enako besedo. Lahko se ne strinjate in se celo prepirate, brez strahu in brez poniževanja.\n\nTudi to je običajno, da imajo odnosi vzpone in padce. Pomembno je, kako se z vami ravna in kako se počutite: večinoma varno, cenjeno in prosto reči ne, imeti svoje prijatelje in interese ter biti svoji.\n\nNekatera vedenja so opozorilni znaki. Sem sodijo partner, ki je zelo ljubosumen ali nenehno preverja, kje ste, bere vaša sporočila ali sledi vašemu telefonu; ki vas ponižuje ali vas krivi za svoje vedenje; ki vas poskuša odrezati od prijateljev in družine; ki nadzoruje vaš denar, oblačila ali odločitve; ki vas pritiska v spolnost; ali ki vam grozi ali vas poškoduje. Drug znak je strah pred partnerjem ali spreminjanje svojega vedenja, da bi se izognili njegovemu odzivu.\n\nTi vzorci se lahko gradijo počasi in se mešajo z dobroto in opravičili, zaradi česar jih je od znotraj težko videti. Nobena oblika zlorabe ni sprejemljiva, ne glede na vaš spol, spolno usmerjenost ali starost, in nikoli ni vaša krivda.",
+      "deep": "Če nekaj od tega prepoznate, vam ni treba biti prepričani ali imeti »dokazov«, preden poiščete pomoč. Pogovorite se lahko s prijateljico, odraslo osebo, ki ji zaupate, zdravnikom ali medicinsko sestro ali z lokalno podporno službo, v svojem tempu. Podpora obstaja za ljudi vseh spolov in spolnih usmerjenosti ter za ljudi, ki jih skrbi njihovo lastno vedenje in ga želijo spremeniti.",
+      "when_to_see_doctor": "- Zaupno se pogovorite z zdravnikom ali medicinsko sestro, če odnos vpliva na vaše zdravje, spanje, razpoloženje ali varnost ali če ste bili poškodovani. Zdravijo lahko poškodbe in vas povežejo s specializirano podporo.\n- Lokalna podporna služba ali telefonska linija za pomoč vam lahko pomaga razmisliti o stvareh, brez pritiska, da bi karkoli odločili.",
+      "red_flags": "- Če ste vi ali kdo drug v neposredni nevarnosti, pokličite {{emergency}}.\n- Grožnje, da vas bodo poškodovali ali ubili, davljenje ali dušenje, zalezovanje ali strah za svoje otroke so znaki resnega tveganja. Nujno poiščite pomoč in preberite več pod »Kje lahko poiščete pomoč«."
+    },
     "heartburn-in-pregnancy": {
       "title": "Zgaga in slaba prebava v nosečnosti",
       "aliases": [
@@ -653,6 +812,37 @@
       "deep": null,
       "when_to_see_doctor": "Obrnite se na osebnega zdravnika, če:\n\n- močne menstruacije vplivajo na vaše vsakdanje življenje\n- močno krvavite mnogo ur ali menstruacija traja dolgo\n- imate tudi hude menstrualne bolečine ali bolečine med spolnim odnosom, pri uriniranju ali odvajanju blata\n- krvavite med menstruacijami ali po spolnem odnosu\n- se pogosto počutite utrujeni ali zadihani (to je lahko znak pomanjkanja železa)\n\nOsebni zdravnik lahko poišče vzrok in se z vami pogovori o tem, kaj bi lahko pomagalo.",
       "red_flags": "- Poiščite **nujno** zdravniško pomoč – obrnite se na zdravnika ali **dežurno službo**, v hujših primerih pa pokličite **{{emergency}}** ali pojdite v urgentni center –, če **krvavite tako močno, da vsako uro popolnoma prepojite vložek ali več, in to nekaj ur zapored**, ali če **imate občutek, da boste omedleli, se vam vrti ali ste zadihani**. To so lahko znaki, da izgubljate preveč krvi."
+    },
+    "hpv": {
+      "title": "HPV (humani papilomavirus)",
+      "aliases": [
+        "HPV",
+        "humani papilomavirus",
+        "genitalne bradavice",
+        "cepivo proti HPV",
+        "preprečevanje raka materničnega vratu"
+      ],
+      "glance": "HPV je zelo pogost virus, ki ga telo običajno samo odstrani. Nekateri tipi povzročajo bradavice ali, redko, rak materničnega vratu; cepivo in presejanje vas ščitita.",
+      "overview": "Humani papilomavirus (HPV) je zelo pogosta skupina virusov z več kot 100 tipi. Prenaša se s stikom koža na kožo v genitalnem območju, vključno z vaginalnim, analnim in oralnim spolnim odnosom ter z deljenjem spolnih pripomočkov. Penetracija ni potrebna in večina spolno dejavnih ljudi se bo v življenju kdaj srečala s HPV. Običajno ne povzroča simptomov, zato ljudje redko vedo, da ga imajo, in v večini primerov ga telo odstrani v približno dveh letih.\n\nNekateri tipi povzročajo genitalne bradavice, to so neboleče bulice ali izrastki okoli spolovila ali zadnjika. Drugi »visokorizični« tipi lahko v mnogih letih povzročijo spremembe celic, ki se lahko, če jih ne odkrijemo, razvijejo v raka. Skoraj vse rake materničnega vratu povzroča HPV, povezan pa je tudi z nekaterimi raki vulve, nožnice, zadnjika, penisa, ust in grla. Zato okužbo jemljemo resno, čeprav je rak redek in se razvija počasi.\n\nImate dve močni zaščiti. Cepivo proti HPV ščiti pred tipi, ki so za večino genitalnih bradavic in rakov materničnega vratu, in je v mnogih državah ponujeno mladim najstnikom, za nekatere starejše skupine pa tudi naknadno. In presejanje materničnega vratu preverja visokorizični HPV in spremembe celic, da je mogoče vsako težavo zdraviti zgodaj. Cepljene osebe še vedno potrebujejo presejanje, ker cepivo ne zajame vseh tipov.",
+      "deep": "Za HPV ni krvnega testa. Odkrijejo ga pri presejanju materničnega vratu, ki je ponujeno osebam z materničnim vratom od 20. ali sredi 20. leta naprej, odvisno od tega, kje živite. Kondomi zmanjšajo možnost okužbe s HPV, a ne pokrijejo vse kože, zato ne ščitijo popolnoma. Pomaga tudi nekajenje, saj kajenje oslabi sposobnost imunskega sistema, da virus odstrani. Če izveste, da imate HPV, to ni znak nezvestobe: virus lahko v telesu miruje več let.",
+      "when_to_see_doctor": "- Odzovite se na vabila na presejanje materničnega vratu in vprašajte zdravnika, če niste prepričani, ali ste na vrsti.\n- Vprašajte zdravnika ali šolsko zdravstveno službo o cepivu proti HPV, če ga niste prejeli in niste prepričani, ali ste upravičeni.\n- Obiščite ambulanto za spolno zdravje ali zdravnika, če opazite bulice ali izrastke okoli spolovila ali zadnjika.\n- Obiščite zdravnika zaradi krvavitve med menstruacijama, po spolnem odnosu ali po menopavzi ali zaradi nenavadnega izcedka.",
+      "red_flags": null
+    },
+    "iron-deficiency-anaemia": {
+      "title": "Slabokrvnost zaradi pomanjkanja železa",
+      "aliases": [
+        "slabokrvnost zaradi pomanjkanja železa",
+        "slabokrvnost",
+        "anemija",
+        "pomanjkanje železa",
+        "utrujenost",
+        "malokrvnost"
+      ],
+      "glance": "Slabokrvnost zaradi pomanjkanja železa pomeni, da ima tvoja kri premalo železa za dobro prenašanje kisika. Pogosta vzroka sta obilne menstruacije in nosečnost.",
+      "overview": "Telo iz železa izdeluje hemoglobin, del rdečih krvničk, ki prenaša kisik po telesu. Če imaš premalo železa, lahko nastane slabokrvnost (zmanjšano število rdečih krvničk). To je najpogostejša vrsta slabokrvnosti.\n\nNajpogostejši znaki so utrujenost, pomanjkanje energije, težko dihanje, razbijanje ali utripanje srca, glavoboli in bolj bleda koža kot običajno. Redkeje se pojavijo boleč jezik, izpadanje las, krhki ali žličasti nohti ali želja po uživanju nejedilnih stvari, kot sta led ali zemlja. Simptomi se pogosto razvijejo počasi, zato jih je lahko pripisati natrpanemu življenju.\n\nDva najpogostejša vzroka pri ženskah sta obilne menstruacije in nosečnost, ko telo potrebuje več železa. Povzroči jo lahko tudi krvavitev nekje v prebavilih, na primer zaradi nekaterih protibolečinskih zdravil ali razjed želodca, zato je vredno poiskati vzrok in ne ugibati.",
+      "deep": "Zdravnik te bo običajno vprašal o menstruacijah, prehrani in zdravstveni zgodovini ter te napotil na krvno preiskavo, imenovano celotna krvna slika, ki preveri rdeče krvničke. Če vzrok ni jasen, lahko preveri prikrito kri v vzorcu blata ali te napoti k specialistu. Če so vzrok obilne menstruacije, lahko pomaga njihovo zdravljenje, zato povej, kako obilne so tvoje.\n\nNezdravljena slabokrvnost lahko obremeni srce, v nosečnosti pa lahko poveča tveganja ob porodu, zato se je vredno pregledati.",
+      "when_to_see_doctor": "Dogovori se za nenujen pregled pri osebnem zdravniku, če si pogosto utrujena, ti zmanjkuje sapo ali si bleda, še posebej, če imaš obilne menstruacije ali si noseča oziroma nosečnost načrtuješ. Prosimo, da železovih pripravkov ne začneš jemati sama pred preiskavo, saj lahko zdravnik preveri, kaj je dejanski vzrok tvojih težav.",
+      "red_flags": "- Poišči nujno zdravniško pomoč, pri dežurnem zdravniku ali na urgenci, če imaš **bolečine v prsnem košu, omedlevico ali hudo težko dihanje**. Če je stanje hudo, pokliči **{{emergency}}**."
     },
     "lh": {
       "title": "Luteinizirajoči hormon (LH)",
@@ -685,6 +875,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lochia": {
+      "title": "Krvavitev po porodu (lohije)",
+      "aliases": [
+        "lohije",
+        "poporodna krvavitev",
+        "krvavitev po porodu",
+        "izcedek po porodu",
+        "poporodni izcedek"
+      ],
+      "glance": "Lohije so krvavitev in izcedek po porodu. Skozi več tednov postopoma slabijo, a huda krvavitev, vročina ali neprijeten vonj zahtevajo pregled.",
+      "overview": "Po porodu telo očisti sluznico maternice in mesto, kjer je bila pritrjena posteljica. To izstopi kot krvavitev in izcedek iz nožnice, imenovan **lohije**. Pojavijo se po vaginalnem porodu in tudi po carskem rezu.\n\nSprva so običajno obilne in svetlo rdeče, lahko se izločijo tudi manjši strdki. V naslednjih dneh in tednih postajajo šibkejše in spreminjajo barvo: od rožnate ali rjave do kremastega ali rumenkastega izcedka. Običajno prenehajo v približno šestih do osmih tednih, lahko pa trajajo nekoliko dlje. Pogosto se pojavljajo in izginjajo, namesto da bi slabele enakomerno.\n\nKrvavitev je lahko močnejša, ko ste bolj dejavni ali ko dojite, ker se maternica med dojenjem krči. Ta krčenje se lahko občuti kot krči, podobni menstrualnim, ki jim včasih rečemo poporodni popadki. V tem času se običajno uporabljajo vložki.",
+      "deep": null,
+      "when_to_see_doctor": "Obrnite se na babico, patronažno medicinsko sestro ali osebnega zdravnika, če imate krvavitev in katerega od naslednjih znakov:\n\n- temperaturo nad 38 °C\n- lohije z nenavadnim ali neprijetnim vonjem\n- bolečino v trebuhu, ki se slabša\n- krvavitev, ki postaja močnejša ali ne popušča\n- krvne strdke, zlasti velike\n- naraščajočo bolečino med nožnico in danko\n\nTo so lahko znaki okužbe ali tega, da se maternica ne celi, kot bi se morala, in so običajno ozdravljivi, če jih odkrijemo zgodaj. Če se krvavitev močno vrne, potem ko je skoraj prenehala, je prav tako smiselno poklicati.",
+      "red_flags": "- Če je krvavitev nenadoma zelo huda ali vam je slabo, vrtoglavo ali vam srce razbija: pokličite {{emergency}} ali takoj pojdite v urgentni center. To je lahko poporodna krvavitev (huda krvavitev po porodu) in zahteva nujno oskrbo."
+    },
     "luteal-phase": {
       "title": "Lutealna faza",
       "aliases": [
@@ -696,6 +901,21 @@
       "deep": "Lutealna faza je po trajanju ponavadi nekoliko bolj stabilna kot prva polovica ciklusa in pogosto traja približno dva tedna, čeprav so med posameznicami normalna odstopanja. Ker je njen konec povezan s padcem ravni progesterona, je prihod menstruacije dejansko vidni znak, da so se ravni hormonov znižale. Če spremljate, kako se počutite med lutealno fazo, vam bo lažje razlikovati med vzorci, ki so vam znani, in tistimi, ki so novi ali o katerih se splača pogovoriti z zdravnikom.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mastitis": {
+      "title": "Mastitis",
+      "aliases": [
+        "vnetje dojke",
+        "okužba dojke",
+        "boleča vroča dojka",
+        "zamašen mlečni kanalček",
+        "okužba pri dojenju"
+      ],
+      "glance": "Mastitis je otekla, vroča, boleča dojka, najpogosteje med dojenjem. Mnogi primeri popustijo z dojenjem in počitkom, nekateri pa potrebujejo antibiotike.",
+      "overview": "Mastitis pomeni vnetje dojke, včasih tudi okužbo. Najpogostejši je pri ženskah, ki dojijo, pogosto kadar se mleko nabere v delu dojke, na primer zaradi zamašenega mlečnega kanalčka ali ker otrok dojke ne izprazni dobro. Pojavi se lahko tudi, kadar ne dojite.\n\nObičajno prizadene eno dojko in se lahko razvije hitro. Opazite lahko vroče, občutljivo, otekle področje, trdo zatrdlino klinaste oblike, pekočo bolečino ali rdečino (ki jo je na temnejši koži težje opaziti). Nekatere se počutijo kot ob gripi: z bolečinami v telesu, mrzlico, vročino in utrujenostjo.\n\nNežni ukrepi, ki jih pogosto priporočajo, so nadaljevanje dojenja ali iztiskanja, da se dojka izprazni, preverjanje otrokovega položaja in prisesanja, počitek, udoben nedrček in hladen obkladek med podoji. Nenadna prekinitev dojenja lahko stanje poslabša. Močno masiranje ali močno pritiskanje na dojko ne pomaga. Lekarnar ali zdravnik vas lahko svetuje glede lajšanja bolečin, ki ustreza vam med dojenjem.",
+      "deep": "Če se mastitis ne izboljša ali ni zdravljen, lahko včasih privede do abscesa dojke, zbirke gnoja, ki ga je morda treba izpustiti. Dojenje se običajno lahko nadaljuje med zdravljenjem. Kadar so potrebni antibiotiki, lahko zdravnik izbere take, ki so primerni med dojenjem.\n\nČe se mastitis venomer vrača, je morda povezan s tem, kako je otrok položen ali prisesan na dojko. Babica, patronažna medicinska sestra ali svetovalka za dojenje lahko opazuje podoj in pomaga.",
+      "when_to_see_doctor": "- Obiščite osebnega zdravnika, če se simptomi po 12 do 24 urah samooskrbe niso izboljšali ali če se kadar koli počutite slabše.\n- Obiščite ga, če se simptomi ne izboljšajo približno 48 ur po začetku jemanja antibiotikov.\n- Obiščite ga, če imate simptome mastitisa, pa ne dojite.\n- Prosite babico, patronažno medicinsko sestro ali svetovalko za dojenje za pomoč, če se vrača.",
+      "red_flags": "- Če se počutite resno bolni, poiščite nujno pomoč pri dežurnem zdravniku ali v urgentnem centru. Če vam je zelo slabo ali se borite za sapo, pokličite {{emergency}}."
     },
     "menopause": {
       "title": "Menopavza",
@@ -757,6 +977,22 @@
       "when_to_see_doctor": "- Obrnite se na osebnega zdravnika, babico ali ambulanto za zgodnjo nosečnost (ali na dežurnega zdravnika), če imate **med nosečnostjo krvavitev iz nožnice ali madeže**, tudi če so šibki in vas skoraj nič ali sploh nič ne boli – da vas lahko pregledajo.\n- Pozanimajte se, kje je najbližja **ambulanta za zgodnjo nosečnost**, ki je namenjena prav temu.",
       "red_flags": "- Pokličite **{{emergency}} ali pojdite v urgentni center**, če imate med nosečnostjo **močno bolečino v trebuhu, bolečino na vrhu rame, močno krvavitev ali občutek, da boste omedleli, ali se počutite zelo slabo**. To so lahko znaki resne težave, na primer zunajmaternične nosečnosti, ki zahteva nujno oskrbo."
     },
+    "missed-periods": {
+      "title": "Izostanek ali zamuda menstruacije",
+      "aliases": [
+        "izostala menstruacija",
+        "zamuda menstruacije",
+        "menstruacija zamuja",
+        "ni menstruacije",
+        "amenoreja",
+        "menstruacija je prenehala"
+      ],
+      "glance": "Zamuda ali izostanek menstruacije ima lahko veliko vzrokov, od nosečnosti in stresa do hormonov. Pogosto je neškodljiv, a če se ponavlja, ga je vredno preveriti.",
+      "overview": "Cikli ne tečejo kot ura. Menstruacija lahko pride nekaj dni prej ali kasneje, in to je običajno. Izostanek menstruacije pomeni, da ne pride, ko ste jo pričakovali, razlogov za to pa je veliko.\n\nNajpogostejši je nosečnost, zato je test nosečnosti smiseln prvi korak, če ste imeli spolni odnos. Drugi pogosti razlogi so stres, izguba ali pridobitev večje telesne teže, zelo intenzivna vadba in dojenje. Hormonska kontracepcija, kot so tabletka, injekcija ali hormonski maternični vložek, lahko menstruacije tudi omili, naredi nepravilne ali jih popolnoma ustavi.\n\nStanja, povezana s hormoni, kot je PCOS (sindrom policističnih jajčnikov), lahko povzročijo redke ali odsotne menstruacije. Sredi štiridesetih let in kasneje lahko menstruacije postanejo nepravilne, ko vstopate v perimenopavzo, leta pred menopavzo.",
+      "deep": null,
+      "when_to_see_doctor": "Pogovorite se z osebnim zdravnikom, če:\n\n- ste zamudili tri menstruacije zapored\n- do približno 15. leta niste dobili prve menstruacije\n- ste zamudili menstruacijo in je test nosečnosti negativen\n- so vaše menstruacije postale nepravilne in ni jasno, zakaj\n- opazite tudi utrujenost, spremembe telesne teže, povečano rast dlak na obrazu ali spremembe kože\n\nZdravnik lahko poišče vzrok in se z vami pogovori o možnostih. Izostanek menstruacije je pogost in ga je pogosto lahko pojasniti, zato vas ni treba skrbeti, da bi vprašali.",
+      "red_flags": "- Če ste morda noseči in imate **hudo enostransko bolečino v trebuhu, bolečino na vrhu rame ali hudo krvavitev**, poiščite nujno pomoč v urgentnem centru ali pokličite **{{emergency}}**. To so lahko znaki zunajmaternične nosečnosti."
+    },
     "morning-sickness": {
       "title": "Jutranja slabost",
       "aliases": [
@@ -772,6 +1008,21 @@
       "deep": null,
       "when_to_see_doctor": "Obrnite se na babico, osebnega zdravnika ali dežurnega zdravnika, če:\n\n- 24 ur ne morete obdržati nobene hrane ali pijače (vse izbruhate)\n- imate zelo temen urin ali več kot 8 ur ne urinirate\n- se počutite zelo šibki, se vam vrti ali imate občutek, da boste omedleli, ko vstanete\n- imate bolečine v trebuhu, vročino ali bruhate kri\n- izgubljate težo",
       "red_flags": "- Če vsako tekočino izbruhate in je urin zelo temen ali ga sploh ni, to lahko pomeni, da ste dehidrirani (huda nosečniška slabost) – **še isti dan se obrnite na babico, osebnega zdravnika ali dežurnega zdravnika**, saj boste morda potrebovali zdravljenje, da se stanje ne poslabša."
+    },
+    "ovarian-cysts": {
+      "title": "Ciste na jajčnikih",
+      "aliases": [
+        "cista na jajčniku",
+        "ciste na jajčnikih",
+        "jajčnikova cista",
+        "funkcionalna cista",
+        "folikularna cista"
+      ],
+      "glance": "Ciste na jajčnikih so z tekočino napolnjeni mehurčki na jajčniku ali v njem. Večina je neškodljivih in izginejo same, nenadna huda bolečina pa zahteva nujno pomoč.",
+      "overview": "Jajčnikova cista je z tekočino napolnjen mehurček, ki nastane na jajčniku ali v njem. Zelo so pogoste in večina žensk s cisto sploh ne ve zanjo.\n\nNajpogostejša vrsta je funkcionalna cista. Nastane kot običajen del menstrualnega ciklusa, na primer ko se majhen mehurček, ki vsebuje jajčece, ne odpre, kot bi se moral. Običajno je neškodljiva in kratkotrajna ter pogosto izgine v nekaj mesecih. Redkejše ciste nastanejo iz drugih razlogov, na primer zaradi endometrioze. Zelo majhen delež je rakavih, kar je verjetneje po menopavzi.\n\nKadar ciste povzročajo simptome, so to lahko topa bolečina ali pritisk v spodnjem delu trebuha na eni strani, napenjanje ali hiter občutek sitosti, bolečine med spolnim odnosom, pogostejše uriniranje ali spremembe menstruacije. Cista običajno ne vpliva na plodnost.",
+      "deep": "Ciste pogosto odkrijejo po naključju, med ultrazvokom zaradi drugega razloga. Če zdravnik sumi na cisto, je običajen način za oceno njene velikosti in videza ultrazvok.\n\nKaj sledi, je odvisno od ciste, tvojih simptomov in od tega, ali si že imela menopavzo. Pogosto je načrt preprosto počakati in ultrazvok čez nekaj mesecev ponoviti, saj se veliko cist skrči samih od sebe. Po menopavzi lahko zdravnik predlaga ultrazvočne preglede in krvne preiskave v daljšem obdobju. Operacija je lahko potrebna, če je cista velika, povzroča simptome ali je videti nenavadno, kirurgi pa se kolikor je mogoče trudijo ohraniti plodnost.\n\nNa nenadno bolečino moraš biti še posebej pozorna. Cista lahko poči, kar povzroči nenadno ostro bolečino in včasih notranjo krvavitev. Cista je lahko tudi tako težka, da zasuka jajčnik, kar prekine njegovo prekrvavitev in povzroči hudo bolečino, pogosto s slabostjo ali bruhanjem. Oboje zahteva hitro zdravniško oskrbo.",
+      "when_to_see_doctor": "Obisk osebnega zdravnika je smiseln, če:\n\n- imaš dolgotrajne bolečine v mali medenici ali spodnjem delu trebuha, napenjanje ali občutek polnosti\n- se ti menstruacije spremenijo na način, ki je zate nov\n- so bolečine med spolnim odnosom ali pri odvajanju nove\n- so ti povedali, da imaš cisto, simptomi pa se slabšajo\n\nZahtevaj nujen termin ali dežurnega zdravnika, če imaš **nenadno hudo bolečino v mali medenici** ali bolečino v trebuhu s slabostjo ali bruhanjem.",
+      "red_flags": "- Poišči **nujno** zdravniško pomoč – pokliči **{{emergency}}** ali pojdi na urgenco – če imaš **nenadno hudo bolečino v trebuhu ali mali medenici**, **bolečino z vročino ali bruhanjem** ali če se počutiš **omotično, se ti vrti, si šibka ali hitro dihaš**. To so lahko znaki, da je cista počila ali se zasukala."
     },
     "ovulation": {
       "title": "Ovulacija",
@@ -836,6 +1087,23 @@
       "when_to_see_doctor": "Vredno se je oglasiti pri osebnem zdravniku, če opazite znake, ki ustrezajo zgornjemu opisu, še posebej če vplivajo na vaše vsakdanje počutje:\n\n- neredne, zelo redke ali izostale menstruacije\n- opazno več dlak na obrazu ali telesu, vztrajne akne ali redčenje las na glavi\n- težave z zanositvijo po daljšem poskušanju\n- odvečne kilograme, ki se jih težko znebite, skupaj z drugimi simptomi\n\nOsebni zdravnik lahko preveri, kaj se dogaja, potrdi, ali gre za PCOS ali kaj drugega, in se z vami pogovori o načrtu, ki vam ustreza. PCOS je povezan tudi s potrtostjo in tesnobo – če vam je težko zaradi tega, kako se počutite, povejte tudi to svojemu zdravniku; to je del celotne slike in podpora je na voljo.",
       "red_flags": null
     },
+    "pelvic-floor": {
+      "title": "Mišice medeničnega dna",
+      "aliases": [
+        "mišice medeničnega dna",
+        "vaje za medenično dno",
+        "kegelove vaje",
+        "uhajanje urina",
+        "stresna inkontinenca",
+        "uhajanje ob kašljanju",
+        "oslabljeno medenično dno"
+      ],
+      "glance": "Medenično dno je pas mišic, ki podpira mehur, črevo in maternico. Vaje ga lahko okrepijo, uhajanje urina pa je pogosto in ozdravljivo.",
+      "overview": "Vaše **medenično dno** je skupina mišic, ki se kot viseča mreža razteza od sramne kosti spredaj do dna hrbtenice zadaj. Podpira mehur, maternico in črevo ter vam pomaga nadzorovati, kdaj urinirate, odvajate blato in izpuščaš vetrove. Ima vlogo tudi pri spolnosti.\n\nKot vse mišice lahko tudi medenično dno oslabi. Obremenijo ga lahko nosečnost, vaginalni porod, odvečna teža, dolgotrajen kašelj, zaprtje in napenjanje ter staranje. Pogost znak je uhajanje malo urina ob kašljanju, kihanju, smehu ali vadbi, kar imenujemo **stresna inkontinenca**. Drug znak je nenadna močna potreba po uriniranju, ki jo je težko zadržati. Nobenega od teh težav vam ni treba preprosto prenašati.\n\nVaje za medenično dno so splošno priporočene za vse, ne le po porodu. Da najdete mišice, si predstavljajte, da poskušate zadržati vetrove ali ustaviti tok urina, in občutite nežno stiskanje in dvig v notranjosti. Poskusite kratka, hitra stiskanja in počasnejša, daljša zadrževanja, vmes popolnoma sprostite, dihajte normalno in postopoma povečujte. Običajno je za opazno spremembo potrebna redna vadba nekaj mesecev.",
+      "deep": "**Druge stvari, ki pomagajo.** Uhajanje lahko zmanjšajo vadba z manjšo obremenitvijo, kot je pilates, stisk medeničnega dna pred dvigovanjem nečesa težkega, zgodnje zdravljenje zaprtja namesto napenjanja, enakomeren vnos tekočine ter zmanjšanje kofeina in alkohola. Pomaga tudi nekajenje, saj vztrajen kašelj obremenjuje mišice.\n\n**Fizioterapevti za zdravje medenice.** Če ne čutite, da mišice delujejo, niste prepričani, da vaje izvajate pravilno, ali ne napredujete, vas lahko fizioterapevt, specializiran za medenično dno, oceni in prilagodi program. Napotnico vam lahko izda osebni zdravnik.\n\n**Po porodu.** Nežne vaje za medenično dno in globoke trebušne mišice se lahko začnejo zgodaj med okrevanjem, pomoč pa lahko zaprosite ob poporodnem pregledu. Uhajanje po porodu je pogosto, vendar ga je vredno pregledati, če se nadaljuje.",
+      "when_to_see_doctor": "- Obiščite osebnega zdravnika, če vam uhaja urin, ne glede na vrsto. Zdravnik lahko poišče vzrok in predlaga možnosti, vključno s fizioterapijo.\n- Obiščite osebnega zdravnika, če težko nadzorujete črevo, čutite težo ali izboklino v nožnici ali imate bolečino med spolnim odnosom.\n- Zaprosite za pomoč, če se uhajanje po nekaj mesecih redne vadbe ne izboljša.\n- Če opazite kri v urinu, pekoč občutek pri uriniranju ali ne morete izprazniti mehurja, takoj obiščite zdravnika.",
+      "red_flags": "- Če nenadoma ne morete urinirati ali imate hudo bolečino v spodnjem delu hrbta ali trebuha z vročino, se obrnite na dežurnega zdravnika ali pojdite v urgentni center."
+    },
     "perimenopause": {
       "title": "Perimenopavza",
       "aliases": [
@@ -882,6 +1150,38 @@
       "deep": null,
       "when_to_see_doctor": "- Če imate **kronično bolezen** ali **redno jemljete zdravila**, se pred začetkom poskusov posvetujte z osebnim zdravnikom – nekatere bolezni in zdravila zahtevajo načrtovanje. **Ne prenehajte jemati nobenega predpisanega zdravila**, ne da bi se prej posvetovali z zdravnikom.\n- Osebni zdravnik vam lahko svetuje tudi glede folne kisline (tudi o tem, ali potrebujete višji odmerek) in glede doseganja zdrave telesne teže pred nosečnostjo.",
       "red_flags": null
+    },
+    "pleasure-and-orgasm": {
+      "title": "Užitek in orgazem",
+      "aliases": [
+        "orgazem",
+        "klitoris",
+        "vulva",
+        "vrhunec",
+        "ne morem doseči orgazma",
+        "spolni užitek",
+        "anorgazmija",
+        "vzburjenje"
+      ],
+      "glance": "Užitek je običajen del spolnega zdravja. Telesa so različna, orgazem se ne zgodi vsem vsakič in to je pogosto.",
+      "overview": "Spolno zdravje ni samo izogibanje bolezni ali nosečnosti. Svetovna zdravstvena organizacija ga opisuje tudi kot možnost prijetnih in varnih izkušenj, brez pritiska, diskriminacije in zlorab. Užitek je običajen, zdrav del življenja, koliko ga želite in na kakšne načine, pa je odvisno od vas.\n\nMalo anatomije pomaga. **Vulva** je zunanji del spolovila: zunanje in notranje sramne ustnice (labije), klitoris ter odprtini sečnice (kjer izstopa urin) in nožnice. **Nožnica** je notranji prehod, ki vodi do materničnega vratu. **Klitoris** je zelo občutljiv in poln živčnih končičev, njegov namen pa je užitek. Navzven se vidi le majhen del, mala izboklina blizu zgornjega dela vulve pod zaščitno kožno gubo; ostalo je v telesu in je lahko dolgo okoli 10 cm. Vulve so različnih oblik, velikosti in barv, in vse so običajne.\n\nOrgazem je vrhunec užitka in sprostitev nakopičene napetosti. Mnoge ugotovijo, da jim najbolj pomaga dotik zunaj nožnice, okoli klitorisa, in da ga ne dosežejo vedno samo s penetracijo. Zelo pogosto je, da orgazem potrebuje čas, da je odvisen od tega, kako sproščeno ali varno se počutite, ali da se včasih sploh ne zgodi. Stres, utrujenost, slabo razpoloženje, nekatera zdravila in skrb, ali boste uspeli, lahko vsi ovirajo.",
+      "deep": "Spoznavanje tega, kaj vam je ugodno, sami ali s partnerjem, je običajen način spoznavanja svojega telesa. Če partnerju povete, kaj imate radi, z besedami ali z vodenjem, je veliko bolj koristno kot upanje, da bo uganil. Nihče ne bi smel čutiti pritiska, da doseže orgazem, in spolni odnos je lahko lep tudi brez njega.",
+      "when_to_see_doctor": "- Obiščite osebnega zdravnika, če vas težave z vzburjenjem ali orgazmom motijo ali so se nenadoma spremenile. Preveri lahko zdravstvene vzroke, vključno z zdravili, in morda predlaga pogovorno terapijo pri strokovnjaku za spolne težave.\n- Poiščite nasvet ob bolečini, krvavitvi, občutljivosti, izpuščaju ali nenavadnem izcedku v predelu vulve.",
+      "red_flags": null
+    },
+    "pmdd": {
+      "title": "PMDD (predmenstrualna disforična motnja)",
+      "aliases": [
+        "PMDD",
+        "predmenstrualna disforična motnja",
+        "hud PMS",
+        "hud predmenstrualni sindrom"
+      ],
+      "glance": "PMDD je veliko intenzivnejša oblika PMS z izrazitimi čustvenimi simptomi v dneh pred menstruacijo. Je resnična in pomoč je na voljo.",
+      "overview": "PMDD pomeni predmenstrualna disforična motnja. Je huda oblika predmenstrualnega sindroma (PMS). Simptomi so podobni kot pri PMS, vendar veliko močnejši in lahko resno vplivajo na delo, študij in odnose. Prizadene le majhno število žensk, ki imajo menstruacijo.\n\nNa čustveni ravni pogosto izstopajo huda tesnoba, jeza ali razdražljivost, zelo slabo razpoloženje ali celo misli, da ne bi želela biti tukaj. Pridružijo se lahko tudi telesni simptomi, kot so glavoboli, bolečine v sklepih ali mišicah, težave s spanjem in prenajedanje. Ključni namig je časovna povezava. Simptomi se stopnjujejo v dneh pred menstruacijo in popustijo, ko ta nastopi.\n\nVzrok ni povsem jasen. Zdi se, da je povezan s tem, kako občutljivo se telo in možgani odzivajo na običajne hormonske spremembe v ciklusu, včasih pa tudi z dedovanimi geni. Ni šibkost in si ga ne izmišljaš.",
+      "deep": "Ker je časovna povezava tako pomembna, je najkoristnejše orodje zapis simptomov. Če vsak dan vsaj dva ciklusa zapišeš svoje razpoloženje in druge simptome, se pokaže, ali sledijo tvojemu ciklusu. Mnogim se dobro obnese aplikacija za spremljanje ali koledar. Ta zapis lahko prineseš s seboj na pregled.\n\nZdravnik bo hotel tudi biti prepričan, da simptomi niso posledica druge bolezni, na primer depresije ali tesnobe, ki se pred menstruacijo preprosto poslabša. Tudi zato je jasen zapis v pomoč.\n\nZdravnik se bo morda pogovoril o vsakodnevnih ukrepih, kot so redna telesna vadba, uravnoteženi obroki, dober spanec in načini za lajšanje stresa. Če to ne zadošča, so lahko možnosti nekatere oblike hormonske kontracepcije, pogovorna terapija, kot je kognitivno vedenjska terapija (KVT), ali antidepresivi. Pri dolgotrajnejših primerih te lahko zdravnik napoti k specialistu. Za prehranska dopolnila in komplementarne terapije je dokazov malo, zato se pred jemanjem posvetuj z zdravnikom ali farmacevtom, še posebej, če jemlješ druga zdravila.",
+      "when_to_see_doctor": "Obisk osebnega zdravnika je smiseln, če:\n\n- so tvoji predmenstrualni simptomi, zlasti slabo razpoloženje, tesnoba ali jeza, tako močni, da motijo vsakdanje življenje\n- ti vsakdanje spremembe niso pomagale\n- opaziš, da se vzorec vrača v vsakem ciklusu\n\nS seboj prinesi zapis simptomov, če ga imaš. Zaslužiš si, da te vzamejo resno.",
+      "red_flags": "- Če imaš simptome PMDD in **razmišljaš o samomoru ali čutiš, da se ne moreš obvarovati**, takoj poišči pomoč: **pokliči {{emergency}} ali pojdi na urgenco.** Ne vozi sama. Prosi nekoga, naj te odpelje, ali zahtevaj reševalce. Če lahko, vzemi s seboj svoja zdravila."
     },
     "postnatal-depression": {
       "title": "Poporodna depresija",
@@ -965,6 +1265,21 @@
       "when_to_see_doctor": "- Pokličite svojo **babico ali porodni oddelek** kadarkoli, če ste v **manj kot 37. tednu nosečnosti** in ste negotovi ali zaskrbljeni – vedno je v redu, da se prepričate.",
       "red_flags": "**Takoj** se obrnite na **babico ali porodnišnico** – podnevi ali ponoči –, če imate **pred 37. tednom** kar koli od naslednjega:\n\n- redne **popadke ali otrdevanje trebuha** ali bolečine, podobne menstrualnim\n- **izliv ali curljanje tekočine** iz nožnice (odtekanje plodovnice)\n- **bolečine v hrbtu**, ki za vas niso običajne, ali občutek pritiska nizko v medenici"
     },
+    "premature-ovarian-insufficiency": {
+      "title": "Prezgodnja odpoved jajčnikov",
+      "aliases": [
+        "POI",
+        "prezgodnja odpoved jajčnikov",
+        "prezgodnja menopavza",
+        "zgodnja menopavza",
+        "primarna odpoved jajčnikov"
+      ],
+      "glance": "Prezgodnja odpoved jajčnikov (POI) pomeni, da jajčniki prenehajo normalno delovati pred 40. letom. Diagnoza zaščiti tvoje kosti in srce.",
+      "overview": "Prezgodnja odpoved jajčnikov ali POI je stanje, ko jajčniki prenehajo delovati, kot bi morali, pred 40. letom starosti. Jajčniki izdelujejo manj estrogena, ovulacija pa postane neredna ali preneha. Menstruacije lahko postanejo neredne ali izostanejo. Včasih se imenuje tudi prezgodnja menopavza, čeprav lahko jajčniki pri POI včasih še vedno delujejo.\n\nZnaki so lahko izostale ali neredne menstruacije, vročinski oblivi, nočno potenje, suhost nožnice, težave s spanjem, slabo razpoloženje ali tesnoba, manjša spolna želja ter težave s spominom ali koncentracijo. To so enake spremembe kot ob menopavzi, le da veliko prej, kot bi pričakovali.\n\nVčasih je vzrok jasen, na primer zdravljenje raka, operacija na jajčnikih ali družinska obremenjenost. Povezane so lahko nekatere avtoimunske bolezni, pri katerih obrambni sistem telesa prizadene jajčnike. Pogosto vzroka ne najdejo. Ni posledica ničesar, kar bi storila ti.",
+      "deep": "Zakaj je diagnoza pomembna? Estrogen pomaga ohranjati kosti močne in podpira srce. Če ga več let ni, se poveča možnost izgube kostne mase (osteoporoze) in bolezni srca. Nadomeščanje manjkajočih hormonov, na primer s hormonskim nadomestnim zdravljenjem ali nekaterimi oblikami kontracepcije, je nekaj, o čemer se zdravnik morda pogovori s tabo, in ko menopavza nastopi tako zgodaj, se običajno šteje za pomembno, razen če obstaja zdravstveni razlog proti. Kosti pomagata tudi telesna dejavnost in hrana, bogata s kalcijem.\n\nDiagnoza se običajno začne s pogovorom o menstruacijah in simptomih, nato pa sledijo krvne preiskave, ki jih pogosto ponovijo. Vključujejo preverjanje hormonov, kot je FSH, ki je običajno visok, ko jajčniki pojemajo. Zdravnik lahko poišče tudi druge možne vzroke, med njimi težave s ščitnico.\n\nPlodnost je velik del te zgodbe. Zanositev je lahko težja in za mnoge je to vir resne žalosti. Majhno število žensk s POI vseeno zanosi, zato se z zdravnikom pogovori o kontracepciji, če ne želiš zanositi. Če si želiš otrok, se lahko specialist za plodnost pogovori o možnostih, ki lahko vključujejo uporabo donorskih jajčec. Svetovanje in skupine za podporo ti lahko pomagajo skozi čustveni del.",
+      "when_to_see_doctor": "Obisk osebnega zdravnika je smiseln, če:\n\n- so ti menstruacije neredne ali so izostale in si mlajša od 45 let (še posebej, če si mlajša od 40)\n- imaš simptome, značilne za menopavzo, kot so vročinski oblivi ali nočno potenje, v mladih letih\n- že nekaj časa poskušaš zanositi in imaš neredne menstruacije ali jih sploh nimaš\n- si imela zdravljenje raka ali operacijo na jajčnikih in opaziš te spremembe\n\nTest nosečnosti je pogosto smiseln prvi korak, če menstruacije izostanejo, druge preiskave pa lahko uredi zdravnik.",
+      "red_flags": "- Poišči nujno zdravniško pomoč – pokliči **{{emergency}}** ali pojdi na urgenco – če imaš kadar koli **misli, da bi si storila kaj žalega, ali čutiš, da se ne moreš obvarovati**. Čustvena teža te diagnoze je resnična in podpora je na voljo."
+    },
     "premenstrual-syndrome": {
       "title": "PMS (predmenstrualni sindrom)",
       "aliases": [
@@ -1026,6 +1341,22 @@
       "when_to_see_doctor": "- Ko boste pripravljeni, se lahko zaupno pogovorite z nekom – z osebnim zdravnikom ali medicinsko sestro, v centru za pomoč žrtvam nasilja ali na telefonski liniji za pomoč (v Italiji **1522**, brezplačno in kadar koli). Ne potrebujete dokazov, načrta ali že sprejete odločitve; tam so, da vas poslušajo in vam pomagajo razumeti vaše možnosti.\n- Zdravstveni delavec lahko tudi oskrbi morebitne poškodbe in vas diskretno poveže s specializirano pomočjo.",
       "red_flags": "- Če ste v **neposredni nevarnosti**, takoj pokličite nujno pomoč: **112** v EU (tudi v Italiji), **999** v Združenem kraljestvu, **911** v ZDA in Kanadi.\n- V Italiji je **številka 1522** – brezplačna nacionalna linija za pomoč ob nasilju in zalezovanju – dosegljiva 24 ur na dan, anonimno, po telefonu ali prek klepeta, v več jezikih."
     },
+    "recovery-after-birth": {
+      "title": "Okrevanje po porodu",
+      "aliases": [
+        "poporodno okrevanje",
+        "okrevanje po porodu",
+        "po porodu",
+        "pregled po šestih tednih",
+        "poporodni pregled",
+        "četrto trimesečje"
+      ],
+      "glance": "Vaše telo potrebuje tedne, da si opomore po porodu. Krvavitev, utrujenost in nihanje razpoloženja so pogosti, pregled po šestih do osmih tednih pa je namenjen vam.",
+      "overview": "Porod je velik telesni dogodek, celjenje pa zahteva čas. V prvih dneh in tednih lahko imate krvavitev iz nožnice, krčenje, ko se maternica vrača v prvotno velikost, bolečino, če ste imeli raztrganino, šive ali carski rez, in veliko utrujenosti. Tudi čustva se lahko spreminjajo. Vse to je pogosto.\n\nVaša oskrba se običajno po približno dveh tednih s babice preseli na patronažno medicinsko sestro. Med obiski je v redu vprašati o vsem, kar vas skrbi, pa naj bo še tako majhno. Osebnega zdravnika ali patronažno medicinsko sestro lahko o telesni težavi vprašate kadar koli, ne le ob načrtovanem pregledu.\n\nTrebušne mišice se med nosečnostjo pogosto nekoliko razmaknejo. Vrzel se običajno zapre do približno osmega tedna. Pomagajo nežne vaje za mišice medeničnega dna in globoke trebušne mišice, medtem ko je trebušnjake, deske, dvigovanje težkih bremen in intenzivno vadbo najbolje prihraniti za čas po pregledu. Uhajanje nekaj urina ob kašljanju ali smehu je prav tako pogosto, in obstajajo načini, ki pomagajo.",
+      "deep": "**Pregled po šestih tednih.** Približno šest do osem tednov po porodu bi vam morali ponuditi pregled, namenjen vam, ločen od otrokovega pregleda (lahko sta isti dan). Zanj lahko zaprosite tudi sami, če vam ga niso ponudili. Običajno zajema vaše duševno počutje in razpoloženje, morebitno krvavitev ali izcedek, ali so se menstruacije že vrnile, kako se celijo šivi ali brazgotine, kontracepcijo, hranjenje in včasih krvni tlak, če ste imeli težave med nosečnostjo ali po porodu. To je tudi trenutek, da omenite težave z mehurjem ali črevesjem ali bolečino med spolnim odnosom.\n\n**Naredite seznam.** Koristno je, da si vprašanja vnaprej zapišete. Nič ni premajhno ali preveč nerodno, da bi ga omenili, vključno z žalostjo, skrbmi ali uhajanjem urina.\n\n**Plodnost.** Ponovno lahko zanosite že približno tri tedne po porodu, tudi če dojite in se menstruacije še niso vrnile. Če se želite izogniti nosečnosti, je smiselno o kontracepciji razmisliti zgodaj.",
+      "when_to_see_doctor": "- Osebni zdravnik, babica ali patronažna medicinska sestra vam lahko pomagajo pri vsaki telesni ali čustveni skrbi po porodu. Na pregled vam ni treba čakati.\n- Povejte jim, če imate vročino, krvavitev, ki postaja močnejša ali nenavadno diši, trebušno bolečino, ki se slabša, ali naraščajočo bolečino med nožnico in danko. To so lahko znaki okužbe.\n- Povejte jim, če se počutite potrto, tesnobno ali ne zmorete, ali če občutki ne popustijo po približno dveh tednih.\n- Če se vrzel v trebušnih mišicah pri približno osmih tednih še vedno očitno pozna, vprašajte osebnega zdravnika, ki vas lahko napoti k fizioterapevtu.",
+      "red_flags": "- Nenadna, zelo huda krvavitev ali občutek slabosti, vrtoglavice ali razbijanje srca: pokličite {{emergency}} ali pojdite v urgentni center.\n- Če imate misli, da bi poškodovali sebe ali otroka, takoj poiščite pomoč: pokličite {{emergency}} ali pojdite v urgentni center."
+    },
     "respect-not-control": {
       "title": "Spoštovanje, ne nadzor",
       "aliases": [
@@ -1042,6 +1373,22 @@
       "when_to_see_doctor": null,
       "red_flags": "Opozorilni znaki nadzorovalnega ali nasilnega vedenja – vredni resne pozornosti, pri sebi ali v razmerju:\n\n- **Nadzorovanje ali osamljanje**: preverjanje njenega telefona, sledenje njeni lokaciji ali odrezanje od prijateljev in družine.\n- **Nadzor nad njenimi odločitvami**: denar, kaj nosi, kam gre, s kom se druži.\n- **Ljubosumje, predstavljeno kot ljubezen**, nenehno obtoževanje ali potreba, da ves čas veste, kje je.\n- **Poniževanje, obtoževanje ali ustrahovanje**, vzbujanje krivde ali občutka, da mora paziti na vsako besedo in vsak korak.\n- **Pritisk ali grožnje** glede spolnosti, razhoda ali samopoškodovanja, da bi jo prisilili k ubogljivosti.\n- **Vsaka telesna sila, ustrahovanje ali strah.** Če je kaj od tega prisotno, gre za zlorabo – poiščite pomoč, navedeno zgoraj. Za to ni nikoli opravičila in nikoli ni njena krivda."
     },
+    "safer-sex": {
+      "title": "Varnejši seks",
+      "aliases": [
+        "varen seks",
+        "zaščita",
+        "dental dam",
+        "ženski kondom",
+        "preprečevanje SPO",
+        "spolna zaščita"
+      ],
+      "glance": "Varnejši seks pomeni zmanjšanje možnosti okužbe in nenačrtovane nosečnosti: pregrade, kot so kondomi, redno testiranje in odkrit pogovor.",
+      "overview": "»Varnejši seks« pomeni ukrepe, ki zmanjšajo možnost, da se okužite s spolno prenosljivo okužbo (SPO) ali jo prenesete, in možnost nenačrtovane nosečnosti. Noben posamezen ukrep ne ščiti pred vsem, zato gre običajno za kombinacijo več ukrepov.\n\nKondomi so glavno orodje. Nadenejo se pred vsakim genitalnim stikom in naj bi se uporabljali pri vaginalnem, analnem in oralnem spolnem odnosu. Vsakič uporabite novega, preverite rok uporabnosti in uporabljajte samo enega naenkrat. Delujejo tudi ženski kondomi (ki se nosijo v nožnici). Pri oralnem spolnem odnosu se lahko uporabi tanka lateksna opna, imenovana dental dam. Pri lateksnih kondomih izberite lubrikant na vodni ali silikonski osnovi, saj lahko izdelki na oljni osnovi lateks poškodujejo. Če kondom poči ali zdrsne, hitro poiščite nasvet pri lekarnarju ali v ambulanti za spolno zdravje: morda bosta potrebna nujna kontracepcija in test na SPO.\n\nDruga kontracepcija, kot so tabletka, vsadek ali injekcija, pomaga preprečiti nosečnost, vendar ne ščiti pred SPO. Kondomi ne pokrivajo vse kože okoli spolovila, zato zmanjšajo tveganje za nekatere okužbe, kot je HPV, ne da bi ga odpravili. Cepiva proti HPV in hepatitisu B dodajo zaščito.\n\nTestiranje je prav tako del varnejšega seksa. Mnoge SPO nimajo simptomov, zato je pregled po novem partnerju ali če je kondom odpovedal skrbno dejanje do sebe in partnerjev. Ambulante so zaupne in običajno brezplačne.",
+      "deep": "Koristno je govoriti o zaščiti pred spolnim odnosom, ne v ognju trenutka. Lahko rečete »rada bi, da uporabiva kondome« ali »ali bi se oba testirala?« kot preprosti, skrbni izjavi. Vsak, ki vas spoštuje, bo to vzel resno. Opitost ali omamljenost lahko oteži zaščito, in nihče vas ne sme siliti, da bi zaščito opustili.",
+      "when_to_see_doctor": "- Obiščite ambulanto za spolno zdravje ali zdravnika, če ste imeli spolni odnos brez zaščite, je kondom odpovedal ali vam partner pove, da ima SPO.\n- Dajte se pregledati, če opazite nenavaden izcedek, rane, bulice, srbenje, pekoč občutek pri uriniranju ali bolečino, čeprav mnoge okužbe ne povzročajo nič od tega.\n- Če želite kontracepcijo ali kondome, se lahko o možnostih pogovorite v ambulanti ali z zdravnikom.",
+      "red_flags": null
+    },
     "safety-plan": {
       "title": "Priprava varnostnega načrta",
       "aliases": [
@@ -1057,6 +1404,21 @@
       "deep": null,
       "when_to_see_doctor": "- Obrnite se na center za pomoč žrtvam nasilja ali na telefonsko linijo za pomoč (v Italiji **1522**), da skupaj pripravite načrt, ki ustreza vašim okoliščinam – to počnejo vsak dan, zaupno, in vam lahko pomagajo pri praktičnih, pravnih in čustvenih korakih.\n- Če si o dogajanju vodite kakršne koli zapiske, jih hranite na zasebnem in varnem mestu.",
       "red_flags": "- Če ste v **neposredni nevarnosti**, takoj pokličite reševalne službe: **112** v EU (vključno z Italijo), **999** v Združenem kraljestvu, **911** v ZDA in Kanadi.\n- V Italiji je na voljo številka **1522** – brezplačna, 24 ur na dan, anonimna, večjezična – ki nudi pomoč po telefonu ali prek klepeta, tudi pri nujnem načrtovanju varnosti."
+    },
+    "sex-after-birth": {
+      "title": "Spolnost po porodu",
+      "aliases": [
+        "spolnost po rojstvu otroka",
+        "intimnost po porodu",
+        "poporodna spolnost",
+        "boleč spolni odnos po porodu",
+        "zmanjšana želja po porodu"
+      ],
+      "glance": "Ni določenega časa za ponoven začetek. Začnite, ko ste pripravljeni, nežno, in vedite, da so občutljivost, suhost in manjša želja pogosti in običajno minejo.",
+      "overview": "Pravil o tem, kdaj je spet čas za spolni odnos po rojstvu otroka, ni. Nekatere se počutijo pripravljene v nekaj tednih, druge potrebujejo mesece, in oboje je običajno. Morda vas bo kaj bolelo ali boste zelo utrujeni in nekaj časa ne boste imeli želje. Ni se vam treba prisiljevati. Bližina in nežnost na druge načine sta lahko vmes enako pomembni.\n\nHormonske spremembe po porodu, zlasti med dojenjem, lahko naredijo nožnico bolj suho kot običajno. Lubrikant na vodni osnovi lahko olajša ugodje. Če penetracija boli, je v redu prenehati in to povedati partnerju. Raziščete lahko druge oblike intimnosti, dokler ne bo bolje, počasen pristop, morda s svojimi prsti, pa vam lahko pomaga ugotoviti, kaj vam je prijetno.\n\nTudi vaša želja se lahko spremeni. Pri tem lahko igrajo vlogo utrujenost, spreminjajoče se telo, skrbi glede ponovne nosečnosti ali strah pred bolečino. Odkrit pogovor s partnerjem o tem, kako se počutita oba, pogosto pomaga bolj kot molk.",
+      "deep": "**Bolečina.** Nekaj občutljivosti je pogosto, zlasti če ste imeli raztrganino, šive ali brazgotino po carskem rezu. Bolečino, ki ne popusti, ali bolečino med nožnico in danko je vredno omeniti zdravniku. Vaje za mišice medeničnega dna in po potrebi fizioterapevt, specializiran za zdravje medenice, lahko pomagata.\n\n**Kontracepcija.** Ponovno lahko zanosite že približno tri tedne po porodu, tudi če dojite in se menstruacije še niso vrnile. Če še ne želite nove nosečnosti, je kontracepcija potrebna vsakič, ko imate spolni odnos. Zdravnik se lahko z vami pogovori o možnostih.\n\n**Privolitev.** Pripravljenost je vaša odločitev, in ljubeč partner bo spoštoval »še ne«.",
+      "when_to_see_doctor": "- Povejte osebnemu zdravniku, babici ali patronažni medicinski sestri, če spolni odnos ostaja boleč, če se bolečina s časom ne izboljša ali če imate bolečino med nožnico in danko.\n- Omenite suhost, krvavitev po spolnem odnosu, uhajanje urina ali skrbi, kako se vaše telo počuti. To je pogosto in zdravniki so to že velikokrat slišali.\n- Poporodni pregled pri približno šestih do osmih tednih je dober trenutek, da to omenite.\n- Če slabo razpoloženje ali tesnoba vplivata na vaš odnos ali življenje, to povejte. Podpora je na voljo.",
+      "red_flags": null
     },
     "sex-during-your-period": {
       "title": "Seks med menstruacijo",
@@ -1090,6 +1452,22 @@
       "when_to_see_doctor": "- Pogovorite se s svojo **babico ali zdravnikom**, če niste prepričani, ali je spolnost za vas varna, ali če vas težijo skrbi glede spolnosti ali vašega razmerja.\n- Če med nosečnostjo opazite **kakršno koli krvavitev**, naj jo pred naslednjim spolnim odnosom pregleda strokovnjak – obrnite se na babico, zdravnika ali porodni oddelek.\n- Obiščite **ambulanto za spolno zdravje**, če imate vi ali vaš partner morda spolno prenosljivo okužbo.",
       "red_flags": "- Takoj se obrnite na **porodni oddelek**, če menite, da vam je **odtekla plodovnica**, in se do pregleda vzdržite spolnih odnosov.\n- Pokličite **{{emergency}} ali pojdite v urgentni center**, če imate **močno krvavitev**, še posebej če jo spremljajo **hude bolečine v trebuhu** ali občutek, da boste omedleli."
     },
+    "sexual-desire": {
+      "title": "Spolna želja (libido)",
+      "aliases": [
+        "libido",
+        "spolni nagon",
+        "zmanjšan libido",
+        "izguba libida",
+        "majhna spolna želja",
+        "neusklajena želja"
+      ],
+      "glance": "Spolna želja (libido) se v življenju naravno povečuje in zmanjšuje. Spremembe so pogoste, pomoč pa obstaja, če vas motijo.",
+      "overview": "Spolna želja, imenovana tudi libido ali spolni nagon, je zanimanje za spolnost in spolne misli. Vodi jo možgani in je pri vsaki različna. »Običajne« mere ni. Spreminja se lahko iz tedna v teden in skozi leta, mirnejše obdobje pa je zelo pogosto.\n\nŠtevilne stvari lahko željo povečajo ali zmanjšajo. Pogosti razlogi so stres, utrujenost, slabo razpoloženje, tesnoba in skrbi v odnosu. Pomembne so tudi hormonske spremembe, na primer okoli nosečnosti in skrbi za novorojenčka ali med menopavzo, ko padajoče ravni hormonov lahko zmanjšajo željo in povzročijo suhost. Nanjo lahko vplivajo nekatera zdravila, vključno z nekaterimi antidepresivi in nekaterimi zdravili za krvni tlak, ter nekatera hormonska kontracepcija. Tudi čezmerno pitje alkohola in dolgotrajne zdravstvene težave. Hormoni se spreminjajo tudi skozi menstrualni cikel, zato nekatere opazijo, da njihova želja z njim narašča in pada, druge pa ne opazijo ničesar.\n\nZelo pogosto je tudi, da partnerja želita spolnost ob različnem času ali v različni meri. To ni znak, da je pri kateremkoli od vaju kaj narobe. Odkrit pogovor, brez obtoževanja, o tem, kaj želi vsak od vaju in kaj mu je prijetno, običajno pomaga bolj kot pretvarjanje ali izogibanje temi. Bližina ne pomeni nujno spolnosti, in nikoli vam ni treba pristati na spolni odnos, ki ga ne želite.",
+      "deep": null,
+      "when_to_see_doctor": "- Obiščite osebnega zdravnika, če vas sprememba želje moti ali če jo spremljajo bolečina, suhost ali slabo razpoloženje.\n- Omenite to, če menite, da je morda vpleteno zdravilo ali kontracepcija. Zdravila ne prenehajte jemati sami; zdravnik se lahko z vami pogovori o možnostih.\n- Poiščite nasvet, če se želja dolgo po rojstvu otroka ni vrnila na običajno raven.\n- Zdravnik lahko preveri možne vzroke in morda predlaga pogovorno terapijo pri nekom, usposobljenem za spolne težave (včasih imenovano psihoseksualna terapija). Čakalne dobe pri specialističnih službah so lahko dolge, zato je smiselno vprašati zgodaj.",
+      "red_flags": null
+    },
     "sexual-violence": {
       "title": "Spolno nasilje in soglasje",
       "aliases": [
@@ -1105,6 +1483,24 @@
       "deep": null,
       "when_to_see_doctor": "- Obrnete se lahko na **zdravstveno službo, bolnišnico ali specializirano službo za žrtve spolnega nasilja**, kjer bodo poskrbeli za vas, oskrbeli morebitne poškodbe in – če želite – pomagali pri prijavi in zavarovanju dokazov.\n- Nekateri zdravstveni ukrepi so **časovno omejeni** – na primer nujna kontracepcija ali preprečevanje okužbe –, zato je dobro, da se obrnete po pomoč **kmalu**. Za podporo pa ni časovne omejitve in vedno je vaša odločitev, ali boste dejanje prijavili.",
       "red_flags": "- Če ste v **neposredni nevarnosti**, takoj pokličite reševalne službe: **112** v EU (vključno z Italijo), **999** v Združenem kraljestvu, **911** v ZDA in Kanadi.\n- Po nedavnem napadu vam **lahko bolnišnica ali specializirana služba nudi nujno pomoč**. V Italiji vam lahko **številka 1522** (brezplačna, na voljo 24 ur na dan, 7 dni v tednu, anonimna, večjezična – po telefonu ali prek klepeta) pomaga najti ustrezno pomoč."
+    },
+    "sexually-transmitted-infections": {
+      "title": "Spolno prenosljive okužbe (SPO)",
+      "aliases": [
+        "SPO",
+        "spolno prenosljive bolezni",
+        "klamidija",
+        "gonoreja",
+        "herpes",
+        "sifilis",
+        "trihomoniaza",
+        "test na SPO"
+      ],
+      "glance": "SPO so pogoste okužbe, ki se prenašajo s spolnim stikom. Mnoge nimajo simptomov, zato je testiranje edini način, da veste, večino pa je mogoče zdraviti.",
+      "overview": "Spolno prenosljive okužbe (SPO) so okužbe, ki se prenašajo z osebe na osebo s spolnim stikom, vključno z vaginalnim, analnim in oralnim spolnim odnosom ter včasih z tesnim stikom koža na kožo. Pogoste so klamidija, gonoreja, trihomoniaza, genitalni herpes, genitalne bradavice, sifilis, HPV in HIV. Če jo imate, to ne pove ničesar o vaši vrednosti ali značaju. Zelo so pogoste in lahko jih dobi vsak, ki ima spolne odnose.\n\nKljučno je vedeti, da mnoge SPO sploh ne povzročajo simptomov ali le blage, ki jih je lahko zamenjati za kaj drugega, na primer za kandidozo ali okužbo sečil. SPO lahko imate in jo prenesete naprej, ne da bi vedeli. Zato je edini način, da ste prepričani, testiranje. Simptomi, kadar se pojavijo, so lahko nenavaden izcedek, rane ali bulice, srbenje, bolečina pri uriniranju ali med spolnim odnosom ali bolečina v medenici.\n\nMnoge SPO je mogoče pozdraviti, pogosto z antibiotiki, druge pa je mogoče dobro obvladovati z zdravili. Nezdravljene lahko nekatere, kot sta klamidija in gonoreja, privedejo do dolgoročnih težav, vključno s težavami pri zanositvi, zato je prej bolje.",
+      "deep": "Testiranje je običajno preprosto: vzorec urina, bris ali krvni test, včasih pa komplet za domov, ki ga pošljete v laboratorij. Če nimate simptomov, je test običajno najzanesljivejši nekaj tednov po zadevnem spolnem odnosu, zato vas bo ambulanta svetovala glede časa. Običajno mesto je ambulanta za spolno zdravje. Pogosto napotnica osebnega zdravnika ni potrebna in lahko zaprosite za zdravnika določenega spola. Obiski so zaupni in ambulanta brez vašega dovoljenja ne obvesti osebnega zdravnika. Testiranje in zdravljenje sta praviloma brezplačna, kjer so na voljo javne ambulante za spolno zdravje, tam so pogosto brezplačni tudi kondomi. Ambulante lahko pomagajo tudi, da se nekdanji partnerji obvestijo, ne da bi omenili vaše ime.\n\nKondomi in pri oralnem spolnem odnosu dental dam (tanka lateksna opna) zmanjšajo tveganje za večino SPO. Obstajajo cepiva proti HPV in hepatitisu B. Kontracepcija, kot je tabletka, ne ščiti pred SPO.",
+      "when_to_see_doctor": "- Dajte se testirati po novem partnerju, po spolnem odnosu brez kondoma, če je kondom odpovedal ali vam partner pove, da ima SPO.\n- Obiščite ambulanto za spolno zdravje ali zdravnika, če opazite nenavaden izcedek, rane, bulice, srbenje, pekoč občutek pri uriniranju, bolečino med spolnim odnosom ali krvavitev po spolnem odnosu.\n- Ne čakajte na simptome. Redni pregledi so običajen, smiseln del skrbi zase.",
+      "red_flags": "- Huda bolečina v medenici ali spodnjem delu trebuha, zlasti z vročino ali občutkom, da ste zelo bolni, zahteva nujno zdravniško oskrbo.\n- Če bi lahko bili noseči in imate enostransko bolečino ali krvavitev, poiščite nujno pomoč.\n- V nujnem primeru pokličite {{emergency}}."
     },
     "signs-of-labour": {
       "title": "Znaki poroda",
@@ -1137,6 +1533,23 @@
       "deep": null,
       "when_to_see_doctor": "- Če je test pozitiven, se obrnite na **babico ali osebnega zdravnika**, da čim prej začnete s predporodno oskrbo.\n- Če menstruacija zamuja in so testi negativni, simptomi pa ne minejo, je vredno obiskati osebnega zdravnika, da preveri, kaj drugega bi se lahko dogajalo.",
       "red_flags": null
+    },
+    "sleep-with-a-newborn": {
+      "title": "Spanje z novorojenčkom",
+      "aliases": [
+        "spanje novorojenčka",
+        "utrujenost po porodu",
+        "izčrpan starš",
+        "pretrgano spanje",
+        "nočno hranjenje",
+        "varno spanje",
+        "nenadna smrt dojenčka"
+      ],
+      "glance": "Pretrgane noči so običajen del življenja z novorojenčkom in sčasoma se izboljšajo. Počivajte, ko lahko, razdelite si bremena in prosite za pomoč, če se težko spopadate.",
+      "overview": "Novorojenčki spijo v kratkih obdobjih čez ves dan in noč, zato je tudi vaše spanje razdrobljeno. Občutek izčrpanosti je zelo pogost in ni znak, da delate kaj narobe. Je tudi začasen: dojenčki z rastjo spijo vedno dlje.\n\nNekaj stvari lahko olajša te tedne. Počivajte, ko počiva otrok, in razmislite o budilki, če vas skrbi, da bi zaspali predolgo. Če imate partnerja ali drugega pomočnika, si razdelita nočno izmeno: lahko menja plenice, pomiri otroka ali ponudi stekleničko iztisnjenega mleka, ko dojenje dobro poteka, da lahko vi spite dlje v kosu. Prijatelji in družina lahko držijo otroka, medtem ko si vi privoščite dremež. Kratek sprehod na prostem, tudi do trgovine, lahko utrujenost olajša bolj, kot bi pričakovali.\n\nTežave s spanjem so lahko tudi opozorilo. Če ne morete spati, tudi ko otrok spi, ali se počutite potrto, brez upanja ali ste izgubili zanimanje za stvari, v katerih sicer uživate, je to lahko znak poporodne depresije, ki je pogosta in ozdravljiva.",
+      "deep": "**Kratek opomnik o varnem spanju otroka.** Utrujenost varne navade spanja naredi pomembnejše, ne manj pomembnih. Zdravstvene službe svetujejo:\n\n- Otroka polagajte spat na hrbet, z nogami proti vznožju posteljice ali košare.\n- Uporabljajte trdo, ravno vzmetnico, brez blazin, odej, ograjic, ohlapnih prevlek, mehkih igrač, ležišč ali gnezd.\n- Otrokovo posteljico ali košaro imejte ob vsakem spanju v svoji sobi, vsaj prvih šest mesecev.\n- Nikoli ne zaspite z otrokom na kavču ali fotelju.\n- Naj bo prostor prijetno hladen in uporabljajte lahko posteljnino ali dojenčkovo spalno vrečo.\n- Dim naj bo stran od otroka.\n- Skupno spanje v postelji je tveganejše, če se je otrok rodil prezgodaj ali majhen, ali če vi ali partner kadite, ste pili alkohol ali jemali droge ali zdravila, zaradi katerih ste zaspani.\n\nČe mislite, da bi lahko med nočnim hranjenjem zadremali, vnaprej načrtujte varno mesto za otroka in se o tem posvetujte z babico ali patronažno medicinsko sestro.",
+      "when_to_see_doctor": "- Pogovorite se z osebnim zdravnikom ali patronažno medicinsko sestro, če ste ves čas utrujeni, se težko spopadate ali ne morete spati, tudi ko imate priložnost.\n- Povejte jim, če se počutite potrto, brez upanja ali ste izgubili zanimanje za stvari.\n- Za starše in družine obstajajo telefonske linije za pomoč pri jokavih ali nemirnih dojenčkih. Patronažna medicinska sestra vas lahko usmeri k tistim v vašem okolju.",
+      "red_flags": "- Če imate misli, da bi poškodovali sebe ali otroka, takoj poiščite pomoč: pokličite {{emergency}} ali pojdite v urgentni center.\n- Če otrok preneha dihati, se ne zbudi ali se bori za sapo, takoj pokličite {{emergency}}."
     },
     "smoking-in-pregnancy": {
       "title": "Kajenje med nosečnostjo",
@@ -1247,6 +1660,22 @@
       "when_to_see_doctor": "- Spodbudite jo (brez pritiska), naj se obrne na telefonsko linijo za pomoč ali center za pomoč žrtvam nasilja, kjer lahko obema svetujejo, kaj storiti naprej. Ponudite ji lahko pomoč pri klicu ali pri iskanju številke.\n- Če je poškodovana, ji lahko pomaga osebni zdravnik ali bolnišnica – in jo poveže s službami za podporo.",
       "red_flags": "- Če je v **neposredni nevarnosti**, pokličite nujno pomoč: **112** v EU (tudi v Italiji), **999** v Združenem kraljestvu, **911** v ZDA in Kanadi.\n- V Italiji vam lahko na številki **1522** (brezplačno, 24/7, anonimno, večjezično – po telefonu ali prek klepeta) svetujejo tudi, kako pomagati drugi osebi."
     },
+    "talking-about-sex-and-needs": {
+      "title": "Pogovor o spolnosti, potrebah in mejah",
+      "aliases": [
+        "komunikacija",
+        "meje",
+        "reči ne",
+        "privolitev",
+        "povej, kaj želiš",
+        "spolna komunikacija"
+      ],
+      "glance": "Lahko poveste, kaj želite in česa ne. Privolitev je prosti da, ki se lahko kadar koli spremeni, in nikomur niste dolžni spolnega odnosa.",
+      "overview": "Dobra intimnost temelji na iskrenem pogovoru. To vključuje povedati, v čem uživate, kaj bi radi preizkusili, česa niste prepričani in kaj je odločen ne. Komunikacija pomaga, da se oba počutita udobno, in je eden najzanesljivejših načinov, da je spolnost prijetnejša in varnejša. Občutek nerodnosti je običajen; z vajo postane lažje.\n\nPrivolitev pomeni, da se prostovoljno strinjate s tem, kar se dogaja, brez pritiska. Spanje, opitost ali omamljenost niso privolitev, prav tako ne molk ali to, da ste že prej rekli da. Odnos ali poroka ne pomenita, da je privolitev dana. Privolitev je tudi trajna: umaknete jo lahko kadar koli, tudi sredi dogajanja, in da za eno stvar ni da za vse. Jasen »ne« ali obotavljajoče »nisem prepričana« je popoln odgovor.\n\nVaše meje so vaše. Razloga ne potrebujete in vam ni treba ničesar pojasnjevati. Partner, ki vas spoštuje, bo prisluhnil in prenehal. Če se kdo duri, vzbuja občutek krivde, grozi ali še naprej pritiska po vašem ne, je to pritisk, ne privolitev.",
+      "deep": "Načini, kako začeti pogovor:\n\n- **Izberite miren trenutek** stran od spalnice, ko se nikomur ne mudi in nihče ni razburjen.\n- **Uporabljajte izjave v prvi osebi:** »Všeč mi je, ko …«, »Za to še nisem pripravljena …«, »Počutila bi se varneje, če bi uporabila kondom.«\n- **Med spolnim odnosom preverjajte** s preprostimi vprašanji, kot je »Je to v redu?«, in opazujte tudi govorico telesa.\n- **Rečete stop, kadar koli želite.** Besede zadostujejo; nikoli jih ni treba upravičevati.\n- **Poslušajte partnerjeve odgovore**, ne da bi se branili. Njegove meje si zaslužijo enako spoštovanje kot vaše.\n\nVaše potrebe in partnerjeve so lahko različne, in to je v redu. Cilj ni, da se strinjate o vsem, ampak da najdete stvari, ob katerih se oba dobro počutita.",
+      "when_to_see_doctor": "- Če je spolni odnos boleč ali vas skrbijo želja, vzburjenje ali orgazem, vam lahko zdravnik ali ambulanta za spolno zdravje pomaga, brez obsojanja.\n- Če se je zgodilo kaj brez vaše privolitve, niste vi krivi. Pogovorite se lahko z zdravnikom, službo za spolno zdravje ali lokalno podporno službo, ko boste pripravljeni, in časovne omejitve ni.\n- Če se zdaj počutite ogroženo, pokličite {{emergency}}.",
+      "red_flags": null
+    },
     "the-coil": {
       "title": "Spirala (IUD in IUS)",
       "aliases": [
@@ -1279,6 +1708,39 @@
       "deep": "Kaj v teh dneh res pomaga:\n\n- **Razbremenite jo.** Prevzemite gospodinjska opravila, kuhanje ali miselni seznam obveznosti, ne da bi vas morala prositi.\n- **Tolažba, ne popravljanje.** Ponudite toplino, počitek, termofor, njeno najljubšo hrano – in pustite ji, da čuti, kar čuti.\n- **Najprej poslušajte.** Če je razburjena, je »to se sliši res težko« vedno boljše kot »pomiri se«.\n- **Ne štejte uslug.** Težji dan ni dolg, ki bi vam ga morala pozneje vrniti.\n- **Vprašajte jo, kaj potrebuje** – nekatere si želijo bližine, druge prostora. Oboje je v redu; spoštujte njen odgovor.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "thrush": {
+      "title": "Kandidoza (glivična okužba nožnice)",
+      "aliases": [
+        "kandidoza",
+        "glivična okužba",
+        "vaginalna kandidoza",
+        "kandida",
+        "gliva kandida",
+        "srbeč izcedek"
+      ],
+      "glance": "Kandidoza je pogosta glivična okužba, ki povzroča srbenje in gost bel izcedek. Ni spolno prenosljiva okužba in jo je običajno lahko zdraviti.",
+      "overview": "Kandidozo povzroča kvasovka Candida, ki običajno živi na tvojem telesu brez težav. Včasih se razraste bolj kot običajno, še posebej na toplih, vlažnih mestih, in takrat opaziš simptome. Zelo je pogosta in ni je treba biti sram.\n\nV nožnici in na vulvi kandidoza običajno prinese srbenje in draženje ter gost, bel izcedek, ki ga pogosto opisujejo kot podobnega skuti in običajno ne diši. Spolni odnos ali uriniranje lahko ščemi ali boli. Nekatere ženske sploh nimajo simptomov.\n\nKandidozo lahko spodbudijo antibiotiki, nosečnost, slabo urejena sladkorna bolezen, oslabljen imunski sistem in razdražena koža. Kandidoza ne spada med spolno prenosljive okužbe, čeprav jo spolni odnos včasih sproži ali prenese.",
+      "deep": "Kandidoza je lahko podobna drugim stanjem, zato je lahko narobe uganiti. Bakterijska vaginoza (BV) običajno povzroči redek, sivkast izcedek z vonjem po ribah in pogosto malo srbenja, medtem ko je kandidoza običajno srbeča z gostim izcedkom brez vonja. Tudi nekatere spolno prenosljive okužbe lahko povzročijo izcedek in neugodje. Ker se prekrivajo, lahko zdravnik vzame bris, da preveri, kaj se dogaja.\n\nKandidozo imenujemo ponavljajočo, kadar se vrne več kot štirikrat na leto. Če se to zgodi, je vredno obiskati zdravnika, ki lahko poišče sprožilce, kot sta menstruacija ali spolni odnos, in se pogovori o daljšem zdravljenju.",
+      "when_to_see_doctor": "Obišči osebnega zdravnika, če:\n\n- imaš te simptome prvič\n- si mlajša od 16 ali starejša od 60 let\n- si noseča ali doječa\n- imaš sladkorno bolezen ali oslabljen imunski sistem\n- zdravljenje ni delovalo ali se kandidoza vrača\n- nisi prepričana, da gre za kandidozo, na primer ker ima izcedek močan vonj\n\nČe so ti kandidozo že diagnosticirali in simptome prepoznaš, ti lahko farmacevt razloži možnosti. Če se zdi, da zdravljenje potrebuješ pogosto, se posvetuj s farmacevtom ali zdravnikom, namesto da ga sama ponavljaš. Dobro mesto je tudi ambulanta za spolno zdravje.",
+      "red_flags": null
+    },
+    "thyroid-and-periods": {
+      "title": "Ščitnica in tvoje menstruacije",
+      "aliases": [
+        "ščitnica",
+        "premalo delujoča ščitnica",
+        "preveč delujoča ščitnica",
+        "hipotiroza",
+        "hipertiroza",
+        "ščitnica in menstruacija",
+        "ščitnica in plodnost"
+      ],
+      "glance": "Ščitnica, majhna žleza na vratu, pomaga uravnavati tvoj ciklus. Premalo ali preveč ščitničnih hormonov lahko spremeni menstruacijo in plodnost.",
+      "overview": "Ščitnica je majhna žleza v obliki metulja na sprednji strani vratu. Izdeluje hormone, ki določajo hitrost porabe energije v telesu, hkrati pa pomagajo nadzorovati tudi tvoj menstrualni ciklus. Kadar ščitnica deluje prepočasi (premalo delujoča) ali prehitro (preveč delujoča), se lahko menstruacije spremenijo.\n\nPri premalo delujoči ščitnici so menstruacije pogosteje obilne ali neredne. Pri preveč delujoči ščitnici so lahko šibkejše ali redkejše. V obeh primerih lahko menstruacije včasih za nekaj časa izostanejo. Težave s ščitnico lahko motijo tudi ovulacijo, zaradi česar je zanositev težja.\n\nTa stanja so pogosta, odkrijemo jih s preprosto krvno preiskavo in jih je mogoče obvladovati. Spremembe v ciklusu so lahko eden zgodnjih namigov, zato jih je koristno opaziti.",
+      "deep": "Znaki, ki kažejo na premalo delujočo ščitnico, se običajno razvijajo počasi: huda utrujenost, občutek mraza, pridobivanje teže, zaprtje, slabo razpoloženje, suha koža in lasje, redčenje las, težave s koncentracijo in hripav glas.\n\nZnaki, ki kažejo na preveč delujočo ščitnico, so nervoza, tesnoba ali razdražljivost, težave s spanjem, občutek vročine, potenje, tresoče roke, hitro ali neredno bitje srca in hujšanje brez truda.\n\nVeliko teh simptomov ima tudi druge vzroke, zato ti sami po sebi ne povedo, kaj se dogaja. Zdravnik te lahko vpraša o simptomih in ščitnico preveri s krvno preiskavo. Če ugotovijo bolezen ščitnice, se lahko z zdravnikom pogovoriš o možnostih zdravljenja. Če si noseča ali nosečnost načrtuješ, mu to še posebej povej, saj so ravni ščitničnih hormonov pomembne za nosečnost in jih je morda treba pogosteje preverjati.\n\nNekatere bolezni ščitnice so avtoimunske, kar pomeni, da obrambni sistem telesa napak napade žlezo. Pri nekaterih ženskah so lahko na podoben način prizadeti tudi jajčniki, zato zdravniki gledajo celotno sliko.",
+      "when_to_see_doctor": "Obisk osebnega zdravnika je smiseln, če:\n\n- so tvoje menstruacije opazno bolj obilne, šibkejše, neredne ali so izostale in ne veš, zakaj\n- težko zanosiš\n- imaš skupaj več simptomov, značilnih za ščitnico, kot so nenavadna utrujenost, občutek mraza ali vročine, spremembe teže, slabo razpoloženje ali tesnoba ali razbijanje srca\n- opaziš oteklino na sprednji strani vratu\n- imaš znano bolezen ščitnice in si noseča ali nosečnost načrtuješ",
+      "red_flags": "- Poišči **nujno** zdravniško pomoč – pokliči **{{emergency}}** ali pojdi na urgenco – če imaš **zelo hitro ali neredno bitje srca z bolečino v prsnem košu ali težkim dihanjem** ali če se ob bolezni ščitnice počutiš **izjemno slabo, zmedeno ali zelo zaspano**."
     },
     "twin-pregnancy": {
       "title": "Dvojčki in večplodna nosečnost",
@@ -1342,6 +1804,37 @@
       "deep": null,
       "when_to_see_doctor": "Obiščite osebnega zdravnika ali ambulanto za spolno zdravje, če opazite:\n\n- spremembo izcedka – barve, vonja ali gostote – ali če ga je veliko več kot običajno\n- srbenje, bolečino ali draženje v predelu vagine ali vulve\n- krvavitev med menstruacijama ali po spolnem odnosu\n- bolečino pri uriniranju ali bolečino nizko spodaj med trebuhom in stegni (bolečina v medenici)\n\nTo so pogoste težave, ki se pogosto zlahka zdravijo – sprememba izcedka lahko pomeni le blago okužbo, na primer glivično okužbo nožnice. Namesto ugibanja je pravi način, da to pregleda zdravnik.",
       "red_flags": null
+    },
+    "vaginismus": {
+      "title": "Vaginizem",
+      "aliases": [
+        "vaginizem",
+        "krč nožnice",
+        "boleča penetracija",
+        "ne morem uporabljati tamponov",
+        "napetost medeničnega dna"
+      ],
+      "glance": "Vaginizem je stanje, ko se mišice okoli nožnice same od sebe napnejo, ko se nekaj vstavlja. Ni v tvoji glavi in ga je mogoče zdraviti.",
+      "overview": "Vaginizem pomeni, da se mišice okoli nožnice nehote napnejo, ko naj bi se nekaj vstavilo. »Nehote« pomeni, da tega ne počneš namenoma in da ne moreš preprosto z voljo to ustaviti. Gre za samodejni zaščitni refleks.\n\nZaradi njega je spolni odnos s penetracijo lahko boleč ali se zdi nemogoč. Pojavi se lahko tudi pri uporabi tampona, pri presejalnem pregledu materničnega vratu ali drugih pregledih, včasih pa že, ko penetracijo samo pričakuješ. Bolečino pogosto opisujejo kot pekočo ali zbadajočo. Najpogosteje jo opazijo od poznih najstniških let do zgodnjih tridesetih, vendar lahko prizadene vsako žensko.\n\nVzrok je pogosto nejasen. Lahko je povezan s strahom ali tesnobo glede spolnosti ali bolečine, z bolečo ali neprijetno preteklo izkušnjo, zahtevnim zdravniškim pregledom ali porodom, spolnim napadom ali zlorabo ali z bolečim stanjem, kot je kandidoza. Ni znak, da je s tabo kaj narobe, in ne pomeni, da ne moreš čutiti želje ali uživati v drugih oblikah bližine.",
+      "deep": "Dobra novica je, da je vaginizem ozdravljiv. Zdravljenje se osredotoča na lajšanje strahu pred penetracijo in postopno gradnjo udobja, v tvojem tempu. O tem se lahko pogovoriš z zdravnikom ali terapevtom, med drugim o:\n\n- psihoseksualni terapiji, vrsti pogovorne terapije o spolnosti in intimnosti\n- tehnikah sproščanja, kot so počasno dihanje, čuječnost in nežno dotikanje sebe\n- učenju in vadbi sproščanja mišic medeničnega dna\n- vaginalnih trenerjih, kompletu gladkih predmetov različnih velikosti, s katerimi se v svojem času privadiš na vstavljanje\n- vajah za obnovo bližine in sproščenosti s partnerjem, če ga imaš in ga želiš vključiti\n\nOsebni zdravnik te bo običajno najprej vprašal o simptomih in morda preveril, ali obstaja drug vzrok, na primer okužba. Ti imaš nadzor: lahko zaprosiš za zdravnico, pripelješ nekoga, ki mu zaupaš, ali kadar koli prosiš, naj se pregled ustavi. Mnoge ženske napotijo k specialistu, kot je seksualni terapevt.\n\nČe je vaginizem povezan s travmatično izkušnjo, lahko poveš toliko ali tako malo, kot želiš. Podpora je tu, ko jo boš želela.",
+      "when_to_see_doctor": "Obisk osebnega zdravnika ali ambulante za spolno zdravje je smiseln, če:\n\n- zaradi napetosti ali bolečine ne moreš uporabljati tamponov, imeti spolnih odnosov ali opraviti pregleda\n- je penetracija boleča ali se je bojiš\n- vpliva na tvoj odnos, samozavest ali razpoloženje\n\nNi ti treba čakati, da bo »dovolj hudo«. Zdravniki to stanje pogosto srečujejo in so tu, da pomagajo, ne da sodijo.",
+      "red_flags": "- Kmalu poišči zdravniško pomoč, če je bolečina huda ali jo spremljajo **vročina, nenavaden izcedek ali krvavitev**, saj to lahko kaže na drug vzrok, ki ga je treba zdraviti."
+    },
+    "vulvodynia": {
+      "title": "Vulvodinija",
+      "aliases": [
+        "vulvodinija",
+        "bolečina v vulvi",
+        "bolečina v predelu vulve",
+        "vestibulodinija",
+        "pekoča vulva",
+        "kronična bolečina v vulvi"
+      ],
+      "glance": "Vulvodinija je dolgotrajna bolečina v vulvi brez jasnega vzroka. Je resnična, pogostejša, kot ljudje mislijo, in obstajajo načini, ki lahko pomagajo.",
+      "overview": "Vulva je zunanji del ženskih spolovil okoli vhoda v nožnico. Vulvodinija pomeni bolečino tam, ki traja vsaj 3 mesece, običajno brez karkoli očitnega, kar bi bilo vidno, in brez jasnega vzroka, kot je okužba.\n\nBolečina je lahko pekoča, zbadajoča, boleča, utripajoča ali kot odrta koža. Lahko je stalna ali pa prihaja in odhaja. Lahko prizadene celotno vulvo ali eno točko, včasih pa se razširi na notranji del stegen ali področje okoli zadnjice. Pri nekaterih se pojavi samo ob dotiku predela, na primer s tamponom, med spolnim odnosom, pri tesnih oblačilih ali dolgem sedenju.\n\nZdravniki še ne vedo natančno, kaj jo povzroča. Mogoči dejavniki so vzdražena ali preobčutljiva živčna vlakna, pretekle okužbe, hormonske spremembe in napete ali šibke mišice medeničnega dna. Lahko vpliva na spanec, koncentracijo, razpoloženje in odnose, zato je zelo pomembno, da ti verjamejo.",
+      "deep": "Ni ene same rešitve in mnoge ženske uporabljajo kombinacijo pristopov. Zdravnik te bo vprašal o simptomih in morda preveril okužbe ali kožne bolezni, ki lahko povzročajo podobno bolečino. Oskrba pogosto vključuje več vrst specialistov.\n\nZdravnik se bo morda pogovoril o zdravilih, ki pomirjajo živčno bolečino ali omrtvijo predel, o fizioterapiji medeničnega dna, vaginalnih trenerjih v obliki tampona za lajšanje neugodja ter psiholoških terapijah, kot sta KVT ali psihoseksualna terapija, ki pomagajo pri stresu zaradi življenja z bolečino. Operacijo uporabljajo redko in le, če druge možnosti niso pomagale.\n\nNekatere vsakdanje navade lahko pomagajo preprečiti draženje: izbira mehkega, zračnega perila, izogibanje dišečim milom in izdelkom, izogibanje izpiranju nožnice (spiranju znotraj nožnice), izogibanje zelo vročim kopelim in odmori, če dolgo sediš. Zapis, kaj bolečino lajša ali poslabša, lahko pomaga tvojemu zdravniku.",
+      "when_to_see_doctor": "Obisk osebnega zdravnika je smiseln, če:\n\n- imaš bolečino, pekoč občutek ali občutljivost v vulvi, ki ne mine ali se vrača\n- zaradi nje uporaba tamponov, spolni odnosi, kolesarjenje ali sedenje niso prijetni\n- vpliva na tvoj spanec, razpoloženje ali odnose\n\nLahko zaprosiš za zdravnico ali da je pri pregledu nekdo z vami. Če se ob prvem obisku ne počutiš slišana, je povsem v redu, da zaprosiš za drugo mnenje ali napotitev k specialistu.",
+      "red_flags": "- Hitro obišči zdravnika, če bolečino v vulvi spremljajo **vročina, nove razjede, mehurji, bulica, nenavadna krvavitev** ali izcedek, ali če je predel nenadoma rdeč in otekel, saj to lahko kaže na nekaj, kar zahteva drugačno zdravljenje."
     }
   },
   "categories": {

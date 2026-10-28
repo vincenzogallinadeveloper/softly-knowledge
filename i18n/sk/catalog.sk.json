@@ -56,6 +56,21 @@
       "when_to_see_doctor": "- Kontaktuj **pôrodnú asistentku alebo všeobecného lekára hneď, ako zistíš, že si tehotná**, aby sa starostlivosť mohla začať včas, ideálne tak, aby si stihla prvú prehliadku približne do 10. až 12. týždňa.\n- Snaž sa prísť na **všetky** prenatálne prehliadky, aj keď sa cítiš úplne dobre: viaceré vyšetrenia sú určené na to, aby včas zachytili skryté problémy.",
       "red_flags": null
     },
+    "baby-blues": {
+      "title": "Popôrodný smútok (baby blues)",
+      "aliases": [
+        "baby blues",
+        "popôrodné blues",
+        "plačlivosť po pôrode",
+        "výkyvy nálad po pôrode",
+        "plač po pôrode"
+      ],
+      "glance": "Baby blues sú veľmi časté: niekoľko dní plačlivosti, úzkosti alebo skleslosti po pôrode. Zvyčajne prejdú približne do dvoch týždňov.",
+      "overview": "Mnoho nových mamičiek sa v prvých dňoch po pôrode cíti skleslo, plačlivo, úzkostlivo alebo podráždene. Často sa to nazýva **baby blues**. Je to veľmi časté a nie je to choroba ani znak toho, že to nezvládaš.\n\nBlues sa zvyčajne objaví v prvom týždni, čiastočne pre veľké hormonálne zmeny, veľmi málo spánku a pre samotný rozmer toho, čo sa stalo. Môžeš plakať a nevedieť prečo, v jednej chvíli sa cítiť zahltená a v ďalšej šťastná, alebo sa trápiť o svoje bábätko. Zvyčajne to samo ustúpi približne do dvoch týždňov.\n\nPomáha najmä to jemné: odpočívaj, keď môžeš, prijmi praktickú pomoc, jedz a pi a povedz niekomu, ako sa naozaj cítiš. Rozhovor s partnerom, priateľkou alebo pôrodnou asistentkou často uľaví.",
+      "deep": "**Ako sa líši od popôrodnej depresie.** Baby blues sú mierne, začínajú v prvých dňoch a samy odznejú zhruba do dvoch týždňov. Popôrodná depresia je hlbšia a trvá dlhšie. Môže sa začať počas tehotenstva, krátko po pôrode alebo kedykoľvek v prvom roku. Môže priniesť skleslú náladu, ktorá sa nezlepšuje, stratu záujmu o veci, ktoré ťa zvyčajne tešia, pocit beznádeje alebo viny, problémy so spánkom, aj keď bábätko spí, stálu úzkosť alebo ťažkosti s vytvorením puta s bábätkom. Na rozdiel od blues zvyčajne vyžaduje podporu a často liečbu a s pomocou sa dobre zlepšuje.\n\nAk nevieš rozlíšiť, ktorá z nich to je, je to v poriadku. Nemusíš to zisťovať sama. Pôrodná asistentka, patronážna sestra alebo lekár sa o tom s tebou môžu porozprávať.",
+      "when_to_see_doctor": "- Porozprávaj sa so svojím lekárom, pôrodnou asistentkou alebo patronážnou sestrou, ak pocity trvajú dlhšie než približne dva týždne, zhoršujú sa alebo sa začnú neskôr než v prvých týždňoch.\n- Ozvi sa, ak sa ti ťažko zvláda starostlivosť o seba alebo o bábätko, alebo si nič nevieš užiť.\n- Aj partneri sa po pôrode môžu cítiť skleslo a môžu požiadať o pomoc rovnakým spôsobom.",
+      "red_flags": "- Zriedkavo sa v prvých dňoch alebo týždňoch po pôrode môže náhle začať vážne ochorenie, ktoré sa nazýva **popôrodná psychóza**: videnie alebo počutie vecí, ktoré tam nie sú, presvedčenia, ktoré pravdepodobne nie sú pravdivé, pocit veľkej povznesenosti alebo nadmernej aktivity, alebo veľký zmätok. Je to lekárska pohotovosť: zavolaj {{emergency}} alebo choď hneď na urgentný príjem. Všimnúť si to môže ako prvý partner alebo príbuzný.\n- Ak máš myšlienky na to, že by si ublížila sebe alebo bábätku, alebo máš pocit, že by ostatným bolo bez teba lepšie, vyhľadaj pomoc okamžite: zavolaj {{emergency}} alebo choď na urgentný príjem. Tieto myšlienky môžu byť súčasťou choroby a naliehavá pomoc je dostupná."
+    },
     "babys-movements": {
       "title": "Pohyby bábätka",
       "aliases": [
@@ -88,6 +103,21 @@
       "deep": null,
       "when_to_see_doctor": "Bezodkladne kontaktuj svojho **všeobecného lekára alebo pôrodnú asistentku**, ak bolesť chrbta:\n\n- je **silná** alebo sa objaví v **druhom alebo treťom trimestri** (niekedy môže byť znakom predčasného pôrodu)\n- sprevádza **horúčka, krvácanie z pošvy alebo bolesť pri močení**\n- je **v boku (alebo v oboch bokoch), pod rebrami**",
       "red_flags": "- Zavolaj **{{emergency}} alebo choď na urgentný príjem**, ak **stratíš cit v nohách, v sedacej oblasti alebo v oblasti pohlavných orgánov** alebo prestaneš ovládať močový mechúr či črevá. Je to zriedkavé, ale vyžaduje si to neodkladnú pomoc."
+    },
+    "bacterial-vaginosis": {
+      "title": "Bakteriálna vaginóza (BV)",
+      "aliases": [
+        "bakteriálna vaginóza",
+        "BV",
+        "rybací zápach",
+        "výtok so zápachom",
+        "zápach z pošvy"
+      ],
+      "glance": "BV je častá zmena baktérií v pošve, ktorá môže spôsobiť výtok s rybacím zápachom. Nie je to pohlavne prenosná infekcia a dá sa liečiť.",
+      "overview": "Bakteriálna vaginóza, alebo BV, vzniká, keď sa naruší prirodzená rovnováha baktérií v pošve. Odborníci presne nevedia, prečo sa to začína. Je veľmi častá a neznamená, že si nečistá.\n\nHlavným znakom je zmena výtoku: môže byť redší, sivobiely a mať výrazný rybací zápach, ktorý je po sexe často citeľnejší. Svrbenie a podráždenie zvyčajne k BV nepatria. Veľa žien nemá žiadne príznaky.\n\nBV sa nepočíta medzi pohlavne prenosné infekcie a môžu ju dostať aj ženy, ktoré ešte nikdy nemali sex. Sex ju však môže vyvolať a môže sa prenášať medzi partnerkami, ktoré majú pošvu. Pravdepodobnosť zvyšuje nový partner, vnútromaternicové teliesko (IUD) alebo parfumované výrobky v pošve či v jej okolí.",
+      "deep": "BV môže uľahčiť prenos pohlavne prenosnej infekcie, pretože prirodzená ochrana pošvy je slabšia. Má tiež tendenciu sa vracať, často do niekoľkých mesiacov. Ak sa opakuje, lekár ti môže pomôcť nájsť súvislosti, napríklad so sexom alebo menštruáciou, a prebrať s tebou spôsoby, ako ju zvládať.\n\nPočas tehotenstva BV mierne zvyšuje riziko komplikácií, ako je predčasný pôrod alebo potrat. Väčšinu tehotenstiev s BV to neovplyvní, no oplatí sa dať sa vyšetriť a liečiť.",
+      "when_to_see_doctor": "Choď k všeobecnému lekárovi alebo na gynekológiu, ak si myslíš, že máš BV. Nie je to naliehavý stav, ale liečba sa oplatí. Lekár sa ťa zvyčajne opýta niekoľko otázok, vyšetrí ťa a môže odobrať výter, aby BV potvrdil a vylúčil infekcie, ktoré vyzerajú podobne. Liečba je zvyčajne kúra antibiotík, ktorú ti lekár vysvetlí.\n\nDaj sa vyšetriť najmä vtedy, ak:\n\n- si tehotná a výtok sa ti zmenil\n- sa príznaky stále vracajú\n- máš aj bolesť v dolnej časti brucha, bolesť pri sexe alebo krvácanie medzi menštruáciami",
+      "red_flags": null
     },
     "basal-body-temperature": {
       "title": "Bazálna telesná teplota",
@@ -122,6 +152,23 @@
       "when_to_see_doctor": "- **Vždy kontaktuj pôrodnicu** (alebo, ak si pred 20. týždňom či nemáš ich číslo, ambulanciu pre včasné tehotenstvo alebo **lekársku pohotovosť**), ak máš v tehotenstve **akékoľvek** krvácanie z pošvy, aj slabé špinenie, aby sa dala zistiť jeho príčina.",
       "red_flags": "- Zavolaj **{{emergency}} alebo choď na urgentný príjem**, ak máš **silné krvácanie**, napríklad keď vložka presiakne krátko po tom, ako si ju vymenila, najmä ak ho sprevádza **silná bolesť brucha, bolesť v špičke ramena alebo nevoľnosť, pocit na odpadnutie, závrat či strata vedomia.** Toto si vyžaduje neodkladnú pomoc."
     },
+    "body-image": {
+      "title": "Vnímanie vlastného tela",
+      "aliases": [
+        "vnímanie tela",
+        "sebavedomie v tele",
+        "telesná dysmorfia",
+        "porovnávanie sa",
+        "sociálne siete a telo",
+        "sebahodnota",
+        "starosti s jedlom"
+      ],
+      "glance": "Vnímanie vlastného tela je to, ako svoje telo vidíš a čo k nemu cítiš. Pochybnosti sú bežné a pomôcť môžu láskavé návyky a podpora.",
+      "overview": "Vnímanie vlastného tela je to, ako svoje telo vidíš, čo si o ňom myslíš a cítiš a čo robíš na základe týchto myšlienok. Zdravé vnímanie tela neznamená mať rada každú časť svojho tela stále. Znamená to prijať svoje telo, aj keď nie je presne také, aké by si si vybrala, a vedieť, že si omnoho viac než to, ako vyzeráš.\n\nTakmer každý sa občas necíti spokojný s nejakou časťou svojho tela. Puberta je pre to častým obdobím, pretože telo sa rýchlo a prirodzene mení, a pocity sa môžu vrátiť neskôr, keď sa telo ďalej mení s vekom a životnými udalosťami. Telá sú stvorené na to, aby sa menili.\n\nSociálne siete a reklama to môžu sťažiť. Neustály prúd vyleštených, upravených alebo starostlivo naaranžovaných obrázkov vyzýva k porovnávaniu a tieto obrázky často neukazujú skutočné telá. Pomôcť môže spochybňovať to, čo vidíš, stlmiť alebo prestať sledovať účty, po ktorých sa cítiš horšie, a všímať si, čo pre teba tvoje telo robí, nielen ako vyzerá. Skutočné telá sa veľmi líšia, vrátane častí, ktoré vídame zriedka, ako je vulva, kde má každý človek iný tvar.",
+      "deep": "Niekoľko malých návykov, ktoré mnohým ľuďom pomáhajú:\n\n- Tráv čas s ľuďmi, pri ktorých sa cítiš dobre.\n- Hovor sama k sebe tak, ako by si hovorila k priateľke.\n- Vyberaj si pohodlné oblečenie a činnosti, ktoré ťa bavia, nie také, ktoré majú zmeniť tvoju postavu.\n- Rob si prestávky od sociálnych sietí alebo si uprav svoje kanály.\n- Zdieľaj, ako sa cítiš, s niekým, komu dôveruješ.",
+      "when_to_see_doctor": "- Porozprávaj sa so svojím všeobecným lekárom alebo lekárom, ak sa ti ťažko zvládajú starosti o telo, spôsobujú ti skleslosť či úzkosť, alebo prekážajú bežným veciam, ako je obliekanie, jedenie alebo trávenie času s ostatnými.\n- Vyhľadaj pomoc, ak si všimneš, že sa kvôli tomu, ako vyzeráš, menia tvoje stravovacie alebo cvičebné návyky, napríklad vynechávaš jedlá, počítaš kalórie, vyhýbaš sa jedlám alebo veľa cvičíš bez odpočinku. Môžu to byť skoré znaky poruchy príjmu potravy, ktorá je liečiteľná, a podporu je ľahšie nájsť včas.\n- Ak nevieš prestať myslieť na nejakú časť svojho tela alebo sa vyhýbaš zrkadlám či spoločenským situáciám, povedz to lekárovi. Môže ísť o liečiteľný stav.",
+      "red_flags": "- Ak máš myšlienky na to, že by si ublížila sebe alebo ukončila svoj život, okamžite zavolaj na **{{emergency}}** alebo sa obráť na osobu, ktorej dôveruješ. Nie si sama a pomoc je dostupná."
+    },
     "breast-awareness": {
       "title": "Poznaj svoje prsníky",
       "aliases": [
@@ -137,6 +184,22 @@
       "deep": null,
       "when_to_see_doctor": "Choď k všeobecnému lekárovi, ak si všimneš akúkoľvek zmenu, ktorá pre teba nie je bežná, napríklad:\n\n- hrčku alebo opuch v prsníku, na hrudníku alebo v podpazuší\n- zmenu kože, napríklad jamky (môže to vyzerať ako pomarančová kôra) alebo začervenanie\n- zmenu veľkosti alebo tvaru jedného či oboch prsníkov\n- výtok z bradavky (ak nie si tehotná ani nedojčíš), ktorý môže obsahovať krv\n- zmenu vzhľadu bradavky, napríklad jej vtiahnutie dovnútra\n- bolesť v prsníku alebo v podpazuší, ktorá neprechádza\n\nVäčšina zmien v prsníkoch nie je rakovina a ukáže sa, že sú neškodné. Vždy sa však oplatí dať si zmenu rýchlo skontrolovať, pretože ak niečo naozaj potrebuje pozornosť, včasné odhalenie pomáha.",
       "red_flags": null
+    },
+    "breast-pain": {
+      "title": "Bolesť prsníkov",
+      "aliases": [
+        "bolesť prsníkov",
+        "boľavé prsia",
+        "citlivé prsia",
+        "citlivosť prsníkov",
+        "mastalgia",
+        "cyklická bolesť prsníkov"
+      ],
+      "glance": "Bolesť prsníkov je častá a zvyčajne súvisí s cyklom. Sama osebe pravdepodobne nie je znakom rakoviny.",
+      "overview": "Boľavé, ťažké alebo citlivé prsia sú veľmi časté. Najčastejšie je bolesť cyklická, čo znamená, že sleduje tvoj menštruačný cyklus. Môže začať až dva týždne pred menštruáciou, stupňovať sa a po nástupe menštruácie ustúpiť. Zvyčajne je tupá, ťažká alebo ťahavá, bývajú postihnuté obe prsia a môže sa šíriť do podpazušia.\n\nBolesť, ktorá nesleduje žiadny vzorec, sa nazýva necyklická. Môže pochádzať priamo z prsníka, napríklad z infekcie ako mastitída, alebo z okolitých oblastí, pretože natiahnutý sval krku, ramena alebo chrbta sa môže prejaviť v prsiach. Spôsobiť ju môžu aj niektoré lieky, vrátane niektorých antikoncepčných tabletiek a antidepresív, tehotenstvo a hormonálne zmeny okolo menopauzy.\n\nBolesť prsníkov sama osebe pravdepodobne nie je príznakom rakoviny. Aj tak je to dobrá príležitosť poznať, ako tvoje prsia zvyčajne vyzerajú a aké sú na dotyk, aby si si všimla iné zmeny.",
+      "deep": "Pomôcť môžu jednoduché veci: dobre padnúca podporná podprsenka cez deň a mäkká v noci, a voľnopredajné lieky proti bolesti alebo gél proti bolesti, ako poradí lekárnik. Dôkazov, že doplnky ako vitamín E alebo pupalkový olej niečo zmenia, je málo.\n\nAk môžeš byť tehotná, boľavé prsia môžu byť skorým znakom, takže tehotenský test sa môže oplatiť urobiť pred návštevou lekára.",
+      "when_to_see_doctor": "Dohodni si návštevu u svojho všeobecného lekára alebo lekára, ak:\n\n- bolesť sa nezlepšuje alebo lieky proti bolesti nepomáhajú\n- bráni ti v spánku, práci alebo bežnom živote\n- máš v rodine rakovinu prsníka a chceš to prebrať\n- si myslíš, že môžeš byť tehotná",
+      "red_flags": "Ak máš bolesť prsníkov spolu s niečím z nasledujúceho, rýchlo vyhľadaj radu lekára alebo pohotovostnej služby:\n\n- vysoká teplota alebo pocit horúčavy, chladu a triašky\n- prsník je červený, horúci alebo opuchnutý\n- tvrdá hrčka, ktorá sa nehýbe\n- výtok z bradavky, ktorý môže byť zamiešaný s krvou\n- zmena tvaru prsníka, jamkovitá koža, vyrážka na bradavke alebo bradavka vtiahnutá dovnútra"
     },
     "breastfeeding": {
       "title": "Dojčenie",
@@ -154,6 +217,23 @@
       "deep": null,
       "when_to_see_doctor": "- Ak je kŕmenie bolestivé alebo náročné, alebo sa obávaš, že bábätko nedostáva dosť, požiadaj včas o pomoc **pôrodnú asistentku alebo patronážnu sestru**: podpora môže naozaj pomôcť.\n- Ako budeš bábätko kŕmiť, je tvoje osobné rozhodnutie a podpora je tu pre teba, nech sa rozhodneš akokoľvek. Dôležité je, aby ste ty aj bábätko boli v poriadku.",
       "red_flags": null
+    },
+    "breastfeeding-challenges": {
+      "title": "Ťažkosti pri dojčení",
+      "aliases": [
+        "boľavé bradavky",
+        "popraskané bradavky",
+        "pritiahnutie k prsníku",
+        "napnuté prsia",
+        "nedostatok mlieka",
+        "problémy s dojčením",
+        "pomoc s dojčením"
+      ],
+      "glance": "Dojčenie je zručnosť, ktorú sa učíte spolu s bábätkom. Boľavé bradavky, plné prsia a obavy z množstva mlieka sú časté a pomoc je dostupná.",
+      "overview": "Dojčenie je prirodzené, ale spočiatku nie je vždy jednoduché. To, že sa trápiš, neznamená, že robíš niečo zle. Väčšinu počiatočných ťažkostí sa dá zlepšiť, často malými zmenami a trochou praktickej pomoci.\n\n**Boľavé alebo popraskané bradavky** najčastejšie spôsobuje poloha bábätka alebo to, ako sa prisáva na prsník. Znášať bolesť ju môže zhoršiť, preto sa oplatí požiadať o pomoc včas. Bolesť, ktorá pokračuje, alebo svrbenie a zmeny vzhľadu bradavky by sa mali skontrolovať.\n\n**Napnutie prsníkov** je stav, keď sú prsia veľmi plné, tvrdé a citlivé. Je časté v prvých dňoch, keď sa spúšťa mlieko, alebo keď sú kŕmenia vzdialenejšie. Zvyčajne ustúpi, keď sa množstvo mlieka prispôsobí tomu, čo bábätko potrebuje. Často sa odporúča časté kŕmenie a trocha ručného odstriekania, len toľko, aby sa uľavilo tlaku.\n\n**Obavy z množstva mlieka** sú veľmi časté. Kŕmenie vždy, keď bábätko chce, ponúkanie oboch prsníkov a veľa kontaktu koža na kožu pomáhajú telu vytvárať mlieko. Ak sa obávaš, že bábätko nedostáva dosť, porozprávaj sa s niekým, kto môže pozorovať kŕmenie. Znakmi, že všetko ide dobre, sú počuteľné prehĺtanie, pokojné bábätko po väčšine kŕmení, stály prírastok hmotnosti a veľa mokrých a zašpinených plienok po prvých pár dňoch.",
+      "deep": "**Prisatie.** Bolestivé kŕmenie alebo bábätko, ktoré je potom stále hladné, môže znamenať, že treba upraviť prisatie (spôsob, akým bábätko berie prsník). Vyškolená odborníčka ti môže ukázať polohy a držanie, ktoré vyhovujú vám obom.\n\n**Krátka uzdička jazyka.** Niekedy je pruh kože pod jazykom bábätka krátky a obmedzuje jeho pohyb, čo kŕmenie sťažuje. Zdravotník to môže skontrolovať a v prípade potreby vysvetliť, čo sa dá urobiť.\n\n**Ďalšie veci, o ktorých je dobré vedieť.** Zablokovaný mliečny kanálik môže spôsobiť citlivú hrčku a kvasinková infekcia, ako je kandidóza, môže spôsobiť bolesť bradavky alebo prsníka. Oboje sa oplatí nechať skontrolovať. Ak sa zablokovaný kanálik nezlepšuje, môže viesť k zápalu prsníka.\n\n**Kde nájsť pomoc.** Začni u pôrodnej asistentky alebo patronážnej sestry. V mnohých oblastiach sú dostupní poradcovia pre dojčenie, podporné skupiny matiek a telefonické linky. Pomôcť môže aj tvoj lekár. Túžba kombinovať spôsoby kŕmenia alebo prestať je tiež platným dôvodom požiadať o podporu. Rozhodnutia o kŕmení sú tvoje a dôležité je, aby ste boli v poriadku ty aj bábätko.",
+      "when_to_see_doctor": "- Choď k pôrodnej asistentke, patronážnej sestre alebo lekárovi, ak bolesť prsníka alebo bradavky neprechádza.\n- Vyhľadaj radu pri svrbení alebo pri zmenách vzhľadu bradavky či prsníka.\n- Vyhľadaj radu, ak si myslíš, že bábätko nedostáva dosť mlieka, napríklad ak má menej mokrých alebo zašpinených plienok, než sa čaká, alebo slabo priberá.\n- Ak je prsník horúci, opuchnutý a bolestivý s príznakmi ako pri chrípke, kontaktuj lekára, najmä ak sa nezlepšíš do 12 až 24 hodín.\n- Ťažkosti s kŕmením môžu byť emočne veľmi náročné. Povedz pôrodnej asistentke, patronážnej sestre alebo lekárovi, ak sa cítiš skleslo alebo zahltená.",
+      "red_flags": "- Ak bábätko pôsobí veľmi chorobne alebo sa ťažko budí, kontaktuj pohotovostnú službu alebo choď na urgentný príjem. Ak sa bábätko ťažko dýcha, zavolaj {{emergency}}."
     },
     "brown-discharge": {
       "title": "Hnedý výtok",
@@ -339,6 +419,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "contraception-after-birth": {
+      "title": "Antikoncepcia po pôrode",
+      "aliases": [
+        "antikoncepcia po pôrode",
+        "popôrodná antikoncepcia",
+        "antikoncepcia pri dojčení",
+        "ochrana po pôrode",
+        "laktačná amenorea",
+        "LAM"
+      ],
+      "glance": "Otehotnieť môžeš opäť približne tri týždne po pôrode, aj pri dojčení. Vhodných je veľa metód a lekár ti pomôže vybrať.",
+      "overview": "Plodnosť sa môže vrátiť skôr, než väčšina žien čaká. Otehotnieť môžeš približne od troch týždňov po pôrode, aj keď dojčíš a menštruácia sa ešte nevrátila, pretože ovuluješ pred prvou menštruáciou. Ak si ďalšie tehotenstvo ešte neželáš, od tohto času budeš potrebovať antikoncepciu.\n\nNa začiatok nemusíš čakať na popôrodnú prehliadku. Pôrodná asistentka zvyčajne prebere možnosti po pôrode a môžeš sa kedykoľvek porozprávať aj so svojím lekárom, patronážnou sestrou alebo na gynekológii. Zdravotnícke služby všeobecne odporúčajú ponechať aspoň rok do ďalšieho tehotenstva, pretože krátke odstupy môžu zvýšiť niektoré zdravotné riziká.\n\nKtoré metódy ti budú vyhovovať, závisí od času, od toho, či dojčíš, od tvojej zdravotnej anamnézy a od tvojich vlastných preferencií. Všetko nižšie je určené na rozhovor s lekárom. Nie je to osobná rada.",
+      "deep": "**Čo je bežne dostupné a kedy.** Zdravotnícke služby uvádzajú tieto časy:\n\n- **Hneď po pôrode, aj pri dojčení:** implantát, injekcia, tableta len s gestagénom a kondómy.\n- **Vnútromaternicové teliesko (IUD alebo IUS):** môže sa zaviesť do 48 hodín po pôrode. Ak nie, zvyčajne sa zavádza od približne štyroch týždňov.\n- **Metódy s estrogénom (kombinovaná tableta, vaginálny krúžok, náplasť):** zvyčajne sa zvažujú od približne troch týždňov, ak nedojčíš a lekár skontroloval tvoje riziko krvných zrazenín. Ak dojčíš, obvyklá rada je počkať aspoň šesť týždňov a najprv to prebrať.\n- **Pesar alebo klobúčik:** zvyčajne od približne šiestich týždňov. Ak si ho používala predtým, môže byť potrebné znova zmerať veľkosť.\n\n**Dojčenie ako antikoncepcia (LAM).** Metóda laktačnej amenorey sa spolieha na to, že dojčenie oddiali ovuláciu. Funguje len vtedy, keď má tvoje bábätko menej ako šesť mesiacov, menštruácia sa nevrátila (počíta sa aj slabé špinenie) a dojčíš veľmi často a pravidelne, pričom bábätko nedostáva nič okrem materského mlieka. Prestáva byť spoľahlivá, ak sú kŕmenia zriedkavejšie, vynechajú sa nočné kŕmenia, pridá sa cumlík, umelé mlieko alebo tuhá strava, alebo mlieko odsávaš namiesto dojčenia. Keď sa čokoľvek z toho zmení, je čas prejsť na inú metódu.\n\n**Ak sa niečo pokazí.** Ak si mala nechránený sex, je dostupná núdzová antikoncepcia. Lekárnik alebo lekár ti povie, čo ti po pôrode a pri dojčení vyhovuje.",
+      "when_to_see_doctor": "- Opýtaj sa pôrodnej asistentky, lekára, patronážnej sestry alebo na gynekológii na antikoncepciu včas, skôr než znova začneš mať sex, ak sa chceš vyhnúť tehotenstvu.\n- Spomeň to na popôrodnej prehliadke, ktorá zvyčajne antikoncepciu zahŕňa.\n- Porozprávaj sa s lekárom, ak máš v anamnéze krvné zrazeniny, vysoký krvný tlak alebo iné ochorenia, skôr než použiješ metódy s estrogénom.",
+      "red_flags": null
+    },
     "contraception-and-weight": {
       "title": "Antikoncepcia a hmotnosť",
       "aliases": [
@@ -387,6 +483,21 @@
       "deep": null,
       "when_to_see_doctor": "- Choď k všeobecnému lekárovi, ak sa ti menštruácia stane nepravidelnou, prestane alebo sa zmení spôsobom, ktorý pre teba nie je obvyklý: pretrvávajúce zmeny môžu niekedy poukazovať na niečo, čo stojí za preverenie.\n- Oplatí sa porozprávať aj vtedy, ak ťažkosti s menštruáciou ovplyvňujú tvoj každodenný život, aby si dostala podporu a nemusela ich len znášať.",
       "red_flags": null
+    },
+    "cystitis": {
+      "title": "Cystitída (zápal močového mechúra)",
+      "aliases": [
+        "cystitída",
+        "zápal močového mechúra",
+        "infekcia močových ciest",
+        "pálenie pri močení",
+        "močová infekcia"
+      ],
+      "glance": "Cystitída je častý zápal močového mechúra, pri ktorom bolí močenie. Často sa dá ľahko liečiť, ale niektoré situácie vyžadujú rýchlu návštevu lekára.",
+      "overview": "Cystitída je zápal močového mechúra, ktorý najčastejšie spôsobuje bakteriálna infekcia. Možno ju poznáš ako infekciu močových ciest. Je veľmi častá a neznamená, že si bola neopatrná alebo nečistá.\n\nBežnými znakmi sú bolesť alebo pálenie pri močení a potreba chodiť na toaletu častejšie alebo náhlejšie než zvyčajne, niekedy aj v noci. Moč môže byť zakalený, tmavší alebo silno zapáchať a môže sa v ňom objaviť krv. Môžeš mať aj tupú bolesť v dolnej časti brucha.\n\nMiernejšie prípady môžu ustúpiť za pár dní a kým čakáš, môže pomôcť dostatočne piť, aby bol moč svetlý. S menším počtom infekcií sa spájajú niektoré bežné návyky: utierať sa spredu dozadu, úplne vyprázdniť mechúr, nezadržiavať moč a vymočiť sa krátko po sexe. Pomôcť môže aj vyhýbať sa parfumovaným mydlám a výrobkom v intímnej oblasti. Niektorí ľudia skúšajú brusnice alebo podobné prípravky, ale dôkazy o ich účinku sú obmedzené.",
+      "deep": "Infekcia sa niekedy môže z močového mechúra šíriť do obličiek. Zápal obličiek je vážnejší a vyžaduje rýchlu lekársku pomoc, preto by si nikdy nemala podceniť horúčku, zimnicu alebo bolesť chrbta tesne pod rebrami.\n\nCystitída môže u niektorých ľudí vyzerať inak. U malých detí sa môže prejaviť horúčkou, podráždenosťou alebo zlým pitím. U starších ľudí alebo ľudí s močovým katétrom sa môže objaviť ako nový zmätok alebo zhoršená kontrola mechúra. Niektorí ľudia majú infekcie znova a znova a lekár môže hľadať spúšťače a prebrať s tebou, ako ich znížiť.",
+      "when_to_see_doctor": "Obráť sa na všeobecného lekára čo najskôr, alebo na lekárnika, ak je u vás táto služba dostupná, ak:\n\n- si myslíš, že máš cystitídu a si tehotná\n- si muž, dieťa alebo staršia osoba\n- máš cukrovku, oslabenú imunitu alebo močový katéter\n- vidíš v moči krv\n- máš bolesť v dolnej časti brucha alebo v chrbte\n- sa ti príznaky rýchlo zhoršujú alebo sa po pár dňoch nezlepšili\n- máš infekcie opakovane, napríklad dve do šiestich mesiacov\n\nV niektorých krajinách vie lekárnik posúdiť a pomôcť pri jednoduchej infekcii u dospelých netehotných žien. Opýtaj sa, čo je dostupné tam, kde žiješ.",
+      "red_flags": "- Vyhľadaj naliehavú lekársku pomoc, u lekára pohotovostnej služby alebo na urgentnom príjme, ak máš spolu s močovými príznakmi **vysokú teplotu, triašku alebo bolesť v chrbte či v boku**. Môžu to byť znaky zápalu obličiek.\n- Zavolaj **{{emergency}}** alebo choď na urgentný príjem, ak je ty alebo niekto, kto je s tebou, **zmätený, veľmi ospalý alebo má problém hovoriť**."
     },
     "economic-abuse": {
       "title": "Ekonomické násilie",
@@ -518,6 +629,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "fibroids": {
+      "title": "Myómy",
+      "aliases": [
+        "myómy",
+        "fibroidy",
+        "myómy maternice",
+        "nezhubné nádory maternice",
+        "leiomyóm"
+      ],
+      "glance": "Myómy sú časté nezhubné útvary v maternici alebo okolo nej. Mnoho žien nemá žiadne príznaky, niektoré majú silné alebo bolestivé menštruácie.",
+      "overview": "Myómy sú útvary zložené zo svaloviny, ktoré vznikajú v maternici alebo okolo nej. Sú veľmi časté, takmer vždy sú nezhubné a postihujú najmä ženy, ktoré ešte nemajú menopauzu. Môže ich byť jeden alebo niekoľko a od drobných po pomerne veľké.\n\nVeľa žien nikdy nezistí, že ich má. Keď príznaky spôsobujú, najčastejšie ide o silné alebo bolestivé menštruácie. Patrí k nim aj bolesť v dolnej časti brucha alebo chrbta, pocit plnosti alebo tlaku v panve, častejšie močenie, zápcha, nadúvanie a bolesť pri sexe.\n\nPresne nikto nevie, čo myómy spôsobuje. Pravdepodobnejšie sú, ak ich má blízka príbuzná, ak máš nadváhu, vysoký krvný tlak alebo cukrovku, alebo ak pochádzaš z černošskej alebo ázijskej populácie. Nie vždy vyžadujú liečbu.",
+      "deep": "Myómy môžu tlačiť na okolité orgány. Tlak na močový mechúr môže znamenať častejšiu alebo náhlu potrebu ísť na toaletu. Tlak na črevo môže spôsobiť zápchu alebo nepohodlie. Veľmi veľké myómy môžu zväčšiť vzhľad dolnej časti brucha.\n\nSilné menštruácie sa oplatí brať vážne, pretože dlhodobá strata veľkého množstva krvi môže viesť k anémii z nedostatku železa, ktorá prináša únavu a dýchavičnosť. Myómy sa niekedy nájdu aj náhodou pri ultrazvuku z iného dôvodu.\n\nLekár sa ťa opýta na príznaky a môže ti vyšetriť brucho a panvu. Ďalším krokom je zvyčajne ultrazvuk, ktorý ukáže, koľko myómov je, aké sú veľké a kde sa nachádzajú.\n\nLiečba závisí od tvojich príznakov, veľkosti a polohy myómov a od toho, či dúfaš v tehotenstvo. Ak nemáš žiadne príznaky, nemusíš potrebovať žiadnu. Lekár môže prebrať lieky proti bolesti, lieky alebo hormonálne metódy na zmiernenie krvácania, zákrok, ktorý preruší prívod krvi k myómom, aby sa zmenšili, a operáciu na odstránenie myómov alebo maternice. Niektoré spôsoby liečby môžu ovplyvniť plodnosť, preto pomôže, ak lekárovi povieš, aké máš plány s deťmi.",
+      "when_to_see_doctor": "Oplatí sa ísť k všeobecnému lekárovi alebo na gynekológiu, ak:\n\n- máš silné alebo bolestivé menštruácie, alebo iné príznaky, ktoré môžu byť od myómov\n- príznaky ovplyvňujú tvoj každodenný život, prácu alebo vzťahy\n- lieky proti bolesti nepomáhajú\n- sa často cítiš unavená alebo ti chýba dych, čo môže byť znak nízkeho železa\n- máš problém otehotnieť, alebo si tehotná a vieš, že máš myómy",
+      "red_flags": "- Vyhľadaj **naliehavú** lekársku pomoc: kontaktuj lekára alebo **pohotovostnú službu**, alebo zavolaj **{{emergency}}** či choď na urgentný príjem, ak je to vážne, ak **krvácaš tak silno, že ti každú hodinu niekoľko hodín za sebou presiakne vložka alebo viac**, alebo máš **náhlu silnú bolesť v panve**, alebo sa cítiš **na odpadnutie, máš závraty či ti chýba dych**."
+    },
     "first-period": {
       "title": "Prvá menštruácia",
       "aliases": [
@@ -532,6 +658,22 @@
       "overview": "Prvá menštruácia, niekedy nazývaná menarché, je chvíľa, keď sa menštruačný cyklus začne po prvý raz. Väčšina dievčat ju dostane okolo 12. roku, ale normálne je to kedykoľvek približne medzi 8. a 17. rokom. Často príde zhruba dva roky po tom, ako sa začnú vyvíjať prsníky.\n\nZvyčajne sa vopred objavia náznaky: rastú chĺpky v podpazuší a na ohanbí a v mesiacoch predtým sa môže objaviť trochu priezračného alebo bieleho výtoku. Keď vieš, že prídu, prvá menštruácia ťa nemusí až tak zaskočiť.\n\nNa začiatku býva menštruácia často nepravidelná: odstupy môžu byť dlhé aj krátke a telu môže trvať niekoľko mesiacov, dokonca aj pár rokov, kým sa ustáli pravidelnejší rytmus. Keď sa to stane, menštruácia zvyčajne prichádza približne každých 23 až 35 dní a trvá asi 2 až 7 dní. Nepravidelnosť na začiatku je normálna a nie je dôvodom na obavy.",
       "deep": null,
       "when_to_see_doctor": "- Choď k všeobecnému lekárovi, ak sa menštruácia **nezačala do 15 rokov** alebo do **13 rokov, ak sa neobjavili ani iné znaky puberty** (napríklad vývin prsníkov alebo ochlpenie). Ide len o kontrolu, či sa všetko vyvíja podľa očakávaní; zvyčajne je všetko v poriadku.",
+      "red_flags": null
+    },
+    "first-time-sex": {
+      "title": "Tvoj prvý sex",
+      "aliases": [
+        "prvý raz",
+        "strata panenstva",
+        "panenstvo",
+        "prvý sex",
+        "panenská blana",
+        "pripravená na sex"
+      ],
+      "glance": "Na prvý sex neexistuje správny čas ani správny spôsob. Má byť tvojou voľbou, chcený všetkými zúčastnenými a chránený.",
+      "overview": "Neexistuje vek ani chvíľa, kedy by si „mala“ mať prvý sex. Jediný dobrý dôvod je, že to chceš ty a chce to aj druhý človek. Byť nervózna je normálne. Ak sa cítiš pod tlakom, neistá alebo v strese, je úplne v poriadku spomaliť alebo počkať. Mnohí ľudia čakajú a je to úplne zdravá voľba.\n\nSúhlas je dôležitý od začiatku až do konca. Znamená, že všetci slobodne súhlasia, bez nátlaku. Jedno áno neznamená áno na všetko a svoj názor môžeš zmeniť kedykoľvek, aj keď sa už niečo začalo. Nikto nikomu nedlhuje sex, nech sa predtým stalo čokoľvek a nech je ich vzťah akýkoľvek. Hranica veku, od ktorého je sex povolený, je v každej krajine iná, takže sa oplatí poznať zákon tam, kde žiješ.\n\nPár vecí sa oplatí vedieť vopred. Prvý raz sa môže zdať trochu nepohodlný alebo nepríjemný, ale nemal by byť veľmi bolestivý. Niektoré ženy pri prvom sexe trochu krvácajú a mnohé nie; obe možnosti sú normálne a tenký kožný záhyb pri vstupe do pošvy (panenská blana) sa môže natiahnuť rôznymi spôsobmi, aj pri športe alebo tampónoch. Nie je to „dôkaz“ ničoho. Silná alebo opakujúca sa bolesť je dôvod porozprávať sa s lekárom.\n\nOtehotnieť aj chytiť pohlavne prenosnú infekciu môžeš už pri prvom sexe, rovnako ako inokedy. Kondómy pomáhajú chrániť pred oboma. Ak kondóm skĺzol alebo sa sex odohral bez ochrany, núdzová antikoncepcia môže pomôcť predísť tehotenstvu, ak sa použije dosť skoro, a dobrý nápad je aj vyšetrenie na pohlavne prenosné infekcie.",
+      "deep": "Pred prvým sexom môže pomôcť zamyslieť sa nad pár otázkami. Chcem to, alebo to robím pre tlak partnera, kamarátov či toho, čo vidím na internete? Cítim, že vieš povedať stop? Rozprávali sme sa o ochrane? Antikoncepcia a kondómy sú na mnohých miestach bezplatné a dôverné v poradniach sexuálneho zdravia, aj pre mladých ľudí.\n\nAk sa stalo čokoľvek, čo si nechcela, alebo si si nie istá, nie je to tvoja chyba. Podpora je dostupná, kedykoľvek budeš na to pripravená, a nemusíš sa rozhodovať hneď.",
+      "when_to_see_doctor": "- Choď k lekárovi alebo do poradne sexuálneho zdravia, ak je sex bolestivý, alebo ak bolesť nepoľavuje s časom, uvoľnením a pomalším tempom.\n- Vyhľadaj radu, ak si mala sex bez ochrany alebo kondóm zlyhal: núdzová antikoncepcia pôsobí najlepšie, čím skôr sa použije, a môže sa odporučiť vyšetrenie na pohlavne prenosné infekcie.\n- Porozprávaj sa s niekým, komu dôveruješ, so svojím lekárom alebo s miestnou službou podpory, ak si sa cítila pod nátlakom alebo ak sa stalo čokoľvek bez tvojho súhlasu.",
       "red_flags": null
     },
     "folic-acid": {
@@ -649,6 +791,22 @@
       "when_to_see_doctor": "- Ak ti povedia, že si nosičkou streptokoka skupiny B, teraz alebo v niektorom z predchádzajúcich tehotenstiev, **daj to vedieť svojej pôrodnej asistentke alebo pôrodníckemu tímu**, aby sa dali naplánovať antibiotiká počas pôrodu. Je to jednoduchý krok, ktorý naozaj pomáha.",
       "red_flags": null
     },
+    "healthy-relationships": {
+      "title": "Zdravé vzťahy",
+      "aliases": [
+        "zdravý vzťah",
+        "nezdravý vzťah",
+        "varovné signály vo vzťahu",
+        "žiarlivosť",
+        "kontrolujúci partner",
+        "toxický vzťah"
+      ],
+      "glance": "V zdravom vzťahu sa cítiš v bezpečí, rešpektovaná a slobodná byť sama sebou. Strach, kontrola a izolácia sú varovné signály.",
+      "overview": "Zdravý vzťah, či už romantický, sexuálny alebo priateľský, je založený na otvorenej komunikácii, úprimnosti, dôvere, rovnosti a rešpekte. Môžete si užívať čas spolu aj osobitne. Veľké rozhodnutia sa robia spoločne a každý z vás má rovnaké slovo. Môžete sa nezhodnúť a dokonca sa aj pohádať bez strachu a bez toho, aby ťa niekto ponižoval.\n\nJe tiež normálne, že vzťahy majú vzostupy a pády. Dôležité je, ako sa k tebe správajú a ako sa cítiš: väčšinou v bezpečí, cenená a slobodná povedať nie, mať vlastných priateľov a záľuby a byť sama sebou.\n\nNiektoré správanie sú varovné signály. Patrí k nim partner, ktorý je veľmi žiarlivý alebo neustále kontroluje, kde si, číta ti správy alebo sleduje tvoj telefón; ktorý ťa ponižuje alebo ťa obviňuje zo svojho správania; ktorý sa ťa snaží odtrhnúť od priateľov a rodiny; ktorý kontroluje tvoje peniaze, oblečenie alebo rozhodnutia; ktorý ťa núti do sexu; alebo ktorý ti vyhráža alebo ti ubližuje. Ďalším znakom je strach z partnera alebo zmena tvojho správania, aby si sa vyhla jeho reakcii.\n\nTieto vzorce sa môžu budovať pomaly a miešať sa s láskavosťou a ospravedlnením, takže sa zvnútra ťažko vidia. Žiadna forma zneužívania nie je prijateľná, bez ohľadu na tvoje pohlavie, sexualitu či vek, a nikdy nie je tvojou vinou.",
+      "deep": "Ak v niečom z toho spoznávaš seba, nemusíš si byť istá ani mať „dôkaz“, aby si sa ozvala. Môžeš sa porozprávať s priateľkou, dôveryhodným dospelým, lekárom alebo sestrou, alebo s miestnou službou podpory, vlastným tempom. Podpora existuje pre ľudí každého pohlavia a sexuality a pre ľudí, ktorí sa obávajú o svoje vlastné správanie a chcú sa zmeniť.",
+      "when_to_see_doctor": "- Porozprávaj sa dôverne so svojím lekárom alebo sestrou, ak vzťah ovplyvňuje tvoje zdravie, spánok, náladu alebo bezpečie, alebo ak ti niekto ublížil. Môžu ošetriť zranenia a prepojiť ťa so špecializovanou podporou.\n- Miestna služba podpory alebo linka pomoci ti môže pomôcť všetko si premyslieť bez akéhokoľvek tlaku niečo rozhodnúť.",
+      "red_flags": "- Ak si ty alebo niekto iný v bezprostrednom nebezpečenstve, zavolaj na **{{emergency}}**.\n- Vyhrážky, že ti ublížia alebo ťa zabijú, škrtenie alebo dusenie, prenasledovanie alebo strach o svoje deti sú znaky vážneho rizika. Vyhľadaj pomoc naliehavo a prečítaj si viac v časti „Kde hľadať pomoc“."
+    },
     "heartburn-in-pregnancy": {
       "title": "Pálenie záhy a zlé trávenie v tehotenstve",
       "aliases": [
@@ -682,6 +840,37 @@
       "when_to_see_doctor": "Choď k všeobecnému lekárovi, ak:\n\n- silná menštruácia ovplyvňuje tvoj každodenný život\n- silno krvácaš mnoho hodín alebo tvoja menštruácia trvá dlho\n- máš aj silnú menštruačnú bolesť alebo bolesť pri sexe, močení či stolici\n- krvácaš medzi menštruáciami alebo po sexe\n- často sa cítiš unavená alebo zadýchaná (môže to byť znak nedostatku železa)\n\nVšeobecný lekár môže hľadať príčinu a prebrať s tebou, čo by mohlo pomôcť.",
       "red_flags": "- Vyhľadaj **urgentnú** lekársku pomoc (kontaktuj lekára alebo **lekársku pohotovosť**, alebo ak je to vážne, zavolaj **{{emergency}}** / choď na urgentný príjem), ak **krvácaš tak silno, že niekoľko hodín po sebe každú hodinu presiakneš vložku alebo viac**, alebo sa cítiš **na odpadnutie, máš závrat alebo si zadýchaná**. Môžu to byť znaky, že strácaš priveľa krvi."
     },
+    "hpv": {
+      "title": "HPV (ľudský papilomavírus)",
+      "aliases": [
+        "HPV",
+        "ľudský papilomavírus",
+        "genitálne bradavice",
+        "očkovanie proti HPV",
+        "prevencia rakoviny krčka maternice"
+      ],
+      "glance": "HPV je veľmi častý vírus, ktorý zvyčajne zmizne sám. Niektoré typy spôsobujú bradavice alebo zriedkavo rakovinu krčka maternice; chráni ťa očkovanie a skríning.",
+      "overview": "Ľudský papilomavírus (HPV) je veľmi častá skupina vírusov s viac ako 100 typmi. Šíri sa kontaktom kože s kožou v oblasti genitálií, vrátane vaginálneho, análneho a orálneho sexu a zdieľania erotických pomôcok. Prienik nie je potrebný a s HPV sa v živote stretne väčšina sexuálne aktívnych ľudí. Zvyčajne nespôsobuje žiadne príznaky, takže ľudia len zriedka vedia, že ho majú, a vo väčšine prípadov ho telo odstráni približne do dvoch rokov.\n\nNiektoré typy spôsobujú genitálne bradavice, čo sú nebolestivé hrbolčeky alebo výrastky v okolí genitálií alebo konečníka. Iné „vysokorizikové“ typy môžu v priebehu mnohých rokov spôsobiť zmeny buniek, ktoré sa môžu zmeniť na rakovinu, ak sa neodhalia. Takmer všetky rakoviny krčka maternice spôsobuje HPV a súvisí aj s niektorými rakovinami vulvy, pošvy, konečníka, penisu, úst a hrdla. Preto sa infekcia berie vážne, hoci rakovina je zriedkavá a vyvíja sa pomaly.\n\nMáš dve silné ochrany. Očkovanie proti HPV chráni pred typmi, ktoré stoja za väčšinou genitálnych bradavíc a rakovín krčka maternice, a v mnohých krajinách sa ponúka mladým tínedžerom, pre niektoré staršie skupiny aj dodatočne. A skríning krčka maternice vyšetruje vysokorizikové HPV a zmeny buniek, aby sa každý problém dal liečiť včas. Aj očkované ženy potrebujú skríning, pretože vakcína nepokrýva všetky typy.",
+      "deep": "Na HPV neexistuje krvný test. Odhalí sa pri skríningu krčka maternice, ktorý sa ponúka ľuďom s krčkom maternice od veku 20 rokov alebo až od polovice 20-tych rokov, podľa toho, kde žiješ. Kondómy znižujú šancu nákazy HPV, ale nepokrývajú všetku kožu, takže úplne nechránia. Pomáha aj nefajčiť, pretože fajčenie oslabuje schopnosť imunitného systému vírus odstrániť. Zistenie HPV nie je znakom nevery: vírus môže v tele mlčať roky.",
+      "when_to_see_doctor": "- Využi pozvánky na skríning krčka maternice a ak si nie si istá, či ti už nastal čas, spýtaj sa lekára.\n- Spýtaj sa lekára alebo školskej zdravotnej služby na očkovanie proti HPV, ak si ho nemala a nevieš, či naň máš nárok.\n- Choď do poradne sexuálneho zdravia alebo k lekárovi, ak si všimneš hrbolčeky alebo výrastky v okolí genitálií alebo konečníka.\n- Choď k lekárovi, ak máš krvácanie medzi menštruáciami, po sexe alebo po menopauze, alebo nezvyčajný výtok.",
+      "red_flags": null
+    },
+    "iron-deficiency-anaemia": {
+      "title": "Anémia z nedostatku železa",
+      "aliases": [
+        "anémia z nedostatku železa",
+        "chudokrvnosť",
+        "málokrvnosť",
+        "nízke železo",
+        "únava",
+        "nedostatok železa"
+      ],
+      "glance": "Anémia z nedostatku železa znamená, že tvoja krv nemá dosť železa na dobrý prenos kyslíka. Častou príčinou sú silné menštruácie a tehotenstvo.",
+      "overview": "Telo využíva železo na tvorbu hemoglobínu, časti červených krviniek, ktorá prenáša kyslík po tele. Ak nemáš dosť železa, môže vzniknúť anémia (nízky počet červených krviniek). Je to najčastejší typ anémie.\n\nNajčastejšími znakmi sú únava, nedostatok energie, dýchavičnosť, búšenie alebo trepotanie srdca, bolesti hlavy a bledšia pokožka než zvyčajne. Menej často sa môže objaviť boľavý jazyk, vypadávanie vlasov, lámavé alebo lyžicovité nechty, alebo chuť jesť veci, ktoré nie sú jedlo, ako ľad alebo zem. Príznaky sa často objavujú pomaly, a tak ich ľahko pripíšeš rušnému životu.\n\nDvoma z najčastejších príčin u žien sú silné menštruácie a tehotenstvo, keď telo potrebuje viac železa. Môže ju spôsobiť aj krvácanie niekde v tráviacom trakte, napríklad pri niektorých liekoch proti bolesti alebo pri žalúdočných vredoch, a aj preto sa oplatí nájsť príčinu, a nehádať.",
+      "deep": "Lekár sa ťa zvyčajne opýta na menštruáciu, stravu a zdravotnú anamnézu a dá urobiť krvný test, ktorý sa volá krvný obraz a kontroluje červené krvinky. Ak príčina nie je jasná, môže skontrolovať skrytú krv vo vzorke stolice alebo ťa poslať k špecialistovi. Ak za tým stoja silné menštruácie, pomôcť môže ich liečba, preto spomeň, aké silné sú tie tvoje.\n\nNeliečená anémia môže zaťažovať srdce a v tehotenstve môže zvýšiť riziká okolo pôrodu, preto sa oplatí dať sa vyšetriť.",
+      "when_to_see_doctor": "Dohodni si termín u všeobecného lekára, nie je to naliehavé, ak sa často cítiš unavená, bez dychu alebo bledá, najmä ak máš silné menštruácie alebo si tehotná, či plánuješ tehotenstvo. Prosím, nezačínaj užívať prípravky so železom na vlastnú päsť pred vyšetrením, lebo lekár môže zistiť, čo je skutočnou príčinou tvojich ťažkostí.",
+      "red_flags": "- Vyhľadaj naliehavú lekársku pomoc, u lekára pohotovostnej služby alebo na urgentnom príjme, ak máš **bolesť na hrudi, odpadávaš alebo máš silnú dýchavičnosť**. Zavolaj **{{emergency}}**, ak je to vážne."
+    },
     "lh": {
       "title": "Luteinizačný hormón (LH)",
       "aliases": [
@@ -714,6 +903,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lochia": {
+      "title": "Krvácanie po pôrode (lochie)",
+      "aliases": [
+        "lochie",
+        "popôrodné krvácanie",
+        "krvácanie po pôrode",
+        "výtok po pôrode",
+        "šestonedelie krvácanie"
+      ],
+      "glance": "Lochie sú krvácanie a výtok po pôrode. Počas niekoľkých týždňov sa postupne zmierňujú, ale silné krvácanie, horúčka alebo zlý zápach vyžadujú vyšetrenie.",
+      "overview": "Po pôrode telo odstraňuje sliznicu maternice a miesto, kde bola pripojená placenta. Vychádza to ako krvácanie a výtok z pošvy, ktoré sa nazývajú **lochie**. Prebieha to po vaginálnom pôrode aj po cisárskom reze.\n\nSpočiatku je zvyčajne silné a jasnočervené a môžu odchádzať malé zrazeniny. V nasledujúcich dňoch a týždňoch býva slabšie a mení farbu, od ružovej alebo hnedej po krémový či žltkastý výtok. Zvyčajne prestane približne do šiestich až ôsmich týždňov, hoci môže trvať o niečo dlhšie. Často prichádza a odchádza, nezmenšuje sa v priamej línii.\n\nViac krvácania si môžeš všimnúť, keď si bola aktívnejšia, alebo pri dojčení, pretože dojčenie spôsobuje sťahovanie maternice. Toto sťahovanie môže pripomínať kŕče ako pri menštruácii, niekedy sa nazývajú dolorky. Počas tohto obdobia sa zvyčajne používajú vložky.",
+      "deep": null,
+      "when_to_see_doctor": "Kontaktuj pôrodnú asistentku, patronážnu sestru alebo lekára, ak máš krvácanie a niečo z tohto:\n\n- teplotu nad 38 °C\n- lochie s nezvyčajným alebo nepríjemným zápachom\n- bolesť brucha, ktorá sa zhoršuje\n- krvácanie, ktoré sa zosilňuje alebo neustupuje\n- krvné zrazeniny, najmä veľké\n- bolesť, ktorá narastá medzi pošvou a zadkom\n\nMôžu to byť znaky infekcie alebo toho, že sa maternica nehojí, ako by mala, a pri včasnom zachytení sú zvyčajne liečiteľné. Ak sa krvácanie silno vráti po tom, čo takmer ustalo, oplatí sa tiež zavolať.",
+      "red_flags": "- Ak je krvácanie náhle veľmi silné, alebo sa cítiš na odpadnutie, máš závraty či ti srdce búši: zavolaj {{emergency}} alebo choď hneď na urgentný príjem. Môže ísť o popôrodné krvácanie (silné krvácanie po pôrode) a vyžaduje naliehavú starostlivosť."
+    },
     "luteal-phase": {
       "title": "Luteálna fáza",
       "aliases": [
@@ -728,6 +932,21 @@
       "deep": "Dĺžka luteálnej fázy býva o niečo stálejšia ako dĺžka prvej polovice cyklu, často trvá približne dva týždne, hoci od ženy k žene sa normálne líši. Keďže jej koniec súvisí s poklesom progesterónu, príchod menštruácie je vlastne viditeľným znakom, že hladiny hormónov klesli. Sledovanie toho, ako sa počas luteálnej fázy cítiš, ti môže pomôcť rozlíšiť, čo je pre teba známy vzorec a čo je nové alebo stojí za rozhovor so zdravotníkom.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mastitis": {
+      "title": "Zápal prsníka (mastitída)",
+      "aliases": [
+        "zápal prsníka",
+        "infekcia prsníka",
+        "boľavý horúci prsník",
+        "zablokovaný mliečny kanálik",
+        "infekcia pri dojčení"
+      ],
+      "glance": "Mastitída je opuchnutý, horúci a bolestivý prsník, najčastejšie pri dojčení. Mnohé prípady ustúpia kŕmením a odpočinkom, niektoré však potrebujú antibiotiká.",
+      "overview": "Mastitída znamená zápal prsníka a niekedy aj infekciu. Je najčastejšia u dojčiacich žien, často keď sa mlieko hromadí v časti prsníka, napríklad pre zablokovaný mliečny kanálik alebo keď bábätko prsník dobre nevyprázdňuje. Môže sa objaviť aj vtedy, keď nedojčíš.\n\nZvyčajne postihuje jeden prsník a môže sa objaviť rýchlo. Môžeš si všimnúť horúce, citlivé, opuchnuté miesto, tvrdú oblasť v tvare klina, pálivú bolesť alebo začervenanie (ktoré môže byť na tmavšej koži ťažšie vidieť). Niektoré ženy sa cítia ako pri chrípke, s boľavým telom, zimnicou, horúčkou a únavou.\n\nBežne sa odporúčajú jemné opatrenia: pokračovať v kŕmení alebo odsávaní, aby sa prsník vyprázdnil, skontrolovať polohu a prisatie bábätka, odpočívať, nosiť pohodlnú podprsenku a medzi kŕmeniami používať studený obklad. Náhle prerušenie dojčenia ju môže zhoršiť. Silná masáž alebo silný tlak na prsník nepomáha. Lekárnik alebo lekár ti môže poradiť lieky proti bolesti, ktoré ti vyhovujú počas dojčenia.",
+      "deep": "Ak sa mastitída nezlepšuje alebo sa nelieči, môže niekedy viesť k abscesu prsníka, zhromaždeniu hnisu, ktoré môže vyžadovať drenáž. Dojčiť sa zvyčajne môže pokračovať aj počas liečby. Keď sú potrebné antibiotiká, lekár môže vybrať také, ktoré sú vhodné pri dojčení.\n\nAk sa mastitída stále vracia, môže to súvisieť s polohou bábätka alebo s tým, ako sa prisáva na prsník. Pôrodná asistentka, patronážna sestra alebo poradkyňa pre dojčenie môže pozorovať kŕmenie a pomôcť.",
+      "when_to_see_doctor": "- Choď k lekárovi, ak sa tvoje príznaky nezlepšili po 12 až 24 hodinách starostlivosti o seba, alebo ak sa kedykoľvek cítiš horšie.\n- Choď k nemu, ak sa príznaky nezlepšia približne 48 hodín po začatí antibiotík.\n- Choď k nemu, ak máš príznaky mastitídy a nedojčíš.\n- Požiadaj o pomoc pôrodnú asistentku, patronážnu sestru alebo poradkyňu pre dojčenie, ak sa to stále vracia.",
+      "red_flags": "- Ak sa cítiš vážne choro, vyhľadaj naliehavú pomoc u lekára pohotovostnej služby alebo na urgentnom príjme. Ak máš silný pocit na odpadnutie alebo máš problém s dýchaním, zavolaj {{emergency}}."
     },
     "menopause": {
       "title": "Menopauza",
@@ -794,6 +1013,23 @@
       "when_to_see_doctor": "- Kontaktuj všeobecného lekára, pôrodnú asistentku alebo ambulanciu pre včasné tehotenstvo (alebo lekársku pohotovosť), ak máš **krvácanie z pošvy alebo špinenie v tehotenstve**, aj keď je slabé a bolesť je malá alebo žiadna, aby sa to dalo skontrolovať.\n- Opýtaj sa na najbližšiu **ambulanciu pre včasné tehotenstvo**, ktorá je určená presne na takéto situácie.",
       "red_flags": "- Zavolaj **{{emergency}} alebo choď na urgentný príjem**, ak máš v tehotenstve **silnú bolesť brucha, bolesť v špičke ramena, silné krvácanie alebo sa cítiš na odpadnutie či veľmi zle**. Môžu to byť znaky vážneho problému, napríklad mimomaternicového tehotenstva, ktorý si vyžaduje neodkladnú starostlivosť."
     },
+    "missed-periods": {
+      "title": "Zmeškaná alebo oneskorená menštruácia",
+      "aliases": [
+        "zmeškaná menštruácia",
+        "oneskorená menštruácia",
+        "menštruácia neprišla",
+        "žiadna menštruácia",
+        "chýbajúca menštruácia",
+        "amenorea",
+        "menštruácia sa zastavila"
+      ],
+      "glance": "Oneskorená alebo zmeškaná menštruácia má veľa možných príčin, od tehotenstva a stresu až po hormóny. Často je neškodná, ale ak sa opakuje, oplatí sa to overiť.",
+      "overview": "Cykly nechodia ako hodinky. Menštruácia môže prísť o pár dní skôr alebo neskôr a je to normálne. Zmeškaná menštruácia je taká, ktorá neprišla, keď si ju čakala, a dôvodov je veľa.\n\nNajčastejším je tehotenstvo, takže ak si mala sex, rozumným prvým krokom je tehotenský test. Ďalšie časté dôvody zahŕňajú stres, výrazné schudnutie alebo pribratie, veľmi intenzívne cvičenie a dojčenie. Hormonálna antikoncepcia, ako tabletky, injekcia alebo hormonálna vložka, môže tiež spôsobiť slabšiu, nepravidelnú menštruáciu alebo jej úplné vymiznutie.\n\nStavy súvisiace s hormónmi, ako PCOS (syndróm polycystických ovárií), môžu spôsobiť zriedkavú alebo chýbajúcu menštruáciu. Okolo štyridsiatich piatich rokov a neskôr môže byť menštruácia nepravidelná, keď vstupuješ do perimenopauzy, rokov pred menopauzou.",
+      "deep": null,
+      "when_to_see_doctor": "Porozprávaj sa so svojím všeobecným lekárom alebo lekárom, ak:\n\n- si zmeškala tri menštruácie za sebou\n- nemala si prvú menštruáciu do približne 15 rokov\n- si zmeškala menštruáciu a tehotenský test je negatívny\n- tvoja menštruácia sa stala nepravidelnou a nie je jasné prečo\n- si všimla aj únavu, zmeny hmotnosti, nadmerné ochlpenie na tvári alebo zmeny na koži\n\nLekár môže hľadať príčinu a prebrať s tebou možnosti. Zmeškané menštruácie sú časté a často sa dajú ľahko vysvetliť, takže sa nemusíš báť spýtať.",
+      "red_flags": "- Ak môžeš byť tehotná a máš **silnú bolesť brucha na jednej strane, bolesť na vrchole ramena alebo silné krvácanie**, vyhľadaj naliehavú pomoc na urgentnom príjme alebo zavolaj na **{{emergency}}**. Môžu to byť znaky tehotenstva mimo maternice."
+    },
     "morning-sickness": {
       "title": "Ranná nevoľnosť",
       "aliases": [
@@ -810,6 +1046,21 @@
       "deep": null,
       "when_to_see_doctor": "Kontaktuj pôrodnú asistentku, všeobecného lekára alebo lekársku pohotovosť, ak:\n\n- 24 hodín v sebe neudržíš žiadne jedlo ani pitie\n- máš veľmi tmavý moč alebo nemočíš viac ako 8 hodín\n- sa cítiš veľmi slabá, máš závrat alebo sa ti chce odpadnúť, keď sa postavíš\n- ťa bolí brucho, máš vysokú teplotu alebo vraciaš krv\n- chudneš",
       "red_flags": "- Ak v sebe neudržíš tekutiny a máš veľmi tmavý moč alebo nemočíš vôbec, môže to znamenať, že sa dehydratuješ (závažná tehotenská nevoľnosť): **kontaktuj pôrodnú asistentku, všeobecného lekára alebo lekársku pohotovosť ešte v ten istý deň**, pretože možno budeš potrebovať liečbu, aby sa stav nezhoršil."
+    },
+    "ovarian-cysts": {
+      "title": "Cysty na vaječníkoch",
+      "aliases": [
+        "cysta na vaječníku",
+        "cysty vaječníkov",
+        "ovariálna cysta",
+        "funkčná cysta",
+        "folikulová cysta"
+      ],
+      "glance": "Cysty na vaječníkoch sú vačky naplnené tekutinou na vaječníku alebo v ňom. Väčšina je neškodná a sama zmizne, ale náhla silná bolesť vyžaduje naliehavú pomoc.",
+      "overview": "Cysta na vaječníku je vačok naplnený tekutinou, ktorý vzniká na vaječníku alebo vo vnútri neho. Sú veľmi časté a väčšina žien s cystou o nej nikdy nevie.\n\nNajčastejším typom je funkčná cysta. Vzniká ako bežná súčasť menštruačného cyklu, napríklad keď sa malý vačok, ktorý drží vajíčko, neotvorí tak, ako by mal. Zvyčajne je neškodná a krátkodobá a často zmizne do niekoľkých mesiacov. Menej časté cysty vznikajú z iných dôvodov, napríklad pri endometrióze. Veľmi malý počet je zhubných, čo je pravdepodobnejšie po menopauze.\n\nKeď cysty príznaky spôsobujú, môže ísť o tupú bolesť alebo tlak v dolnej časti brucha na jednej strane, nadúvanie alebo rýchly pocit plnosti, bolesť pri sexe, častejšie močenie alebo zmeny menštruácie. Cysta zvyčajne neovplyvňuje plodnosť.",
+      "deep": "Cysty sa často nájdu náhodou, pri ultrazvuku z iného dôvodu. Ak ju lekár podozrieva, zvyčajným spôsobom, ako posúdiť jej veľkosť a vzhľad, je ultrazvuk.\n\nČo bude nasledovať, závisí od cysty, tvojich príznakov a od toho, či už si prešla menopauzou. Plán je často len počkať a ultrazvuk zopakovať po niekoľkých mesiacoch, pretože mnoho cýst sa samo zmenší. Po menopauze môže lekár navrhnúť ultrazvuky a krvné testy počas dlhšieho obdobia. Operácia môže byť potrebná, ak je cysta veľká, spôsobuje príznaky alebo vyzerá nezvyčajne, a chirurgovia sa snažia pokiaľ možno chrániť plodnosť.\n\nNa čo si treba dať pozor, je bolesť, ktorá príde náhle. Cysta môže prasknúť, čo spôsobí náhlu ostrú bolesť a niekedy krvácanie dovnútra. Cysta môže byť aj dosť ťažká na to, aby vaječník skrútila, čím sa preruší jeho prívod krvi, čo spôsobí silnú bolesť, často s nevoľnosťou alebo vracaním. Oba stavy vyžadujú rýchlu lekársku pomoc.",
+      "when_to_see_doctor": "Oplatí sa ísť k všeobecnému lekárovi alebo na gynekológiu, ak:\n\n- máš pretrvávajúcu bolesť v panve alebo v dolnej časti brucha, nadúvanie alebo pocit plnosti\n- sa ti menštruácia mení spôsobom, ktorý je pre teba nový\n- je nová bolesť pri sexe alebo pri vyprázdňovaní\n- ti povedali, že máš cystu, a príznaky sa zhoršujú\n\nPožiadaj o naliehavý termín alebo vyhľadaj pohotovostnú službu, ak máš **náhlu silnú bolesť v panve**, alebo bolesť brucha s nevoľnosťou či vracaním.",
+      "red_flags": "- Vyhľadaj **naliehavú** lekársku pomoc: zavolaj **{{emergency}}** alebo choď na urgentný príjem, ak máš **náhlu silnú bolesť brucha alebo panvy**, **bolesť s horúčkou alebo vracaním**, alebo sa cítiš **na odpadnutie, máš závraty, slabosť či rýchlo dýchaš**. Môžu to byť znaky prasknutej alebo skrútenej cysty."
     },
     "ovulation": {
       "title": "Ovulácia",
@@ -876,6 +1127,23 @@
       "when_to_see_doctor": "Oplatí sa ísť k všeobecnému lekárovi, ak si všimneš veci, ktoré zodpovedajú opisu vyššie, najmä ak ovplyvňujú, ako sa zo dňa na deň cítiš:\n\n- menštruácia je nepravidelná, veľmi zriedkavá alebo prestala\n- výrazne viac chĺpkov na tvári alebo tele, pretrvávajúce akné alebo rednutie vlasov na hlave\n- ťažkosti s otehotnením po istom čase snaženia\n- priberanie, ktoré sa ťažko zhadzuje, spolu s inými príznakmi\n\nVšeobecný lekár môže zistiť, čo sa deje, potvrdiť, či ide o PCOS alebo niečo iné, a prebrať s tebou plán, ktorý ti bude vyhovovať. PCOS sa spája aj so skleslou náladou a úzkosťou: ak ťa trápi, ako sa cítiš, povedz to všeobecnému lekárovi tiež; aj to patrí do celkového obrazu a podpora je dostupná.",
       "red_flags": null
     },
+    "pelvic-floor": {
+      "title": "Panvové dno",
+      "aliases": [
+        "svaly panvového dna",
+        "cviky na panvové dno",
+        "kegelove cviky",
+        "únik moču",
+        "stresová inkontinencia",
+        "unikanie moču pri kašli",
+        "slabé panvové dno"
+      ],
+      "glance": "Panvové dno je závesný pás svalov, ktorý podopiera močový mechúr, črevo a maternicu. Cviky ho dokážu posilniť a úniky moču sú časté a liečiteľné.",
+      "overview": "Tvoje **panvové dno** je skupina svalov, ktorá sa rozprestiera ako hojdacia sieť od lonovej kosti vpredu po spodinu chrbtice vzadu. Podopiera močový mechúr, maternicu a črevo a pomáha ti ovládať, kedy močíš, vyprázdňuješ stolicu a púšťaš vetry. Zohráva úlohu aj pri sexe.\n\nAko každé svaly, aj panvové dno môže oslabnúť. Zaťažiť ho môže tehotenstvo, vaginálny pôrod, nadváha, dlhodobý kašeľ, zápcha a namáhanie a starnutie. Častým znakom je únik trochu moču pri kašli, kýchaní, smiechu alebo cvičení, čo sa nazýva **stresová inkontinencia**. Ďalším je náhle silné nutkanie na moč, ktoré sa ťažko zadržiava. Ani jedno nie je niečo, s čím sa musíš jednoducho zmieriť.\n\nCviky na panvové dno sa všeobecne odporúčajú každému, nielen po pôrode. Svaly nájdeš tak, že si predstavíš, že sa snažíš zadržať vetry alebo zastaviť prúd moču, a ucítiš jemné stiahnutie a zdvihnutie vo vnútri. Skús krátke, rýchle stiahnutia a pomalšie, dlhšie výdrže, medzi každým úplne uvoľni, dýchaj normálne a postupne pridávaj. Zvyčajne treba cvičiť pravidelne niekoľko mesiacov, kým si všimneš zmenu.",
+      "deep": "**Ďalšie veci, ktoré pomáhajú.** Úniky môže zmierniť výber cvičenia s menším nárazom, ako je pilates, zapojenie panvového dna pred zdvihnutím niečoho ťažkého, včasná liečba zápchy namiesto namáhania, pravidelný príjem tekutín a obmedzenie kofeínu a alkoholu. Pomáha aj nefajčiť, pretože pretrvávajúci kašeľ svaly namáha.\n\n**Fyzioterapeuti so zameraním na zdravie panvy.** Ak nevnímaš, že svaly pracujú, nie si si istá, či cviky robíš správne, alebo sa nezlepšuješ, fyzioterapeut so špecializáciou na panvové dno ťa môže vyšetriť a prispôsobiť program. Odporúčanie ti môže dať všeobecný lekár.\n\n**Po pôrode.** Jemné cviky na panvové dno a hlboké brušné svaly sa môžu začať skoro počas zotavovania a o pomoc môžeš požiadať pri popôrodnej kontrole. Únik moču po pôrode je častý, ale ak pretrváva, oplatí sa nechať si ho vyšetriť.",
+      "when_to_see_doctor": "- Choď k svojmu všeobecnému lekárovi, ak ti uniká moč, nech je to akýkoľvek typ. Zdravotník môže nájsť príčinu a navrhnúť možnosti, vrátane fyzioterapie.\n- Choď k všeobecnému lekárovi, ak máš problém ovládať stolicu, pocit ťaže alebo vyklenutia v pošve, alebo bolesť pri sexe.\n- Požiadaj o pomoc, ak sa úniky nezlepšujú ani po niekoľkých mesiacoch pravidelného cvičenia.\n- Ak si všimneš krv v moči, pálenie pri močení alebo nevieš úplne vyprázdniť močový mechúr, choď rýchlo k lekárovi.",
+      "red_flags": "- Ak zrazu nevieš močiť, alebo máš silnú bolesť v dolnej časti chrbta či brucha s horúčkou, obráť sa na pohotovostného lekára alebo choď na urgentný príjem."
+    },
     "perimenopause": {
       "title": "Perimenopauza",
       "aliases": [
@@ -923,6 +1191,38 @@
       "deep": null,
       "when_to_see_doctor": "- Ak máš **dlhodobé ochorenie** alebo užívaš **pravidelne lieky**, choď k všeobecnému lekárovi skôr, než sa začneš snažiť otehotnieť: niektoré ochorenia a lieky si vyžadujú plánovanie. **Neprestávaj užívať žiadne predpísané lieky** bez toho, aby si sa najprv poradila s lekárom.\n- Všeobecný lekár ti môže poradiť aj s kyselinou listovou (vrátane toho, či potrebuješ vyššiu dávku) a s tým, ako dosiahnuť zdravú hmotnosť pred tehotenstvom.",
       "red_flags": null
+    },
+    "pleasure-and-orgasm": {
+      "title": "Pôžitok a orgazmus",
+      "aliases": [
+        "orgazmus",
+        "klitoris",
+        "vulva",
+        "vyvrcholenie",
+        "nemôžem mať orgazmus",
+        "sexuálny pôžitok",
+        "anorgazmia",
+        "vzrušenie"
+      ],
+      "glance": "Pôžitok je normálnou súčasťou sexuálneho zdravia. Telá sú rôzne, orgazmus sa nedostaví u každého zakaždým a je to časté.",
+      "overview": "Sexuálne zdravie nie je len o tom, ako sa vyhnúť chorobe alebo tehotenstvu. Svetová zdravotnícka organizácia ho opisuje tak, že zahŕňa možnosť mať príjemné a bezpečné zážitky, bez nátlaku, diskriminácie a zneužívania. Pôžitok je normálna, zdravá súčasť života a to, koľko ho chceš a akými spôsobmi, je len na tebe.\n\nPomôže trochu anatómie. **Vulva** je vonkajšia časť genitálií: vonkajšie a vnútorné pysky, klitoris a vyústenie močovej rúry (kadiaľ vychádza moč) a pošvy. **Pošva** je vnútorný kanál, ktorý vedie ku krčku maternice. **Klitoris** je veľmi citlivý a plný nervových zakončení a jeho účelom je pôžitok. Zvonka je vidieť len jeho malá časť, hrbolček v hornej časti vulvy pod ochranným kožným záhybom; zvyšok sa nachádza vo vnútri tela a môže mať okolo 10 cm. Vulvy majú rôzne tvary, veľkosti a farby a všetky sú normálne.\n\nOrgazmus je vrchol pôžitku a uvoľnenie nahromadeného napätia. Mnohé ženy zisťujú, že im najviac pomáha dotyk mimo pošvy, okolo klitorisu, a že sa k nemu nie vždy dostanú len pri penetrácii. Je veľmi časté, že orgazmus trvá dlhšie, závisí od toho, ako uvoľnene alebo bezpečne sa cítiš, alebo sa občas nedostaví vôbec. Prekážať môže stres, únava, skleslá nálada, niektoré lieky a obavy z výkonu.",
+      "deep": "Zisťovať, čo je ti príjemné, sama alebo s partnerom, je normálny spôsob, ako spoznať svoje telo. Povedať partnerovi, čo máš rada, slovami alebo tým, že ho povedieš, je oveľa užitočnejšie než dúfať, že to uhádne. Nikto by nemal cítiť tlak mať orgazmus a sex môže byť dobrý aj bez neho.",
+      "when_to_see_doctor": "- Choď k svojmu všeobecnému lekárovi alebo lekárovi, ak ťa ťažkosti so vzrušením alebo orgazmom trápia, alebo sa náhle zmenili. Môže skontrolovať zdravotné príčiny vrátane liekov a môže odporučiť terapiu rozhovorom u odborníka na sexuálne ťažkosti.\n- Vyhľadaj radu pri bolesti, krvácaní, boľavosti, vyrážke alebo nezvyčajnom výtoku v oblasti vulvy.",
+      "red_flags": null
+    },
+    "pmdd": {
+      "title": "PMDD (predmenštruačná dysforická porucha)",
+      "aliases": [
+        "PMDD",
+        "predmenštruačná dysforická porucha",
+        "silný PMS",
+        "ťažký predmenštruačný syndróm"
+      ],
+      "glance": "PMDD je oveľa intenzívnejšia forma PMS so silnými príznakmi nálady v dňoch pred menštruáciou. Je skutočná a pomoc je dostupná.",
+      "overview": "PMDD je skratka pre predmenštruačnú dysforickú poruchu. Je to ťažká forma predmenštruačného syndrómu (PMS). Príznaky sú podobné ako pri PMS, ale sú oveľa silnejšie a môžu vážne ovplyvniť prácu, štúdium a vzťahy. Postihuje len malý počet žien, ktoré menštruujú.\n\nČasto vyniká emočná stránka: intenzívna úzkosť, hnev alebo podráždenosť, veľmi skleslá nálada či dokonca myšlienky, že tu nechceš byť. Môžu sa pridať aj telesné príznaky, ako bolesti hlavy, bolesti kĺbov alebo svalov, problémy so spánkom a prejedanie sa. Kľúčovou stopou je načasovanie. Príznaky narastajú v dňoch pred menštruáciou a po jej príchode ustupujú.\n\nPríčina nie je úplne jasná. Zdá sa, že súvisí s tým, ako citlivo reaguje tvoje telo a mozog na bežné hormonálne zmeny cyklu, a niekedy aj s dedičnými génmi. Nie je to slabosť a nič si si nevymýšľaš.",
+      "deep": "Keďže načasovanie je také dôležité, najužitočnejším nástrojom je záznam príznakov. Ak si každý deň zapíšeš náladu a ďalšie príznaky aspoň počas dvoch cyklov, ukáže sa, či sa riadia tvojím cyklom. Mnohým ženám dobre vyhovuje aplikácia na sledovanie alebo kalendár. Tento záznam môžeš priniesť na návštevu.\n\nLekár sa tiež bude chcieť uistiť, že príznaky nie sú iné ochorenie, napríklad depresia alebo úzkosť, ktoré sa pred menštruáciou len zhoršujú. Aj to je ďalší dôvod, prečo pomáha prehľadný záznam.\n\nLekár môže prebrať bežné opatrenia, ako je pravidelné cvičenie, vyvážená strava, dobrý spánok a spôsoby, ako zmierniť stres. Ak to nestačí, možnosťou môže byť niektorá hormonálna antikoncepcia, psychoterapia, napríklad kognitívno-behaviorálna terapia (KBT), alebo antidepresíva. Pri dlhšie trvajúcich ťažkostiach ťa lekár môže poslať k špecialistovi. Doplnky stravy a doplnkové terapie majú obmedzené dôkazy, preto sa pred začatím akejkoľvek poraď s lekárom alebo lekárnikom, najmä ak užívaš aj iné lieky.",
+      "when_to_see_doctor": "Oplatí sa ísť k všeobecnému lekárovi alebo na gynekológiu, ak:\n\n- sú tvoje predmenštruačné príznaky, najmä skleslá nálada, úzkosť alebo hnev, také silné, že narúšajú každodenný život\n- ti bežné zmeny nepomohli\n- si všimneš, že sa tento vzorec vracia každý cyklus\n\nPriprav si záznam príznakov, ak ho máš. Zaslúžiš si, aby ťa brali vážne.",
+      "red_flags": "- Ak máš príznaky PMDD a **máš samovražedné myšlienky alebo cítiš, že sa nevieš udržať v bezpečí**, vyhľadaj pomoc hneď: **zavolaj {{emergency}} alebo choď na urgentný príjem.** Neveď auto sama. Popros niekoho, aby ťa zaviezol, alebo zavolaj záchranku. Ak môžeš, vezmi si so sebou svoje lieky."
     },
     "postnatal-depression": {
       "title": "Popôrodná depresia",
@@ -1007,6 +1307,21 @@
       "when_to_see_doctor": "- Zavolaj **pôrodnej asistentke alebo do pôrodnice** kedykoľvek, keď si **pred 37. týždňom** a nie si si istá alebo máš obavy: overiť si to je vždy v poriadku.",
       "red_flags": "Kontaktuj **pôrodnú asistentku alebo pôrodnicu okamžite**, cez deň aj v noci, ak máš **pred 37. týždňom** ktorýkoľvek z týchto príznakov:\n\n- pravidelné **kontrakcie alebo sťahy** alebo bolesti podobné menštruačným\n- **náhle vytečenie alebo presakovanie tekutiny** z pošvy (odtok plodovej vody)\n- **bolesť chrbta**, ktorá pre teba nie je obvyklá, alebo pocit tlaku v podbrušku"
     },
+    "premature-ovarian-insufficiency": {
+      "title": "Predčasné zlyhanie vaječníkov",
+      "aliases": [
+        "POI",
+        "predčasné zlyhanie vaječníkov",
+        "predčasná menopauza",
+        "skorá menopauza",
+        "primárna ovariálna insuficiencia"
+      ],
+      "glance": "Predčasné zlyhanie vaječníkov (POI) znamená, že vaječníky prestanú normálne fungovať pred 40. rokom. Stanovenie diagnózy chráni tvoje kosti a srdce.",
+      "overview": "Predčasné zlyhanie vaječníkov, alebo POI, je stav, keď vaječníky prestanú fungovať, ako by mali, pred 40. rokom života. Vaječníky vytvárajú menej estrogénu a ovulácia sa stáva nepravidelnou alebo prestane. Menštruácia môže byť nepravidelná alebo sa môže stratiť. Môžeš sa stretnúť aj s označením predčasná menopauza, hoci pri POI môžu vaječníky niekedy ešte občas fungovať.\n\nZnakmi môžu byť vynechané alebo nepravidelné menštruácie, návaly tepla, nočné potenie, suchosť pošvy, problémy so spánkom, skleslá nálada alebo úzkosť, nižší záujem o sex a ťažkosti s pamäťou či sústredením. Sú to rovnaké zmeny, aké sa vyskytujú pri menopauze, len oveľa skôr, než sa čaká.\n\nNiekedy je príčina jasná, napríklad liečba rakoviny, operácia vaječníkov alebo výskyt v rodine. Súvisieť môžu niektoré autoimunitné ochorenia, pri ktorých obranné mechanizmy tela ovplyvňujú vaječníky. Často sa príčina nenájde. Nespôsobilo to nič, čo si urobila.",
+      "deep": "Prečo je diagnóza dôležitá? Estrogén pomáha udržiavať kosti pevné a podporuje srdce. Mnoho rokov bez neho zvyšuje riziko úbytku kostnej hmoty (osteoporózy) a srdcových ochorení. Nahradenie chýbajúcich hormónov, napríklad hormonálnou substitučnou liečbou alebo niektorými formami antikoncepcie, môže lekár s tebou prebrať a pri takto skorej menopauze sa zvyčajne považuje za dôležité, pokiaľ nie je zdravotný dôvod to nerobiť. Kostiam pomáha aj aktívny pohyb a potraviny s vápnikom.\n\nDiagnóza zvyčajne začína rozhovorom o menštruácii a príznakoch, potom nasledujú krvné testy, ktoré sa často opakujú. Zahŕňajú kontrolu hormónov, ako je FSH, ktorý býva vysoký, keď vaječníky spomaľujú. Lekár môže hľadať aj iné možné príčiny, vrátane problémov so štítnou žľazou.\n\nVeľkou súčasťou je plodnosť. Otehotnieť môže byť ťažšie a pre mnohé ženy je to zdroj skutočného smútku. Malý počet žien s POI však predsa otehotnie, preto sa porozprávaj s lekárom o antikoncepcii, ak si tehotenstvo neželáš. Ak dúfaš v deti, špecialista na plodnosť môže prebrať možnosti, medzi ktoré môže patriť aj darované vajíčko. Poradenstvo a podporné skupiny ti môžu pomôcť zvládnuť emočnú stránku.",
+      "when_to_see_doctor": "Oplatí sa ísť k všeobecnému lekárovi alebo na gynekológiu, ak:\n\n- sa ti menštruácia stane nepravidelnou alebo sa stratí a máš menej ako 45 rokov (a najmä menej ako 40)\n- máš v mladom veku príznaky ako pri menopauze, napríklad návaly tepla alebo nočné potenie\n- sa už nejaký čas snažíš otehotnieť a máš nepravidelnú menštruáciu alebo žiadnu\n- si prešla liečbou rakoviny alebo operáciou vaječníkov a všimla si tieto zmeny\n\nAk menštruácia vynechá, rozumným prvým krokom je často tehotenský test a lekár zariadi ďalšie testy.",
+      "red_flags": "- Vyhľadaj naliehavú lekársku pomoc: zavolaj **{{emergency}}** alebo choď na urgentný príjem, ak máš niekedy **myšlienky na ublíženie si alebo cítiš, že sa nevieš udržať v bezpečí**. Emočná záťaž tejto diagnózy je skutočná a podpora je dostupná."
+    },
     "premenstrual-syndrome": {
       "title": "PMS (predmenštruačný syndróm)",
       "aliases": [
@@ -1073,6 +1388,22 @@
       "when_to_see_doctor": "- Keď budeš pripravená, môžeš sa dôverne s niekým porozprávať: so všeobecným lekárom alebo sestrou, v centre pomoci obetiam násilia alebo na linke pomoci (v Taliansku **1522**, bezplatne a kedykoľvek). Nepotrebuješ dôkazy, plán ani rozhodnutie vopred; sú tu na to, aby ťa vypočuli a pomohli ti pochopiť tvoje možnosti.\n- Zdravotník ti môže aj ošetriť zranenia a diskrétne ti sprostredkovať špecializovanú pomoc.",
       "red_flags": "- Ak si v **bezprostrednom nebezpečenstve**, kontaktuj hneď záchranné zložky: **112** v EÚ (vrátane Talianska), **999** vo Veľkej Británii, **911** v USA a Kanade.\n- V Taliansku je linka **1522**, bezplatná národná linka proti násiliu a prenasledovaniu, dostupná 24 hodín denne, anonymne, telefonicky alebo cez chat, vo viacerých jazykoch."
     },
+    "recovery-after-birth": {
+      "title": "Zotavovanie po pôrode",
+      "aliases": [
+        "popôrodné zotavovanie",
+        "šestonedelie",
+        "po pôrode",
+        "kontrola po šiestich týždňoch",
+        "popôrodná kontrola",
+        "štvrtý trimester"
+      ],
+      "glance": "Tvoje telo sa po pôrode hojí niekoľko týždňov. Krvácanie, únava a výkyvy nálady sú bežné a kontrola po šiestich až ôsmich týždňoch je tu pre teba.",
+      "overview": "Pôrod je veľká telesná záťaž a hojenie si vyžaduje čas. V prvých dňoch a týždňoch môžeš mať krvácanie z pošvy, kŕče, keď sa maternica zmenšuje, boľavosť, ak si mala natrhnutie, stehy alebo cisársky rez, a veľkú únavu. Môžu sa meniť aj tvoje pocity. Toto všetko je bežné.\n\nTvoju starostlivosť zvyčajne približne po dvoch týždňoch preberá z pôrodnej asistentky patronážna sestra. Aj medzi návštevami je v poriadku opýtať sa na čokoľvek, čo ťa znepokojuje, hoci aj maličkosť. Svojho všeobecného lekára alebo patronážnu sestru sa môžeš na telesný problém spýtať kedykoľvek, nielen pri plánovanej kontrole.\n\nBrušné svaly sa v tehotenstve často trochu rozchádzajú. Medzera sa zvyčajne zatvorí približne do ôsmich týždňov. Pomôcť môžu jemné cviky na panvové dno a hlboké brušné svaly, kým zdvíhanie trupu, plank, zdvíhanie ťažkých vecí a cvičenie s nárazmi je najlepšie nechať až po kontrole. Neúmyselný únik trochu moču pri kašli alebo smiechu je tiež bežný a existujú veci, ktoré pomáhajú.",
+      "deep": "**Kontrola po šiestich týždňoch.** Približne šesť až osem týždňov po pôrode by ti mali ponúknuť kontrolu určenú pre teba, oddelenú od kontroly tvojho bábätka (môžu byť v ten istý deň). Ak ti ju neponúkli, môžeš o ňu požiadať sama. Zvyčajne sa v nej preberá, ako sa cítiš psychicky a po stránke nálady, akékoľvek krvácanie alebo výtok, či sa ti vrátila menštruácia, ako sa hoja stehy alebo jazvy, antikoncepcia, kŕmenie a niekedy aj krvný tlak, ak si mala problémy v tehotenstve alebo po pôrode. Je to aj chvíľa, keď môžeš spomenúť problémy s močovým mechúrom alebo črevami, či bolesť pri sexe.\n\n**Urob si zoznam.** Pomáha, ak si otázky vopred zapíšeš. Nič nie je príliš malé ani príliš nepríjemné na to, aby si to spomenula, vrátane smútku, obáv či úniku moču.\n\n**Plodnosť.** Znova otehotnieť môžeš už približne tri týždne po pôrode, aj keď dojčíš a menštruácia sa ti ešte nevrátila. Ak sa chceš vyhnúť tehotenstvu, oplatí sa o antikoncepcii uvažovať včas.",
+      "when_to_see_doctor": "- Tvoj všeobecný lekár, pôrodná asistentka alebo patronážna sestra ti môžu pomôcť s akoukoľvek telesnou či emočnou starosťou po pôrode. Nemusíš čakať na kontrolu.\n- Povedz im, ak máš horúčku, krvácanie, ktoré sa zosilňuje alebo nezvyčajne zapácha, bolesť brucha, ktorá sa zhoršuje, alebo narastajúcu bolesť medzi pošvou a konečníkom. Môžu to byť príznaky infekcie.\n- Povedz im, ak sa cítiš skleslá, úzkostná alebo to nezvládaš, alebo ak pocity nepoľavia ani po približne dvoch týždňoch.\n- Ak je medzera v brušných svaloch stále zjavná približne po ôsmich týždňoch, spýtaj sa svojho všeobecného lekára, ktorý ťa môže poslať k fyzioterapeutovi.",
+      "red_flags": "- Náhle veľmi silné krvácanie alebo pocit na odpadnutie, závraty či prudký tlkot srdca: zavolaj na **{{emergency}}** alebo choď na urgentný príjem.\n- Ak máš myšlienky na to, že by si ublížila sebe alebo svojmu bábätku, vyhľadaj pomoc okamžite: zavolaj na **{{emergency}}** alebo choď na urgentný príjem."
+    },
     "respect-not-control": {
       "title": "Rešpekt, nie kontrola",
       "aliases": [
@@ -1090,6 +1421,22 @@
       "when_to_see_doctor": null,
       "red_flags": "Varovné signály kontrolujúceho alebo násilného správania, ktoré treba brať vážne u seba aj vo vzťahu:\n\n- **Sledovanie alebo izolovanie**: kontrolovanie jej telefónu, sledovanie jej polohy alebo odrezávanie od priateľov a rodiny.\n- **Kontrola nad jej rozhodnutiami**: peniaze, čo si oblečie, kam chodí, s kým sa stretáva.\n- **Žiarlivosť vydávaná za lásku**, neustále obviňovanie alebo potreba vedieť, kde je, v každej chvíli.\n- **Ponižovanie, obviňovanie alebo vyvolávanie strachu**, pocitu viny či pocitu, že musí „chodiť po špičkách“.\n- **Nátlak alebo vyhrážky** týkajúce sa sexu, rozchodu alebo sebapoškodenia, aby vyhovela.\n- **Akákoľvek fyzická sila, zastrašovanie alebo strach.** Ak sa to deje, je to násilie: obráť sa na pomoc uvedenú vyššie. Nikdy na to neexistuje ospravedlnenie a nikdy to nie je jej vina."
     },
+    "safer-sex": {
+      "title": "Bezpečnejší sex",
+      "aliases": [
+        "bezpečný sex",
+        "ochrana",
+        "dental dam",
+        "ženský kondóm",
+        "prevencia pohlavných infekcií",
+        "sexuálna ochrana"
+      ],
+      "glance": "Bezpečnejší sex znamená znížiť šancu na infekciu a nechcené tehotenstvo: bariérové prostriedky ako kondómy, pravidelné testovanie a úprimný rozhovor.",
+      "overview": "„Bezpečnejší sex“ znamená kroky, ktoré znižujú šancu na nákazu pohlavne prenosnou infekciou (STI) alebo jej prenesenie na iného a na nechcené tehotenstvo. Žiadny jediný krok nechráni pred všetkým, preto je to zvyčajne kombinácia viacerých.\n\nKondómy sú hlavný nástroj. Nasadzujú sa pred akýmkoľvek kontaktom genitálií a používať sa majú pri vaginálnom, análnom aj orálnom sexe. Použi zakaždým nový, skontroluj dátum spotreby a použi vždy len jeden naraz. Fungujú aj vnútorné kondómy (nosia sa vo vnútri pošvy). Na orálny sex sa môže použiť tenká bariéra nazývaná dental dam, tenká latexová blana. S latexovými kondómami si vyber lubrikant na vodnej alebo silikónovej báze, pretože výrobky na olejovej báze môžu latex poškodiť. Ak kondóm praskne alebo skĺzne, rýchlo si vyžiadaj radu v lekárni alebo v poradni sexuálneho zdravia: môže byť potrebná núdzová antikoncepcia a test na STI.\n\nĎalšia antikoncepcia, napríklad tabletky, implantát alebo injekcia, pomáha predchádzať tehotenstvu, ale nechráni pred STI. Kondómy nepokrývajú všetku kožu v okolí genitálií, takže riziko niektorých infekcií, napríklad HPV, znižujú, ale neodstraňujú. Očkovanie proti HPV a hepatitíde B pridáva ochranu.\n\nSúčasťou bezpečnejšieho sexu je aj testovanie. Mnohé STI nemajú príznaky, takže vyšetrenie po novom partnerovi alebo ak kondóm zlyhal, je starostlivosť o seba aj o partnerov. Poradne sú dôverné a zvyčajne bezplatné.",
+      "deep": "Pomáha, ak sa o ochrane rozprávate pred sexom, nie v zápale okamihu. Môžeš povedať „chcela by som, aby sme použili kondómy“ alebo „necháme sa otestovať obaja?“ ako jednoduché, starostlivé vety. Každý, kto ťa rešpektuje, to vezme vážne. Opitosť alebo omámenie môže sťažiť sa chrániť a nikto by na teba nemal tlačiť, aby si ochranu vynechala.",
+      "when_to_see_doctor": "- Choď do poradne sexuálneho zdravia alebo k lekárovi, ak si mala sex bez ochrany, kondóm zlyhal alebo ti partner povie, že má STI.\n- Dajte sa vyšetriť, ak si všimneš nezvyčajný výtok, vredy, hrbolčeky, svrbenie, pálenie pri močení alebo bolesť, hoci mnohé infekcie nespôsobujú nič z toho.\n- Ak chceš antikoncepciu alebo kondómy, poradňa alebo lekár ti môžu prebrať možnosti.",
+      "red_flags": null
+    },
     "safety-plan": {
       "title": "Ako si pripraviť bezpečnostný plán",
       "aliases": [
@@ -1104,6 +1451,21 @@
       "deep": null,
       "when_to_see_doctor": "- Kontaktuj centrum pomoci obetiam násilia alebo linku pomoci (v Taliansku **1522**) a priprav si plán, ktorý bude zodpovedať tvojej situácii: robia to každý deň, dôverne, a pomôžu ti s praktickými, právnymi aj emocionálnymi krokmi.\n- Ak si vedieš záznamy o tom, čo sa deje, uchovávaj ich na súkromnom a bezpečnom mieste.",
       "red_flags": "- Ak si v **bezprostrednom nebezpečenstve**, kontaktuj hneď záchranné zložky: **112** v EÚ (vrátane Talianska), **999** vo Veľkej Británii, **911** v USA a Kanade.\n- V Taliansku ti linka **1522**, bezplatná, dostupná 24 hodín denne, anonymná a viacjazyčná, môže pomôcť telefonicky alebo cez chat, a to aj s urgentným bezpečnostným plánom."
+    },
+    "sex-after-birth": {
+      "title": "Sex po pôrode",
+      "aliases": [
+        "sex po pôrode",
+        "intimita po pôrode",
+        "popôrodný sex",
+        "bolestivý sex po pôrode",
+        "nízka túžba po bábätku"
+      ],
+      "glance": "Neexistuje pevný čas, kedy začať znova. Začni, keď sa na to cítiš, buď jemná a vedz, že boľavosť, suchosť a nízka túžba sú bežné a zvyčajne ustúpia.",
+      "overview": "Neexistujú pravidlá, kedy znova mať sex po narodení bábätka. Niektoré ženy sa cítia pripravené do pár týždňov, iné potrebujú mesiace a obe možnosti sú normálne. Môžeš byť boľavá alebo veľmi unavená a nejaký čas na to nemusíš mať chuť. Nie je potrebné sa ponáhľať. Blízkosť a náklonnosť iným spôsobom môžu byť medzitým rovnako dôležité.\n\nZmeny hormónov po pôrode, najmä počas dojčenia, môžu spôsobiť, že pošva je suchšia než zvyčajne. Lubrikant na vodnej báze môže veci spríjemniť. Ak penetrácia bolí, je v poriadku prestať a povedať to partnerovi. Môžete skúmať iné druhy intimity, kým sa to nezlepší, a pomalý postup, napríklad najprv vlastnými prstami, ti môže pomôcť nájsť to, čo je ti príjemné.\n\nMôže sa zmeniť aj tvoja túžba. Svoju úlohu môže zohrávať únava, meniace sa telo, obavy z ďalšieho tehotenstva alebo z toho, že sa zraníš. Otvorený rozhovor s partnerom o tom, ako sa cítite obaja, často pomáha viac než mlčanie.",
+      "deep": "**Bolesť.** Určitá boľavosť je bežná, najmä ak si mala natrhnutie, stehy alebo jazvu po cisárskom reze. Bolesť, ktorá neustupuje, alebo bolesť medzi pošvou a konečníkom, je dôvod povedať to zdravotníkovi. Môžu pomôcť cviky na panvové dno a v prípade potreby fyzioterapeut so zameraním na zdravie panvy.\n\n**Antikoncepcia.** Znova otehotnieť môžeš už približne tri týždne po pôrode, aj keď dojčíš a menštruácia sa ti ešte nevrátila. Ak ešte nechceš ďalšie tehotenstvo, antikoncepcia je potrebná pri každom sexe. Zdravotník s tebou môže prebrať možnosti.\n\n**Súhlas.** Byť pripravená je tvoje rozhodnutie a milujúci partner „ešte nie“ rešpektuje.",
+      "when_to_see_doctor": "- Povedz svojmu všeobecnému lekárovi, pôrodnej asistentke alebo patronážnej sestre, ak sex zostáva bolestivý, ak sa bolesť s časom nezlepšuje alebo ak máš bolesť medzi pošvou a konečníkom.\n- Spomeň suchosť, krvácanie po sexe, únik moču alebo obavy z toho, ako sa tvoje telo cíti. Sú bežné a zdravotníci ich už počuli mnohokrát.\n- Tvoja popôrodná kontrola približne po šiestich až ôsmich týždňoch je dobrá chvíľa na to, aby si čokoľvek z toho nadhodila.\n- Ak skleslá nálada alebo úzkosť ovplyvňuje váš vzťah alebo tvoj život, povedz to. Podpora je dostupná.",
+      "red_flags": null
     },
     "sex-during-your-period": {
       "title": "Sex počas menštruácie",
@@ -1137,6 +1499,22 @@
       "when_to_see_doctor": "- Porozprávaj sa so svojou **pôrodnou asistentkou alebo lekárom**, ak si nie si istá, či je sex pre teba bezpečný, alebo ak ťa trápia obavy týkajúce sa sexu či vášho vzťahu.\n- Ak máš v tehotenstve **akékoľvek krvácanie**, daj si ho skontrolovať skôr, než budeš mať znova sex: kontaktuj pôrodnú asistentku, lekára alebo pôrodnicu.\n- Choď do **ambulancie sexuálneho zdravia**, ak ty alebo tvoj partner môžete mať pohlavne prenosnú infekciu.",
       "red_flags": "- Ak si myslíš, že ti **odtiekla plodová voda**, okamžite kontaktuj **pôrodnicu** a nemaj sex, kým ťa nevyšetria.\n- Zavolaj **{{emergency}} alebo choď na urgentný príjem**, ak máš **silné krvácanie**, najmä so **silnou bolesťou brucha** alebo pocitom na odpadnutie."
     },
+    "sexual-desire": {
+      "title": "Sexuálna túžba (libido)",
+      "aliases": [
+        "libido",
+        "sexuálna túžba",
+        "nízka sexuálna túžba",
+        "strata libida",
+        "nízka túžba",
+        "rozdielna túžba"
+      ],
+      "glance": "Sexuálna túžba (libido) prirodzene stúpa a klesá počas života. Zmeny sú bežné a ak ťa trápia, existuje pomoc.",
+      "overview": "Sexuálna túžba, nazývaná aj libido alebo sexuálny pud, je záujem o sex a sexuálne myšlienky, ktorý cítiš. Riadi ju mozog a je u každého iná. Neexistuje „normálne“ množstvo. Môže sa meniť aj z týždňa na týždeň a v priebehu rokov a pokojnejšie obdobie je veľmi bežné.\n\nTúžbu môže zvýšiť alebo znížiť mnoho vecí. Častými dôvodmi sú stres, únava, skleslá nálada, úzkosť a starosti vo vzťahu. Úlohu zohrávajú aj hormonálne zmeny, napríklad v tehotenstve a pri starostlivosti o novorodenca alebo počas menopauzy, keď klesajúca hladina hormónov môže znížiť túžbu a spôsobiť suchosť. Môžu ju ovplyvniť niektoré lieky, vrátane určitých antidepresív a niektorých liekov na krvný tlak, a niektorá hormonálna antikoncepcia. Rovnako tak nadmerné pitie alkoholu a dlhodobé zdravotné ťažkosti. Hormóny sa menia aj v priebehu menštruačného cyklu, takže niektoré ženy zbadajú, že ich túžba s ním stúpa a klesá, iné si nevšimnú nič.\n\nVeľmi časté je aj to, že dvaja partneri chcú sex v rôznom čase alebo v rôznej miere. Nie je to znak, že je s niekým z vás niečo v neporiadku. Otvorený rozhovor bez obviňovania o tom, čo chce každý z vás a čo je príjemné, zvyčajne pomáha viac než predstieranie alebo vyhýbanie sa téme. Blízkosť nemusí znamenať sex a nikdy nemusíš súhlasiť so sexom, ktorý nechceš.",
+      "deep": null,
+      "when_to_see_doctor": "- Choď k svojmu všeobecnému lekárovi alebo lekárovi, ak ťa zmena túžby trápi, alebo ak sa objavila spolu s bolesťou, suchosťou alebo skleslou náladou.\n- Spomeň to, ak si myslíš, že môže ísť o liek alebo antikoncepciu. Liek sama nevysadzuj; lekár s tebou môže prebrať možnosti.\n- Vyhľadaj radu, ak sa túžba nevrátila na obvyklú úroveň dlho po narodení bábätka.\n- Lekár môže posúdiť možné príčiny a môže odporučiť terapiu rozhovorom u niekoho vyškoleného v sexuálnych ťažkostiach (niekedy sa nazýva psychosexuálna terapia). Čakacie doby na špecializované služby môžu byť dlhé, preto sa oplatí spýtať sa včas.",
+      "red_flags": null
+    },
     "sexual-violence": {
       "title": "Sexuálne násilie a súhlas",
       "aliases": [
@@ -1153,6 +1531,25 @@
       "deep": null,
       "when_to_see_doctor": "- Môžeš sa obrátiť na **zdravotnícke zariadenie, nemocnicu alebo špecializovanú službu pre obete sexuálneho násilia**, kde sa o teba postarajú, ošetria prípadné zranenia a ak chceš, pomôžu ti s nahlásením a zabezpečením dôkazov.\n- Niektoré zdravotné kroky **závisia od času**, napríklad núdzová antikoncepcia alebo prevencia infekcie, takže pomôcť môže, ak sa ozveš **čo najskôr**. Na vyhľadanie podpory však neexistuje žiadna časová hranica a vždy je na tebe, či čin nahlásiš.",
       "red_flags": "- Ak si v **bezprostrednom nebezpečenstve**, kontaktuj hneď záchranné zložky: **112** v EÚ (vrátane Talianska), **999** vo Veľkej Británii, **911** v USA a Kanade.\n- Po nedávnom útoku ti **nemocnica alebo špecializovaná služba môže urgentne pomôcť**. V Taliansku ťa linka **1522** (bezplatná, 24/7, anonymná, viacjazyčná, telefonicky alebo cez chat) nasmeruje na správnu starostlivosť."
+    },
+    "sexually-transmitted-infections": {
+      "title": "Pohlavne prenosné infekcie (STI)",
+      "aliases": [
+        "STI",
+        "pohlavné choroby",
+        "pohlavne prenosné choroby",
+        "chlamýdie",
+        "kvapavka",
+        "herpes",
+        "syfilis",
+        "trichomoniáza",
+        "test na STI"
+      ],
+      "glance": "STI sú časté infekcie prenášané sexom. Mnohé nespôsobujú príznaky, preto je jediným spôsobom, ako to zistiť, testovanie, a väčšinu možno liečiť.",
+      "overview": "Pohlavne prenosné infekcie (STI) sú infekcie, ktoré sa prenášajú z človeka na človeka pohlavným stykom, vrátane vaginálneho, análneho a orálneho sexu a niekedy aj tesného kontaktu kože s kožou. Medzi časté patria chlamýdie, kvapavka, trichomoniáza, genitálny herpes, genitálne bradavice, syfilis, HPV a HIV. To, že nejakú máš, nič nevypovedá o tvojej hodnote ani charaktere. Sú veľmi časté a môže ich dostať ktokoľvek, kto má sex.\n\nKľúčové je vedieť, že mnohé STI nespôsobujú žiadne príznaky, alebo len mierne, ktoré sa ľahko zamenia za niečo iné, napríklad kvasinkovú infekciu alebo infekciu močových ciest. STI môžeš mať a preniesť ju ďalej, aj keď o tom nevieš. Jediný spôsob, ako si byť istá, je dať sa otestovať. Príznaky, ak sa objavia, môžu zahŕňať nezvyčajný výtok, vredy alebo hrbolčeky, svrbenie, bolesť pri močení alebo pri sexe, či bolesť v panve.\n\nMnohé STI sa dajú vyliečiť, často antibiotikami, a iné sa dajú dobre zvládať liekmi. Bez liečby môžu niektoré, napríklad chlamýdie a kvapavka, viesť k dlhodobejším problémom vrátane ťažkostí s otehotnením, takže skôr je lepšie.",
+      "deep": "Testovanie je zvyčajne jednoduché: vzorka moču, ster alebo krvný test a niekedy domáca súprava poslaná do laboratória. Ak nemáš príznaky, test je vo všeobecnosti najspoľahlivejší niekoľko týždňov po sexe, o ktorý ide, takže poradňa poradí s načasovaním. Poradňa sexuálneho zdravia je obvyklé miesto, kam ísť. Často nepotrebuješ odporúčanie od všeobecného lekára a môžeš si pýtať zdravotníka určitého pohlavia. Návštevy sú dôverné a poradňa nič nepovie tvojmu všeobecnému lekárovi bez tvojho súhlasu. Testovanie a liečba sú vo všeobecnosti bezplatné tam, kde sú verejné poradne sexuálneho zdravia, a často sú tam zadarmo aj kondómy. Poradne ti tiež môžu pomôcť oznámiť minulým partnerom, bez uvedenia tvojho mena.\n\nKondómy a pri orálnom sexe dental dam (tenká latexová blana) znižujú riziko väčšiny STI. Existuje očkovanie proti HPV a hepatitíde B. Antikoncepcia ako tabletky pred STI nechráni.",
+      "when_to_see_doctor": "- Dajte sa otestovať po novom partnerovi, po sexe bez kondómu, ak kondóm zlyhal alebo ak ti partner povie, že má STI.\n- Choď do poradne sexuálneho zdravia alebo k lekárovi, ak si všimneš nezvyčajný výtok, vredy, hrbolčeky, svrbenie, pálenie pri močení, bolesť pri sexe alebo krvácanie po sexe.\n- Nečakaj na príznaky. Pravidelné kontroly sú normálnou, rozumnou súčasťou starostlivosti o seba.",
+      "red_flags": "- Silná bolesť v panve alebo dolnej časti brucha, najmä s horúčkou alebo pocitom veľkej choroby, vyžaduje naliehavú lekársku starostlivosť.\n- Ak môžeš byť tehotná a máš bolesť na jednej strane alebo krvácanie, vyhľadaj naliehavú starostlivosť.\n- V núdzovej situácii zavolaj na **{{emergency}}**."
     },
     "signs-of-labour": {
       "title": "Znaky pôrodu",
@@ -1187,6 +1584,23 @@
       "deep": null,
       "when_to_see_doctor": "- Ak je test pozitívny, kontaktuj **pôrodnú asistentku alebo všeobecného lekára**, aby sa tvoja tehotenská (prenatálna) starostlivosť mohla začať včas.\n- Ak ti menštruácia mešká a testy sú negatívne, ale príznaky pretrvávajú, oplatí sa zájsť k všeobecnému lekárovi a zistiť, čo iné by za tým mohlo byť.",
       "red_flags": null
+    },
+    "sleep-with-a-newborn": {
+      "title": "Spánok s novorodencom",
+      "aliases": [
+        "spánok novorodenca",
+        "únava po pôrode",
+        "vyčerpaná mama",
+        "prerušovaný spánok",
+        "nočné kŕmenie",
+        "bezpečný spánok",
+        "náhle úmrtie dojčaťa"
+      ],
+      "glance": "Prerušované noci patria k životu s novorodencom a postupne sa zlepšujú. Odpočívaj, keď sa dá, rozdeľte si povinnosti a ak to nezvládaš, popros o pomoc.",
+      "overview": "Novorodenci spia krátko po celý deň a noc, takže aj tvoj spánok je prerušovaný. Pocit vyčerpania je veľmi bežný a neznamená, že robíš niečo zle. Je to aj dočasné: bábätká spia dlhšie, ako rastú.\n\nPár vecí môže tieto týždne uľahčiť. Odpočívaj, keď odpočíva tvoje bábätko, a ak sa bojíš, že zaspíš príliš dlho, zvážiť si môžeš nastaviť budík. Ak máš partnera alebo inú pomoc, rozdeľte si nočnú zmenu: môže prebaľovať, utíšiť bábätko alebo mu dať fľašu s odstriekaným mliekom, keď sa dojčenie dobre rozbehne, aby si mohla mať dlhší súvislý spánok. Priatelia a rodina môžu bábätko podržať, kým si zdriemneš. Krátka prechádzka von, aj len do obchodu, môže únavu zmierniť viac, než by si čakala.\n\nProblémy so spánkom môžu byť aj signálom. Ak nevieš zaspať, ani keď spí bábätko, alebo sa cítiš skleslá, beznádejná či si stratila záujem o veci, ktoré ťa zvyčajne tešia, môže to byť znak popôrodnej depresie, ktorá je častá a liečiteľná.",
+      "deep": "**Stručná pripomienka bezpečného spánku pre tvoje bábätko.** Pri únave sú zásady bezpečného spánku ešte dôležitejšie, nie menej. Zdravotnícke služby odporúčajú:\n\n- Ukladaj bábätko na spanie na chrbátik, nohami smerom k spodnej časti postieľky alebo košíka.\n- Použi pevný, rovný matrac, bez vankúšov, perín, ohrádok, voľných prikrývok, plyšových hračiek, hniezd či podložiek.\n- Nechaj postieľku alebo košík svojho bábätka počas každého spánku vo svojej izbe, aspoň prvých šesť mesiacov.\n- Nikdy nezaspávaj s bábätkom na pohovke ani v kresle.\n- Udržuj v izbe príjemne chladno a používaj ľahkú posteľnú bielizeň alebo detský spací vak.\n- Chráň bábätko pred dymom.\n- Spanie v spoločnej posteli je rizikovejšie, ak sa bábätko narodilo predčasne alebo s nízkou pôrodnou hmotnosťou, alebo ak ty alebo tvoj partner fajčíte, pili ste alkohol alebo ste užili drogy či lieky, po ktorých ste ospalí.\n\nAk si myslíš, že by si pri nočnom kŕmení mohla zadriemať, vopred si naplánuj bezpečné miesto pre bábätko a poraď sa o tom s pôrodnou asistentkou alebo patronážnou sestrou.",
+      "when_to_see_doctor": "- Porozprávaj sa so svojím všeobecným lekárom alebo patronážnou sestrou, ak si stále unavená, nezvládaš to alebo nevieš zaspať, ani keď by si mohla.\n- Povedz im, ak sa cítiš skleslá, beznádejná alebo si stratila záujem o veci.\n- Pre plačúce alebo nepokojné bábätká existujú linky podpory pre rodičov a rodiny. Patronážna sestra ti môže poradiť, ktoré sú vo vašom okolí.",
+      "red_flags": "- Ak máš myšlienky na to, že by si ublížila sebe alebo svojmu bábätku, vyhľadaj pomoc okamžite: zavolaj na **{{emergency}}** alebo choď na urgentný príjem.\n- Ak bábätko prestane dýchať, nedá sa zobudiť alebo má problém s dýchaním, okamžite zavolaj na **{{emergency}}**."
     },
     "smoking-in-pregnancy": {
       "title": "Fajčenie v tehotenstve",
@@ -1300,6 +1714,22 @@
       "when_to_see_doctor": "- Povzbuď ju (bez nátlaku), aby kontaktovala linku pomoci alebo centrum pomoci obetiam násilia, kde vám obom poradia, čo robiť ďalej. Môžeš sa ponúknuť, že jej pomôžeš zavolať alebo nájsť číslo.\n- Ak je zranená, pomôcť môže všeobecný lekár alebo nemocnica, ktorí ju zároveň spoja s podpornými službami.",
       "red_flags": "- Ak je v **bezprostrednom nebezpečenstve**, zavolaj záchranné zložky: **112** v EÚ (vrátane Talianska), **999** vo Veľkej Británii, **911** v USA a Kanade.\n- V Taliansku ti linka **1522** (bezplatná, 24/7, anonymná, viacjazyčná, telefonicky alebo cez chat) môže poradiť aj s tým, ako niekomu pomôcť."
     },
+    "talking-about-sex-and-needs": {
+      "title": "Rozprávanie o sexe, potrebách a hraniciach",
+      "aliases": [
+        "komunikácia",
+        "hranice",
+        "povedať nie",
+        "súhlas",
+        "povedať, čo chcem",
+        "sexuálna komunikácia"
+      ],
+      "glance": "Môžeš povedať, čo chceš a čo nechceš. Súhlas je slobodné áno, ktoré sa môže kedykoľvek zmeniť, a nikomu nedlhuješ sex.",
+      "overview": "Dobrá intimita stojí na úprimnom rozhovore. Patrí do neho povedať, čo ťa teší, čo by si chcela vyskúšať, v čom si neistá a čo je jasné nie. Komunikácia pomáha obom cítiť sa pohodlne a je jedným z najspoľahlivejších spôsobov, ako urobiť sex príjemnejším a bezpečnejším. Cítiť pri tom rozpaky je normálne; s praxou je to ľahšie.\n\nSúhlas znamená slobodne súhlasiť s tým, čo sa deje, bez nátlaku. Spánok, opitosť či omámenie nie je súhlas, rovnako ako mlčanie alebo predchádzajúce áno. Byť vo vzťahu alebo v manželstve neznamená, že súhlas je daný. Súhlas je aj priebežný: dá sa kedykoľvek vziať späť, aj uprostred diania, a áno k jednej veci nie je áno ku všetkému. Jasné „nie“ alebo váhavé „nie som si istá“ je úplná odpoveď.\n\nTvoje hranice sú tvoje. Nepotrebuješ dôvod a nemusíš nič vysvetľovať. Partner, ktorý ťa rešpektuje, vypočuje ťa a prestane. Ak sa niekto durdí, vyvoláva vo vás vinu, vyhráža sa alebo po odmietnutí ďalej naliehá, je to nátlak, nie súhlas.",
+      "deep": "Ako začať rozhovor:\n\n- **Vyber pokojný okamih** mimo spálne, keď sa nikto neponáhľa ani nie je rozrušený.\n- **Používaj vety od seba:** „Páči sa mi, keď...“, „Nie som pripravená na...“, „Cítila by som sa bezpečnejšie, keby sme použili kondóm.“\n- **Overuj si počas sexu** jednoduchými otázkami ako „Je to v poriadku?“ a všímaj si aj reč tela.\n- **Povedz stop, kedykoľvek chceš.** Slová stačia; nikdy ich nemusíš zdôvodňovať.\n- **Počúvaj odpovede partnera** bez obhajovania sa. Jeho hranice si zaslúžia rovnaký rešpekt ako tvoje.\n\nTvoje potreby a potreby tvojho partnera sa môžu líšiť a je to v poriadku. Cieľom nie je zhodnúť sa na všetkom, ale nájsť veci, pri ktorých sa cítite dobre obaja.",
+      "when_to_see_doctor": "- Ak je sex bolestivý, alebo máš obavy o túžbu, vzrušenie či orgazmus, lekár alebo poradňa sexuálneho zdravia ti môžu pomôcť, bez odsudzovania.\n- Ak sa stalo niečo bez tvojho súhlasu, nie je to tvoja vina. Môžeš sa porozprávať so svojím lekárom, službou sexuálneho zdravia alebo miestnou službou podpory, keď budeš na to pripravená, a nie je to časovo obmedzené.\n- Ak sa teraz necítiš v bezpečí, zavolaj na **{{emergency}}**.",
+      "red_flags": null
+    },
     "the-coil": {
       "title": "Vnútromaternicové teliesko (IUD a IUS)",
       "aliases": [
@@ -1334,6 +1764,38 @@
       "deep": "Čo v týchto dňoch naozaj pomáha:\n\n- **Odľahči jej.** Prevezmi domáce práce, varenie alebo myslenie na to, čo treba vybaviť, bez toho, aby ťa musela prosiť.\n- **Útecha, nie opravovanie.** Ponúkni teplo, odpočinok, termofor, jej obľúbené jedlo a nechaj ju cítiť to, čo cíti.\n- **Najprv počúvaj.** Ak je rozrušená, „to znie naozaj ťažko“ je vždy lepšie ako „upokoj sa“.\n- **Neveď si účty.** Ťažší deň nie je dlh, ktorý ti neskôr bude dlžiť.\n- **Opýtaj sa, čo potrebuje**: niektoré ženy chcú blízkosť, iné priestor. Oboje je v poriadku; rešpektuj jej odpoveď.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "thrush": {
+      "title": "Kandidóza (kvasinková infekcia pošvy)",
+      "aliases": [
+        "kandidóza",
+        "kvasinková infekcia",
+        "vaginálna kandidóza",
+        "kandida",
+        "svrbivý výtok",
+        "plesňová infekcia pošvy"
+      ],
+      "glance": "Kandidóza je častá kvasinková infekcia, ktorá spôsobuje svrbenie a hustý biely výtok. Nie je to pohlavne prenosná infekcia a zvyčajne sa dá ľahko liečiť.",
+      "overview": "Kandidózu spôsobuje kvasinka Candida, ktorá bežne žije na tele bez problémov. Niekedy sa premnoží viac než zvyčajne, najmä v teplých a vlhkých miestach, a vtedy si všimneš príznaky. Je veľmi častá a nie je sa za čo hanbiť.\n\nV pošve a na vulve zvyčajne prináša svrbenie a podráždenie a hustý biely výtok, ktorý sa často prirovnáva k tvarohu a zvyčajne nezapácha. Sex alebo močenie môže štípať alebo bolieť. Niektoré ženy nemajú žiadne príznaky.\n\nKandidózu môžu zvýšiť antibiotiká, tehotenstvo, zle kontrolovaná cukrovka, oslabená imunita a podráždená pokožka. Nepočíta sa medzi pohlavne prenosné infekcie, hoci sex ju niekedy môže vyvolať alebo preniesť.",
+      "deep": "Kandidóza sa môže podobať iným ochoreniam, a tak sa dá ľahko pomýliť. Bakteriálna vaginóza (BV) zvyčajne spôsobuje redký sivastý výtok s rybacím zápachom a často len malé svrbenie, kým kandidóza je skôr svrbivá s hustým výtokom bez zápachu. Aj niektoré pohlavne prenosné infekcie môžu spôsobiť výtok a nepohodlie. Keďže sa prekrývajú, lekár môže odobrať výter, aby zistil, čo sa deje.\n\nKandidóza sa označuje ako opakovaná, ak sa vráti viac ako štyrikrát za rok. V takom prípade sa oplatí ísť k lekárovi, ktorý môže hľadať spúšťače, napríklad menštruáciu alebo sex, a prebrať dlhšiu liečbu.",
+      "when_to_see_doctor": "Choď k všeobecnému lekárovi alebo na gynekológiu, ak:\n\n- tieto príznaky máš prvýkrát\n- máš menej ako 16 alebo viac ako 60 rokov\n- si tehotná alebo dojčíš\n- máš cukrovku alebo oslabenú imunitu\n- liečba nezabrala alebo sa kandidóza stále vracia\n- si si nie istá, že ide o kandidózu, napríklad výtok má silný zápach\n\nAk ti už kandidózu diagnostikovali a príznaky spoznávaš, lekárnik ti môže vysvetliť možnosti. Ak sa zdá, že liečbu potrebuješ často, poraď sa s lekárnikom alebo lekárom, namiesto toho, aby si ju opakovala na vlastnú päsť. Dobrým miestom je aj gynekologická ambulancia.",
+      "red_flags": null
+    },
+    "thyroid-and-periods": {
+      "title": "Štítna žľaza a tvoja menštruácia",
+      "aliases": [
+        "štítna žľaza",
+        "hypotyreóza",
+        "hypertyreóza",
+        "pomalá štítna žľaza",
+        "rýchla štítna žľaza",
+        "štítna žľaza a plodnosť"
+      ],
+      "glance": "Štítna žľaza, malá žľaza na krku, pomáha riadiť tvoj cyklus. Príliš málo alebo príliš veľa hormónov štítnej žľazy môže zmeniť menštruáciu a plodnosť.",
+      "overview": "Štítna žľaza je malá žľaza v tvare motýľa na prednej strane krku. Vytvára hormóny, ktoré udávajú tempo, akým telo využíva energiu, a pomáhajú aj riadiť menštruačný cyklus. Keď štítna žľaza pracuje príliš pomaly (podfunkcia) alebo príliš rýchlo (nadfunkcia), menštruácia sa môže zmeniť.\n\nPri podfunkcii štítnej žľazy sú menštruácie pravdepodobnejšie silné alebo nepravidelné. Pri nadfunkcii môžu byť slabšie alebo zriedkavejšie. V oboch prípadoch sa menštruácia môže na čas stratiť. Problémy so štítnou žľazou môžu narúšať aj ovuláciu, čo môže sťažiť otehotnenie.\n\nTieto ochorenia sú časté, zistia sa jednoduchým krvným testom a dajú sa zvládať. Zmeny cyklu môžu byť jednou z prvých stôp, preto je užitočné si ich všímať.",
+      "deep": "Znaky podfunkcie štítnej žľazy sa zvyčajne objavujú pomaly: veľká únava, pocit chladu, priberanie, zápcha, skleslá nálada, suchá pokožka a vlasy, rednutie vlasov, problémy so sústredením a chrapot.\n\nZnaky nadfunkcie zahŕňajú nervozitu, úzkosť či podráždenosť, problémy so spánkom, pocit horúčavy, potenie, trasúce sa ruky, rýchly alebo nepravidelný tep a chudnutie bez snahy.\n\nMnohé z týchto príznakov majú aj iné príčiny, takže samy o sebe nepovedia, čo sa deje. Lekár sa ťa môže opýtať na príznaky a skontrolovať štítnu žľazu krvným testom. Ak sa ochorenie štítnej žľazy nájde, lekár s tebou prebere možnosti liečby. Ak si tehotná alebo tehotenstvo plánuješ, je obzvlášť dôležité, aby si mu to povedala, pretože hladiny hormónov štítnej žľazy sú pre tehotenstvo dôležité a môžu vyžadovať dôslednejšiu kontrolu.\n\nNiektoré ochorenia štítnej žľazy sú autoimunitné, čo znamená, že obranné mechanizmy tela omylom napádajú žľazu. U niektorých žien môžu byť podobným spôsobom zasiahnuté aj vaječníky, a aj preto lekári sledujú celkový obraz.",
+      "when_to_see_doctor": "Oplatí sa ísť k všeobecnému lekárovi alebo na gynekológiu, ak:\n\n- sa ti menštruácia výrazne zosilnela, zoslabla, je nepravidelná alebo sa stratila a nevieš prečo\n- máš problém otehotnieť\n- máš viac príznakov typických pre štítnu žľazu naraz, napríklad nezvyčajnú únavu, pocit chladu alebo horúčavy, zmeny hmotnosti, skleslú náladu či úzkosť, alebo splašený tep\n- si všimneš opuch na prednej strane krku\n- máš známe ochorenie štítnej žľazy a si tehotná alebo tehotenstvo plánuješ",
+      "red_flags": "- Vyhľadaj **naliehavú** lekársku pomoc: zavolaj **{{emergency}}** alebo choď na urgentný príjem, ak máš **veľmi rýchly alebo nepravidelný tep spolu s bolesťou na hrudi alebo ťažkosťami s dýchaním**, alebo sa pri ochorení štítnej žľazy cítiš **mimoriadne zle, si zmätená alebo ospalá**."
     },
     "twin-pregnancy": {
       "title": "Dvojčatá a viacpočetné tehotenstvo",
@@ -1400,6 +1862,37 @@
       "deep": null,
       "when_to_see_doctor": "Choď k všeobecnému lekárovi alebo do ambulancie sexuálneho zdravia, ak si všimneš:\n\n- zmenu výtoku, jeho farby, zápachu alebo konzistencie, alebo oveľa viac výtoku ako zvyčajne\n- svrbenie, pálenie alebo podráždenie v okolí pošvy alebo vulvy\n- krvácanie medzi menštruáciami alebo po sexe\n- bolesť pri močení alebo bolesť nízko medzi bruchom a stehnami (bolesť v panve)\n\nTieto ťažkosti sú časté a často sa dajú ľahko liečiť: zmena výtoku môže jednoducho znamenať miernu infekciu, napríklad kvasinkovú infekciu pošvy. Dať sa vyšetriť je spôsob, ako to zistiť, namiesto hádania.",
       "red_flags": null
+    },
+    "vaginismus": {
+      "title": "Vaginizmus",
+      "aliases": [
+        "vaginizmus",
+        "kŕč pošvy",
+        "bolestivé zavedenie",
+        "nemôžem používať tampóny",
+        "napätie panvového dna"
+      ],
+      "glance": "Vaginizmus je stav, keď sa svaly okolo pošvy samy stiahnu pri zavádzaní niečoho. Nie je to v tvojej hlave a dá sa liečiť.",
+      "overview": "Vaginizmus znamená, že sa svaly okolo pošvy mimovoľne stiahnu, keď sa má niečo zaviesť. „Mimovoľne“ znamená, že to nerobíš naschvál a nevieš to jednoducho vôľou zastaviť. Je to automatický ochranný reflex.\n\nMôže spôsobiť, že vaginálny sex je bolestivý alebo sa zdá nemožný. Môže sa stať aj pri používaní tampónu, pri skríningu krčka maternice alebo iných vyšetreniach, alebo aj len keď zavedenie očakávaš. Bolesť sa často opisuje ako pálenie alebo štípanie. Najčastejšie sa všimne od neskorého tínedžerského veku po tridsiatku, ale môže sa týkať kohokoľvek, kto má pošvu.\n\nČasto nie je príčina jasná. Môže súvisieť so strachom alebo úzkosťou zo sexu či z bolesti, s bolestivým alebo nepríjemným zážitkom v minulosti, s ťažkým lekárskym vyšetrením alebo pôrodom, so sexuálnym útokom alebo zneužívaním, alebo s bolestivým ochorením, ako je kandidóza. Nie je to znak toho, že je s tebou niečo zlé, a neznamená, že nemôžeš pociťovať túžbu alebo si užívať iné druhy blízkosti.",
+      "deep": "Dobrou správou je, že vaginizmus sa dá liečiť. Liečba sa zameriava na zmiernenie strachu zo zavádzania a na budovanie pohodlia krok za krokom, vlastným tempom. Lekár alebo terapeut môže prebrať napríklad:\n\n- psychosexuálnu terapiu, druh rozhovorovej terapie o sexe a intimite\n- relaxačné techniky, ako je pomalé dýchanie, všímavosť a jemný dotyk vlastného tela\n- učenie sa uvoľneniu svalov panvového dna a jeho precvičovanie\n- vaginálne dilatátory, súpravu hladkých pomôcok rôznych veľkostí, pomocou ktorých si môžeš zvykať na zavádzanie vo vlastnom čase\n- cvičenia na obnovenie blízkosti a uvoľnenia s partnerom, ak ho máš a chceš ho zapojiť\n\nVšeobecný lekár zvyčajne začne otázkami o príznakoch a môže skontrolovať inú príčinu, ako je infekcia. Máš to pod kontrolou: môžeš požiadať o lekárku, priviesť si niekoho, komu dôveruješ, alebo kedykoľvek požiadať o prerušenie. Mnohé ženy sú odoslané k špecialistovi, napríklad k sexuológovi.\n\nAk vaginizmus súvisí s niečím traumatickým, môžeš povedať toľko alebo tak málo, koľko chceš. Podpora je tu, keď ju budeš chcieť.",
+      "when_to_see_doctor": "Oplatí sa ísť k všeobecnému lekárovi alebo na gynekológiu, ak:\n\n- nevieš používať tampóny, mať sex alebo podstúpiť vyšetrenie pre stiahnutie svalov alebo bolesť\n- je zavedenie bolestivé alebo sa ho bojíš\n- ovplyvňuje to tvoj vzťah, sebadôveru alebo náladu\n\nNemusíš čakať, kým to bude „dosť zlé“. Lekári sa s tým stretávajú často a sú tu, aby pomohli, nie aby súdili.",
+      "red_flags": "- Vyhľadaj čoskoro lekársku pomoc, ak je bolesť silná alebo sa pridá **horúčka, nezvyčajný výtok alebo krvácanie**, pretože to môže poukazovať na inú príčinu, ktorá si vyžaduje liečbu."
+    },
+    "vulvodynia": {
+      "title": "Vulvodýnia",
+      "aliases": [
+        "vulvodýnia",
+        "bolesť vulvy",
+        "bolesť v intímnej oblasti",
+        "vestibulodýnia",
+        "pálenie vulvy",
+        "chronická bolesť vulvy"
+      ],
+      "glance": "Vulvodýnia je pretrvávajúca bolesť vulvy bez jasnej príčiny. Je skutočná, je častejšia, než si ľudia myslia, a existujú veci, ktoré môžu pomôcť.",
+      "overview": "Vulva je vonkajšia časť ženských pohlavných orgánov okolo vstupu do pošvy. Vulvodýnia znamená bolesť v tejto oblasti, ktorá trvá aspoň 3 mesiace, zvyčajne bez toho, aby bolo čo vidieť, a bez jasnej príčiny, ako je infekcia.\n\nBolesť môže byť pálivá, štípavá, boľavá, pulzujúca alebo ako odreté miesto. Môže byť stála alebo prichádzať a odchádzať. Môže sa týkať celej vulvy alebo jedného miesta a niekedy sa šíri do vnútorných strán stehien alebo do okolia zadku. U niektorých žien sa objaví len pri dotyku, napríklad pri tampóne, pri sexe, pri tesnom oblečení alebo pri dlhom sedení.\n\nLekári zatiaľ presne nevedia, čo ju spôsobuje. Medzi možné prispievajúce faktory patria podráždené alebo precitlivené nervy, minulé infekcie, hormonálne zmeny a napäté alebo slabé svaly panvového dna. Môže ovplyvniť spánok, sústredenie, náladu a vzťahy a veľmi záleží na tom, aby ti verili.",
+      "deep": "Neexistuje jediné riešenie a mnohé ženy používajú kombináciu prístupov. Lekár sa ťa opýta na príznaky a môže skontrolovať infekcie alebo kožné ochorenia, ktoré by mohli spôsobovať podobnú bolesť. Na starostlivosti sa často podieľa viac ako jeden typ špecialistu.\n\nLekár môže prebrať lieky, ktoré utlmujú nervovú bolesť alebo oblasť znecitlivia, fyzioterapiu panvového dna, vaginálne dilatátory v tvare tampónu na zmiernenie nepohodlia a psychologické terapie, ako je KBT alebo psychosexuálna terapia, ktoré pomáhajú so stresom zo života s bolesťou. Operácia sa používa zriedka a len ak iné možnosti nepomohli.\n\nNiektoré bežné návyky môžu pomôcť predchádzať podráždeniu: voliť mäkkú, priedušnú spodnú bielizeň, vyhýbať sa parfumovaným mydlám a výrobkom, vyhýbať sa výplachom (umývaniu vo vnútri pošvy), vynechať veľmi horúce kúpele a robiť si prestávky, ak dlho sedíš. Poznámky o tom, čo bolesť zmierňuje alebo zhoršuje, môžu lekárovi pomôcť.",
+      "when_to_see_doctor": "Oplatí sa ísť k všeobecnému lekárovi alebo na gynekológiu, ak:\n\n- máš bolesť, pálenie alebo citlivosť vulvy, ktorá neprechádza alebo sa vracia\n- ti robí nepohodlie používanie tampónov, sex, bicyklovanie alebo sedenie\n- ovplyvňuje spánok, náladu alebo vzťahy\n\nMôžeš požiadať o lekárku alebo o prítomnosť niekoho pri sebe. Ak ťa po prvej návšteve nemáš pocit, že ťa vypočuli, je v poriadku požiadať o iný názor alebo o odoslanie k špecialistovi.",
+      "red_flags": "- Choď čoskoro k lekárovi, ak bolesť vulvy sprevádza **horúčka, nové vredy, pľuzgiere, hrčka, nezvyčajné krvácanie** alebo výtok, alebo ak oblasť náhle sčervenie a opuchne, pretože to môže ukazovať na niečo, čo vyžaduje inú liečbu."
     }
   },
   "categories": {

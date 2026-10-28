@@ -54,6 +54,21 @@
       "when_to_see_doctor": "- **Kai tik sužinosite, kad esate nėščia,** kreipkitės į **akušerę arba šeimos gydytoją**, kad priežiūra prasidėtų anksti – geriausia laiku, kad pirmasis vizitas įvyktų iki maždaug 10–12 nėštumo savaitės.\n- Stenkitės atvykti į **visus** nėštumo priežiūros vizitus, net jei jaučiatės visiškai gerai – kai kurie patikrinimai skirti būtent tam, kad anksti būtų nustatytos simptomų nesukeliančios problemos.",
       "red_flags": null
     },
+    "baby-blues": {
+      "title": "Pogimdyminis liūdesys",
+      "aliases": [
+        "pogimdyminis liūdesys",
+        "baby blues",
+        "verksmingumas po gimdymo",
+        "nuotaikų svyravimai po gimdymo",
+        "verkimas po gimdymo"
+      ],
+      "glance": "Pogimdyminis liūdesys labai dažnas: kelias dienas po gimdymo jaučiamas verksmingumas, nerimas ar prislėgta nuotaika. Jis paprastai praeina maždaug per dvi savaites.",
+      "overview": "Daugelis naujųjų tėvų pirmomis dienomis po gimdymo jaučiasi prislėgti, verksmingi, nerimastingi ar dirglūs. Tai dažnai vadinama **pogimdyminiu liūdesiu**. Jis labai dažnas ir nėra liga ar ženklas, kad nesusitvarkote.\n\nLiūdesys paprastai pasirodo pirmą savaitę iš dalies dėl didelių hormonų pokyčių, labai mažo miego ir paties įvykio mastų. Galite verkti nežinodama kodėl, vieną minutę jaustis priblokšta, o kitą – laiminga arba nerimauti dėl savo kūdikio. Dažniausiai tai pats praeina maždaug per dvi savaites.\n\nPadeda daugiausia švelnūs dalykai: ilsėtis, kai tik galite, priimti praktinę pagalbą, valgyti ir gerti bei pasakyti kam nors, kaip iš tikrųjų jaučiatės. Pokalbis su partneriu, drauge ar akušere dažnai palengvina.",
+      "deep": "**Kuo skiriasi nuo pogimdyminės depresijos.** Pogimdyminis liūdesys yra lengvas, prasideda pirmomis dienomis ir savaime išblėsta maždaug per dvi savaites. Pogimdyminė depresija gilesnė ir trunka ilgiau. Ji gali prasidėti nėštumo metu, netrukus po gimdymo arba bet kuriuo metu per pirmuosius metus. Ji gali sukelti nepraeinančią prastą nuotaiką, susidomėjimo įprastais malonumais praradimą, beviltiškumo ar kaltės jausmą, miego sutrikimus net tada, kai kūdikis miega, nuolatinį nerimą ar sunkumus užmegzti ryšį su kūdikiu. Skirtingai nei liūdesiui, jai dažniausiai reikia paramos ir dažnai gydymo, o su pagalba ji gerai pagerėja.\n\nJei negalite pasakyti, kuri iš šių būklių jus ištiko, tai visiškai gerai. Nereikia to išsiaiškinti vienai. Akušerė, patronažo slaugytoja ar šeimos gydytojas gali kartu su jumis tai aptarti.",
+      "when_to_see_doctor": "- Pasitarkite su šeimos gydytoju, akušere ar patronažo slaugytoja, jei jausmai trunka ilgiau nei maždaug dvi savaites, stiprėja arba prasideda vėliau nei pirmosiomis savaitėmis.\n- Kreipkitės, jei jums sunku susitvarkyti, pasirūpinti savimi ar kūdikiu arba kuo nors džiaugtis.\n- Partneriai po gimdymo taip pat gali jaustis prislėgti ir gali prašyti pagalbos.",
+      "red_flags": "- Retai, per pirmąsias dienas ar savaites po gimdymo, gali staiga prasidėti sunki liga, vadinama **pogimdymine psichoze**: matomi ar girdimi dalykai, kurių nėra, įsitikinimai, kurie vargu ar teisingi, labai pakili ar pernelyg aktyvi nuotaika arba didelis sutrikimas. Tai skubi medicininė būklė: nedelsdami skambinkite {{emergency}} arba vykite į skubiosios pagalbos skyrių. Tai pirmiausia gali pastebėti partneris ar giminaitis.\n- Jei kyla minčių pakenkti sau ar savo kūdikiui arba jaučiate, kad kitiems be jūsų būtų geriau, nedelsdami kreipkitės pagalbos: skambinkite {{emergency}} arba vykite į skubiosios pagalbos skyrių. Šios mintys gali būti ligos dalis, o skubi pagalba yra."
+    },
     "babys-movements": {
       "title": "Jūsų kūdikio judesiai",
       "aliases": [
@@ -85,6 +100,21 @@
       "deep": null,
       "when_to_see_doctor": "Nedelsdama kreipkitės į **šeimos gydytoją arba akušerę**, jei nugaros skausmas:\n\n- yra **stiprus** arba prasideda **antrąjį ar trečiąjį nėštumo trimestrą** (kartais tai gali būti ankstyvo gimdymo požymis)\n- pasireiškia kartu su **karščiavimu, kraujavimu iš makšties ar skausmu šlapinantis**\n- jaučiamas **šone (ar abiejuose šonuose), po šonkauliais**",
       "red_flags": "- Jei **prarandate jutimą kojose, sėdmenyse ar lyties organuose** arba nebegalite sulaikyti šlapimo ar išmatų, skambinkite **{{emergency}} arba vykite į skubiosios pagalbos skyrių**. Tai pasitaiko retai, bet reikalinga skubi medicininė pagalba."
+    },
+    "bacterial-vaginosis": {
+      "title": "Bakterinė vaginozė (BV)",
+      "aliases": [
+        "bakterinė vaginozė",
+        "BV",
+        "žuvies kvapas",
+        "žuvimi kvepiančios išskyros",
+        "makšties kvapas"
+      ],
+      "glance": "BV – dažnas makšties bakterijų pokytis, dėl kurio gali atsirasti žuvimi kvepiančių išskyrų. Tai nėra lytiškai plintanti infekcija, ir ją galima gydyti.",
+      "overview": "Bakterinė vaginozė (BV) atsiranda, kai pasikeičia natūrali bakterijų pusiausvyra makštyje. Specialistai iki galo nežino, kodėl ji prasideda. Ji labai dažna ir nereiškia, kad esate nešvari.\n\nPagrindinis požymis – pasikeitusios išskyros: jos gali tapti skystesnės, pilkšvai baltos, su stipriu žuvies kvapu, kuris po lytinių santykių gali justi labiau. Niežėjimas ir skausmingumas dažniausiai nėra BV požymiai. Daugelis moterų simptomų visai nejaučia.\n\nBV nėra priskiriama lytiškai plintančioms infekcijoms, ja gali susirgti ir tos, kurios niekada nėra turėjusios lytinių santykių. Vis dėlto lytiniai santykiai gali ją išprovokuoti, be to, ji gali plisti tarp partnerių, turinčių makštį. Naujas partneris, spiralė arba kvapnūs produktai makštyje ar aplink ją gali padidinti tikimybę susirgti.",
+      "deep": "BV gali palengvinti užsikrėtimą lytiškai plintančia infekcija, nes natūrali makšties apsauga tampa silpnesnė. Ji taip pat linkusi kartotis, dažnai per kelis mėnesius. Jei ji vis grįžta, gydytojas gali padėti ieškoti dėsningumų, pavyzdžiui, ryšio su lytiniais santykiais ar mėnesinėmis, ir aptarti, kaip ją valdyti.\n\nNėštumo metu BV šiek tiek padidina komplikacijų, pavyzdžiui, priešlaikinio gimdymo ar persileidimo, riziką. Daugumos nėštumų BV neveikia, tačiau verta pasitikrinti ir pasigydyti.",
+      "when_to_see_doctor": "Kreipkitės į šeimos gydytoją arba lytinės sveikatos kliniką, jei manote, kad sergate BV. Tai nėra skubi būklė, tačiau gydymas yra naudingas. Gydytojas dažniausiai užduos kelis klausimus, apžiūrės jus ir gali paimti tepinėlį, kad patvirtintų BV ir atmestų panašiai atrodančias infekcijas. Gydymas paprastai – antibiotikų kursas, kurį jums paaiškins gydytojas.\n\nPasitikrinkite ypač jei:\n\n- esate nėščia ir pasikeitė jūsų išskyros\n- simptomai vis grįžta\n- taip pat jaučiate skausmą apatinėje pilvo dalyje, skausmą lytinių santykių metu arba tarpmenstruacinį kraujavimą",
+      "red_flags": null
     },
     "basal-body-temperature": {
       "title": "Bazinė kūno temperatūra",
@@ -118,6 +148,23 @@
       "when_to_see_doctor": "- Jei nėštumo metu pastebite **bet kokį** kraujavimą iš makšties, net ir negausų tepimą, **visada kreipkitės į savo gimdymo skyrių** (arba, jei nėštumas trumpesnis nei 20 savaičių ar neturite skyriaus telefono numerio, – **į** ankstyvojo nėštumo skyrių arba **budintį gydytoją**), kad būtų nustatyta priežastis.",
       "red_flags": "- Jei kraujuojate **gausiai** — pavyzdžiui, higieninis paketas permirksta netrukus po to, kai jį užsidėjote, — ypač jei kartu jaučiate **stiprų pilvo skausmą, skausmą peties viršūnėje, pykinimą, jaučiatės lyg tuoj nualpsite, svaigsta galva arba prarandate sąmonę,** skambinkite **{{emergency}} arba vykite į skubiosios pagalbos skyrių.** Tokiu atveju reikalinga skubi medicininė pagalba."
     },
+    "body-image": {
+      "title": "Kūno įvaizdis",
+      "aliases": [
+        "kūno įvaizdis",
+        "pasitikėjimas savo kūnu",
+        "kūno dismorfija",
+        "palyginimas su kitais",
+        "socialiniai tinklai ir kūnas",
+        "savivertė",
+        "nerimas dėl valgymo"
+      ],
+      "glance": "Kūno įvaizdis – tai, kaip matote savo kūną ir ką dėl jo jaučiate. Abejonės dažnos, o malonūs įpročiai ir parama gali padėti.",
+      "overview": "Kūno įvaizdis – tai, kaip matote savo kūną, ką apie jį galvojate ir jaučiate bei ką darote dėl tų minčių. Sveikas kūno įvaizdis nereiškia mylėti kiekvieną dalį visą laiką. Tai reiškia priimti savo kūną, net kai jis nėra toks, kokį pasirinktumėte, ir žinoti, kad esate kur kas daugiau nei jūsų išvaizda.\n\nBeveik kiekvienas kartais būna nepatenkintas kuria nors kūno dalimi. Brendimas yra dažnas laikas tam, nes kūnas greitai ir natūraliai keičiasi, o jausmai gali sugrįžti vėliau, kai kūnas toliau keičiasi su amžiumi ir gyvenimo įvykiais. Kūnai ir turi keistis.\n\nSocialiniai tinklai ir reklama gali tai apsunkinti. Nuolatinis nuglaistytų, redaguotų ar kruopščiai surežisuotų vaizdų srautas skatina nuolat lyginti, o tie vaizdai dažnai nerodo tikrų kūnų. Gali padėti kvestionuoti tai, ką matote, nutildyti ar nebesekti paskyrų, po kurių jaučiatės blogiau, ir pastebėti, ką jūsų kūnas jums daro, o ne tik kaip atrodo. Tikri kūnai labai skiriasi, įskaitant dalis, kurių retai matome, pavyzdžiui, vulvą, kurios forma kiekvienam skirtinga.",
+      "deep": "Keletas mažų įpročių, kuriuos daugelis laiko naudingais:\n\n- Leiskite laiką su žmonėmis, kurie leidžia jums jaustis gerai.\n- Kalbėkite su savimi taip, kaip kalbėtumėte su drauge.\n- Rinkitės patogius drabužius ir veiklas, kuriomis džiaugiatės, o ne tokias, kurių tikslas keisti formą.\n- Darykitės pertraukas nuo socialinių tinklų arba atrinkite savo srautus.\n- Pasidalykite savo jausmais su žmogumi, kuriuo pasitikite.",
+      "when_to_see_doctor": "- Pasikalbėkite su šeimos gydytoju, jei nerimas dėl kūno sunkiai įveikiamas, sukelia prastą nuotaiką ar nerimą arba trukdo kasdieniams dalykams, tokiems kaip rengimasis, valgymas ar laiko leidimas su kitais.\n- Kreipkitės pagalbos, jei pastebite, kad valgymo ar sporto įpročiai keičiasi dėl to, kaip atrodote, pavyzdžiui, praleidinėjate valgymus, skaičiuojate kalorijas, vengiate maisto ar daug sportuojate be poilsio. Tai gali būti ankstyvi valgymo sutrikimo požymiai, kurį galima gydyti, o paramos lengviau rasti anksti.\n- Jei negalite nustoti galvoti apie kokią nors kūno dalį arba vengiate veidrodžių ar socialinių situacijų, pasakykite gydytojui. Tai gali būti gydoma būklė.",
+      "red_flags": "- Jei kyla minčių sau pakenkti ar nutraukti gyvenimą, skambinkite {{emergency}} arba kreipkitės į patikimą žmogų dabar pat. Nesate viena ir pagalbos yra."
+    },
     "breast-awareness": {
       "title": "Krūtų savikontrolė",
       "aliases": [
@@ -134,6 +181,22 @@
       "when_to_see_doctor": "Kreipkitės į šeimos gydytoją, jei pastebite kokių nors pokyčių, kurie jums nėra įprasti, pavyzdžiui:\n\n- gumbas ar patinimas krūtyje, krūtinėje arba pažastyje\n- odos pokyčiai, pavyzdžiui, įdubimai (oda gali atrodyti kaip apelsino žievelė) arba paraudimas\n- vienos arba abiejų krūtų dydžio ar formos pasikeitimas\n- išskyros iš spenelio (jei nesate nėščia ir nemaitinate krūtimi), kuriose gali būti kraujo\n- spenelio išvaizdos pasikeitimas, pavyzdžiui, jis įsitraukia į vidų\n- krūties ar pažasties skausmas, kuris nepraeina\n\nDauguma krūtų pokyčių nėra vėžys ir pasirodo esantys nekenksmingi – tačiau bet kokį pokytį visada verta nedelsiant parodyti gydytojui, nes jei kas nors iš tiesų reikalauja dėmesio, ankstyvas nustatymas padeda.",
       "red_flags": null
     },
+    "breast-pain": {
+      "title": "Krūtų skausmas",
+      "aliases": [
+        "krūtų skausmas",
+        "skaudančios krūtys",
+        "jautrios krūtys",
+        "krūtų jautrumas",
+        "mastalgija",
+        "ciklinis krūtų skausmas"
+      ],
+      "glance": "Krūtų skausmas dažnas ir paprastai susijęs su ciklu. Pats savaime jis vargu ar yra vėžio požymis.",
+      "overview": "Skaudančios, sunkios ar jautrios krūtys labai dažnos. Dažniausiai skausmas yra ciklinis, tai reiškia, kad jis seka jūsų menstruacinį ciklą. Jis gali prasidėti likus iki dviejų savaičių iki mėnesinių, stiprėti ir aprimti prasidėjus mėnesinėms. Dažniausiai jis būna bukas, sunkus ar maudžiantis, paprastai paveikia abi krūtis ir gali plisti į pažastį.\n\nSkausmas, kuris neseka jokio dėsningumo, vadinamas neciklišku. Jis gali kilti iš pačios krūties, pavyzdžiui, dėl infekcijos, tokios kaip mastitas, arba iš netoliese esančių sričių, nes patempti kaklo, pečių ar nugaros raumenys gali būti jaučiami krūtyje. Jį taip pat gali sukelti kai kurie vaistai, įskaitant kai kurias kontraceptines tabletes ir antidepresantus, nėštumas ir hormonų pokyčiai aplink menopauzę.\n\nKrūtų skausmas pats savaime vargu ar yra vėžio simptomas. Vis dėlto tai gera proga pažinti savo įprastą krūtų išvaizdą ir pojūtį, kad galėtumėte pastebėti kitus pokyčius.",
+      "deep": "Padėti gali paprasti dalykai: gerai tinkanti palaikanti liemenėlė dieną ir minkšta naktį bei be recepto parduodami nuskausminamieji ar skausmą malšinantis gelis, kaip gali patarti vaistininkas. Įrodymų, kad papildai, tokie kaip vitaminas E ar vakarinės raktažolės aliejus, ką nors keičia, yra nedaug.\n\nJei galite būti nėščia, skaudančios krūtys gali būti ankstyvas požymis, todėl verta atlikti nėštumo testą prieš einant pas gydytoją.",
+      "when_to_see_doctor": "Užsiregistruokite pas šeimos gydytoją ar gydytoją, jei:\n\n- skausmas negerėja arba nuskausminamieji nepadeda\n- jis trukdo miegui, darbui ar kasdieniam gyvenimui\n- šeimoje yra krūties vėžio atvejų ir norite tai aptarti\n- manote, kad galite būti nėščia",
+      "red_flags": "Skubiai kreipkitės į gydytoją ar budinčią tarnybą, jei krūtų skausmas pasireiškia kartu su:\n\n- aukšta temperatūra arba karščio, šalčio ir drebulio pojūčiu\n- raudona, karšta ar pabrinkusia krūtimi\n- kietu gumbu, kuris nejuda\n- spenelio išskyromis, kuriose gali būti kraujo\n- krūties formos pokyčiu, įdubusia oda, spenelio bėrimu ar į vidų pasisukusiu speneliu"
+    },
     "breastfeeding": {
       "title": "Žindymas",
       "aliases": [
@@ -149,6 +212,24 @@
       "deep": null,
       "when_to_see_doctor": "- Jei maitinti skauda ar sunku, arba nerimaujate, kad jūsų kūdikis negauna pakankamai pieno, kuo anksčiau paprašykite pagalbos **akušerės ar patronažinės slaugytojos** – pagalba gali iš tiesų daug ką pakeisti.\n- Kaip maitinsite savo kūdikį – jūsų asmeninis sprendimas, ir kad ir ką pasirinktumėte, pagalbos sulauksite; svarbiausia, kad jums ir jūsų kūdikiui būtų gerai.",
       "red_flags": null
+    },
+    "breastfeeding-challenges": {
+      "title": "Žindymo sunkumai",
+      "aliases": [
+        "skaudantys speneliai",
+        "įtrūkę speneliai",
+        "kūdikio prisiėmimas prie krūties",
+        "krūtų prisipildymas",
+        "mažas pieno kiekis",
+        "nepakanka pieno",
+        "žindymo problemos",
+        "pagalba žindant"
+      ],
+      "glance": "Žindymas – įgūdis, kurio kartu mokotės jūs ir kūdikis. Skaudantys speneliai, pilnos krūtys ir nerimas dėl pieno kiekio dažni, ir pagalbos yra.",
+      "overview": "Žindymas yra natūralus, bet pradžioje ne visada lengvas. Tai, kad sunku, nereiškia, kad darote ką nors ne taip. Daugumą ankstyvų problemų galima pagerinti, dažnai nedideliais pakeitimais ir šiek tiek tiesioginės pagalbos.\n\n**Skaudantys ar įtrūkę speneliai** dažniausiai atsiranda dėl to, kaip kūdikis laikomas ar prisiima krūtį. Kentėti skausmą gali jį sustiprinti, todėl verta ankstyvos pagalbos. Skausmą, kuris nesiliauja, arba niežėjimą ir spenelio išvaizdos pokyčius reikėtų patikrinti.\n\n**Krūtų prisipildymas** – kai krūtys tampa labai pilnos, kietos ir jautrios. Tai dažnai pasitaiko pirmosiomis dienomis, kai atsiranda pienas, arba kai maitinimai praretėja. Paprastai praeina, kai pieno kiekis susiderina su kūdikio poreikiu. Dažnai siūloma maitinti dažnai ir šiek tiek išsispausti rankomis, tik tiek, kad sumažėtų spaudimas.\n\n**Nerimas dėl pieno kiekio** labai dažnas. Maitinimas, kai tik kūdikis nori, abiejų krūtų siūlymas ir daug kontakto oda prie odos padeda kūnui gaminti pieną. Jei nerimaujate, kad kūdikis negauna pakankamai, pasikalbėkite su žmogumi, kuris galėtų stebėti maitinimą. Tai, kad viskas gerai, rodo girdimas rijimas, ramus kūdikis po daugumos maitinimų, nuolatinis svorio augimas ir daug šlapių bei nešvarių sauskelnių praėjus pirmosioms dienoms.",
+      "deep": "**Prisiėmimas.** Skausmingas maitinimas arba kūdikis, kuris po jo vis dar atrodo alkanas, gali reikšti, kad reikia pakoreguoti prisiėmimą (kaip kūdikis paima krūtį). Apmokytas specialistas gali parodyti jums abiem tinkamas pozas ir laikysenas.\n\n**Trumpas liežuvio pavadėlis.** Kartais odos juostelė po kūdikio liežuviu būna trumpa ir riboja jo judesius, todėl maitinti sunkiau. Sveikatos priežiūros specialistas gali patikrinti ir, jei reikia, paaiškinti, ką galima padaryti.\n\n**Kita, ką verta žinoti.** Užsikimšęs pieno latakas gali sukelti jautrų gumbą, o grybelinė infekcija, pavyzdžiui, pienligė, gali sukelti spenelio ar krūties skausmą. Abu atvejus verta parodyti gydytojui. Jei užsikimšęs latakas negerėja, gali išsivystyti mastitas.\n\n**Kur rasti pagalbos.** Pradėkite nuo akušerės ar patronažo slaugytojos. Daugelyje vietų yra žindymo specialistų, bendraminčių pagalbininkų ir telefono pagalbos linijų. Padėti gali ir šeimos gydytojas. Noras derinti maitinimo būdus ar nustoti žindyti taip pat yra pagrįsta priežastis prašyti paramos. Maitinimo pasirinkimai yra jūsų, o svarbiausia, kad jums ir kūdikiui būtų gerai.",
+      "when_to_see_doctor": "- Kreipkitės į akušerę, patronažo slaugytoją ar šeimos gydytoją, jei krūties ar spenelio skausmas nepraeina.\n- Pasitarkite dėl niežėjimo ar spenelio ar krūties išvaizdos pokyčių.\n- Pasitarkite, jei manote, kad kūdikis negauna pakankamai pieno, pavyzdžiui, šlapių ar nešvarių sauskelnių yra mažiau nei tikėtasi arba kūdikis menkai priauga svorio.\n- Jei krūtis karšta, patinusi ir skausminga, o jaučiate į gripą panašius simptomus, kreipkitės į šeimos gydytoją, ypač jei per 12–24 valandas nepagerėja.\n- Maitinimo sunkumai gali būti labai sunkūs emociškai. Pasakykite akušerei, patronažo slaugytojai ar šeimos gydytojui, jei jaučiatės prislėgta ar priblokšta.",
+      "red_flags": "- Jei kūdikis atrodo labai nesveikas arba sunku jį pažadinti, kreipkitės į budintį gydytoją arba vykite į skubiosios pagalbos skyrių. Jei kūdikiui sunku kvėpuoti, skambinkite {{emergency}}."
     },
     "brown-discharge": {
       "title": "Rudos išskyros",
@@ -333,6 +414,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "contraception-after-birth": {
+      "title": "Kontracepcija po gimdymo",
+      "aliases": [
+        "kontracepcija po gimdymo",
+        "kontracepcija po vaiko gimimo",
+        "pogimdyvinė kontracepcija",
+        "apsauga nuo nėštumo po gimdymo",
+        "kontracepcija žindant",
+        "laktacinė amenorėja"
+      ],
+      "glance": "Vėl pastoti galite maždaug nuo trečios savaitės po gimdymo, net ir žindydama. Tinka daug būdų, o gydytojas gali padėti pasirinkti.",
+      "overview": "Vaisingumas gali sugrįžti anksčiau, nei dauguma tikisi. Pastoti galite maždaug nuo trijų savaičių po gimdymo, net jei žindote ir mėnesinės dar negrįžo, nes ovuliuojate prieš pirmąsias mėnesines. Jei dar nenorite kito nėštumo, nuo to laiko jums reikės kontracepcijos.\n\nNereikia laukti pogimdyvinės patikros, kad pradėtumėte. Dažniausiai akušerė apie galimybes pasikalbės po gimdymo, taip pat bet kada galite kreiptis į šeimos gydytoją, sveikatos priežiūros specialistą ar lytinės sveikatos kliniką. Sveikatos priežiūros tarnybos paprastai rekomenduoja palaukti bent metus iki kito nėštumo, nes trumpi tarpai gali padidinti kai kurią sveikatos riziką.\n\nKurie būdai tinka, priklauso nuo laiko, nuo to, ar žindote, nuo jūsų sveikatos istorijos ir jūsų pačios pageidavimų. Viskas, kas pateikta toliau, skirta aptarti su gydytoju. Tai nėra asmeninis patarimas.",
+      "deep": "**Kas dažniausiai prieinama ir kada.** Sveikatos priežiūros tarnybos nurodo tokius laikus:\n\n- **Iškart po gimdymo, taip pat žindant:** implantas, injekcija, tik progestogeno turinti tabletė ir prezervatyvai.\n- **Spiralė (VMP arba hormoninė spiralė):** gali būti įstatyta per 48 valandas po gimdymo. Jei ne, dažniausiai įstatoma maždaug nuo keturių savaičių.\n- **Būdai su estrogenu (kombinuotos tabletės, makšties žiedas, pleistras):** paprastai svarstomi maždaug nuo trijų savaičių, jei nežindote ir gydytojas įvertino jūsų kraujo krešulių riziką. Jei žindote, įprastas patarimas – palaukti bent iki šešių savaičių ir pirmiausia tai aptarti.\n- **Diafragma ar gimdos kaklelio gaubtelis:** dažniausiai maždaug nuo šešių savaičių. Jei jį naudojote anksčiau, gali reikėti iš naujo parinkti dydį.\n\n**Žindymas kaip kontracepcija (LAM).** Laktacinės amenorėjos metodas remiasi žindymu, kuris atideda ovuliaciją. Jis veikia tik tada, kai jūsų kūdikiui yra mažiau nei šeši mėnesiai, mėnesinės negrįžo (net lengvas tepliojimas skaitomas) ir žindote labai dažnai bei reguliariai, o kūdikis negauna nieko, tik motinos pieno. Jis nustoja būti patikimas, jei maitinimai tampa rečesni, nustoja naktiniai maitinimai, atsiranda čiulptukas, mišinys ar kietas maistas arba pieną nusitraukiate vietoj žindymo. Kai kas nors iš to pasikeičia, laikas pereiti prie kito būdo.\n\n**Jei kas nors nepavyko.** Jei turėjote lytinių santykių be apsaugos, galima avarinė kontracepcija. Vaistininkas ar gydytojas gali pasakyti, kas jums tinka po gimdymo ir žindant.",
+      "when_to_see_doctor": "- Apie kontracepciją pasiteiraukite akušerės, šeimos gydytojo, sveikatos priežiūros specialisto ar lytinės sveikatos klinikos anksti, dar prieš vėl pradėdama turėti lytinių santykių, jei norite išvengti nėštumo.\n- Paminėkite tai pogimdyvinės patikros metu, kurios dalis dažniausiai yra kontracepcija.\n- Pasikalbėkite su gydytoju, jei kada nors turėjote kraujo krešulių, aukštą kraujospūdį ar kitų būklių, prieš naudodama būdus su estrogenu.",
+      "red_flags": null
+    },
     "contraception-and-weight": {
       "title": "Kontracepcija ir svoris",
       "aliases": [
@@ -378,6 +475,21 @@
       "deep": null,
       "when_to_see_doctor": "- Jei jūsų mėnesinės tampa nereguliarios, nustoja arba pasikeičia taip, kaip jums nebūdinga, kreipkitės į šeimos gydytoją – ilgalaikiai pokyčiai kartais gali rodyti, kad verta tai išsiaiškinti.\n- Taip pat verta pasikalbėti, jei menstruacijų sutrikimai trukdo jūsų kasdieniam gyvenimui – taip galėsite gauti pagalbą, o ne tiesiog kentėti.",
       "red_flags": null
+    },
+    "cystitis": {
+      "title": "Cistitas (šlapimo pūslės infekcija)",
+      "aliases": [
+        "cistitas",
+        "šlapimo pūslės infekcija",
+        "šlapimo takų infekcija",
+        "šlapimo infekcija",
+        "deginimas šlapinantis"
+      ],
+      "glance": "Cistitas – dažna šlapimo pūslės infekcija, dėl kurios šlapintis skausminga. Ją dažnai nesunku išgydyti, tačiau kai kuriais atvejais prireikia greitos gydytojo pagalbos.",
+      "overview": "Cistitas – tai šlapimo pūslės uždegimas, dažniausiai sukeltas bakterinės infekcijos. Jį galite girdėti vadinamą šlapimo takų infekcija. Jis labai dažnas ir nereiškia, kad buvote neatsargi ar nešvari.\n\nĮprasti požymiai – skausmas ar deginimas šlapinantis, noras šlapintis dažniau ar staigiau nei įprasta, kartais ir naktį. Šlapimas gali atrodyti drumstas, tamsesnis arba stipriai kvepėti, jame gali būti kraujo. Taip pat galite jausti maudžiantį skausmą apatinėje pilvo dalyje.\n\nLengvi atvejai gali praeiti per kelias dienas, o kol laukiate, padeda gerti pakankamai skysčių, kad šlapimas išliktų šviesus. Kai kurie kasdieniai įpročiai siejami su rečiau pasitaikančiomis infekcijomis: valymasis iš priekio į galą, visiškas pūslės ištuštinimas, nelaikymas, kai norisi šlapintis, ir šlapinimasis netrukus po lytinių santykių. Taip pat gali padėti vengti kvapnių muilų ir produktų lytinių organų srityje. Kai kurie žmonės bando spanguoles ar panašius produktus, tačiau įrodymų apie jų poveikį yra nedaug.",
+      "deep": "Infekcija kartais gali pakilti iš šlapimo pūslės į inkstus. Inkstų infekcija yra rimtesnė ir reikalauja skubios medicininės pagalbos, todėl karščiavimo, šaltkrėčio ar skausmo nugaroje, tiesiog po šonkauliais, niekada nereikėtų nuvertinti.\n\nCistitas kai kuriems žmonėms gali pasireikšti kitaip. Mažiems vaikams jis gali pasireikšti karščiavimu, irzlumu ar prastu valgymu. Vyresnio amžiaus žmonėms arba žmonėms su šlapimo kateteriu – nauju sumišimu ar blogėjančiu šlapimo kontroliavimu. Kai kurie žmonės serga infekcijomis vėl ir vėl, o gydytojas gali padėti ieškoti priežasčių ir aptarti, kaip jų sumažinti.",
+      "when_to_see_doctor": "Nedelsdami kreipkitės į šeimos gydytoją arba gydytoją, o ten, kur tokia paslauga teikiama, – į vaistininką, jei:\n\n- manote, kad sergate cistitu ir esate nėščia\n- esate vyras, vaikas arba vyresnio amžiaus žmogus\n- sergate cukriniu diabetu, turite nusilpusią imuninę sistemą arba šlapimo kateterį\n- matote kraujo šlapime\n- jaučiate skausmą apatinėje pilvo dalyje ar nugaroje\n- simptomai sparčiai stiprėja arba po poros dienų nepagerėjo\n- infekcijos kartojasi, pavyzdžiui, dvi per šešis mėnesius\n\nKai kur vaistininkas gali įvertinti ir padėti esant nesudėtingai infekcijai suaugusioms, nėščiomis nesančioms moterims. Pasiteiraukite, kas prieinama jūsų gyvenamojoje vietoje.",
+      "red_flags": "- Kreipkitės skubios medicininės pagalbos, į budintį gydytoją arba skubiosios pagalbos skyrių, jei kartu su šlapimo takų simptomais jaučiate **aukštą temperatūrą, drebulį ar skausmą nugaroje ar šone**. Tai gali būti inkstų infekcijos požymiai.\n- Skambinkite **{{emergency}}** arba vykite į skubiosios pagalbos skyrių, jei jūs ar šalia esantis žmogus **sutrikęs, labai mieguistas arba sunkiai kalba**."
     },
     "economic-abuse": {
       "title": "Ekonominis smurtas",
@@ -500,6 +612,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "fibroids": {
+      "title": "Fibromos",
+      "aliases": [
+        "fibromos",
+        "gimdos fibromos",
+        "gimdos miomos",
+        "leiomioma",
+        "mioma"
+      ],
+      "glance": "Fibromos – dažni nepiktybiniai dariniai gimdoje ar aplink ją. Daugelis moterų simptomų nejaučia, kitoms mėnesinės būna gausios ar skausmingos.",
+      "overview": "Fibromos – tai iš raumeninio audinio susidarę dariniai gimdoje ar aplink ją. Jos labai dažnos, beveik visada yra nepiktybinės ir dažniausiai pasitaiko moterims iki menopauzės. Gali būti viena ar kelios, nuo mažyčių iki gana didelių.\n\nDaugelis moterų niekada nesužino, kad turi fibromų. Kai jos sukelia simptomų, dažniausiai tai gausios ar skausmingos mėnesinės. Kiti simptomai – skausmas apatinėje pilvo dalyje ar apatinėje nugaros dalyje, pilnumo ar spaudimo jausmas dubens srityje, dažnesnis šlapinimasis, vidurių užkietėjimas, pilvo pūtimas ir skausmas lytinių santykių metu.\n\nTiksliai nežinoma, kas sukelia fibromas. Jų atsiradimo tikimybė didesnė, jei jų turi artima giminaitė, jei turite antsvorio, aukštą kraujospūdį ar cukrinį diabetą arba jei esate juodaodė ar azijietė. Jos ne visada reikalauja gydymo.",
+      "deep": "Fibromos gali spausti netoliese esančius organus. Spaudimas šlapimo pūslei gali reikšti dažnesnį ar staigesnį norą šlapintis. Spaudimas žarnynui gali sukelti vidurių užkietėjimą ar diskomfortą. Labai didelės fibromos gali padidinti apatinę pilvo dalį.\n\nGausias mėnesines verta vertinti rimtai, nes ilgai netekus daug kraujo gali išsivystyti geležies stokos anemija, dėl kurios jaučiamas nuovargis ir dusulys. Fibromos taip pat kartais aptinkamos darant tyrimą kitu tikslu.\n\nGydytojas paklaus apie simptomus ir gali apčiuopti pilvą bei apžiūrėti dubens organus. Tolesnis žingsnis dažniausiai – ultragarsinis tyrimas, kuris parodo, kiek yra fibromų, kokio jos dydžio ir kur išsidėsčiusios.\n\nGydymas priklauso nuo simptomų, fibromų dydžio ir vietos bei nuo to, ar tikitės pastoti. Jei simptomų nėra, gydymo gali neprireikti. Gydytojas gali aptarti nuskausminamuosius, vaistus ar hormonines priemones, kurios sumažina kraujavimą, procedūrą, kuri užkemša fibromų kraujo tiekimą, kad jos susitrauktų, ir operaciją fibromoms ar gimdai pašalinti. Kai kurie gydymo būdai gali paveikti vaisingumą, todėl naudinga papasakoti apie savo planus susilaukti vaikų.",
+      "when_to_see_doctor": "Verta kreiptis į šeimos gydytoją arba gydytoją, jei:\n\n- jūsų mėnesinės gausios ar skausmingos arba jaučiate kitų simptomų, kurie gali būti fibromų požymiai\n- simptomai trukdo kasdieniam gyvenimui, darbui ar santykiams\n- nuskausminamieji nepadeda\n- dažnai jaučiatės pavargusi ar uždususi, o tai gali būti geležies trūkumo požymis\n- sunkiai pastojate arba esate nėščia ir žinote, kad turite fibromų",
+      "red_flags": "- Kreipkitės **skubios** medicininės pagalbos – susisiekite su gydytoju ar **budinčia tarnyba**, o jei būklė sunki, skambinkite **{{emergency}}** / vykite į skubiosios pagalbos skyrių, – jei **kraujuojate taip gausiai, kad kelias valandas kas valandą permirksta įklotas ar daugiau**, jaučiate **staigų stiprų dubens skausmą** arba **svaigsta galva, silpnumas ar trūksta oro**."
+    },
     "first-period": {
       "title": "Mėnesinių pradžia (pirmosios mėnesinės)",
       "aliases": [
@@ -514,6 +641,22 @@
       "overview": "Pirmosios mėnesinės – kartais vadinamos menarche – tai metas, kai pirmą kartą prasideda menstruacinis ciklas. Daugumai mergaičių jos prasideda maždaug 12 metų, tačiau normalu, jei tai įvyksta bet kada nuo maždaug 8 iki 17 metų. Dažnai jos prasideda maždaug po dvejų metų nuo krūtų augimo pradžios.\n\nPaprastai prieš tai būna tam tikrų požymių: auga pažastų ir gaktos plaukai, o keletą mėnesių prieš tai atsiranda nedaug skaidrių ar baltų išskyrų. Žinant, kad tai artėja, pirmosios mėnesinės gali neatrodyti tokios netikėtos.\n\nIš pradžių mėnesinės dažnai būna nereguliarios – tarpai gali būti ilgi arba trumpi, o organizmui gali prireikti kelių mėnesių, net poros metų, kol nusistovės pastovesnis ritmas. Kai tai įvyksta, mėnesinės paprastai ateina maždaug kas 23–35 dienas ir trunka apie 2–7 dienas. Nereguliarumas pradžioje yra normalus ir dėl jo nereikia nerimauti.",
       "deep": null,
       "when_to_see_doctor": "- Jei menstruacijos **neprasidėjo iki 15 metų amžiaus** arba iki **13 metų**, **jei nėra kitų brendimo požymių** (pavyzdžiui, krūtų augimo ar kūno plaukų), kreipkitės į šeimos gydytoją. Tai daroma tik tam, kad būtų patikrinta, ar viskas vystosi kaip tikėtasi – paprastai viskas yra gerai.",
+      "red_flags": null
+    },
+    "first-time-sex": {
+      "title": "Pirmieji lytiniai santykiai",
+      "aliases": [
+        "pirmas kartas",
+        "nekaltybės netekimas",
+        "nekaltybė",
+        "pirmieji lytiniai santykiai",
+        "mergelystės plėvė",
+        "pasirengimas lytiniams santykiams"
+      ],
+      "glance": "Nėra tinkamo laiko ar tinkamo būdo pirmą kartą turėti lytinių santykių. Tai turi būti jūsų pasirinkimas, visų norimas ir apsaugotas.",
+      "overview": "Nėra nustatyto amžiaus ar momento, kada „turėtumėte“ pirmą kartą turėti lytinių santykių. Vienintelė gera priežastis – kad to norite jūs ir kad to nori kitas žmogus. Jaudintis normalu. Jei jaučiate spaudimą, abejojate ar patiriate stresą, visiškai gerai sulėtinti tempą ar palaukti. Daugelis laukia, ir tai visiškai sveikas pasirinkimas.\n\nSutikimas svarbus nuo pat pradžių ir visą laiką. Tai reiškia, kad visi laisvai sutinka, be spaudimo. Kartą pasakytas „taip“ nereiškia „taip“ viskam, ir bet kuriuo metu galite apsigalvoti, net kai viskas jau prasidėjo. Niekas niekam nėra skolingas lytinių santykių, kad ir kas anksčiau būtų buvę ar kokie bebūtų santykiai. Sutikimo amžius skirtingose šalyse skiriasi, todėl verta žinoti savo gyvenamosios vietos įstatymus.\n\nKeletą dalykų verta žinoti iš anksto. Pirmas kartas gali būti šiek tiek nepatogus ar nemalonus, bet neturėtų būti labai skausmingas. Kai kurios moterys pirmą kartą šiek tiek pakraujuoja, o daugelis – ne; abu variantai normalūs, o plona odos klostė makšties įėjime (mergelystės plėvė) gali išsitempti įvairiai, įskaitant sportuojant ar naudojant tamponus. Tai nėra jokio dalyko „įrodymas“. Stiprų ar besikartojantį skausmą verta aptarti su gydytoju.\n\nPirmą kartą, kaip ir bet kada kitą, galima pastoti ir užsikrėsti lytiškai plintančia infekcija (LPI). Prezervatyvai padeda apsisaugoti nuo abiejų. Jei prezervatyvas nuslydo ar lytiniai santykiai vyko be apsaugos, avarinė kontracepcija gali padėti išvengti nėštumo, jei pasinaudojama pakankamai greitai, taip pat verta pasitikrinti dėl LPI.",
+      "deep": "Prieš pirmą kartą gali padėti pagalvoti apie kelis klausimus. Ar aš to noriu, ar darau tai dėl partnerio, draugų ar internete matomų dalykų spaudimo? Ar jaučiuosi galinti pasakyti „stop“? Ar aptarėme apsaugą? Kontracepcija ir prezervatyvai daugelyje vietų lytinės sveikatos tarnybose prieinami nemokamai ir konfidencialiai, įskaitant jauniems žmonėms.\n\nJei nutiko kas nors, ko nenorėjote, arba nesate tikra, tai nėra jūsų kaltė. Parama prieinama, kai tik jausitės pasirengusi, ir nieko nereikia nuspręsti iš karto.",
+      "when_to_see_doctor": "- Kreipkitės į gydytoją ar lytinės sveikatos kliniką, jei lytiniai santykiai skausmingi arba jei skausmas nemažėja laikui bėgant, atsipalaidavus ir neskubant.\n- Pasitarkite, jei turėjote lytinių santykių be apsaugos arba prezervatyvas neišlaikė: avarinė kontracepcija veikia geriausiai, kuo greičiau panaudojama, ir gali būti rekomenduojama pasitikrinti dėl LPI.\n- Pasikalbėkite su patikimu žmogumi, gydytoju ar vietos pagalbos tarnyba, jei jautėte spaudimą arba jei kas nors nutiko be jūsų sutikimo.",
       "red_flags": null
     },
     "folic-acid": {
@@ -617,6 +760,22 @@
       "when_to_see_doctor": "- Jei jums buvo pasakyta, kad esate B grupės streptokokų nešiotoja – dabar arba ankstesnio nėštumo metu – **praneškite apie tai savo akušerei arba gimdymo komandai**, kad būtų galima suplanuoti antibiotikų vartojimą gimdymo metu. Tai paprastas žingsnis, kuris turi didelę reikšmę.",
       "red_flags": null
     },
+    "healthy-relationships": {
+      "title": "Sveiki santykiai",
+      "aliases": [
+        "sveiki santykiai",
+        "nesveiki santykiai",
+        "įspėjamieji ženklai santykiuose",
+        "pavydas",
+        "kontroliuojantis partneris",
+        "toksiški santykiai"
+      ],
+      "glance": "Sveikuose santykiuose jaučiatės saugi, gerbiama ir laisva būti savimi. Baimė, kontrolė ir izoliacija yra įspėjamieji ženklai.",
+      "overview": "Sveiki santykiai, romantiniai, seksualiniai ar draugystės, remiasi atviru bendravimu, sąžiningumu, pasitikėjimu, lygybe ir pagarba. Galite džiaugtis kartu praleistu laiku ir laiku atskirai. Dideli sprendimai priimami kartu, ir kiekvienas turi lygų balsą. Galite nesutikti ir netgi pasiginčyti be baimės ir be pažeminimo.\n\nTaip pat normalu, kad santykiuose būna pakilimų ir nuosmukių. Svarbu, kaip su jumis elgiamasi ir kaip jaučiatės: daugiausia saugiai, vertinama ir laisva pasakyti „ne“, turėti savo draugų ir pomėgių bei būti savimi.\n\nKai kurie elgesio bruožai yra įspėjamieji ženklai. Tai partneris, kuris labai pavydus arba nuolat tikrina, kur esate, skaito jūsų žinutes ar seka jūsų telefoną; kuris jus žemina arba kaltina dėl savo elgesio; kuris bando jus atkirsti nuo draugų ir šeimos; kuris kontroliuoja jūsų pinigus, drabužius ar pasirinkimus; kuris spaudžia jus lytiniams santykiams; arba kuris jums grasina ar jus skaudina. Kitas ženklas – baimė savo partnerio arba elgesio keitimas, kad išvengtumėte jo reakcijos.\n\nŠie modeliai gali formuotis lėtai ir būti sumišę su gerumu bei atsiprašymais, todėl iš vidaus juos sunku pastebėti. Jokia prievarta nėra priimtina, kad ir kokia būtų jūsų lytis, seksualumas ar amžius, ir tai niekada nėra jūsų kaltė.",
+      "deep": "Jei atpažįstate dalį to, jums nereikia būti tikrai tikra ar turėti „įrodymų“, kad kreiptumėtės pagalbos. Galite pasikalbėti su drauge, patikimu suaugusiuoju, gydytoju ar slaugytoja arba vietos pagalbos tarnyba savo tempu. Parama yra bet kokios lyties ir seksualumo žmonėms, taip pat tiems, kurie nerimauja dėl savo elgesio ir nori keistis.",
+      "when_to_see_doctor": "- Pasikalbėkite su gydytoju ar slaugytoja konfidencialiai, jei santykiai veikia jūsų sveikatą, miegą, nuotaiką ar saugumą arba jei buvote skaudinama. Jie gali gydyti traumas ir susieti jus su specializuota parama.\n- Vietos pagalbos tarnyba ar pagalbos linija gali padėti viską apsvarstyti be jokio spaudimo ką nors nuspręsti.",
+      "red_flags": "- Jei jums ar kam nors kitam gresia tiesioginis pavojus, skambinkite {{emergency}}.\n- Grasinimai jus sužeisti ar nužudyti, smaugimas ar dusinimas, sekimas ar persekiojimas arba baimė dėl savo vaikų yra rimtos rizikos ženklai. Kreipkitės pagalbos skubiai ir skaitykite daugiau skyriuje „Kur kreiptis pagalbos“."
+    },
     "heartburn-in-pregnancy": {
       "title": "Rėmuo ir virškinimo sutrikimai nėštumo metu",
       "aliases": [
@@ -648,6 +807,37 @@
       "when_to_see_doctor": "Kreipkitės į šeimos gydytoją, jei:\n\n- gausios mėnesinės trikdo jūsų kasdienį gyvenimą\n- gausiai kraujuojate daug valandų arba mėnesinės trunka ilgai\n- kartu jaučiate stiprius menstruacinius skausmus arba skausmą lytinių santykių metu, šlapinantis ar tuštinantis\n- kraujuojate tarp mėnesinių arba po lytinių santykių\n- dažnai jaučiatės pavargusi arba dūstate (tai gali būti geležies trūkumo požymis)\n\nŠeimos gydytojas gali ieškoti priežasties ir aptarti, kas galėtų padėti.",
       "red_flags": "- Kreipkitės **skubios** medicininės pagalbos – susisiekite su gydytoju ar **budinčiu gydytoju**, o jei būklė sunki, skambinkite **{{emergency}}** / vykite į skubiosios pagalbos skyrių – jei **kraujuojate taip gausiai, kad kelias valandas iš eilės kas valandą visiškai permirksta vienas ar daugiau higieninių paketų**, arba jei **jaučiatės lyg tuoj nualpsite, svaigsta galva ar dūstate**. Tai gali būti per didelio kraujo netekimo požymiai."
     },
+    "hpv": {
+      "title": "ŽPV (žmogaus papilomos virusas)",
+      "aliases": [
+        "ŽPV",
+        "žmogaus papilomos virusas",
+        "lytinių organų karpos",
+        "ŽPV vakcina",
+        "gimdos kaklelio vėžio prevencija"
+      ],
+      "glance": "ŽPV – labai dažnas virusas, kuris dažniausiai pasišalina savaime. Kai kurie tipai sukelia karpas arba, retai, gimdos kaklelio vėžį; vakcina ir patikra jus apsaugo.",
+      "overview": "Žmogaus papilomos virusas (ŽPV) – labai dažna virusų grupė, turinti daugiau nei 100 tipų. Jis plinta per odos kontaktą lytinių organų srityje, įskaitant makšties, išangės ir oralinį seksą bei dalijimąsi sekso žaislais. Įsiskverbimo nereikia, ir dauguma lytiškai aktyvių žmonių su ŽPV kada nors susiduria. Jis paprastai nesukelia simptomų, todėl žmonės retai žino, kad jį turi, o daugeliu atvejų organizmas jį pašalina maždaug per dvejus metus.\n\nKai kurie tipai sukelia lytinių organų karpas – neskausmingus gumbelius ar išaugas aplink lytinius organus ar išangę. Kiti „didelės rizikos“ tipai per daugelį metų gali sukelti ląstelių pokyčius, kurie, jei nebus aptikti, gali virsti vėžiu. Beveik visą gimdos kaklelio vėžį sukelia ŽPV, jis taip pat siejamas su kai kuriais vulvos, makšties, išangės, varpos, burnos ir gerklės vėžiais. Todėl ši infekcija vertinama rimtai, nors vėžys nedažnas ir vystosi lėtai.\n\nTurite dvi stiprias apsaugos priemones. ŽPV vakcina apsaugo nuo tipų, sukeliančių daugumą lytinių organų karpų ir gimdos kaklelio vėžio atvejų, ir daugelyje šalių siūloma jauniems paaugliams, o kai kurioms vyresnėms grupėms – papildomai. O gimdos kaklelio patikra tikrina didelės rizikos ŽPV ir ląstelių pokyčius, kad bet kokią problemą būtų galima gydyti anksti. Paskiepytoms vis tiek reikia patikros, nes vakcina neapima visų tipų.",
+      "deep": "ŽPV nėra kraujo tyrimo. Jis nustatomas atliekant gimdos kaklelio patikrą, kuri, priklausomai nuo gyvenamosios vietos, siūloma turintiems gimdos kaklelį nuo 20 metų amžiaus ar nuo 20 metų vidurio. Prezervatyvai sumažina ŽPV užsikrėtimo tikimybę, bet neuždengia visos odos, todėl visiškai neapsaugo. Padeda ir nerūkymas, nes rūkymas silpnina imuninės sistemos gebėjimą pašalinti virusą. Tai, kad nustatytas ŽPV, nėra neištikimybės ženklas: virusas organizme gali tylėti metų metus.",
+      "when_to_see_doctor": "- Pasinaudokite kvietimais į gimdos kaklelio patikrą ir paklauskite gydytojo, jei nesate tikra, ar jau laikas.\n- Paklauskite gydytojo ar mokyklos sveikatos tarnybos apie ŽPV vakciną, jei jos nesate gavusi ir nežinote, ar jums ji priklauso.\n- Kreipkitės į lytinės sveikatos kliniką ar gydytoją, jei pastebite gumbelių ar išaugų aplink lytinius organus ar išangę.\n- Kreipkitės į gydytoją dėl kraujavimo tarp mėnesinių, po lytinių santykių ar po menopauzės arba dėl neįprastų išskyrų.",
+      "red_flags": null
+    },
+    "iron-deficiency-anaemia": {
+      "title": "Geležies stokos anemija",
+      "aliases": [
+        "geležies stokos anemija",
+        "mažakraujystė",
+        "anemija",
+        "mažas geležies kiekis",
+        "nuovargis",
+        "mažakraujė"
+      ],
+      "glance": "Geležies stokos anemija reiškia, kad kraujyje trūksta geležies, todėl deguonis pernešamas prasčiau. Dažnos priežastys – gausios mėnesinės ir nėštumas.",
+      "overview": "Organizmas geležį naudoja hemoglobinui, raudonųjų kraujo kūnelių daliai, pernešančiai deguonį, gaminti. Jei geležies nepakanka, gali išsivystyti anemija (mažas raudonųjų kraujo kūnelių kiekis). Tai dažniausia anemijos rūšis.\n\nDažniausi požymiai – nuovargis, energijos stoka, dusulys, smarkus ar plazdantis širdies plakimas, galvos skausmai ir įprastinės spalvos blyškesnė oda. Rečiau gali skaudėti liežuvį, slinkti plaukai, nagai gali tapti trapūs ar šaukštelio formos, gali kilti noras valgyti nevalgomus dalykus, pavyzdžiui, ledą ar žemę. Simptomai dažnai atsiranda palaipsniui, todėl lengva juos nurašyti įtemptam gyvenimui.\n\nDvi dažniausios priežastys moterims – gausios mėnesinės ir nėštumas, kai organizmui reikia daugiau geležies. Ją taip pat gali sukelti kraujavimas kuriame nors virškinimo trakto skyriuje, pavyzdžiui, dėl kai kurių nuskausminamųjų ar skrandžio opų, todėl verta ieškoti priežasties, o ne spėlioti.",
+      "deep": "Gydytojas dažniausiai paklaus apie jūsų mėnesines, mitybą ir ligų istoriją bei paskirs kraujo tyrimą, vadinamą bendru kraujo tyrimu, kuriuo tikrinami raudonieji kraujo kūneliai. Jei priežastis neaiški, gali patikrinti paslėptą kraują išmatų mėginyje arba nukreipti pas specialistą. Jei kaltos gausios mėnesinės, gali padėti jų gydymas, todėl papasakokite, kokios gausios jos yra.\n\nNegydoma anemija gali apkrauti širdį, o nėštumo metu didinti riziką gimdymo metu, todėl verta pasitikrinti.",
+      "when_to_see_doctor": "Užsiregistruokite neskubiai pas šeimos gydytoją arba gydytoją, jei dažnai jaučiatės pavargusi, uždususi ar išblyškusi, ypač jei jūsų mėnesinės gausios arba esate nėščia ar planuojate nėštumą. Prašome negerti geležies papildų savarankiškai, prieš tai nepasityrus, nes gydytojas gali išsiaiškinti, kas iš tikrųjų sukelia jūsų simptomus.",
+      "red_flags": "- Kreipkitės skubios medicininės pagalbos, į budintį gydytoją arba skubiosios pagalbos skyrių, jei jaučiate **krūtinės skausmą, alpstate ar jums labai trūksta oro**. Jei būklė sunki, skambinkite **{{emergency}}**."
+    },
     "lh": {
       "title": "Liuteinizuojantis hormonas (LH)",
       "aliases": [
@@ -677,6 +867,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lochia": {
+      "title": "Kraujavimas po gimdymo (lochijos)",
+      "aliases": [
+        "lochijos",
+        "kraujavimas po gimdymo",
+        "pogimdyminis kraujavimas",
+        "išskyros po gimdymo",
+        "pogimdyminės išskyros"
+      ],
+      "glance": "Lochijos – kraujavimas ir išskyros po gimdymo. Per kelias savaites jos palaipsniui silpnėja, tačiau gausus kraujavimas, karščiavimas ar nemalonus kvapas turi būti patikrinti.",
+      "overview": "Po gimdymo organizmas pašalina gimdos gleivinę ir vietą, kur buvo prisitvirtinusi placenta. Tai išsiskiria kaip kraujavimas ir išskyros iš makšties, vadinamos **lochijomis**. Jos atsiranda ir po natūralaus gimdymo, ir po cezario pjūvio.\n\nPradžioje jos dažniausiai gausios ir ryškiai raudonos, galite išskirti nedidelių krešulių. Per ateinančias dienas ir savaites jos paprastai tampa silpnesnės ir keičia spalvą – rausvos ar rudos, vėliau kreminės arba gelsvos išskyros. Dažniausiai jos baigiasi maždaug per šešias–aštuonias savaites, nors gali trukti truputį ilgiau. Jos dažnai pasirodo ir vėl nutrūksta, o ne silpnėja tiesia linija.\n\nGalite pastebėti daugiau kraujavimo, kai būnate aktyvesnė arba žindote, nes maitinimas sukelia gimdos susitraukimus. Šie susitraukimai gali jaustis kaip mėnesinių skausmai, kartais vadinami pogimdyminiais skausmais. Šiuo laikotarpiu paprastai naudojami įklotai.",
+      "deep": null,
+      "when_to_see_doctor": "Kreipkitės į akušerę, patronažo slaugytoją ar šeimos gydytoją, jei kraujuojate ir pasireiškia bet kuris iš šių požymių:\n\n- temperatūra aukštesnė nei 38 °C\n- lochijos neįprasto ar nemalonaus kvapo\n- stiprėjantis pilvo skausmas\n- kraujavimas stiprėja arba nesilpnėja\n- kraujo krešuliai, ypač dideli\n- didėjantis skausmas tarp makšties ir išangės\n\nTai gali būti infekcijos arba gimdos negyjimo, kaip turėtų, požymiai, ir juos dažniausiai galima išgydyti, jei pastebima anksti. Jei kraujavimas vėl tampa gausus, kai jau buvo beveik nutrūkęs, taip pat verta paskambinti.",
+      "red_flags": "- Jei kraujavimas staiga tampa labai gausus arba jaučiate silpnumą, svaigsta galva ar smarkiai plaka širdis, nedelsdami skambinkite {{emergency}} arba vykite į skubiosios pagalbos skyrių. Tai gali būti gausus kraujavimas po gimdymo, kuriam reikia skubios pagalbos."
+    },
     "luteal-phase": {
       "title": "Lutealinė fazė",
       "aliases": [
@@ -688,6 +893,21 @@
       "deep": "Lutealinė fazė paprastai trunka šiek tiek pastoviau nei pirmoji ciklo pusė – dažniausiai apie dvi savaites, nors tarp atskirų asmenų gali būti normalių svyravimų. Kadangi jos pabaiga susijusi su progesterono kiekio sumažėjimu, menstruacijų pradžia iš tiesų yra matomas ženklas, kad hormonų lygis nukrito. Stebėdama, kaip jaučiatės lutealinės fazės metu, galėsite atskirti, kas jums yra įprasta, o kas – nauja ar verta aptarti su gydytoju.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mastitis": {
+      "title": "Mastitas",
+      "aliases": [
+        "krūties infekcija",
+        "karšta skaudanti krūtis",
+        "krūties uždegimas",
+        "užsikimšęs pieno latakas",
+        "žindymo infekcija"
+      ],
+      "glance": "Mastitas – patinusi, karšta, skausminga krūtis, dažniausiai žindant. Daugeliu atvejų jis aprimsta maitinant ir ilsintis, bet kartais reikia antibiotikų.",
+      "overview": "Mastitas reiškia krūties uždegimą, o kartais ir infekciją. Dažniausiai jis pasitaiko žindančioms moterims, dažnai kai pienas susikaupia kurioje nors krūties dalyje, pavyzdžiui, dėl užsikimšusio pieno latako arba kai kūdikis krūties gerai neištuština. Jis gali atsirasti ir nežindant.\n\nDažniausiai paveikiama viena krūtis, ir jis gali atsirasti greitai. Galite pastebėti karštą, jautrią, patinusią vietą, pleištinę kietą dėmę, deginantį skausmą arba paraudimą (tamsesnėje odoje jį gali būti sunkiau matyti). Kai kurios moterys jaučia į gripą panašius simptomus: maudimą, šaltkrėtį, karščiavimą ir nuovargį.\n\nDažnai siūlomi švelnūs dalykai: toliau maitinti ar išsisunkti pieną, kad krūtis ištuštėtų, patikrinti kūdikio laikyseną ir prisiėmimą, ilsėtis, dėvėti patogią liemenėlę ir tarp maitinimų dėti šaltą kompresą. Staiga nustojus žindyti, gali pablogėti. Stiprus masažas ar stipriai spaudžiama krūtis nepadeda. Vaistininkas ar gydytojas gali patarti, kokie nuskausminamieji jums tinka žindant.",
+      "deep": "Jei mastitas negerėja arba nėra gydomas, kartais gali išsivystyti krūties abscesas – pūlių sankaupa, kurią gali prireikti nuleisti. Gydymo metu žindyti paprastai galima toliau. Kai reikia antibiotikų, gydytojas gali parinkti žindant tinkamus.\n\nJei mastitas vis kartojasi, tai gali būti susiję su tuo, kaip kūdikis laikomas ar prisiima krūtį. Akušerė, patronažo slaugytoja ar žindymo specialistas gali stebėti maitinimą ir padėti.",
+      "when_to_see_doctor": "- Kreipkitės į šeimos gydytoją ar gydytoją, jei simptomai nepagerėjo po 12–24 valandų savipagalbos arba bet kuriuo metu jaučiatės blogiau.\n- Kreipkitės, jei simptomai nepagerėja maždaug po 48 valandų nuo antibiotikų pradžios.\n- Kreipkitės, jei jaučiate mastito simptomus ir nežindote.\n- Prašykite akušerės, patronažo slaugytojos ar žindymo specialisto pagalbos, jei jis vis kartojasi.",
+      "red_flags": "- Jei jaučiatės rimtai susirgusi, kreipkitės skubios pagalbos į budintį gydytoją arba skubiosios pagalbos skyrių. Jei jums labai silpna ar sunku kvėpuoti, skambinkite {{emergency}}."
     },
     "menopause": {
       "title": "Menopauzė",
@@ -749,6 +969,23 @@
       "when_to_see_doctor": "- Jei **nėštumo metu** atsiranda **kraujavimas iš makšties ar tepimas**, net jei jis negausus ir skausmo mažai arba visai nėra, kreipkitės į šeimos gydytoją, akušerę ar ankstyvojo nėštumo skyrių (arba į budintį gydytoją), kad tai būtų patikrinta.\n- Pasiteiraukite apie artimiausią **ankstyvojo nėštumo skyrių** – jis skirtas būtent tokiems atvejams.",
       "red_flags": "- Jei nėštumo metu jaučiate **stiprų pilvo skausmą, skausmą peties viršūnėje, gausiai kraujuojate arba jaučiatės lyg tuoj nualpsite ar labai blogai**, skambinkite **{{emergency}} arba vykite į skubiosios pagalbos skyrių**. Tai gali būti rimtos problemos, pavyzdžiui, negimdinio nėštumo, kuriai reikia skubios pagalbos, požymiai."
     },
+    "missed-periods": {
+      "title": "Praleistos ar vėluojančios mėnesinės",
+      "aliases": [
+        "praleistos mėnesinės",
+        "vėluojančios mėnesinės",
+        "mėnesinės vėluoja",
+        "nėra mėnesinių",
+        "mėnesinių nebuvimas",
+        "amenorėja",
+        "mėnesinės nutrūko"
+      ],
+      "glance": "Vėluojančių ar praleistų mėnesinių priežasčių gali būti daug – nuo nėštumo ir streso iki hormonų. Dažnai tai nepavojinga, bet verta pasitikrinti, jei kartojasi.",
+      "overview": "Ciklai nevyksta kaip laikrodis. Mėnesinės gali ateiti kelioms dienoms anksčiau ar vėliau, ir tai normalu. Praleistos mėnesinės – tai tokios, kurios neatėjo, kada tikėjotės, o priežasčių gali būti labai daug.\n\nDažniausia – nėštumas, todėl nėštumo testas yra protingas pirmasis žingsnis, jei turėjote lytinių santykių. Kitos dažnos priežastys – stresas, didelis svorio kritimas ar augimas, labai intensyvus sportas ir žindymas. Hormoninė kontracepcija, pavyzdžiui, tabletės, injekcija ar hormoninė spiralė, taip pat gali padaryti mėnesines skurdesnes, nereguliarias ar visai jas nutraukti.\n\nHormonų sąlygotos būklės, pavyzdžiui, PKS (policistinių kiaušidžių sindromas), gali padaryti mėnesines retas ar jų nebūti. Maždaug keturiasdešimt penkerių ir vyresnės mėnesinės gali tapti nereguliarios, kai pereinate į perimenopauzę – metus prieš menopauzę.",
+      "deep": null,
+      "when_to_see_doctor": "Pasikalbėkite su šeimos gydytoju ar gydytoju, jei:\n\n- praleidote tris mėnesines iš eilės\n- iki maždaug 15 metų dar nebuvo pirmųjų mėnesinių\n- praleidote mėnesines, o nėštumo testas neigiamas\n- jūsų mėnesinės tapo nereguliarios ir neaišku kodėl\n- taip pat pastebite nuovargį, svorio pokyčius, papildomą plaukų augimą veide ar odos pokyčius\n\nGydytojas gali ieškoti priežasties ir aptarti galimybes. Praleistos mėnesinės dažnos ir dažnai lengvai paaiškinamos, todėl nereikia bijoti klausti.",
+      "red_flags": "- Jei galite būti nėščia ir jaučiate **stiprų vienos pusės pilvo skausmą, peties galiuko skausmą ar gausų kraujavimą**, kreipkitės skubios pagalbos į skubiosios pagalbos skyrių arba skambinkite **{{emergency}}**. Tai gali būti nėštumo už gimdos ribų požymiai."
+    },
     "morning-sickness": {
       "title": "Rytinis pykinimas",
       "aliases": [
@@ -764,6 +1001,21 @@
       "deep": null,
       "when_to_see_doctor": "Susisiekite su akušere, šeimos gydytoju arba budinčiu gydytoju, jei:\n\n- 24 valandas viską – ir maistą, ir gėrimus – išvemiate\n- šlapimas labai tamsus arba nesišlapinate ilgiau nei 8 valandas\n- atsistojus jaučiate didelį silpnumą, svaigsta galva arba jaučiatės lyg tuoj nualpsite\n- skauda pilvą, karščiuojate arba vemiate krauju\n- krenta jūsų svoris",
       "red_flags": "- Jei išvemiate visus skysčius, o šlapimas labai tamsus arba jo visai nėra, tai gali reikšti, kad organizmas netenka per daug skysčių (sunkus nėščiųjų vėmimas) — **tą pačią dieną kreipkitės į akušerę, šeimos gydytoją arba budintį gydytoją**, nes gali prireikti gydymo, kad būklė nepablogėtų."
+    },
+    "ovarian-cysts": {
+      "title": "Kiaušidžių cistos",
+      "aliases": [
+        "kiaušidžių cista",
+        "kiaušidžių cistos",
+        "cista ant kiaušidės",
+        "funkcinė cista",
+        "folikulinė cista"
+      ],
+      "glance": "Kiaušidžių cistos – skysčiu užpildyti maišeliai kiaušidėje ar ant jos. Dauguma jų nepavojingos ir praeina savaime, tačiau staigus stiprus skausmas reikalauja skubios pagalbos.",
+      "overview": "Kiaušidės cista – tai skysčiu užpildytas maišelis, susidaręs ant kiaušidės ar jos viduje. Jos labai dažnos, ir dauguma moterų, turinčių cistą, apie ją nė nežino.\n\nDažniausia rūšis – funkcinė cista. Jos susidaro kaip įprastos menstruacinio ciklo dalis, pavyzdžiui, kai mažas maišelis, kuriame yra kiaušinėlis, neatsiveria taip, kaip turėtų. Dažniausiai jos nepavojingos ir trumpalaikės, per kelis mėnesius dažnai išnyksta. Rečiau pasitaikančios cistos susidaro dėl kitų priežasčių, pavyzdžiui, dėl endometriozės. Labai nedidelė dalis yra piktybinių, ir tai labiau tikėtina po menopauzės.\n\nKai cistos sukelia simptomų, tai gali būti maudžiantis skausmas ar spaudimas vienoje apatinės pilvo dalies pusėje, pilvo pūtimas ar greitas sotumo jausmas, skausmas lytinių santykių metu, dažnesnis šlapinimasis ar mėnesinių pokyčiai. Cista paprastai vaisingumo neveikia.",
+      "deep": "Cistos dažnai aptinkamos atsitiktinai, atliekant tyrimą kitu tikslu. Jei gydytojas jos įtaria, įprastas būdas įvertinti jos dydį ir išvaizdą yra ultragarsinis tyrimas.\n\nKas bus toliau, priklauso nuo cistos, jūsų simptomų ir nuo to, ar jau esate išgyvenusi menopauzę. Dažnai planas paprastas – palaukti ir po kelių mėnesių tyrimą pakartoti, nes daugelis cistų susitraukia pačios. Po menopauzės gydytojas gali pasiūlyti ilgesnį laiką atlikinėti tyrimus ir tirti kraują. Operacijos gali prireikti, jei cista didelė, sukelia simptomų ar atrodo neįprastai, o chirurgai stengiasi, kiek įmanoma, išsaugoti vaisingumą.\n\nKrenta į akis staiga prasidėjęs skausmas. Cista gali plyšti, tada staiga pajuntamas aštrus skausmas, o kartais ir kraujavimas viduje. Cista taip pat gali būti pakankamai sunki, kad apsuktų kiaušidę, taip nutraukdama jos kraujo tiekimą ir sukeldama stiprų skausmą, dažnai kartu su pykinimu ar vėmimu. Abiem atvejais reikia skubios medicininės pagalbos.",
+      "when_to_see_doctor": "Verta kreiptis į šeimos gydytoją arba gydytoją, jei:\n\n- nuolat jaučiate dubens ar apatinės pilvo dalies skausmą, pilvo pūtimą ar pilnumo jausmą\n- jūsų mėnesinės pasikeitė taip, kaip jums dar nebuvo\n- skausmas lytinių santykių metu ar tuštinantis yra naujas\n- jums pasakė, kad turite cistą, o simptomai stiprėja\n\nPrašykite skubios vizito ar kreipkitės į budintį gydytoją, jei jaučiate **staigų stiprų dubens skausmą** arba pilvo skausmą su pykinimu ar vėmimu.",
+      "red_flags": "- Kreipkitės **skubios** medicininės pagalbos – skambinkite **{{emergency}}** arba vykite į skubiosios pagalbos skyrių – jei jaučiate **staigų stiprų pilvo ar dubens skausmą**, **skausmą su karščiavimu ar vėmimu** arba jums **svaigsta galva, jaučiate silpnumą, alpstate ar greitai kvėpuojate**. Tai gali būti plyšusios ar apsisukusios cistos požymiai."
     },
     "ovulation": {
       "title": "Ovuliacija",
@@ -827,6 +1079,23 @@
       "when_to_see_doctor": "Verta apsilankyti pas šeimos gydytoją, jei pastebite požymių, atitinkančių aukščiau aprašytą vaizdą, ypač jei jie veikia jūsų kasdienę savijautą:\n\n- nereguliarios, labai retos arba visai išnykusios mėnesinės\n- pastebimai gausesnis plaukų augimas veide ar ant kūno, nuolatiniai spuogai arba retėjantys plaukai ant galvos\n- sunkumai pastoti, kai bandote jau kurį laiką\n- sunkiai numetamas priaugtas svoris kartu su kitais simptomais\n\nŠeimos gydytojas gali išsiaiškinti, kas vyksta, patvirtinti, ar tai PCOS, ar kas kita, ir aptarti jums tinkamą planą. PCOS taip pat siejamas su prislėgta nuotaika ir nerimu – jei jums sunku emociškai, apie tai irgi pasakykite šeimos gydytojui; tai bendro vaizdo dalis, ir pagalbos yra.",
       "red_flags": null
     },
+    "pelvic-floor": {
+      "title": "Dubens dugnas",
+      "aliases": [
+        "dubens dugno raumenys",
+        "dubens dugno pratimai",
+        "Kegelio pratimai",
+        "šlapimo prasisunkimas",
+        "streso nelaikymas",
+        "pratekėjimas kosint",
+        "silpnas dubens dugnas"
+      ],
+      "glance": "Dubens dugnas – raumenų „hamakas“, laikantis šlapimo pūslę, žarnyną ir gimdą. Pratimai gali jį sustiprinti, o šlapimo prasisunkimas yra dažnas ir gydomas.",
+      "overview": "Jūsų **dubens dugnas** – raumenų grupė, tarsi hamakas nusidriekusi nuo gaktikaulio priekyje iki stuburo pagrindo gale. Jis laiko šlapimo pūslę, gimdą ir žarnyną ir padeda kontroliuoti, kada šlapinatės, tuštinatės ir leidžiate dujas. Jis taip pat turi reikšmės lytiniams santykiams.\n\nKaip ir bet kurie raumenys, dubens dugnas gali nusilpti. Jį gali apkrauti nėštumas, natūralus gimdymas, antsvoris, ilgalaikis kosulys, vidurių užkietėjimas ir įtampa tuštinantis bei senėjimas. Dažnas požymis – šiek tiek šlapimo prasisunkimas kosint, čiaudint, juokiantis ar sportuojant, vadinamas **streso nelaikymu**. Kitas – staigus stiprus noras šlapintis, kurį sunku sulaikyti. Nė vieno iš jų nereikia tiesiog kęsti.\n\nDubens dugno pratimai plačiai rekomenduojami visoms, ne tik po gimdymo. Norėdama surasti raumenis, įsivaizduokite, kad bandote sulaikyti dujas arba nutraukti šlapimo srovę, ir pajuskite švelnų susitraukimą bei pakėlimą viduje. Išbandykite trumpus, greitus susitraukimus ir lėtesnius, ilgesnius sulaikymus, tarp kiekvieno visiškai atsipalaiduokite, kvėpuokite įprastai ir didinkite krūvį palaipsniui. Daryti juos reguliariai kelis mėnesius dažniausiai reikia, kol pastebėsite pokytį.",
+      "deep": "**Kiti dalykai, kurie padeda.** Mažiau smūginis sportas, pavyzdžiui, pilatesas, dubens dugno įtempimas prieš keliant ką nors sunkaus, vidurių užkietėjimo gydymas anksti, o ne stangavimasis, nuolatinis skysčių vartojimas ir kofeino bei alkoholio mažinimas gali sumažinti šlapimo prasisunkimą. Padeda ir nerūkymas, nes nuolatinis kosulys apkrauja raumenis.\n\n**Dubens sveikatos fizioterapeutai.** Jei nejaučiate, kaip raumenys dirba, nesate tikra, ar pratimus darote teisingai, arba negerėja, dubens dugno specialistas fizioterapeutas gali jus įvertinti ir sudaryti pritaikytą programą. Šeimos gydytojas gali išduoti siuntimą.\n\n**Po gimdymo.** Švelnūs dubens dugno ir gilieji pilvo pratimai gali prasidėti anksti atsigaunant, o pagalbos galite paprašyti pogimdyminės patikros metu. Šlapimo prasisunkimas po gimdymo dažnas, bet jei jis nesiliauja, verta pasitikrinti.",
+      "when_to_see_doctor": "- Kreipkitės į šeimos gydytoją, jei prasisunkia šlapimas, kad ir kokio tipo. Gydytojas gali rasti priežastį ir pasiūlyti galimybes, įskaitant fizioterapiją.\n- Kreipkitės į šeimos gydytoją, jei sunku kontroliuoti tuštinimąsi, jaučiate sunkumą ar išsipūtimą makštyje arba skausmą lytinių santykių metu.\n- Prašykite pagalbos, jei po kelių mėnesių reguliarių pratimų šlapimo prasisunkimas negerėja.\n- Jei pastebite kraujo šlapime, deginimą šlapinantis arba negalite visiškai ištuštinti pūslės, nedelsdami kreipkitės į gydytoją.",
+      "red_flags": "- Jei staiga negalite pašlapinti arba jaučiate stiprų apatinės nugaros dalies ar pilvo skausmą su karščiavimu, kreipkitės į budintį gydytoją arba vykite į skubiosios pagalbos skyrių."
+    },
     "perimenopause": {
       "title": "Perimenopauzė",
       "aliases": [
@@ -873,6 +1142,38 @@
       "deep": null,
       "when_to_see_doctor": "- Jei sergate **lėtine liga** ar **reguliariai vartojate vaistus**, prieš pradėdama bandyti pastoti pasitarkite su šeimos gydytoju – kai kurias ligas ir vaistus reikia suderinti su planais. **Nenustokite vartoti paskirtų vaistų**, prieš tai nepasitarusi su gydytoju.\n- Šeimos gydytojas taip pat gali patarti dėl folio rūgšties (ir ar jums reikia didesnės dozės) bei kaip pasiekti sveiką svorį prieš nėštumą.",
       "red_flags": null
+    },
+    "pleasure-and-orgasm": {
+      "title": "Malonumas ir orgazmas",
+      "aliases": [
+        "orgazmas",
+        "klitoris",
+        "vulva",
+        "kulminacija",
+        "negaliu pasiekti orgazmo",
+        "seksualinis malonumas",
+        "anorgazmija",
+        "sužadinimas"
+      ],
+      "glance": "Malonumas yra normali lytinės sveikatos dalis. Kūnai skiriasi, orgazmas ne visiems ir ne kiekvieną kartą ateina, ir tai dažna.",
+      "overview": "Lytinė sveikata – tai ne vien ligų ar nėštumo vengimas. Pasaulio sveikatos organizacija ją apibūdina kaip apimančią galimybę patirti malonias ir saugias patirtis be spaudimo, diskriminacijos ir prievartos. Malonumas yra normali, sveika gyvenimo dalis, o kiek ir kokiais būdais jo norite, spręsti jums.\n\nPadeda šiek tiek anatomijos. **Vulva** – tai lytinių organų išorė: išorinės ir vidinės lytinės lūpos, klitoris bei šlaplės (iš kurios išeina šlapimas) ir makšties angos. **Makštis** – vidinis kanalas, vedantis į gimdos kaklelį. **Klitoris** labai jautrus ir pilnas nervų galūnėlių, o jo paskirtis – malonumas. Išorėje matoma tik nedidelė dalis – mažas gumbelis vulvos viršuje po apsaugine odos kapšele; likusi dalis yra kūno viduje ir gali siekti apie 10 cm ilgio. Vulvos būna įvairių formų, dydžių ir spalvų, ir visos jos normalios.\n\nOrgazmas – tai malonumo viršūnė ir susikaupusios įtampos atpalaidavimas. Daugeliui moterų labiausiai padeda prisilietimas ne makštyje, o aplink klitorį, ir ne visada jį pavyksta pasiekti vien įsiskverbimu. Labai dažna, kad orgazmui reikia laiko, kad jis priklauso nuo to, kiek atsipalaidavusi ar saugi jaučiatės, arba kad kartais jo visai nebūna. Stresas, nuovargis, prasta nuotaika, kai kurie vaistai ir nerimas dėl savo „atlikimo“ gali trukdyti.",
+      "deep": "Mokymasis, kas jums malonu, vienai ar su partneriu, yra normalus būdas pažinti savo kūną. Partneriui pasakyti, kas jums patinka, žodžiais ar jį nukreipiant, kur kas naudingiau nei tikėtis, kad jis atspės. Niekas neturėtų jausti spaudimo pasiekti orgazmą, o lytiniai santykiai gali būti geri ir be jo.",
+      "when_to_see_doctor": "- Kreipkitės į šeimos gydytoją ar gydytoją, jei sunkumai su sužadinimu ar orgazmu jus vargina arba staiga pasikeitė. Jie gali patikrinti, ar nėra medicininių priežasčių, įskaitant vaistus, ir gali pasiūlyti pokalbių terapiją pas lytinių sutrikimų specialistą.\n- Pasitarkite dėl skausmo, kraujavimo, jautrumo, bėrimo ar neįprastų išskyrų vulvos srityje.",
+      "red_flags": null
+    },
+    "pmdd": {
+      "title": "PMDD (ikimenstruacinis disforinis sutrikimas)",
+      "aliases": [
+        "pmdd",
+        "ikimenstruacinis disforinis sutrikimas",
+        "sunkus PMS",
+        "sunkus ikimenstruacinis sindromas"
+      ],
+      "glance": "PMDD – gerokai stipresnė PMS forma, kai likus kelioms dienoms iki mėnesinių pasireiškia ryškūs nuotaikos simptomai. Tai tikra būklė, ir pagalbos yra.",
+      "overview": "PMDD reiškia ikimenstruacinį disforinį sutrikimą. Tai sunki ikimenstruacinio sindromo (PMS) forma. Simptomai panašūs į PMS, tačiau gerokai stipresni ir gali rimtai paveikti darbą, studijas bei santykius. Juo serga tik nedidelė dalis moterų, kurioms būna mėnesinės.\n\nDažnai išsiskiria emocinė pusė: stiprus nerimas, pyktis ar dirglumas, labai prasta nuotaika arba net mintys, kad nebenori būti. Gali pasireikšti ir fizinių simptomų, pavyzdžiui, galvos skausmų, sąnarių ar raumenų skausmų, miego sutrikimų ir persivalgymo. Svarbiausias užuomina – laikas. Simptomai stiprėja likus kelioms dienoms iki mėnesinių ir aprimsta joms prasidėjus.\n\nPriežastis nėra visiškai aiški. Atrodo, kad ji susijusi su tuo, kokiu jautrumu jūsų kūnas ir smegenys reaguoja į įprastus ciklo hormonų pokyčius, o kartais – ir su paveldėtais genais. Tai nėra silpnumas ir ne tai, ką sau išsigalvojate.",
+      "deep": "Kadangi laikas toks svarbus, naudingiausia priemonė – simptomų užrašai. Kasdien užrašant nuotaiką ir kitus simptomus bent per du ciklus, matyti, ar jie priklauso nuo jūsų ciklo. Daugeliui tinka sekimo programėlė ar kalendorius. Šiuos užrašus galite pasiimti į vizitą.\n\nGydytojas taip pat norės įsitikinti, kad simptomai nėra kitos būklės, pavyzdžiui, depresijos ar nerimo, kuri prieš mėnesines tiesiog sustiprėja, požymiai. Tai dar viena priežastis, kodėl aiškūs užrašai padeda.\n\nGydytojas gali aptarti kasdienes priemones, pavyzdžiui, reguliarų sportą, subalansuotą mitybą, gerą miegą ir streso mažinimo būdus. Jei to nepakanka, galimybės gali būti tam tikra hormoninė kontracepcija, pokalbių terapija, pavyzdžiui, kognityvinė elgesio terapija (KET), arba antidepresantai. Ilgiau trunkančiais atvejais gydytojas gali nukreipti pas specialistą. Maisto papildų ir papildomųjų terapijų veiksmingumo įrodymų nedaug, todėl prieš pradėdama bet kurį iš jų pasitarkite su gydytoju ar vaistininku, ypač jei vartojate kitų vaistų.",
+      "when_to_see_doctor": "Verta kreiptis į šeimos gydytoją arba gydytoją, jei:\n\n- jūsų ikimenstruaciniai simptomai, ypač prasta nuotaika, nerimas ar pyktis, pakankamai stiprūs, kad trikdo kasdienį gyvenimą\n- kasdieniai pokyčiai nepadėjo\n- pastebite, kad ši tvarka kartojasi kiekvieną ciklą\n\nPasiimkite simptomų užrašus, jei juos turite. Jūs nusipelnėte, kad į jus būtų žiūrima rimtai.",
+      "red_flags": "- Jei turite PMDD simptomų ir **jaučiate norą žudytis arba manote, kad negalite saugoti savęs**, nedelsdami kreipkitės pagalbos: **skambinkite {{emergency}} arba vykite į skubiosios pagalbos skyrių.** Nevairuokite patys. Paprašykite, kad kas nors jus nuvežtų, arba kvieskite greitąją pagalbą. Jei galite, pasiimkite savo vaistus."
     },
     "postnatal-depression": {
       "title": "Pogimdyminė depresija",
@@ -954,6 +1255,22 @@
       "when_to_see_doctor": "- Jei esate **mažiau nei 37 nėštumo savaičių** ir abejojate ar nerimaujate, bet kuriuo metu skambinkite savo **akušerei arba į gimdymo skyrių** – visada verta pasitikrinti.",
       "red_flags": "**Nedelsdama** susisiekite su savo **akušere arba gimdymo skyriumi** – dieną ar naktį – jei **iki 37 savaitės** atsiranda bet kuris iš šių požymių:\n\n- reguliarūs **sąrėmiai ar pilvo įsitempimai** arba į mėnesinių skausmą panašūs skausmai\n- **skysčio pliūpsnis ar sunkimasis** iš makšties (nubėga vaisiaus vandenys)\n- jums neįprastas **nugaros skausmas** arba spaudimo jausmas apačioje, dubens srityje"
     },
+    "premature-ovarian-insufficiency": {
+      "title": "Priešlaikinis kiaušidžių funkcijos nepakankamumas",
+      "aliases": [
+        "PKFN",
+        "priešlaikinis kiaušidžių nepakankamumas",
+        "priešlaikinis kiaušidžių funkcijos išsekimas",
+        "ankstyva menopauzė",
+        "priešlaikinė menopauzė",
+        "pirminis kiaušidžių nepakankamumas"
+      ],
+      "glance": "Priešlaikinis kiaušidžių funkcijos nepakankamumas (PKFN) reiškia, kad kiaušidės nustoja veikti įprastai iki 40 metų. Nustačius diagnozę apsaugomi kaulai ir širdis.",
+      "overview": "Priešlaikinis kiaušidžių funkcijos nepakankamumas (PKFN) – tai būklė, kai kiaušidės nustoja veikti, kaip turėtų, iki 40 metų. Kiaušidės gamina mažiau estrogeno, o ovuliacija tampa nereguliari arba išnyksta. Mėnesinės gali tapti nereguliarios arba nutrūkti. Tai galite girdėti vadinant ir ankstyva menopauze, nors esant PKFN kiaušidės kartais dar gali veikti.\n\nPožymiai gali būti praleistos ar nereguliarios mėnesinės, karščio bangos, naktinis prakaitavimas, makšties sausumas, miego sutrikimai, prasta nuotaika ar nerimas, sumažėjęs lytinis potraukis, atminties ar koncentracijos sunkumai. Tai tie patys pokyčiai, kurie pasireiškia menopauzės metu, tik kur kas anksčiau, nei tikimasi.\n\nKartais yra aiški priežastis, pavyzdžiui, vėžio gydymas, kiaušidžių operacija ar šeimos anamnezė. Su ja gali būti susijusios kai kurios autoimuninės ligos, kai organizmo gynybos sistema veikia kiaušides. Dažnai priežasties nerandama. Tai nesukelta nieko, ką jūs padarėte.",
+      "deep": "Kodėl diagnozė svarbi? Estrogenas padeda išlaikyti stiprius kaulus ir palaiko širdį. Daug metų be jo gyvenant didėja kaulų retėjimo (osteoporozės) ir širdies ligų rizika. Trūkstamų hormonų pakeitimą, pavyzdžiui, hormonų pakaitine terapija ar tam tikromis kontracepcijos formomis, gydytojas gali su jumis aptarti, ir dažniausiai jis laikomas svarbiu, kai menopauzė ateina taip anksti, nebent yra medicininė priežastis jo nenaudoti. Kaulams taip pat padeda aktyvus gyvenimo būdas ir kalcio turintis maistas.\n\nDiagnozė paprastai prasideda nuo pokalbio apie jūsų mėnesines ir simptomus, o po to atliekami kraujo tyrimai, kurie dažnai kartojami. Jų metu tikrinami hormonai, pavyzdžiui, FSH, kurio kiekis dažniausiai būna aukštas, kai kiaušidės lėtėja. Gydytojas taip pat gali ieškoti kitų galimų priežasčių, įskaitant skydliaukės sutrikimus.\n\nVaisingumas – didelė šios temos dalis. Pastoti gali būti sunkiau, o daugeliui tai tikro skausmo šaltinis. Nedidelė dalis moterų, sergančių PKFN, vis dėlto pastoja, todėl pasitarkite su gydytoju dėl kontracepcijos, jei nenorite pastoti. Jei tikitės susilaukti vaikų, vaisingumo specialistas gali aptarti galimybes, tarp kurių gali būti donorinių kiaušialąsčių naudojimas. Konsultavimas ir paramos grupės gali padėti įveikti emocinę pusę.",
+      "when_to_see_doctor": "Verta kreiptis į šeimos gydytoją arba gydytoją, jei:\n\n- jūsų mėnesinės tapo nereguliarios arba nutrūko ir jums nėra 45 metų (ypač jei nėra 40)\n- jaučiate menopauzės simptomus, pavyzdžiui, karščio bangas ar naktinį prakaitavimą, būdama jauna\n- jau kurį laiką bandote pastoti, o mėnesinės nereguliarios arba jų nėra\n- gydėtės nuo vėžio ar turėjote kiaušidžių operaciją ir pastebite šiuos pokyčius\n\nNutrūkus mėnesinėms, protingas pirmasis žingsnis dažnai yra nėštumo testas, o kitus tyrimus gali paskirti gydytojas.",
+      "red_flags": "- Kreipkitės skubios medicininės pagalbos – skambinkite **{{emergency}}** arba vykite į skubiosios pagalbos skyrių – jei kada nors kyla **mintys sau pakenkti arba jaučiate, kad negalite saugoti savęs**. Šios diagnozės emocinė našta yra tikra, ir pagalbos yra."
+    },
     "premenstrual-syndrome": {
       "title": "PMS (priešmenstruacinis sindromas)",
       "aliases": [
@@ -1014,6 +1331,22 @@
       "when_to_see_doctor": "- Kai tik būsite pasiruošusi, galite konfidencialiai pasikalbėti – su šeimos gydytoju ar slaugytoja, pagalbos smurtą patiriantiems centre arba pagalbos linijoje (Italijoje – **1522**, nemokamai ir bet kuriuo metu). Iš anksto nereikia nei įrodymų, nei plano, nei sprendimo; ten jus išklausys ir padės suprasti jūsų galimybes.\n- Sveikatos priežiūros specialistas taip pat gali sutvarkyti sužalojimus ir diskretiškai susieti jus su specializuota pagalba.",
       "red_flags": "- Jei jums gresia **tiesioginis pavojus**, nedelsdami susisiekite su skubios pagalbos tarnybomis: **112** ES (įskaitant Italiją), **999** Jungtinėje Karalystėje, **911** JAV ir Kanadoje.\n- Italijoje nemokama nacionalinė pagalbos linija **„1522“**, skirta smurto ir persekiojimo aukoms, veikia 24 valandas per parą, galima kreiptis anonimiškai telefonu arba pokalbių programoje keliomis kalbomis."
     },
+    "recovery-after-birth": {
+      "title": "Atsigavimas po gimdymo",
+      "aliases": [
+        "atsigavimas po gimdymo",
+        "pogimdyminis atsigavimas",
+        "po gimdymo",
+        "šešių savaičių patikra",
+        "pogimdyminė patikra",
+        "ketvirtasis trimestras"
+      ],
+      "glance": "Kūnui po gimdymo gyti reikia savaičių. Kraujavimas, nuovargis ir nuotaikų svyravimai dažni, o patikra po šešių–aštuonių savaičių skirta jums.",
+      "overview": "Gimdymas yra didelis fizinis įvykis, o gijimas užtrunka. Pirmosiomis dienomis ir savaitėmis gali kraujuoti iš makšties, būti spazmų, gimdai traukiantis į ankstesnį dydį, skausmo, jei buvo įplyšimas, siūlės ar cezario pjūvis, ir labai jausti nuovargį. Jausmai taip pat gali svyruoti. Viskas tai įprasta.\n\nJūsų priežiūra dažniausiai iš akušerės pereina patronažo slaugytojai maždaug po dviejų savaičių. Tarp šių vizitų galima klausti apie viską, kas kelia nerimą, kad ir kokia smulkmena atrodytų. Apie fizinę problemą šeimos gydytojo ar patronažo slaugytojos galite klausti bet kada, ne tik suplanuotos patikros metu.\n\nPilvo raumenys nėštumo metu dažnai šiek tiek išsiskiria. Tarpas paprastai užsidaro maždaug per aštuonias savaites. Padėti gali švelnūs dubens dugno ir gilieji pilvo pratimai, o pilvo preso, lentos, sunkaus kėlimo ir didelio smūgio pratimų geriau atsisakyti, kol atliksite patikrą. Šiek tiek šlapimo prasisunkimas kosint ar juokiantis taip pat dažnas, ir yra priemonių, kurios padeda.",
+      "deep": "**Šešių savaičių patikra.** Maždaug po šešių–aštuonių savaičių po gimdymo jums turėtų būti pasiūlyta patikra, atskira nuo jūsų kūdikio patikros (jos gali vykti tą pačią dieną). Jos taip pat galite paprašyti, jei nepasiūlė. Dažniausiai joje aptariama, kaip jaučiatės psichiškai ir kokia nuotaika, koks kraujavimas ar išskyros, ar grįžo mėnesinės, kaip gyja siūlės ar randai, kontracepcija, maitinimas, o kartais ir kraujospūdis, jei nėštumo ar gimdymo metu buvo problemų. Tai taip pat metas paminėti šlapimo pūslės ar žarnyno problemas arba skausmą lytinių santykių metu.\n\n**Sudarykite sąrašą.** Naudinga iš anksto užsirašyti klausimus. Nėra nieko per mažo ar per nepatogaus, ką galima paminėti, įskaitant liūdesį, nerimą ar šlapimo prasisunkimą.\n\n**Vaisingumas.** Vėl pastoti galite maždaug nuo trijų savaičių po gimdymo, net jei žindote ir mėnesinės negrįžo. Jei norite išvengti nėštumo, verta apie kontracepciją pagalvoti anksti.",
+      "when_to_see_doctor": "- Šeimos gydytojas, akušerė ar patronažo slaugytoja gali padėti dėl bet kokio fizinio ar emocinio nerimo po gimdymo. Nereikia laukti patikros.\n- Pasakykite jiems, jei karščiuojate, kraujavimas stiprėja ar neįprastai kvepia, stiprėja pilvo skausmas arba didėja skausmas tarp makšties ir išangės. Tai gali būti infekcijos požymiai.\n- Pasakykite jiems, jei jaučiatės prislėgta, nerimstate ar nesusitvarkote arba jei jausmai nepraeina maždaug per dvi savaites.\n- Jei tarpas tarp pilvo raumenų maždaug po aštuonių savaičių vis dar akivaizdus, paklauskite šeimos gydytojo, kuris gali nukreipti pas fizioterapeutą.",
+      "red_flags": "- Staigus labai gausus kraujavimas arba silpnumas, svaigimas ar smarkus širdies plakimas: skambinkite {{emergency}} arba vykite į skubiosios pagalbos skyrių.\n- Jei kyla minčių pakenkti sau ar savo kūdikiui, nedelsdami kreipkitės pagalbos: skambinkite {{emergency}} arba vykite į skubiosios pagalbos skyrių."
+    },
     "respect-not-control": {
       "title": "Pagarba, o ne kontrolė",
       "aliases": [
@@ -1030,6 +1363,22 @@
       "when_to_see_doctor": null,
       "red_flags": "Kontroliuojančio ar smurtinio elgesio įspėjamieji ženklai – į juos verta rimtai atsižvelgti savyje ar santykiuose:\n\n- **Sekimas ar izoliavimas**: jos telefono tikrinimas, jos buvimo vietos sekimas ar atskyrimas nuo draugų ir šeimos.\n- **Jos pasirinkimų kontrolė**: pinigai, ką ji vilki, kur eina, su kuo susitinka.\n- **Pavydas, pateikiamas kaip meilė**, nuolatiniai kaltinimai ar poreikis visą laiką žinoti, kur ji yra.\n- **Žeminimas, kaltinimas ar gąsdinimas**, kaltės jausmo kėlimas ar jausmas, kad ji turi „vaikščioti ant kiaušinių lukštų“.\n- **Spaudimas ar grasinimai**, susiję su seksu, išsiskyrimu ar susižalojimu, siekiant priversti paklusti.\n- **Bet kokia fizinė jėga, bauginimas ar baimė.** Jei tai vyksta, tai smurtas – kreipkitės aukščiau nurodytos pagalbos. Tam niekada nėra pateisinimo, ir tai niekada nėra jos kaltė."
     },
+    "safer-sex": {
+      "title": "Saugesni lytiniai santykiai",
+      "aliases": [
+        "saugūs lytiniai santykiai",
+        "apsauga",
+        "lateksinė plėvelė oraliniam seksui",
+        "moteriškas prezervatyvas",
+        "LPI prevencija",
+        "apsauga lytinių santykių metu"
+      ],
+      "glance": "Saugesni lytiniai santykiai – tai infekcijos ir neplanuoto nėštumo tikimybės mažinimas: barjerinės priemonės, tokios kaip prezervatyvai, reguliarūs tyrimai ir sąžiningas pokalbis.",
+      "overview": "„Saugesni lytiniai santykiai“ reiškia žingsnius, mažinančius lytiškai plintančios infekcijos (LPI) pagavimo ar perdavimo ir neplanuoto nėštumo tikimybę. Nė vienas žingsnis neapsaugo nuo visko, todėl dažniausiai tai kelių derinys.\n\nPrezervatyvai yra pagrindinė priemonė. Jie užmaunami prieš bet kokį lytinių organų kontaktą ir turėtų būti naudojami makšties, išangės ir oralinio sekso metu. Kiekvieną kartą naudokite naują, patikrinkite galiojimo laiką ir naudokite tik vieną vienu metu. Veikia ir moteriški prezervatyvai (dėvimi makštyje). Oraliniam seksui galima naudoti ploną barjerą – plonytę lateksinę plėvelę (angl. dental dam). Su lateksiniais prezervatyvais rinkitės vandens ar silikono pagrindo lubrikantą, nes aliejaus pagrindo priemonės gali pažeisti lateksą. Jei prezervatyvas plyšo ar nuslydo, greitai kreipkitės patarimo į vaistininką ar lytinės sveikatos kliniką: gali prireikti avarinės kontracepcijos ir LPI tyrimo.\n\nKita kontracepcija, pavyzdžiui, tabletės, implantas ar injekcija, padeda išvengti nėštumo, bet neapsaugo nuo LPI. Prezervatyvai neuždengia visos odos aplink lytinius organus, todėl sumažina kai kurių infekcijų, pavyzdžiui, ŽPV, riziką, bet jos nepašalina. Vakcinos nuo ŽPV ir hepatito B suteikia papildomą apsaugą.\n\nTyrimai taip pat yra saugesnių lytinių santykių dalis. Daugelis LPI nesukelia simptomų, todėl pasitikrinti su nauju partneriu ar jei prezervatyvas neišlaikė – rūpestingas žingsnis sau ir savo partneriams. Klinikos yra konfidencialios ir dažniausiai nemokamos.",
+      "deep": "Apie apsaugą naudinga kalbėtis prieš lytinius santykius, o ne įkarščio metu. Galite pasakyti „norėčiau, kad naudotume prezervatyvus“ arba „gal abu pasitikrinkime?“ kaip paprastus, rūpestingus sakinius. Kiekvienas, kuris jus gerbia, tai priims rimtai. Girtumas ar apsvaigimas gali apsunkinti apsisaugojimą, ir niekas neturėtų spausti jūsų apsaugos atsisakyti.",
+      "when_to_see_doctor": "- Apsilankykite lytinės sveikatos klinikoje ar pas gydytoją, jei turėjote lytinių santykių be apsaugos, prezervatyvas neišlaikė arba partneris sako, kad turi LPI.\n- Pasitikrinkite, jei pastebite neįprastų išskyrų, opelių, gumbų, niežėjimą, deginimą šlapinantis ar skausmą, nors daugelis infekcijų nesukelia nė vieno iš šių požymių.\n- Jei norite kontracepcijos ar prezervatyvų, klinika ar gydytojas gali aptarti galimybes.",
+      "red_flags": null
+    },
     "safety-plan": {
       "title": "Saugumo plano sudarymas",
       "aliases": [
@@ -1044,6 +1393,21 @@
       "deep": null,
       "when_to_see_doctor": "- Susisiekite su pagalbos smurtą patiriantiems centru ar pagalbos linija (Italijoje – **1522**), kad sudarytumėte jūsų situacijai tinkamą planą – jie tai daro kasdien, konfidencialiai, ir gali padėti imtis praktinių, teisinių bei emocinių žingsnių.\n- Jei užsirašinėjate, kas vyksta, laikykite tuos įrašus privačioje ir saugioje vietoje.",
       "red_flags": "- Jei jums gresia **tiesioginis pavojus**, nedelsdami kreipkitės į skubios pagalbos tarnybas: **112** ES šalyse (įskaitant Italiją), **999** Jungtinėje Karalystėje, **911** JAV ir Kanadoje.\n- Italijoje numeris **1522** – nemokamas, veikia 24 valandas per parą, anoniminis, daugiakalbis – gali padėti telefonu arba pokalbių svetainėje, įskaitant skubų saugumo planavimą."
+    },
+    "sex-after-birth": {
+      "title": "Lytiniai santykiai po gimdymo",
+      "aliases": [
+        "lytiniai santykiai po gimdymo",
+        "intymumas po gimdymo",
+        "pogimdyminis seksas",
+        "skausmingi santykiai po gimdymo",
+        "mažas troškimas po kūdikio"
+      ],
+      "glance": "Nėra nustatyto laiko pradėti iš naujo. Pradėkite, kai pasijusite pasirengusi, švelniai, ir žinokite, kad skausmingumas, sausumas ir sumažėjęs potraukis dažni ir paprastai praeina.",
+      "overview": "Nėra taisyklių, kada vėl turėti lytinių santykių po kūdikio. Kai kurios moterys pasijunta pasirengusios per kelias savaites, kitoms prireikia mėnesių, ir abu atvejai normalūs. Galite jausti skausmą ar didelį nuovargį ir kurį laiką nenorėti. Skubėti nereikia. Artumas ir meilumas kitais būdais tuo metu gali būti tiek pat reikšmingi.\n\nHormonų pokyčiai po gimdymo, ypač žindant, gali padaryti makštį sausesnę nei įprasta. Vandens pagrindo lubrikantas gali padaryti viską patogiau. Jei įsiskverbimas skauda, galima sustoti ir pasakyti apie tai partneriui. Galite tyrinėti kitokį intymumą, kol bus geriau, o lėtas tempas, galbūt pradedant nuo savo pirštų, gali padėti rasti, kas patogu.\n\nJūsų potraukis taip pat gali pasikeisti. Nuovargis, besikeičiantis kūnas, nerimas dėl kito nėštumo ar dėl to, kad susižalosite, gali turėti reikšmės. Atviras pokalbis su partneriu apie tai, kaip jaučiatės abu, dažnai padeda labiau nei tylėjimas.",
+      "deep": "**Skausmas.** Šiek tiek skausmingumo dažna, ypač jei buvo įplyšimas, siūlės ar cezario randas. Skausmą, kuris nemažėja, arba skausmą tarp makšties ir išangės verta paminėti gydytojui. Padėti gali dubens dugno pratimai ir, kur reikia, dubens sveikatos fizioterapeutas.\n\n**Kontracepcija.** Vėl pastoti galite maždaug nuo trijų savaičių po gimdymo, net jei žindote ir mėnesinės negrįžo. Jei dar nenorite kito nėštumo, kontracepcijos reikia kiekvieną kartą turint lytinių santykių. Gydytojas gali aptarti galimybes.\n\n**Sutikimas.** Būti pasirengusiai – jūsų sprendimas, o mylintis partneris gerbs „dar ne“.",
+      "when_to_see_doctor": "- Pasakykite šeimos gydytojui, akušerei ar patronažo slaugytojai, jei lytiniai santykiai lieka skausmingi, jei skausmas laikui bėgant nepagerėja arba jaučiate skausmą tarp makšties ir išangės.\n- Paminėkite sausumą, kraujavimą po lytinių santykių, šlapimo nelaikymą ar nerimą dėl to, kaip jaučiasi jūsų kūnas. Tai dažna, ir gydytojai tai girdėjo ne kartą.\n- Pogimdyminė patikra maždaug po šešių–aštuonių savaičių yra geras metas tai iškelti.\n- Jei prasta nuotaika ar nerimas veikia jūsų santykius ar gyvenimą, pasakykite apie tai. Parama prieinama.",
+      "red_flags": null
     },
     "sex-during-your-period": {
       "title": "Seksas menstruacijų metu",
@@ -1077,6 +1441,22 @@
       "when_to_see_doctor": "- Pasitarkite su **akušere ar gydytoju**, jei nesate tikra, ar lytiniai santykiai jums saugūs, arba jei jus slegia nerimas dėl sekso ar jūsų santykių.\n- Jei nėštumo metu atsiranda **bet koks kraujavimas**, prieš vėl mylėdamasi parodykite tai specialistui – kreipkitės į akušerę, gydytoją ar gimdymo skyrių.\n- Jei jūs ar jūsų partneris galite turėti lytiniu keliu plintančią infekciją, kreipkitės į **lytinės sveikatos kliniką**.",
       "red_flags": "- Jei manote, kad **nubėgo vaisiaus vandenys**, nedelsdama kreipkitės į **gimdymo skyrių** ir nesimylėkite, kol jūsų neapžiūrės.\n- Jei **gausiai kraujuojate**, ypač jei kartu jaučiate **stiprų pilvo skausmą** ar jaučiatės lyg tuoj nualpsite, skambinkite **{{emergency}} arba vykite į skubiosios pagalbos skyrių**."
     },
+    "sexual-desire": {
+      "title": "Lytinis potraukis (libido)",
+      "aliases": [
+        "libido",
+        "lytinis potraukis",
+        "sumažėjęs lytinis potraukis",
+        "libido praradimas",
+        "mažas troškimas",
+        "nesutampantis potraukis"
+      ],
+      "glance": "Lytinis potraukis (libido) natūraliai didėja ir mažėja visą gyvenimą. Pokyčiai dažni, o jei jie vargina, yra pagalbos.",
+      "overview": "Lytinis potraukis, dar vadinamas libido, – tai susidomėjimas lytiniais santykiais ir seksualinėmis mintimis. Jį valdo smegenys, ir jis kiekvienam skirtingas. „Normalaus“ kiekio nėra. Jis taip pat gali keistis savaitėmis ir metais, o ramesnis laikotarpis labai dažnas.\n\nDaug dalykų gali padidinti ar sumažinti potraukį. Dažnos priežastys – stresas, nuovargis, prasta nuotaika, nerimas ir rūpesčiai dėl santykių. Reikšmės turi ir hormonų pokyčiai, pavyzdžiui, nėštumo ir naujagimio priežiūros metu arba menopauzės metu, kai krintantis hormonų kiekis gali sumažinti potraukį ir sukelti sausumą. Jį gali paveikti kai kurie vaistai, įskaitant tam tikrus antidepresantus ir kai kuriuos kraujospūdžio gydymo vaistus, ir kai kuri hormoninė kontracepcija. Taip pat gali paveikti dažnas alkoholio vartojimas ir ilgalaikės ligos. Hormonai kinta ir per menstruacinį ciklą, todėl kai kurios moterys pastebi, kad potraukis kinta kartu su juo, o kitos – nieko nepastebi.\n\nTaip pat labai dažna, kad du partneriai nori lytinių santykių skirtingu metu ar skirtingu mastu. Tai nėra ženklas, kad su kuriuo nors iš jūsų kas nors negerai. Atviras pokalbis be kaltinimų apie tai, ko nori ir kas malonu kiekvienam, dažniausiai padeda labiau nei apsimetinėjimas ar temos vengimas. Artumas nebūtinai reiškia lytinius santykius, ir niekada nereikia sutikti su santykiais, kurių nenorite.",
+      "deep": null,
+      "when_to_see_doctor": "- Kreipkitės į šeimos gydytoją ar gydytoją, jei potraukio pokytis jus vargina arba jis atsirado kartu su skausmu, sausumu ar prasta nuotaika.\n- Paminėkite, jei manote, kad prie to prisideda vaistas ar kontracepcija. Nenutraukite vaisto vartojimo savarankiškai; gydytojas gali aptarti galimybes.\n- Pasitarkite, jei potraukis negrįžo į įprastą lygį praėjus nemažai laiko po gimdymo.\n- Gydytojas gali išnagrinėti galimas priežastis ir gali pasiūlyti pokalbių terapiją pas lytinių sunkumų specialistą (kartais vadinamą psichoseksualine terapija). Laukimo laikas pas specialistus gali būti ilgas, todėl verta pasiteirauti anksti.",
+      "red_flags": null
+    },
     "sexual-violence": {
       "title": "Seksualinis smurtas ir sutikimas",
       "aliases": [
@@ -1092,6 +1472,25 @@
       "deep": null,
       "when_to_see_doctor": "- Galite kreiptis į **sveikatos priežiūros įstaigą, ligoninę ar specializuotą pagalbos nukentėjusiems nuo seksualinio smurto tarnybą**, kur jumis pasirūpins, sutvarkys sužalojimus ir – jei norite – padės pranešti apie įvykį bei išsaugoti įrodymus.\n- Kai kurie sveikatos žingsniai **priklauso nuo laiko** – pavyzdžiui, avarinė kontracepcija ar infekcijų prevencija – todėl kreiptis **kuo greičiau** gali padėti. Tačiau pagalbos gauti galima neribotai ilgai, ir ar pranešti apie įvykį, visada sprendžiate jūs.",
       "red_flags": "- Jei jums gresia **tiesioginis pavojus**, nedelsdami kreipkitės į skubiosios pagalbos tarnybas: **112** ES (įskaitant Italiją), **999** Jungtinėje Karalystėje, **911** JAV ir Kanadoje.\n- Jei neseniai patyrėte užpuolimą, **skubiai padėti gali ligoninė ar specializuota tarnyba**. Italijoje **1522** (nemokama, 24/7, anonimiška, keliomis kalbomis – telefonu arba pokalbiu internetu) gali nukreipti jus į tinkamą pagalbą."
+    },
+    "sexually-transmitted-infections": {
+      "title": "Lytiškai plintančios infekcijos (LPI)",
+      "aliases": [
+        "LPI",
+        "lytiškai plintančios ligos",
+        "lytinės ligos",
+        "chlamidiozė",
+        "gonorėja",
+        "herpesas",
+        "sifilis",
+        "trichomonozė",
+        "LPI tyrimas"
+      ],
+      "glance": "LPI – dažnos infekcijos, perduodamos lytiniu keliu. Daugelis nesukelia simptomų, todėl tik tyrimas leidžia sužinoti, o dauguma gydomos.",
+      "overview": "Lytiškai plintančios infekcijos (LPI) – tai infekcijos, perduodamos nuo žmogaus žmogui lytinio kontakto metu, įskaitant makšties, išangės ir oralinį seksą, o kartais ir artimą odos kontaktą. Dažnos jų rūšys – chlamidiozė, gonorėja, trichomonozė, lytinių organų herpesas, lytinių organų karpos, sifilis, ŽPV ir ŽIV. Tai, kad ją turite, nieko nesako apie jūsų vertę ar charakterį. Jos labai dažnos, ir užsikrėsti gali bet kuri, kuri turi lytinių santykių.\n\nSvarbiausia žinoti, kad daugelis LPI nesukelia jokių simptomų arba tik lengvus, kuriuos lengva supainioti su kuo nors kitu, pavyzdžiui, pienlige ar šlapimo takų infekcija. Galite turėti LPI ir perduoti ją nežinodama. Todėl vienintelis būdas įsitikinti – pasitikrinti. Simptomai, kai jie pasirodo, gali būti neįprastos išskyros, opelės ar gumbai, niežėjimas, skausmas šlapinantis ar lytinių santykių metu arba dubens skausmas.\n\nDaugelį LPI galima išgydyti, dažnai antibiotikais, o kitas galima gerai valdyti vaistais. Negydomos kai kurios, pavyzdžiui, chlamidiozė ir gonorėja, gali sukelti ilgalaikių problemų, įskaitant sunkumus pastoti, todėl kuo anksčiau, tuo geriau.",
+      "deep": "Tyrimas dažniausiai paprastas: šlapimo mėginys, tepinėlis ar kraujo tyrimas, o kartais – namų rinkinys, siunčiamas į laboratoriją. Jei simptomų nėra, tyrimas dažniausiai patikimiausias praėjus kelioms savaitėms po atitinkamų lytinių santykių, todėl klinika patars dėl laiko. Lytinės sveikatos klinika yra įprasta vieta, kur kreiptis. Dažnai nereikia šeimos gydytojo siuntimo, ir galite paprašyti tam tikros lyties gydytojo. Vizitai konfidencialūs, ir klinika nesako jūsų šeimos gydytojui be jūsų leidimo. Tyrimai ir gydymas paprastai nemokami ten, kur yra valstybinių lytinės sveikatos klinikų, o prezervatyvai ten dažnai taip pat nemokami. Klinikos taip pat gali padėti informuoti buvusius partnerius nenurodant jūsų vardo.\n\nPrezervatyvai ir, oralinio sekso metu, lateksinės plėvelės (angl. dental dam) sumažina daugumos LPI riziką. Yra vakcinos nuo ŽPV ir hepatito B. Kontracepcija, pavyzdžiui, tabletės, nuo LPI neapsaugo.",
+      "when_to_see_doctor": "- Pasitikrinkite po naujo partnerio, po lytinių santykių be prezervatyvo, jei prezervatyvas neišlaikė arba partneris sako, kad turi LPI.\n- Kreipkitės į lytinės sveikatos kliniką ar gydytoją, jei pastebite neįprastų išskyrų, opelių, gumbų, niežėjimą, deginimą šlapinantis, skausmą lytinių santykių metu ar kraujavimą po jų.\n- Nelaukite simptomų. Reguliarūs patikrinimai yra normali, protinga rūpinimosi savimi dalis.",
+      "red_flags": "- Stiprus dubens ar apatinės pilvo dalies skausmas, ypač su karščiavimu ar labai bloga savijauta, reikalauja skubios medicininės pagalbos.\n- Jei galite būti nėščia ir jaučiate vienos pusės skausmą ar kraujavimą, kreipkitės skubios pagalbos.\n- Kritiniu atveju skambinkite {{emergency}}."
     },
     "signs-of-labour": {
       "title": "Gimdymo požymiai",
@@ -1123,6 +1522,23 @@
       "deep": null,
       "when_to_see_doctor": "- Jei testo rezultatas teigiamas, kreipkitės į **akušerę arba šeimos gydytoją,** kad kuo anksčiau pradėtumėte nėštumo priežiūrą (priešgimdyminę priežiūrą).\n- Jei mėnesinės vėluoja, testų rezultatai neigiami, bet simptomai tęsiasi, verta pasikonsultuoti su šeimos gydytoju, kad išsiaiškintumėte, kas dar galėtų būti.",
       "red_flags": null
+    },
+    "sleep-with-a-newborn": {
+      "title": "Miegas su naujagimiu",
+      "aliases": [
+        "naujagimio miegas",
+        "nuovargis po gimdymo",
+        "pavargusi mama",
+        "nutrūkęs miegas",
+        "naktiniai maitinimai",
+        "saugus miegas",
+        "staigi kūdikio mirtis"
+      ],
+      "glance": "Nutrūkusios naktys – įprasta gyvenimo su naujagimiu dalis, ir jos palengvėja. Ilsėkitės, kai galite, dalykitės pareigomis ir prašykite pagalbos, jei sunku.",
+      "overview": "Naujagimiai miega trumpais tarpais visą parą, todėl ir jūsų miegas tampa fragmentiškas. Jaustis išsekusiai labai dažna, ir tai nereiškia, kad darote ką nors ne taip. Tai ir laikina: kūdikiams augant, jie miega ilgesnius tarpus.\n\nKeletas dalykų gali palengvinti šias savaites. Ilsėkitės, kai ilsisi kūdikis, ir apsvarstykite žadintuvo nustatymą, jei bijote pramiegoti. Jei turite partnerį ar kitą pagalbininką, pasidalykite naktine pamaina: jis gali keisti sauskelnes, raminti kūdikį ar duoti buteliuką su išsiurbtu pienu, kai žindymas jau sklandus, kad jūs galėtumėte ilgiau pamiegoti. Draugai ir šeima gali palaikyti kūdikį, kol jūs numigsite. Trumpas pasivaikščiojimas lauke, net iki parduotuvės, gali palengvinti nuovargį labiau, nei tikitės.\n\nMiego problemos taip pat gali būti signalas. Jei negalite miegoti net tada, kai miega kūdikis, arba jaučiatės prislėgta, beviltiška ar praradote susidomėjimą dalykais, kuriais įprastai džiaugiatės, tai gali būti pogimdyminės depresijos požymis, kuri yra dažna ir gydoma.",
+      "deep": "**Trumpas saugaus miego priminimas dėl jūsų kūdikio.** Dėl nuovargio saugaus miego įpročiai tampa dar svarbesni, o ne mažiau. Sveikatos priežiūros tarnybos pataria:\n\n- Guldykite kūdikį miegoti ant nugaros, kojomis link lovelės ar krepšelio galo.\n- Naudokite kietą, lygų čiužinį, be pagalvių, antklodžių, apsauginių kraštinių, laisvų užklotų, minkštų žaislų, kokonų ar lizdų.\n- Kūdikio lovelę ar krepšelį laikykite savo kambaryje per kiekvieną miegą bent pirmuosius šešis mėnesius.\n- Niekada neužmikite su kūdikiu ant sofos ar foteliu.\n- Palaikykite patogiai vėsią kambarį, naudokite lengvą patalynę arba kūdikio miegmaišį.\n- Saugokite kūdikį nuo dūmų.\n- Dalytis lova rizikingiau, jei kūdikis gimė anksti ar mažas arba jei jūs ar jūsų partneris rūkote, vartojote alkoholio ar vaistų, kurie sukelia mieguistumą.\n\nJei manote, kad naktį maitindama galite užsnūsti, iš anksto pagalvokite apie saugią vietą kūdikiui ir pasiteiraukite akušerės ar patronažo slaugytojos.",
+      "when_to_see_doctor": "- Pasikalbėkite su šeimos gydytoju ar patronažo slaugytoja, jei jaučiatės pavargusi visą laiką, nesusitvarkote arba negalite miegoti, net kai turite galimybę.\n- Pasakykite jiems, jei jaučiatės prislėgta, beviltiška arba praradote susidomėjimą dalykais.\n- Yra tėvų ir šeimos pagalbos linijų dėl verkiančių ar neramių kūdikių. Patronažo slaugytoja gali nurodyti jūsų vietovės.",
+      "red_flags": "- Jei kyla minčių pakenkti sau ar savo kūdikiui, nedelsdami kreipkitės pagalbos: skambinkite {{emergency}} arba vykite į skubiosios pagalbos skyrių.\n- Jei kūdikis nustoja kvėpuoti, nepabunda arba sunkiai kvėpuoja, nedelsdami skambinkite {{emergency}}."
     },
     "smoking-in-pregnancy": {
       "title": "Rūkymas nėštumo metu",
@@ -1231,6 +1647,22 @@
       "when_to_see_doctor": "- Padrąsinkite juos (nespausdami) kreiptis į pagalbos liniją ar pagalbos smurtą patiriantiems centrą – ten jums abiem patars, ką daryti toliau. Galite pasiūlyti padėti paskambinti ar surasti numerį.\n- Jei jie sužeisti, šeimos gydytojas ar ligoninė gali padėti ir susieti juos su pagalbos tarnybomis.",
       "red_flags": "- Jei jiems gresia **tiesioginis pavojus**, skambinkite skubiosios pagalbos tarnyboms: **112** ES (įskaitant Italiją), **999** Jungtinėje Karalystėje, **911** JAV ir Kanadoje.\n- Italijoje **1522** (nemokama, 24/7, anonimiška, keliomis kalbomis – telefonu arba pokalbiu internetu) taip pat gali patarti, kaip padėti kitam žmogui."
     },
+    "talking-about-sex-and-needs": {
+      "title": "Kalbėjimas apie lytinius santykius, poreikius ir ribas",
+      "aliases": [
+        "bendravimas",
+        "ribos",
+        "pasakyti ne",
+        "sutikimas",
+        "paprašyti to, ko norite",
+        "seksualinis bendravimas"
+      ],
+      "glance": "Galite pasakyti, ko norite ir ko ne. Sutikimas yra laisvas „taip“, kuris bet kada gali pasikeisti, ir niekam nesate skolinga lytinių santykių.",
+      "overview": "Geras artumas remiasi sąžiningu pokalbiu. Tai apima pasakymą, kas jums patinka, ką norėtumėte išbandyti, dėl ko abejojate ir kas yra tvirtas „ne“. Bendravimas padeda abiem žmonėms jaustis patogiai ir yra vienas patikimiausių būdų padaryti lytinius santykius malonesnius ir saugesnius. Jaustis nepatogiai dėl to normalu; su praktika tampa lengviau.\n\nSutikimas reiškia laisvai sutikti su tuo, kas vyksta, be spaudimo. Miegas, girtumas ar apsvaigimas nėra sutikimas, kaip ir tylėjimas ar anksčiau pasakytas „taip“. Buvimas santykiuose ar santuokoje nereiškia, kad sutikimas duotas. Sutikimas taip pat yra nuolatinis: jį galima atsiimti bet kada, net viduryje, o „taip“ vienam dalykui nėra „taip“ visam. Aiškus „ne“ arba abejojantis „nesu tikra“ yra pilnas atsakymas.\n\nJūsų ribos yra jūsų. Jums nereikia priežasties ir nereikia aiškintis. Partneris, kuris jus gerbia, išklausys ir sustos. Jei kas nors nusimena, kelia kaltės jausmą, grasina ar toliau spaudžia po „ne“, tai yra spaudimas, o ne sutikimas.",
+      "deep": "Būdai pradėti pokalbį:\n\n- **Pasirinkite ramią akimirką** toli nuo miegamojo, kai niekas neskuba ir nėra susijaudinęs.\n- **Kalbėkite iš „aš“ pozicijos:** „Man patinka, kai...“, „Dar nesu pasirengusi...“, „Jausčiausi saugiau, jei naudotume prezervatyvą.“\n- **Pasitikrinkite lytinių santykių metu** paprastais klausimais, pavyzdžiui, „Ar gerai?“, ir atkreipkite dėmesį į kūno kalbą.\n- **Sakykite „stop“, kada tik norite.** Žodžių užtenka; niekada nereikia jų pateisinti.\n- **Klausykitės partnerio atsakymų** negindamiesi. Jo ribos nusipelno tokios pat pagarbos kaip ir jūsų.\n\nJūsų ir partnerio poreikiai gali skirtis, ir tai gerai. Tikslas ne sutarti dėl visko, o rasti dalykų, dėl kurių abu jaučiatės gerai.",
+      "when_to_see_doctor": "- Jei lytiniai santykiai skausmingi arba nerimaujate dėl potraukio, sužadinimo ar orgazmo, gydytojas ar lytinės sveikatos klinika gali padėti be vertinimo.\n- Jei kas nors nutiko be jūsų sutikimo, jūs nekalta. Galite pasikalbėti su gydytoju, lytinės sveikatos tarnyba ar vietos pagalbos tarnyba, kai pasijusite pasirengusi, ir laiko ribos nėra.\n- Jei dabar jaučiatės nesaugi, skambinkite {{emergency}}.",
+      "red_flags": null
+    },
     "the-coil": {
       "title": "Spiralė (IUD ir IUS)",
       "aliases": [
@@ -1263,6 +1695,39 @@
       "deep": "Kas šiomis dienomis iš tiesų padeda:\n\n- **Palengvinkite jos naštą.** Neprašomi perimkite namų ruošą, maisto gaminimą ar mintyse laikomą darbų sąrašą.\n- **Paguoda, o ne pamokymai.** Pasiūlykite šilumą, poilsį, šildyklę, jos mėgstamą maistą – ir leiskite jai jausti tai, ką ji jaučia.\n- **Pirmiausia išklausykite.** Jei ji nusiminusi, „skamba tikrai sunkiai“ visada geriau nei „nusiramink“.\n- **Neskaičiuokite, kas kam skolingas.** Sunkesnė diena nėra skola, kurią ji vėliau turės jums grąžinti.\n- **Paklauskite, ko jai reikia** – vienos nori artumo, kitos erdvės. Abu variantai normalūs; gerbkite jos atsakymą.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "thrush": {
+      "title": "Pienligė (makšties mielių infekcija)",
+      "aliases": [
+        "pienligė",
+        "makšties pienligė",
+        "mielių infekcija",
+        "kandidozė",
+        "kandida",
+        "niežtinčios išskyros"
+      ],
+      "glance": "Pienligė – dažna mielių infekcija, sukelianti niežėjimą ir tirštas baltas išskyras. Tai nėra lytiškai plintanti infekcija, ir ją dažniausiai nesunku gydyti.",
+      "overview": "Pienligę sukelia grybelis Candida, kuris paprastai nesukeldamas problemų gyvena jūsų kūne. Kartais jis išauga labiau nei įprasta, ypač šiltose, drėgnose vietose, ir tada pajuntate simptomus. Ji labai dažna ir jos nereikia gėdytis.\n\nMakštyje ir lyties organų išorėje pienligė paprastai sukelia niežėjimą ir dirginimą, taip pat tirštas baltas išskyras, dažnai apibūdinamas kaip panašias į varškę, kurios paprastai nekvepia. Lytiniai santykiai ar šlapinimasis gali perštėti ar skaudėti. Kai kurios moterys simptomų visai nejaučia.\n\nPienligės tikimybę gali didinti antibiotikai, nėštumas, prastai kontroliuojamas cukrinis diabetas, nusilpusi imuninė sistema ir sudirgusi oda. Pienligė nėra priskiriama lytiškai plintančioms infekcijoms, nors lytiniai santykiai kartais gali ją išprovokuoti ar perduoti.",
+      "deep": "Pienligė gali jaustis panašiai kaip kitos būklės, todėl lengva suklysti. Bakterinė vaginozė (BV) paprastai sukelia skystas pilkšvas išskyras su žuvies kvapu ir dažnai mažai niežėjimo, o pienligė paprastai niežti ir išskyros tirštos, bekvapės. Kai kurios lytiškai plintančios infekcijos taip pat gali sukelti išskyras ir diskomfortą. Kadangi simptomai persidengia, gydytojas gali paimti tepinėlį ir išsiaiškinti, kas vyksta.\n\nPienligė vadinama pasikartojančia, kai grįžta daugiau nei keturis kartus per metus. Jei taip nutinka, verta kreiptis į gydytoją, kuris gali ieškoti sukėlėjų, pavyzdžiui, mėnesinių ar lytinių santykių, ir aptarti ilgesnį gydymo kursą.",
+      "when_to_see_doctor": "Kreipkitės į šeimos gydytoją arba gydytoją, jei:\n\n- šie simptomai pasireiškė pirmą kartą\n- jums mažiau nei 16 arba daugiau nei 60 metų\n- esate nėščia arba žindote\n- sergate cukriniu diabetu arba turite nusilpusią imuninę sistemą\n- gydymas nepadėjo arba pienligė vis grįžta\n- nesate tikra, kad tai pienligė, pavyzdžiui, išskyros stipriai kvepia\n\nJei pienligė jums jau buvo diagnozuota ir atpažįstate simptomus, vaistininkas gali papasakoti apie galimybes. Jei atrodo, kad gydytis tenka dažnai, pasitarkite su vaistininku ar gydytoju, o ne kartokite gydymą savarankiškai. Kita gera vieta, kur kreiptis, – lytinės sveikatos klinika.",
+      "red_flags": null
+    },
+    "thyroid-and-periods": {
+      "title": "Skydliaukė ir jūsų mėnesinės",
+      "aliases": [
+        "skydliaukė",
+        "nepakankamai aktyvi skydliaukė",
+        "per daug aktyvi skydliaukė",
+        "hipotirozė",
+        "hipertirozė",
+        "skydliaukė ir mėnesinės",
+        "skydliaukė ir vaisingumas"
+      ],
+      "glance": "Skydliaukė, nedidelė liauka kaklo srityje, padeda reguliuoti jūsų ciklą. Per mažas ar per didelis skydliaukės hormonų kiekis gali pakeisti mėnesines ir vaisingumą.",
+      "overview": "Skydliaukė – tai nedidelė drugelio formos liauka kaklo priekyje. Ji gamina hormonus, nustatančius, kokiu tempu organizmas naudoja energiją, ir padedančius reguliuoti menstruacinį ciklą. Kai skydliaukė veikia per lėtai (nepakankamai aktyvi) arba per greitai (per daug aktyvi), mėnesinės gali pasikeisti.\n\nEsant nepakankamai aktyviai skydliaukei, mėnesinės dažniau būna gausios ar nereguliarios. Esant per daug aktyviai – gali tapti skurdesnės arba rečiau pasitaikančios. Abiem atvejais mėnesinės kartais gali kuriam laikui nutrūkti. Skydliaukės sutrikimai taip pat gali trikdyti ovuliaciją, todėl pastoti gali būti sunkiau.\n\nŠios būklės dažnos, jos nustatomos paprastu kraujo tyrimu ir jas galima valdyti. Ciklo pokyčiai gali būti vienas pirmųjų požymių, todėl naudinga juos pastebėti.",
+      "deep": "Požymiai, rodantys nepakankamai aktyvią skydliaukę, paprastai atsiranda palaipsniui: didelis nuovargis, šalčio pojūtis, svorio augimas, vidurių užkietėjimas, prasta nuotaika, sausa oda ir plaukai, plaukų retėjimas, sunkumai susikaupti ir užkimęs balsas.\n\nPožymiai, rodantys per daug aktyvią skydliaukę, – nervingumas, nerimas ar dirglumas, miego sutrikimai, karščio pojūtis, prakaitavimas, drebančios rankos, greitas ar nereguliarus širdies plakimas ir svorio kritimas be priežasties.\n\nDaugelis šių simptomų turi ir kitų priežasčių, todėl vieni jie neparodo, kas vyksta. Gydytojas gali paklausti apie simptomus ir patikrinti skydliaukę kraujo tyrimu. Jei randamas skydliaukės sutrikimas, gydytojas gali aptarti gydymo galimybes. Jei esate nėščia ar planuojate nėštumą, ypač verta jam apie tai pasakyti, nes skydliaukės hormonų kiekis svarbus nėštumui ir gali prireikti dažnesnių patikrų.\n\nKai kurie skydliaukės sutrikimai yra autoimuniniai, tai reiškia, kad organizmo gynybos sistema klaidingai atakuoja liauką. Kai kuriems žmonėms panašiai gali būti paveikiamos ir kiaušidės, todėl gydytojai vertina visą vaizdą.",
+      "when_to_see_doctor": "Verta kreiptis į šeimos gydytoją arba gydytoją, jei:\n\n- jūsų mėnesinės pastebimai tapo gausesnės, skurdesnės, nereguliarios arba nutrūko ir nežinote kodėl\n- jums sunku pastoti\n- kartu jaučiate keletą skydliaukės būdingų simptomų, pavyzdžiui, neįprastą nuovargį, šalčio ar karščio pojūtį, svorio pokyčius, prastą nuotaiką ar nerimą arba smarkų širdies plakimą\n- pastebite patinimą kaklo priekyje\n- žinote, kad turite skydliaukės sutrikimą, ir esate nėščia ar planuojate nėštumą",
+      "red_flags": "- Kreipkitės **skubios** medicininės pagalbos – skambinkite **{{emergency}}** arba vykite į skubiosios pagalbos skyrių – jei jaučiate **labai greitą ar nereguliarų širdies plakimą kartu su krūtinės skausmu ar sunkumu kvėpuoti** arba, sergant skydliaukės liga, jaučiatės **itin blogai, sutrikusi ar mieguista**."
     },
     "twin-pregnancy": {
       "title": "Dvyniai ir daugiavaisis nėštumas",
@@ -1325,6 +1790,37 @@
       "deep": null,
       "when_to_see_doctor": "Kreipkitės į šeimos gydytoją arba lytinės sveikatos kliniką, jei pastebite:\n\n- išskyrų pokytį – jų spalvos, kvapo ar konsistencijos, arba kai jų gerokai daugiau nei įprastai\n- niežulį, perštėjimą ar sudirginimą makšties ar vulvos srityje\n- kraujavimą tarp mėnesinių ar po lytinių santykių\n- skausmą šlapinantis arba skausmą apačioje tarp pilvo ir šlaunų (dubens skausmą)\n\nTai dažni ir dažnai lengvai gydomi dalykai – išskyrų pokytis gali reikšti tiesiog lengvą infekciją, pavyzdžiui, pienligę. Kad sužinotumėte tikrai, geriau, kad tai patikrintų gydytojas, nei spėlioti.",
       "red_flags": null
+    },
+    "vaginismus": {
+      "title": "Vaginizmas",
+      "aliases": [
+        "vaginizmas",
+        "makšties spazmas",
+        "skausmingas įsiskverbimas",
+        "negaliu naudoti tamponų",
+        "dubens dugno įtampa"
+      ],
+      "glance": "Vaginizmas – kai makštį supantys raumenys patys susitraukia, kai kas nors bandoma įvesti. Tai ne jūsų galvoje, ir tai galima gydyti.",
+      "overview": "Vaginizmas reiškia, kad makštį supantys raumenys nevalingai susitraukia, kai ruošiamasi kažką įvesti. „Nevalingai“ reiškia, kad to nedarote tyčia ir negalite tiesiog norėdama liepti jiems atsipalaiduoti. Tai automatinis apsauginis refleksas.\n\nDėl jo lytiniai santykiai su įsiskverbimu gali tapti skausmingi arba atrodyti neįmanomi. Tai taip pat gali nutikti naudojant tamponą, atliekant gimdos kaklelio patikrą ar kitas apžiūras, o kartais net tada, kai tik laukiama įsiskverbimo. Skausmas dažnai apibūdinamas kaip deginantis ar dilgčiojantis. Dažniausiai jis pastebimas nuo vėlyvos paauglystės iki trisdešimties metų pradžios, tačiau gali paveikti bet ką, turinčią makštį.\n\nDažnai priežastis neaiški. Tai gali būti susiję su baime ar nerimu dėl lytinių santykių ar skausmo, skausminga ar sukrečiančia patirtimi praeityje, sunkia medicinine apžiūra ar gimdymu, seksualine prievarta ar išnaudojimu arba skausminga būkle, pavyzdžiui, pienlige. Tai nereiškia, kad su jumis kas nors negerai, ir nereiškia, kad negalite jausti troškimo ar džiaugtis kitokia artuma.",
+      "deep": "Gera žinia ta, kad vaginizmą galima gydyti. Gydymas orientuotas į baimės dėl įsiskverbimo mažinimą ir komforto ugdymą žingsnis po žingsnio, jūsų tempu. Gydytojas ar terapeutas gali aptarti:\n\n- psichoseksualinę terapiją – pokalbių terapijos rūšį apie lytinį gyvenimą ir intymumą\n- atsipalaidavimo būdus, pavyzdžiui, lėtą kvėpavimą, dėmesingą buvimą dabartyje ir švelnų savęs lietimą\n- dubens dugno raumenų atpalaidavimo pažinimą ir praktikavimą\n- makšties lavintuvus – laipsniškai didėjančių lygių objektų rinkinį, kuriuos galite naudoti, kad priprastumėte prie įvedimo savo laiku\n- pratimus artumui ir atsipalaidavimui su partneriu atkurti, jei jį turite ir norite įtraukti\n\nŠeimos gydytojas dažniausiai pradės klausdamas apie simptomus ir gali patikrinti, ar nėra kitos priežasties, pavyzdžiui, infekcijos. Viską kontroliuojate jūs: galite paprašyti gydytojos moters, atsivesti pasitikimą žmogų arba bet kada paprašyti sustoti. Daugelis nukreipiama pas specialistą, pavyzdžiui, seksologą.\n\nJei vaginizmas susijęs su kuo nors trauminiu, galite pasakyti tiek, kiek norite. Parama yra, kai tik jos norėsite.",
+      "when_to_see_doctor": "Verta kreiptis į šeimos gydytoją arba apsilankyti lytinės sveikatos klinikoje, jei:\n\n- negalite naudoti tamponų, turėti lytinių santykių ar leisti atlikti apžiūros dėl susitraukimo ar skausmo\n- įsiskverbimas skausmingas arba jo bijote\n- tai veikia jūsų santykius, pasitikėjimą savimi ar nuotaiką\n\nNereikia laukti, kol bus „pakankamai blogai“. Gydytojai tai mato dažnai ir yra čia, kad padėtų, o ne vertintų.",
+      "red_flags": "- Netrukus kreipkitės medicininės pagalbos, jei skausmas stiprus arba pasireiškia kartu su **karščiavimu, neįprastomis išskyromis ar kraujavimu**, nes tai gali rodyti kitą priežastį, kurią reikia gydyti."
+    },
+    "vulvodynia": {
+      "title": "Vulvodinija",
+      "aliases": [
+        "vulvodinija",
+        "lyties organų išorės skausmas",
+        "vulvos skausmas",
+        "vestibulodinija",
+        "degančios lytinės lūpos",
+        "lėtinis vulvos skausmas"
+      ],
+      "glance": "Vulvodinija – ilgalaikis vulvos skausmas be aiškios priežasties. Tai tikra būklė, ji dažnesnė, nei manoma, ir yra priemonių, kurios gali padėti.",
+      "overview": "Vulva – tai išorinė moters lytinių organų dalis aplink makšties angą. Vulvodinija reiškia skausmą šioje vietoje, trunkantį bent 3 mėnesius, dažniausiai be nieko akivaizdaus, ką būtų galima pamatyti, ir be aiškios priežasties, pavyzdžiui, infekcijos.\n\nSkausmas gali būti deginantis, dilgčiojantis, maudžiantis, tvinksintis ar tarsi nubrozdinto audinio. Jis gali būti nuolatinis arba pasireikšti protarpiais. Gali apimti visą vulvą ar vieną vietą, o kartais plinta į vidinę šlaunų pusę ar sritį aplink išangę. Kai kuriems žmonėms jis atsiranda tik palietus šią sritį, pavyzdžiui, naudojant tamponą, lytinių santykių metu, dėvint aptemptus drabužius ar ilgai sėdint.\n\nGydytojai dar tiksliai nežino, kas jį sukelia. Galimi prisidedantys veiksniai – sudirgę ar per daug jautrūs nervai, praeityje buvusios infekcijos, hormonų pokyčiai ir įsitempę ar silpni dubens dugno raumenys. Jis gali paveikti miegą, susikaupimą, nuotaiką ir santykius, o labai svarbu, kad jumis patikėtų.",
+      "deep": "Vienintelio sprendimo nėra, ir daugelis žmonių taiko įvairių būdų derinį. Gydytojas paklaus apie simptomus ir gali patikrinti, ar nėra infekcijų ar odos ligų, galinčių sukelti panašų skausmą. Priežiūra dažnai apima daugiau nei vieną specialistą.\n\nGydytojas gali aptarti vaistus, raminančius nervų skausmą ar nutirpdančius sritį, dubens dugno fizioterapiją, tamponų formos makšties lavintuvus diskomfortui mažinti ir psichologines terapijas, pavyzdžiui, KET ar psichoseksualinę terapiją, kurios padeda įveikti gyvenimo su skausmu įtampą. Operacija taikoma retai ir tik jei kitos galimybės nepadėjo.\n\nKai kurie kasdieniai įpročiai gali padėti vengti dirginimo: rinktis minkštus, kvėpuojančius apatinius, vengti kvapnių muilų ir produktų, vengti makšties plovimo (plovimo makšties viduje), vengti labai karštų vonių ir darytis pertraukas, jei ilgai sėdite. Užrašai apie tai, kas skausmą palengvina ar sustiprina, gali padėti gydytojui.",
+      "when_to_see_doctor": "Verta kreiptis į šeimos gydytoją arba gydytoją, jei:\n\n- jaučiate vulvos skausmą, deginimą ar skausmingumą, kuris nepraeina arba vis grįžta\n- dėl to nepatogu naudoti tamponus, turėti lytinių santykių, važiuoti dviračiu ar sėdėti\n- tai veikia jūsų miegą, nuotaiką ar santykius\n\nGalite paprašyti gydytojos moters arba kad šalia būtų kas nors kitas. Jei po pirmojo vizito nesijaučiate išklausyta, galite prašyti kitos nuomonės arba nukreipimo pas specialistą.",
+      "red_flags": "- Nedelsdami kreipkitės į gydytoją, jei vulvos skausmas pasireiškia kartu su **karščiavimu, naujomis opomis, pūslelėmis, gumbu, neįprastu kraujavimu** ar išskyromis arba jei sritis staiga paraudo ir sutino, nes tai gali rodyti ką nors, ką reikia gydyti kitaip."
     }
   },
   "categories": {

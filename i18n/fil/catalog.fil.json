@@ -54,6 +54,21 @@
       "when_to_see_doctor": "- Kontakin ang **midwife o family doctor sa sandaling malaman mong buntis ka** para makapagsimula nang maaga ang iyong pangangalaga — mainam kung aabot sa unang appointment bago ang mga 10 hanggang 12 linggo.\n- Sikaping puntahan ang **lahat** ng iyong prenatal appointment, kahit pakiramdam mo ay ganap kang malusog — may ilang pagsusuri na ginawa para matuklasan nang maaga ang mga problemang walang sintomas.",
       "red_flags": null
     },
+    "baby-blues": {
+      "title": "Ang baby blues",
+      "aliases": [
+        "baby blues",
+        "postpartum blues",
+        "pag-iyak pagkatapos manganak",
+        "pabago-bagong mood pagkatapos manganak",
+        "lungkot pagkatapos manganak"
+      ],
+      "glance": "Napakakaraniwan ng baby blues: ilang araw ng pag-iyak, pagkabalisa o pagkalungkot pagkatapos manganak. Karaniwang lumilipas ito sa loob ng humigit-kumulang dalawang linggo.",
+      "overview": "Maraming bagong magulang ang nakararamdam ng lungkot, pag-iyak, pagkabalisa o pagkairita sa unang mga araw pagkatapos manganak. Madalas itong tinatawag na **baby blues**. Napakakaraniwan nito, at hindi ito sakit o senyales na hindi mo kaya.\n\nKaraniwang lumilitaw ang blues sa unang linggo, bahagyang dahil sa malalaking pagbabago ng hormone, napakakaunting tulog, at sa laki ng nangyari sa iyo. Maaari kang umiyak nang hindi mo alam kung bakit, maramdamang nalulula ka sa isang saglit at masaya sa susunod, o mag-alala para sa iyong sanggol. Karaniwang gumagaan ito nang kusa sa loob ng humigit-kumulang dalawang linggo.\n\nAng nakatutulong ay kadalasang banayad: magpahinga kapag kaya, tanggapin ang praktikal na tulong, kumain at uminom, at sabihin sa isang tao kung ano talaga ang nararamdaman mo. Madalas na gumagaan ito kapag nakipag-usap ka sa iyong partner, isang kaibigan o sa iyong midwife.",
+      "deep": "**Paano ito naiiba sa postnatal depression.** Banayad ang baby blues, nagsisimula sa unang mga araw, at kusang nawawala sa loob ng humigit-kumulang dalawang linggo. Mas malalim at mas matagal ang postnatal depression. Maaari itong magsimula habang nagbubuntis, ilang sandali pagkatapos manganak, o anumang oras sa unang taon. Maaari itong magdala ng mababang mood na hindi gumagaan, pagkawala ng interes sa mga bagay na karaniwan mong kinagigiliwan, pakiramdam ng kawalan ng pag-asa o pagkakasala, hirap sa pagtulog kahit natutulog ang iyong sanggol, patuloy na pagkabalisa, o hirap makabuo ng ugnayan sa iyong sanggol. Hindi tulad ng blues, karaniwan itong nangangailangan ng suporta at madalas ng gamutan, at bumubuti ito nang mabuti sa tulong.\n\nOkay lang kung hindi mo masabi kung alin sa dalawa ang nararanasan mo. Hindi mo kailangang alamin ito nang mag-isa. Maaari itong pag-usapan kasama mo ng iyong midwife, health visitor o family doctor.",
+      "when_to_see_doctor": "- Kausapin ang iyong family doctor, midwife o health visitor kung tumatagal nang higit sa humigit-kumulang dalawang linggo ang mga damdamin, lumalala ang mga ito, o nagsimula nang mas huli kaysa sa unang mga linggo.\n- Humingi ng tulong kung nahihirapan kang makaraos, alagaan ang sarili o ang sanggol mo, o masiyahan sa anumang bagay.\n- Maaari ring makaramdam ng lungkot ang mga partner pagkatapos ng panganganak, at maaari silang humingi ng tulong sa parehong paraan.",
+      "red_flags": "- Bihira, sa unang mga araw o linggo pagkatapos manganak, maaaring biglang magsimula ang isang malubhang sakit na tinatawag na **postpartum psychosis**: nakakakita o nakakarinig ng mga bagay na wala naman, mga paniniwalang malamang na hindi totoo, pakiramdam na sobrang taas ng mood o sobrang aktibo, o labis na pagkalito. Isa itong medikal na emergency: tumawag sa {{emergency}} o pumunta agad sa emergency department. Maaaring ang partner o kamag-anak ang unang makapansin nito.\n- Kung may naiisip kang saktan ang sarili o ang iyong sanggol, o pakiramdam mo ay mas mabuti pa ang iba kung wala ka, humingi agad ng tulong: tumawag sa {{emergency}} o pumunta sa emergency department. Maaaring bahagi ng sakit ang mga kaisipang ito at may makukuhang agarang tulong."
+    },
     "babys-movements": {
       "title": "Ang paggalaw ng iyong sanggol",
       "aliases": [
@@ -86,6 +101,21 @@
       "when_to_see_doctor": "Kontakin agad ang iyong **family doctor o midwife** kung ang pananakit ng likod mo ay:\n\n- **matindi**, o nagsimula sa **ikalawa o ikatlong trimester** (minsan ay maaari itong senyales ng maagang panganganak)\n- may kasamang **lagnat, pagdurugo sa ari, o pananakit kapag umiihi**\n- nasa **tagiliran (isa o magkabila), sa ilalim ng iyong tadyang**",
       "red_flags": "- Tumawag sa **{{emergency}} o pumunta sa emergency room ng ospital** kung **mawalan ka ng pakiramdam sa iyong mga binti, puwit, o ari**, o hindi mo na makontrol ang pag-ihi o pagdumi. Bihira ito, pero kailangan nito ng emergency na pangangalaga."
     },
+    "bacterial-vaginosis": {
+      "title": "Bacterial vaginosis (BV)",
+      "aliases": [
+        "bacterial vaginosis",
+        "BV",
+        "amoy malansa sa ari",
+        "malansang discharge",
+        "mabahong discharge"
+      ],
+      "glance": "Ang BV ay karaniwang pagbabago sa mga bacteria sa puki na maaaring magdulot ng discharge na amoy malansa. Hindi ito STI, at nagagamot ito.",
+      "overview": "Ang bacterial vaginosis, o BV, ay nangyayari kapag nagbago ang natural na balanse ng mga bacteria sa puki. Hindi lubos na nauunawaan ng mga eksperto kung bakit ito nagsisimula. Napakakaraniwan nito, at hindi ibig sabihin na marumi ka.\n\nAng pangunahing senyales ay pagbabago sa discharge: maaari itong maging mas malabnaw, kulay abuhing-puti, at may matapang na amoy na malansa, na mas mapapansin pagkatapos makipagtalik. Kadalasan ay hindi kasama sa BV ang pangangati at hapdi. Maraming tao ang walang kahit anong sintomas.\n\nHindi itinuturing na sexually transmitted infection ang BV, at puwede itong makuha kahit ng mga hindi pa nakikipagtalik. Gayunpaman, maaari itong mag-trigger dahil sa pakikipagtalik, at maaari itong maipasa sa pagitan ng mga magkapareha na may puki. Mas mataas ang tsansa kapag may bagong partner, gumagamit ng IUD (coil), o gumagamit ng mga produktong may pabango sa loob o paligid ng puki.",
+      "deep": "Dahil mas mahina ang karaniwang depensa ng puki, mas madaling makakuha ng sexually transmitted infection kapag may BV. Madalas din itong bumalik, kadalasan sa loob ng ilang buwan. Kung paulit-ulit itong bumabalik, makakatulong ang isang clinician na hanapin ang mga pattern, tulad ng kaugnayan sa pakikipagtalik o sa iyong regla, at pag-usapan ang mga paraan para makontrol ito.\n\nSa pagbubuntis, may bahagyang dagdag na tsansa ng komplikasyon ang BV, tulad ng maagang panganganak o pagkakunan. Karamihan ng pagbubuntis na may BV ay hindi naaapektuhan, pero mainam pa ring magpasuri at magpagamot.",
+      "when_to_see_doctor": "Magpatingin sa family doctor o sa sexual health clinic kung sa tingin mo ay may BV ka. Hindi ito emergency, pero sulit na magpagamot. Karaniwang magtatanong ang clinician, susuriin ka, at maaaring kumuha ng swab para kumpirmahin ang BV at tiyaking hindi ito ibang impeksyong kahawig nito. Karaniwang gamutan ay isang kurso ng antibiotics, na ipapaliwanag sa iyo ng clinician.\n\nMagpasuri lalo na kung:\n\n- buntis ka at nagbago ang iyong discharge\n- paulit-ulit na bumabalik ang mga sintomas\n- may pananakit ka rin sa ibabang bahagi ng tiyan, pananakit habang nakikipagtalik, o pagdurugo sa pagitan ng mga regla",
+      "red_flags": null
+    },
     "basal-body-temperature": {
       "title": "Basal body temperature (BBT)",
       "aliases": [
@@ -116,6 +146,23 @@
       "when_to_see_doctor": "- **Laging kontakin ang iyong maternity unit** (o, kung wala ka pang 20 linggo o wala sa iyo ang kanilang numero, isang early pregnancy unit o isang **doktor na tumatanggap ng pasyente sa labas ng regular na oras**) kung mayroon kang **anumang** pagdurugo sa ari habang buntis, kahit bahagyang spotting lang — para matingnan ang sanhi.",
       "red_flags": "- Tumawag sa **{{emergency}} o pumunta sa emergency room ng ospital** kung **malakas ang pagdurugo** — halimbawa, lubusang nababasa ng dugo ang napkin ilang sandali lang matapos itong isuot — lalo na kung may kasamang **matinding pananakit ng tiyan, pananakit sa dulo ng balikat, o pakiramdam na nasusuka, parang hihimatayin, nahihilo, o nawawalan ng malay.** Kailangan nito ng emergency na pangangalaga."
     },
+    "body-image": {
+      "title": "Body image",
+      "aliases": [
+        "body image",
+        "tiwala sa katawan",
+        "body dysmorphia",
+        "paghahambing sa sarili",
+        "social media at katawan",
+        "pagpapahalaga sa sarili",
+        "alalahanin sa pagkain"
+      ],
+      "glance": "Ang body image ay kung paano mo nakikita at nararamdaman ang iyong katawan. Karaniwan ang mga pag-aalinlangan, at makatutulong ang mabubuting gawi at suporta.",
+      "overview": "Ang body image ay kung paano mo nakikita ang iyong katawan, ano ang iniisip at nararamdaman mo tungkol dito, at ano ang ginagawa mo dahil sa mga kaisipang iyon. Hindi nangangahulugan ang malusog na body image na mahal mo ang bawat bahagi sa lahat ng oras. Nangangahulugan itong tinatanggap mo ang iyong katawan kahit hindi eksaktong ito ang pipiliin mo, at alam mong higit ka pa sa itsura mo.\n\nHalos lahat ay nakararamdam ng hindi pagkasiya sa isang bahagi ng katawan paminsan-minsan. Karaniwang pagkakataon nito ang puberty, dahil mabilis at natural na nagbabago ang katawan, at maaaring bumalik ang mga damdamin sa dakong huli habang patuloy na nagbabago ang katawan mo, dahil sa edad at mga pangyayari sa buhay. Ang mga katawan ay sadyang nagbabago.\n\nMaaaring gawing mas mahirap ng social media at advertising. Ang pagtingin sa sunod-sunod na makinis, na-edit, o maingat na pose na mga larawan ay nag-aanyaya ng patuloy na paghahambing, at madalas ay hindi ipinapakita ng mga larawang iyon ang tunay na katawan. Makatutulong na kuwestiyunin ang nakikita mo, i-mute o i-unfollow ang mga account na nagpapasama ng pakiramdam mo, at pansinin kung ano ang ginagawa ng iyong katawan para sa iyo sa halip na itsura lang nito. Napakalaki ng pagkakaiba-iba ng mga tunay na katawan, kabilang ang mga bahaging bihira nating makita, tulad ng vulva, kung saan iba-iba ang hugis ng bawat tao.",
+      "deep": "May ilang maliliit na gawi na nakikitang kapaki-pakinabang ng maraming tao:\n\n- Gumugol ng oras sa mga taong nagpaparamdam sa iyo ng mabuti tungkol sa sarili.\n- Kausapin ang sarili mo na parang kausap mo ang isang kaibigan.\n- Pumili ng komportableng damit at mga gawain na kinagigiliwan mo, sa halip na mga para baguhin ang hugis mo.\n- Magpahinga sa social media, o piliin ang mga makikita sa iyong feed.\n- Ibahagi ang nararamdaman mo sa taong pinagkakatiwalaan mo.",
+      "when_to_see_doctor": "- Kausapin ang iyong family doctor o doktor kung mahirap tiisin ang mga alalahanin tungkol sa iyong katawan, nagpapalungkot o nagpapabalisa sa iyo, o nakahahadlang sa pang-araw-araw na bagay tulad ng pagbibihis, pagkain, o pakikisalamuha sa iba.\n- Humingi ng tulong kung napapansin mong nagbabago ang iyong mga gawi sa pagkain o ehersisyo dahil sa itsura mo, tulad ng paglaktaw sa pagkain, pagbibilang ng calorie, pag-iwas sa mga pagkain, o labis na pag-eehersisyo nang walang pahinga. Maaaring maagang senyales ang mga ito ng problema sa pagkain, na nagagamot, at mas madaling makakuha ng suporta kapag maaga.\n- Kung hindi mo mapigilang isipin ang isang bahagi ng iyong katawan, o iniiwasan mo ang salamin o mga sitwasyong panlipunan, sabihin sa doktor. Maaaring ito ay kondisyong nagagamot.",
+      "red_flags": "- Kung may naiisip kang saktan ang sarili o wakasan ang iyong buhay, makipag-ugnayan sa {{emergency}} o sa taong pinagkakatiwalaan mo ngayon din. Hindi ka nag-iisa at may makukuhang tulong."
+    },
     "breast-awareness": {
       "title": "Pagkilala sa sariling suso (breast awareness)",
       "aliases": [
@@ -132,6 +179,22 @@
       "when_to_see_doctor": "Magpatingin sa family doctor kung may mapansin kang anumang pagbabago na hindi normal para sa iyo, tulad ng:\n\n- bukol o pamamaga sa iyong suso, dibdib, o kilikili\n- pagbabago sa balat, tulad ng maliliit na lubog (maaaring magmukhang balat ng dalandan) o pamumula\n- pagbabago sa laki o hugis ng isa o parehong suso\n- likidong lumalabas sa utong (kung hindi ka buntis o nagpapasuso), na maaaring may kasamang dugo\n- pagbabago sa hitsura ng iyong utong, tulad ng pagbaling nito papaloob\n- pananakit sa iyong suso o kilikili na hindi nawawala\n\nKaramihan sa mga pagbabago sa suso ay hindi kanser at lumalabas na hindi mapanganib — pero laging mainam na ipatingin agad sa doktor ang isang pagbabago, dahil kung may kailangan mang asikasuhin, nakatutulong ang maagang pagtuklas.",
       "red_flags": null
     },
+    "breast-pain": {
+      "title": "Pananakit ng suso",
+      "aliases": [
+        "pananakit ng suso",
+        "masakit na suso",
+        "sensitibong suso",
+        "kirot sa suso",
+        "mastalgia",
+        "pananakit ng suso kaugnay ng regla"
+      ],
+      "glance": "Karaniwan ang pananakit ng suso at madalas na kaugnay ng iyong cycle. Sa sarili nito, malabong senyales ito ng cancer.",
+      "overview": "Napakakaraniwan ang masakit, mabigat, o sensitibong suso. Kadalasan ang sakit ay cyclical, ibig sabihin ay sumusunod sa iyong menstrual cycle. Maaari itong magsimula hanggang dalawang linggo bago ang regla, tumindi, at gumaan kapag nagsimula na ang regla. Karaniwan itong pakiramdam na mapurol, mabigat, o nananakit, madalas tumatama sa parehong suso, at maaaring kumalat sa kilikili.\n\nAng sakit na walang pattern ay tinatawag na non-cyclical. Maaari itong magmula sa suso mismo, halimbawa sa impeksyon tulad ng mastitis, o sa mga kalapit na bahagi, dahil ang nabatak na kalamnan sa leeg, balikat, o likod ay maaaring maramdaman sa suso. Maaari rin itong sanhi ng ilang gamot, kabilang ang ilang contraceptive pill at antidepressant, ng pagbubuntis, at ng mga pagbabago ng hormone sa paligid ng menopause.\n\nMalabong sintomas ng cancer ang pananakit ng suso nang mag-isa. Gayunpaman, magandang pagkakataon ito para kilalanin ang karaniwang itsura at pakiramdam ng iyong suso, para mapansin mo ang iba pang pagbabago.",
+      "deep": "May mga simpleng bagay na makatutulong: bra na tama ang sukat at sumusuporta sa araw at malambot sa gabi, at over-the-counter na pampawala ng sakit o gel na pampawala ng sakit, ayon sa payo ng parmasyutiko. Kaunti ang ebidensya na may epekto ang mga supplement tulad ng vitamin E o evening primrose oil.\n\nKung maaaring buntis ka, maaaring maagang senyales ang masakit na suso, kaya maaaring sulit magsagawa ng pregnancy test bago magpatingin sa doktor.",
+      "when_to_see_doctor": "Gumawa ng appointment sa iyong family doctor o doktor kung:\n\n- hindi bumubuti ang sakit, o hindi nakatutulong ang pampawala ng sakit\n- nakaaapekto ito sa tulog, trabaho, o pang-araw-araw na buhay\n- may kasaysayan ng breast cancer sa pamilya mo at gusto mo itong pag-usapan\n- sa tingin mo ay maaaring buntis ka",
+      "red_flags": "Humingi ng agarang payo mula sa doktor o out-of-hours na serbisyo kung may pananakit ng suso kasama ng:\n\n- mataas na lagnat, o pakiramdam na mainit, giniginaw, at nanginginig\n- suso na namumula, mainit, o namamaga\n- matigas na bukol na hindi gumagalaw\n- discharge mula sa utong, na maaaring may bahid ng dugo\n- pagbabago sa hugis ng iyong suso, balat na may lukong, pantal sa utong, o utong na pumapasok sa loob"
+    },
     "breastfeeding": {
       "title": "Pagpapasuso",
       "aliases": [
@@ -147,6 +210,24 @@
       "deep": null,
       "when_to_see_doctor": "- Humingi agad ng tulong sa iyong **midwife o health visitor** kung masakit o mahirap ang pagpapasuso, o nag-aalala kang hindi sapat ang nakukuha ng iyong sanggol — malaki ang maitutulong ng suporta.\n- Ang paraan ng pagpapakain mo sa iyong sanggol ay personal na desisyon, at may suporta anuman ang piliin mo; ang mahalaga ay malusog ka at ang iyong sanggol.",
       "red_flags": null
+    },
+    "breastfeeding-challenges": {
+      "title": "Mga hamon sa pagpapasuso",
+      "aliases": [
+        "masakit na utong",
+        "bitak na utong",
+        "latch",
+        "paninigas ng suso",
+        "kaunting gatas",
+        "kulang ang gatas",
+        "problema sa pagpapasuso",
+        "tulong sa pagpapasuso"
+      ],
+      "glance": "Ang pagpapasuso ay kasanayang pinag-aaralan ninyo ng iyong sanggol nang magkasama. Karaniwan ang masakit na utong, punong-punong suso at pag-aalala sa gatas, at may makukuhang tulong.",
+      "overview": "Natural ang pagpapasuso, pero hindi ito laging madali sa simula. Ang pagkakaroon ng hirap ay hindi nangangahulugang may mali kang ginagawa. Karamihan ng mga maagang problema ay nagagawan ng paraan, madalas sa pamamagitan ng maliliit na pagbabago at kaunting hands-on na tulong.\n\n**Ang masakit o bitak na utong** ay kadalasang sanhi ng posisyon o ng paraan ng pagkakadikit ng iyong sanggol sa suso. Maaaring lumala ang sakit kung titiisin lang, kaya mainam na humingi ng tulong nang maaga. Ang sakit na nagpapatuloy, o pangangati at pagbabago sa itsura ng iyong utong, ay dapat ipasuri.\n\n**Ang engorgement** ay kapag naging punong-puno, matigas at masakit ang iyong mga suso. Karaniwan ito sa unang mga araw kapag dumarating ang gatas, o kapag pinag-aagwat ang pagpapasuso. Karaniwan itong humuhupa habang tumutugma ang iyong supply sa kailangan ng iyong sanggol. Madalas na iminumungkahi ang madalas na pagpapasuso at kaunting pagpiga gamit ang kamay, sapat lang para mapagaan ang presyon.\n\n**Napakakaraniwan ang pag-aalala sa supply.** Nakakatulong sa katawan mong gumawa ng gatas ang pagpapasuso kapag gusto ng iyong sanggol, pag-aalok ng parehong suso, at maraming skin-to-skin contact. Kung nag-aalala kang hindi sapat ang nakukuha ng iyong sanggol, makipag-usap sa taong makakapanood ng isang pagpapasuso. Kabilang sa mga senyales na maayos ang lahat ang naririnig na paglunok, kalmadong sanggol pagkatapos ng karamihan ng pagpapasuso, tuloy-tuloy na pagtaba, at maraming basa at madumi na lampin kapag lumipas na ang unang ilang araw.",
+      "deep": "**Latch.** Ang masakit na pagpapasuso, o sanggol na mukhang gutom pa rin pagkatapos, ay maaaring mangahulugang kailangang ayusin ang latch (kung paano kinakagat ng iyong sanggol ang suso). Maaaring ipakita sa iyo ng sinanay na tao ang mga posisyon at paraan ng pagkarga na akma sa inyong dalawa.\n\n**Tongue-tie.** Minsan ay maikli ang piraso ng balat sa ilalim ng dila ng sanggol at nililimitahan nito ang paggalaw nito, kaya mas nahihirapan ang pagpapasuso. Maaari itong suriin ng isang health professional at, kung kailangan, ipaliwanag kung ano ang magagawa.\n\n**Iba pang dapat malaman.** Ang barado na daluyan ng gatas ay maaaring magdulot ng masakit na bukol, at ang impeksyon ng fungus tulad ng thrush ay maaaring magdulot ng pananakit ng utong o suso. Parehong mainam na ipasuri. Kung hindi bumubuti ang barado na daluyan, maaari itong humantong sa mastitis.\n\n**Saan makakahanap ng tulong.** Magsimula sa iyong midwife o health visitor. Maraming lugar ang may mga espesyalista sa pagpapasuso, peer supporter at mga hotline. Makakatulong din ang iyong family doctor. Ang pagnanais na pagsamahin ang mga paraan ng pagpapakain, o huminto, ay isa ring wastong dahilan para humingi ng suporta. Sa iyo ang desisyon sa pagpapakain, at ang mahalaga ay maayos kayo ng iyong sanggol.",
+      "when_to_see_doctor": "- Magpatingin sa iyong midwife, health visitor o family doctor kung hindi nawawala ang pananakit ng suso o utong.\n- Humingi ng payo para sa pangangati, o mga pagbabago sa itsura ng iyong utong o suso.\n- Humingi ng payo kung sa tingin mo ay hindi sapat ang gatas na nakukuha ng iyong sanggol, halimbawa kung mas kaunti kaysa inaasahan ang basa o madumi na lampin o mahina ang pagtaba.\n- Kung mainit, namamaga at masakit ang isang suso na may sintomas na tulad ng trangkaso, makipag-ugnayan sa iyong family doctor, lalo na kung hindi ka bumubuti sa loob ng 12 hanggang 24 na oras.\n- Maaaring napakahirap emosyonal ang mga kahirapan sa pagpapakain. Sabihin sa iyong midwife, health visitor o family doctor kung nalulungkot ka o nalulula.",
+      "red_flags": "- Kung mukhang napakasama ng pakiramdam ng iyong sanggol o mahirap gisingin, makipag-ugnayan sa out-of-hours na doktor o pumunta sa emergency department. Kung nahihirapang huminga ang iyong sanggol, tumawag sa {{emergency}}."
     },
     "brown-discharge": {
       "title": "Brown discharge (kulay-kapeng discharge)",
@@ -327,6 +408,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "contraception-after-birth": {
+      "title": "Contraception pagkatapos manganak",
+      "aliases": [
+        "contraception pagkatapos manganak",
+        "postpartum contraception",
+        "birth control pagkatapos manganak",
+        "contraception habang nagpapasuso",
+        "LAM",
+        "lactational amenorrhoea"
+      ],
+      "glance": "Maaari kang mabuntis muli mula humigit-kumulang tatlong linggo pagkatapos manganak, kahit nagpapasuso ka. Maraming paraan ang angkop, at makakatulong ang isang clinician na pumili.",
+      "overview": "Maaaring mas maagang bumalik ang fertility kaysa inaasahan ng karamihan. Maaari kang mabuntis mula humigit-kumulang tatlong linggo pagkatapos manganak, kahit nagpapasuso ka at hindi pa bumabalik ang iyong regla, dahil nag-o-ovulate ka bago ang una mong regla. Kung ayaw mo pa ng panibagong pagbubuntis, kakailanganin mo ng contraception mula noon.\n\nHindi mo kailangang hintayin ang iyong postnatal check para magsimula. Karaniwang pag-uusapan ng iyong midwife ang mga opsyon pagkatapos ng panganganak, at maaari ka ring makipag-usap sa iyong doktor, health visitor, o sa sexual health clinic anumang oras. Karaniwang iminumungkahi ng mga serbisyong pangkalusugan na hayaan ang hindi bababa sa isang taon bago ang susunod na pagbubuntis, dahil ang maiikling pagitan ay maaaring magpataas ng ilang panganib sa kalusugan.\n\nAng angkop na paraan para sa iyo ay nakadepende sa tiyempo, kung nagpapasuso ka, sa iyong kasaysayang pangkalusugan, at sa sarili mong kagustuhan. Lahat ng nasa ibaba ay para pag-usapan kasama ang isang clinician. Hindi ito personal na payo.",
+      "deep": "**Ano ang karaniwang magagamit at kailan.** Inilalarawan ng mga serbisyong pangkalusugan ang mga tiyempong ito:\n\n- **Kaagad pagkatapos manganak, kabilang kapag nagpapasuso:** ang implant, ang iniksyon, ang progestogen-only pill, at mga condom.\n- **Coil (IUD o IUS):** maaaring ikabit sa loob ng 48 oras pagkatapos manganak. Kung hindi, karaniwan itong ikinakabit mula humigit-kumulang apat na linggo.\n- **Mga paraang may oestrogen (combined pill, vaginal ring, patch):** karaniwang isinasaalang-alang ang mga ito mula humigit-kumulang tatlong linggo kung hindi ka nagpapasuso at nasuri na ng clinician ang iyong panganib ng mga namuong dugo. Kung nagpapasuso ka, ang karaniwang payo ay maghintay hanggang hindi bababa sa anim na linggo at pag-usapan muna ito.\n- **Diaphragm o cap:** karaniwang mula humigit-kumulang anim na linggo. Kung gumamit ka na nito noon, maaaring kailanganin itong sukatin muli.\n\n**Pagpapasuso bilang contraception (LAM).** Umaasa ang lactational amenorrhoea method sa pagpapasuso para maantala ang ovulation. Gumagana lang ito kapag wala pang anim na buwan ang iyong sanggol, hindi pa bumabalik ang iyong regla (kahit magaan na spotting ay binibilang), at nagpapasuso ka sa napakadalas at regular na paraan, na gatas ng ina lang ang tinatanggap ng sanggol. Hindi na ito maaasahan kapag naging mas madalang ang pagpapasuso, tumigil ang pagpapasuso sa gabi, pumasok ang pacifier, formula o solidong pagkain, o nagpapalabas ka ng gatas sa halip na magpasuso. Kapag nagbago ang alinman dito, oras na para lumipat sa ibang paraan.\n\n**Kung may nangyaring mali.** Kung nakipagtalik ka nang walang proteksyon, may magagamit na emergency contraception. Masasabi ng parmasyutiko o clinician kung ano ang angkop sa iyo pagkatapos manganak at habang nagpapasuso.",
+      "when_to_see_doctor": "- Magtanong nang maaga sa iyong midwife, doktor, health visitor o sa sexual health clinic tungkol sa contraception, bago ka muling magsimulang makipagtalik kung gusto mong iwasan ang pagbubuntis.\n- Banggitin ito sa iyong postnatal check, na karaniwang kasama ang contraception.\n- Makipag-usap sa isang clinician kung may kasaysayan ka ng mga namuong dugo, high blood pressure, o iba pang kondisyon, bago gumamit ng mga paraang may oestrogen.",
+      "red_flags": null
+    },
     "contraception-and-weight": {
       "title": "Kontrasepsyon at timbang",
       "aliases": [
@@ -374,6 +471,22 @@
       "deep": null,
       "when_to_see_doctor": "- Magpatingin sa family doctor kung naging iregular ang iyong regla, tumigil ito, o nagbago ito sa paraang hindi karaniwan para sa iyo — ang tuloy-tuloy na mga pagbabago ay minsan maaaring tumuro sa isang bagay na dapat suriin.\n- Mainam ding kumonsulta kung nakaaapekto na sa iyong pang-araw-araw na buhay ang mga problema sa regla, para makakuha ka ng suporta sa halip na tiisin na lang ang mga ito.",
       "red_flags": null
+    },
+    "cystitis": {
+      "title": "Cystitis (impeksyon sa pantog)",
+      "aliases": [
+        "cystitis",
+        "impeksyon sa pantog",
+        "UTI",
+        "impeksyon sa ihi",
+        "mahapdi ang pag-ihi",
+        "masakit umihi"
+      ],
+      "glance": "Ang cystitis ay karaniwang impeksyon sa pantog na nagpapasakit sa pag-ihi. Madalas itong madaling gamutin, pero may mga sitwasyong kailangan agad ng doktor.",
+      "overview": "Ang cystitis ay pamamaga ng pantog, na kadalasang sanhi ng impeksyon ng bacteria. Maaaring marinig mo rin itong tawaging urinary tract infection, o UTI. Napakakaraniwan nito, at hindi ito senyales na pabaya ka o marumi.\n\nAng karaniwang mga senyales ay pananakit o hapdi kapag umiihi, at pangangailangang umihi nang mas madalas o mas biglaan kaysa dati, minsan kahit sa gabi. Maaaring maging malabo, mas matingkad, o matapang ang amoy ng iyong ihi, at maaaring may kasamang dugo. Maaari ka ring makaramdam ng pananakit sa ibabang bahagi ng tiyan.\n\nAng mga banayad na kaso ay maaaring gumaan sa loob ng ilang araw, at makakatulong ang pag-inom ng sapat na tubig para manatiling maputla ang kulay ng ihi habang naghihintay. May ilang pang-araw-araw na gawi na iniuugnay sa mas kaunting impeksyon: pagpunas mula harap papunta sa likod, ganap na pag-ihi hanggang maubos, hindi pagpipigil kapag kailangan nang umihi, at pag-ihi pagkatapos makipagtalik. Makakatulong din na iwasan ang mga sabon at produktong may pabango sa paligid ng ari. May mga taong sumusubok ng cranberry o mga katulad nito, pero limitado ang ebidensya para dito.",
+      "deep": "Minsan, ang impeksyon ay maaaring umakyat mula sa pantog papunta sa mga bato (kidney). Mas seryoso ang impeksyon sa bato at kailangan nito ng agarang medikal na pangangalaga, kaya hindi dapat ipagwalang-bahala ang lagnat, panginginig, o pananakit ng likod sa ibaba lang ng mga tadyang.\n\nIba ang itsura ng cystitis sa ilang tao. Sa maliliit na bata, maaaring lumabas ito bilang lagnat, pagkairita, o hirap sa pagkain. Sa mga nakatatanda, o sa mga may urinary catheter, maaari itong lumitaw bilang bagong pagkalito o paglala ng kontrol sa pantog. May mga taong paulit-ulit na nagkakaimpeksyon, at makakatulong ang isang clinician na hanapin ang mga posibleng trigger at pag-usapan ang mga paraan para mabawasan ito.",
+      "when_to_see_doctor": "Agad na makipag-ugnayan sa family doctor o doktor, o sa isang parmasyutiko kung may ganitong serbisyo sa lugar mo, kung:\n\n- sa tingin mo ay may cystitis ka at buntis ka\n- ikaw ay lalaki, bata, o nakatatanda\n- may diabetes ka, mahinang immune system, o may urinary catheter\n- may nakikita kang dugo sa iyong ihi\n- may pananakit ka sa ibabang bahagi ng tiyan o sa likod\n- mabilis na lumalala ang iyong mga sintomas o hindi gumaan pagkalipas ng ilang araw\n- paulit-ulit kang nagkakaimpeksyon, halimbawa dalawa sa loob ng anim na buwan\n\nSa ilang lugar, maaaring suriin at tulungan ng parmasyutiko ang simpleng impeksyon sa mga adultong babaeng hindi buntis. Itanong kung ano ang available sa lugar mo.",
+      "red_flags": "- Humingi ng agarang medikal na tulong, mula sa out-of-hours na doktor o sa emergency department, kung may kasamang **mataas na lagnat, panginginig, o pananakit ng likod o tagiliran** ang mga sintomas sa pag-ihi. Maaaring senyales ito ng impeksyon sa bato.\n- Tumawag sa **{{emergency}}** o pumunta sa emergency department kung ikaw o ang kasama mo ay **litong-lito, sobrang antok, o nahihirapang magsalita**."
     },
     "economic-abuse": {
       "title": "Pang-aabusong pang-ekonomiya",
@@ -496,6 +609,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "fibroids": {
+      "title": "Fibroids",
+      "aliases": [
+        "fibroids",
+        "bukol sa matris",
+        "uterine fibroids",
+        "leiomyoma",
+        "myoma"
+      ],
+      "glance": "Ang fibroids ay karaniwang bukol na hindi cancer sa loob o paligid ng matris. Marami ang walang sintomas; may ilang nakararanas ng malakas o masakit na regla.",
+      "overview": "Ang fibroids ay mga bukol na gawa sa kalamnan na tumutubo sa loob o paligid ng matris (uterus). Napakakaraniwan ng mga ito, halos palaging hindi cancer, at kadalasang tumatama sa mga hindi pa umaabot sa menopause. Maaaring isa lang o marami, at mula sa napakaliit hanggang medyo malaki.\n\nMaraming tao ang hindi nalalamang may fibroids sila. Kapag nagdudulot ito ng sintomas, ang pinakakaraniwan ay malakas o masakit na regla. Kabilang din ang pananakit sa ibabang bahagi ng tiyan o ibabang likod, pakiramdam ng kabigatan o presyon sa pelvis, mas madalas na pag-ihi, constipation, pagkakabag, at pananakit habang nakikipagtalik.\n\nWalang nakaaalam nang eksakto kung ano ang sanhi ng fibroids. Mas malamang itong magkaroon kung may malapit kang kamag-anak na nagkaroon nito, kung sobra ang timbang mo, kung may high blood pressure o diabetes ka, o kung ikaw ay may lahing Black o Asian. Hindi laging kailangan itong gamutin.",
+      "deep": "Maaaring diinan ng fibroids ang mga kalapit na organ. Ang presyon sa pantog ay maaaring magdulot ng mas madalas o biglaang pag-ihi. Ang presyon sa bituka ay maaaring magdulot ng constipation o hindi komportableng pakiramdam. Ang napakalalaking fibroids ay maaaring magpalaki sa itsura ng ibabang bahagi ng tiyan.\n\nDapat seryosohin ang malakas na regla, dahil ang pagkawala ng maraming dugo sa paglipas ng panahon ay maaaring humantong sa iron deficiency anaemia, na nagdudulot ng pagkapagod at hirap sa paghinga. Minsan, natutuklasan din ang fibroids kapag may ginagawang scan para sa ibang dahilan.\n\nItatanong ng doktor ang iyong mga sintomas at maaaring suriin ang iyong tiyan at pelvis. Karaniwang kasunod na hakbang ang ultrasound scan, na nagpapakita kung ilan ang fibroids, gaano kalaki ang mga ito, at saan matatagpuan.\n\nNakadepende ang gamutan sa iyong mga sintomas, sa laki at posisyon ng fibroids, at kung balak mong magbuntis. Kung wala kang sintomas, maaaring hindi mo kailangan ng gamutan. Kabilang sa maaaring pag-usapan ng doktor ang mga pampawala ng sakit, mga gamot o hormonal na paraan para gumaan ang pagdurugo, isang procedure na humaharang sa suplay ng dugo ng fibroids para lumiit ang mga ito, at operasyon para tanggalin ang fibroids o ang matris. Maaaring makaapekto sa fertility ang ilang gamutan, kaya makakatulong na ibahagi ang iyong mga plano tungkol sa pagkakaroon ng anak.",
+      "when_to_see_doctor": "Mainam na magpatingin sa family doctor o doktor kung:\n\n- may malakas o masakit kang regla, o iba pang sintomas na maaaring dahil sa fibroids\n- naaapektuhan ng mga sintomas ang iyong pang-araw-araw na buhay, trabaho o relasyon\n- hindi nakatutulong ang mga pampawala ng sakit\n- madalas kang pagod o hinihingal, na maaaring senyales ng mababang iron\n- nahihirapan kang magbuntis, o buntis ka at alam mong may fibroids ka",
+      "red_flags": "- Humingi ng **agarang** medikal na tulong — makipag-ugnayan sa doktor o sa isang **out-of-hours na serbisyo**, o tumawag sa **{{emergency}}** / pumunta sa emergency department kung malubha — kung **napakalakas ng iyong pagdurugo na nababasa ang isang pad o higit pa bawat oras sa loob ng ilang oras**, o may **biglaan at matinding pananakit ng pelvis**, o nakararamdam ka ng **panghihina, pagkahilo o hirap sa paghinga**."
+    },
     "first-period": {
       "title": "Pagsisimula ng regla (unang regla)",
       "aliases": [
@@ -510,6 +638,22 @@
       "overview": "Ang iyong unang regla — minsan ay tinatawag na menarche — ay kapag nagsimula ang menstrual cycle sa unang pagkakataon. Karamihan ay nagsisimula sa edad na mga 12, pero normal ang kahit anong edad mula mga 8 hanggang 17. Kadalasan itong dumarating mga dalawang taon matapos magsimulang lumaki ang iyong mga suso.\n\nKadalasang may mga senyales bago ito: pagtubo ng buhok sa kilikili at sa paligid ng ari, at kaunting malinaw o puting discharge sa mga buwan bago nito. Ang pag-alam na darating ang mga ito ay makatutulong para hindi masyadong biglaan ang pakiramdam ng unang regla.\n\nSa simula, madalas iregular ang regla — maaaring mahaba o maikli ang pagitan, at maaaring abutin ng ilang buwan, o kahit isa o dalawang taon, bago masanay ang iyong katawan sa mas matatag na ritmo. Kapag nangyari iyon, kadalasang dumarating ang regla mga bawat 23 hanggang 35 araw at tumatagal nang mga 2 hanggang 7 araw. Normal ang pagiging iregular sa simula at hindi ito dapat ikabahala.",
       "deep": null,
       "when_to_see_doctor": "- Magpatingin sa family doctor kung **hindi pa nagsisimula ang regla pagsapit ng edad na 15**, o pagsapit ng **13 kung wala pang ibang senyales ng puberty** (tulad ng paglaki ng suso o pagtubo ng buhok sa katawan). Ito ay para lang matiyak na maayos ang paglaki gaya ng inaasahan — kadalasan ay maayos naman ang lahat.",
+      "red_flags": null
+    },
+    "first-time-sex": {
+      "title": "Ang una mong pakikipagtalik",
+      "aliases": [
+        "unang beses",
+        "pagkawala ng virginity",
+        "virginity",
+        "unang pakikipagtalik",
+        "hymen",
+        "handa na sa sex"
+      ],
+      "glance": "Walang tamang oras o tamang paraan para sa unang pakikipagtalik. Dapat ito ay iyong pinili, gusto ng lahat ng kasali, at may proteksyon.",
+      "overview": "Walang itinakdang edad o sandali kung kailan \"dapat\" kang makipagtalik sa unang pagkakataon. Ang tanging mabuting dahilan ay gusto mo ito, at gusto rin ng kabila. Normal ang makaramdam ng kaba. Kung nararamdaman mong pinipilit ka, hindi sigurado, o stressed, okay lang na bagalan o maghintay. Maraming tao ang naghihintay, at ganap na malusog na pagpili iyon.\n\nMahalaga ang consent mula sa simula at hanggang sa dulo. Nangangahulugan itong malayang pumapayag ang lahat, nang walang pamimilit. Ang pagsasabi ng oo nang minsan ay hindi nangangahulugang oo sa lahat, at maaari kang magbago ng isip anumang sandali, kahit nagsimula na ang lahat. Walang may utang na sex sa kaninuman, anuman ang nangyari noon o anuman ang relasyon. Iba-iba ang age of consent sa bawat bansa, kaya mainam na alamin ang batas sa lugar mo.\n\nMay ilang bagay na mainam malaman nang maaga. Maaaring medyo nakakailang o hindi komportable ang unang beses, pero hindi ito dapat masyadong masakit. May ilang dumudugo nang bahagya sa unang beses at marami ang hindi; parehong normal, at ang manipis na tiklop ng balat sa bukana ng puki (ang hymen) ay maaaring mag-inat sa maraming paraan, kabilang ang sa sports o tampon. Hindi ito \"patunay\" ng anuman. Ang matindi o paulit-ulit na sakit ay mainam na pag-usapan sa doktor.\n\nMaaari kang mabuntis at maaari kang mahawa ng sexually transmitted infection (STI) sa unang beses, tulad ng sa ibang pagkakataon. Nakatutulong ang condom na protektahan ka sa pareho. Kung nadulas ang condom o nagkaroon ng pakikipagtalik na walang proteksyon, makatutulong ang emergency contraception na maiwasan ang pagbubuntis kung gagamitin nang sapat na maaga, at magandang ideya ang pagpapasuri para sa STI.",
+      "deep": "Bago ang unang beses mo, makatutulong na pag-isipan ang ilang tanong. Gusto ko ba ito, o ginagawa ko ito dahil sa presyon mula sa partner, mga kaibigan, o sa nakikita ko online? Pakiramdam ko ba ay kaya kong sabihing tigil? Napag-usapan ba namin ang proteksyon? Libre at kumpidensyal ang contraception at condom mula sa mga sexual health service sa maraming lugar, kabilang para sa mga kabataan.\n\nKung may nangyaring hindi mo gusto, o hindi ka sigurado, hindi mo ito kasalanan. May makukuhang suporta kapag handa ka na, at hindi mo kailangang magpasya ng anuman agad.",
+      "when_to_see_doctor": "- Magpatingin sa iyong doktor o sa sexual health clinic kung masakit ang pakikipagtalik, o kung hindi gumagaan ang sakit sa paglipas ng panahon, pagpapahinga, at pagbagal.\n- Humingi ng payo kung nagkaroon ka ng pakikipagtalik na walang proteksyon o pumalya ang condom: mas epektibo ang emergency contraception kapag mas maaga itong nagamit, at maaaring irekomenda ang pagpapasuri para sa STI.\n- Makipag-usap sa taong pinagkakatiwalaan mo, sa iyong doktor, o sa lokal na serbisyong suporta kung nakaramdam ka ng pamimilit o kung may nangyaring walang pahintulot mo.",
       "red_flags": null
     },
     "folic-acid": {
@@ -619,6 +763,22 @@
       "when_to_see_doctor": "- Kung sinabihan kang may dala kang group B strep — ngayon man o sa nakaraang pagbubuntis — **ipaalam ito sa iyong midwife o maternity team**, para maplano ang antibiotic habang nanganganak. Simpleng hakbang ito na may tunay na malaking epekto.",
       "red_flags": null
     },
+    "healthy-relationships": {
+      "title": "Malulusog na relasyon",
+      "aliases": [
+        "malusog na relasyon",
+        "hindi malusog na relasyon",
+        "babala sa relasyon",
+        "selos",
+        "mapang-control na partner",
+        "toxic na relasyon"
+      ],
+      "glance": "Sa malusog na relasyon, ligtas ka, iginagalang, at malaya kang maging ikaw. Mga babala ang takot, pagkontrol, at pag-iisa.",
+      "overview": "Ang malusog na relasyon, romantiko man, sekswal, o pagkakaibigan, ay nakabatay sa bukas na komunikasyon, katapatan, tiwala, pagkapantay-pantay, at paggalang. Maaari kayong magsaya sa pagsasama at sa pagkakahiwalay. Pinagsasaluhan ang malalaking desisyon, at pantay ang boses ng bawat isa. Maaari kayong hindi magkasundo, at magtalo pa nga, nang walang takot at nang hindi ka ibinababa.\n\nNormal din na may ups and downs ang mga relasyon. Ang mahalaga ay kung paano ka tratuhin at kung ano ang nararamdaman mo: kadalasang ligtas, pinahahalagahan, at malayang magsabi ng hindi, magkaroon ng sarili mong mga kaibigan at interes, at maging ikaw.\n\nAng ilang pag-uugali ay mga babala. Kabilang dito ang partner na sobrang selosa o palaging sinusuri kung nasaan ka, bumabasa ng iyong mga mensahe, o sumusubaybay sa iyong telepono; na ibinababa ka o sinisisi ka sa kung paano siya kumilos; na sinusubukang ihiwalay ka sa mga kaibigan at pamilya; na kumokontrol sa iyong pera, damit, o mga pagpili; na namimilit sa iyo sa sex; o na nananakot o nananakit sa iyo. Isa pang senyales ang pakiramdam na takot sa iyong partner, o pagbabago ng iyong kilos para maiwasan ang kanyang reaksyon.\n\nMaaaring unti-unting mabuo ang mga pattern na ito at may halong kabaitan at paghingi ng tawad, kaya mahirap makita mula sa loob. Walang anyo ng pang-aabuso ang katanggap-tanggap, anuman ang iyong kasarian, sekswalidad, o edad, at hindi mo ito kailanman kasalanan.",
+      "deep": "Kung may nakikilala ka rito, hindi mo kailangang maging tiyak o magkaroon ng \"patunay\" bago humingi ng tulong. Maaari kang makipag-usap sa isang kaibigan, pinagkakatiwalaang adulto, doktor o nars, o sa lokal na serbisyong suporta, sa sarili mong bilis. May suporta para sa mga tao ng bawat kasarian at sekswalidad, at para sa mga taong nag-aalala sa sarili nilang pag-uugali at gustong magbago.",
+      "when_to_see_doctor": "- Kausapin nang kumpidensyal ang iyong doktor o nars kung nakaaapekto ang isang relasyon sa iyong kalusugan, tulog, mood, o kaligtasan, o kung nasaktan ka. Maaari nilang gamutin ang mga pinsala at ikonekta ka sa espesyalistang suporta.\n- Maaaring tulungan ka ng lokal na serbisyong suporta o helpline na pag-isipan ang mga bagay nang walang presyon na magpasya ng anuman.",
+      "red_flags": "- Kung ikaw o ang iba ay nasa agarang panganib, makipag-ugnayan sa {{emergency}}.\n- Ang mga banta na sasaktan o papatayin ka, pagsakal, pagsunod-sunod o pag-stalk sa iyo, o takot para sa iyong mga anak ay mga senyales ng malubhang panganib. Humingi agad ng tulong at magbasa pa sa \"Saan hihingi ng tulong\"."
+    },
     "heartburn-in-pregnancy": {
       "title": "Heartburn at impatso habang buntis",
       "aliases": [
@@ -651,6 +811,37 @@
       "when_to_see_doctor": "Magpatingin sa family doctor kung:\n\n- nakaaapekto na sa pang-araw-araw mong buhay ang malakas na regla\n- malakas ang pagdurugo mo nang maraming oras, o matagal ang iyong regla\n- mayroon ka ring matinding sakit ng regla, o pananakit habang nakikipagtalik, umiihi, o dumudumi\n- may pagdurugo ka sa pagitan ng regla o pagkatapos makipagtalik\n- madalas kang pagod o hinihingal (maaari itong senyales ng kakulangan sa iron)\n\nMakahahanap ng sanhi ang family doctor at mapag-uusapan ninyo kung ano ang maaaring makatulong.",
       "red_flags": "- Humingi ng **agarang** medikal na tulong — kumontak ng doktor o ng **serbisyong tumatanggap ng pasyente sa labas ng regular na oras**, o tumawag sa **{{emergency}}** / pumunta sa emergency room ng ospital kung malubha — kung **napakalakas ng pagdurugo mo na lubusang nababasa ang isang napkin o higit pa bawat oras nang ilang oras na sunud-sunod**, o pakiramdam mo ay **parang hihimatayin, nahihilo, o hinihingal**. Maaaring senyales ito ng pagkawala ng sobrang dugo."
     },
+    "hpv": {
+      "title": "HPV (human papillomavirus)",
+      "aliases": [
+        "HPV",
+        "human papillomavirus",
+        "genital warts",
+        "bakuna sa HPV",
+        "pag-iwas sa cervical cancer"
+      ],
+      "glance": "Ang HPV ay napakakaraniwang virus na karaniwang kusang nawawala. Ang ilang uri ay nagdudulot ng kulugo o, bihira, cervical cancer; pinoprotektahan ka ng bakuna at screening.",
+      "overview": "Ang human papillomavirus (HPV) ay napakakaraniwang grupo ng mga virus, na may mahigit 100 uri. Kumakalat ito sa pamamagitan ng skin-to-skin na kontak sa bahagi ng ari, kabilang ang vaginal, anal, at oral sex at pagbabahagi ng sex toys. Hindi kailangan ng penetration, at karamihan ng aktibo sa sekswal na buhay ay makakasalamuha ang HPV sa isang punto. Karaniwan itong walang sintomas, kaya bihirang malaman ng mga tao na mayroon sila nito, at sa karamihan ng kaso ay naaalis ito ng katawan sa loob ng humigit-kumulang dalawang taon.\n\nAng ilang uri ay nagdudulot ng genital warts, mga walang sakit na bukol o tumutubo sa paligid ng ari o puwit. Ang iba pang \"high-risk\" na uri ay maaaring, sa loob ng maraming taon, magdulot ng pagbabago sa mga cell na maaaring maging cancer kung hindi matuklasan. Halos lahat ng cervical cancer ay sanhi ng HPV, at iniuugnay rin ito sa ilang cancer ng vulva, puki, puwit, ari ng lalaki, bibig, at lalamunan. Ito ang dahilan kung bakit sineseryoso ang impeksyon, kahit na hindi karaniwan ang cancer at dahan-dahan itong nabubuo.\n\nMay dalawa kang matibay na proteksyon. Pinoprotektahan ka ng bakuna sa HPV laban sa mga uri sa likod ng karamihan ng genital warts at cervical cancer, at iniaalok ito sa maraming bansa sa mga batang tinedyer, na may catch-up para sa ilang mas matatandang grupo. At sinusuri ng cervical screening ang high-risk na HPV at mga pagbabago sa cell para magamot nang maaga ang anumang problema. Kailangan pa rin ng screening ang mga nabakunahan, dahil hindi sinasaklaw ng bakuna ang bawat uri.",
+      "deep": "Walang blood test para sa HPV. Natutuklasan ito sa pamamagitan ng cervical screening, na iniaalok mula sa edad na 20s o kalagitnaan ng 20s sa mga may cervix, depende sa iyong lugar. Binabawasan ng condom ang tsansa ng pagkahawa ng HPV pero hindi nito natatakpan ang buong balat, kaya hindi ito ganap na proteksyon. Nakatutulong din ang hindi paninigarilyo, dahil pinahihina ng paninigarilyo ang kakayahan ng immune system na alisin ang virus. Ang pagsabing may HPV ka ay hindi senyales ng pagtataksil: maaaring manatiling tahimik ang virus sa katawan nang maraming taon.",
+      "when_to_see_doctor": "- Sundin ang mga imbitasyon sa cervical screening, at magtanong sa iyong doktor kung hindi ka sigurado kung kailangan mo na.\n- Magtanong sa iyong doktor o sa school health service tungkol sa bakuna sa HPV kung hindi ka pa nababakunahan at hindi sigurado kung kwalipikado ka.\n- Magpatingin sa sexual health clinic o sa iyong doktor kung may napapansin kang bukol o tumutubo sa paligid ng ari o puwit.\n- Magpatingin sa doktor tungkol sa pagdurugo sa pagitan ng regla, pagkatapos makipagtalik, o pagkatapos ng menopause, o hindi pangkaraniwang discharge.",
+      "red_flags": null
+    },
+    "iron-deficiency-anaemia": {
+      "title": "Iron deficiency anaemia",
+      "aliases": [
+        "iron deficiency anaemia",
+        "anemia",
+        "kulang sa dugo",
+        "kulang sa iron",
+        "pagkapagod",
+        "maputla"
+      ],
+      "glance": "Ang iron deficiency anaemia ay kapag kulang ang iron sa iyong dugo para maayos na makapagdala ng oxygen. Karaniwang sanhi ang malakas na regla at pagbubuntis.",
+      "overview": "Ginagamit ng katawan ang iron para gumawa ng haemoglobin, ang bahagi ng iyong red blood cells na nagdadala ng oxygen sa buong katawan. Kapag kulang ang iron mo, maaari kang magkaroon ng anaemia (mababang bilang ng red blood cells). Ito ang pinakakaraniwang uri ng anaemia.\n\nAng mga pinakakaraniwang senyales ay pagkapagod, mababang lakas, hirap sa paghinga, pagtibok ng puso nang malakas o pabago-bago, pananakit ng ulo, at balat na mas maputla kaysa dati. Mas bihira, maaaring magkaroon ng masakit na dila, pagkalagas ng buhok, marupok o kutsarang-hugis na kuko, o pagnanasang kumain ng mga hindi pagkain tulad ng yelo o lupa. Madalas ay unti-unting lumilitaw ang mga sintomas, kaya madaling isisi ito sa abalang pamumuhay.\n\nAng dalawa sa pinakakaraniwang sanhi sa mga babae ay ang malakas na regla at pagbubuntis, kung kailan mas maraming iron ang kailangan ng katawan mo. Maaari rin itong sanhi ng pagdurugo sa sistema ng pagtunaw, halimbawa mula sa ilang gamot na pampawala ng sakit o mula sa ulcer sa tiyan, kaya mahalagang alamin ang sanhi sa halip na manghula.",
+      "deep": "Karaniwang itatanong ng iyong doktor ang tungkol sa iyong regla, diyeta, at kasaysayang pangkalusugan, at magpapagawa ng blood test na tinatawag na full blood count, na sumusuri sa iyong red blood cells. Kung hindi malinaw ang sanhi, maaari nilang suriin kung may nakatagong dugo sa sample ng dumi o i-refer ka sa isang espesyalista. Kung malakas na regla ang sanhi, makakatulong ang paggamot dito, kaya sabihin kung gaano kalakas ang sa iyo.\n\nKapag hindi ginamot, maaaring mapagod nang husto ang puso dahil sa anaemia, at sa pagbubuntis ay maaari nitong dagdagan ang mga panganib sa panganganak, kaya mainam na magpasuri.",
+      "when_to_see_doctor": "Gumawa ng hindi madaliang appointment sa family doctor o doktor kung madalas kang pagod, hinihingal, o maputla, lalo na kung malakas ang iyong regla o buntis ka o nagpaplanong magbuntis. Mangyaring huwag magsimula ng iron supplements nang mag-isa bago magpasuri, dahil masisiyasat ng doktor kung ano talaga ang sanhi ng iyong mga sintomas.",
+      "red_flags": "- Humingi ng agarang medikal na tulong, mula sa out-of-hours na doktor o sa emergency department, kung may **pananakit ng dibdib, pagkahimatay, o matinding hirap sa paghinga**. Tumawag sa **{{emergency}}** kung malubha ito."
+    },
     "lh": {
       "title": "Luteinizing hormone (LH)",
       "aliases": [
@@ -681,6 +872,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lochia": {
+      "title": "Pagdurugo pagkatapos manganak (lochia)",
+      "aliases": [
+        "lochia",
+        "pagdurugo pagkatapos manganak",
+        "postnatal bleeding",
+        "dugo pagkatapos manganak",
+        "discharge pagkatapos manganak"
+      ],
+      "glance": "Ang lochia ay ang pagdurugo at discharge pagkatapos manganak. Unti-unti itong gumagaan sa loob ng ilang linggo, pero ang malakas na pagdurugo, lagnat o masamang amoy ay kailangang ipasuri.",
+      "overview": "Pagkatapos mong manganak, nililinis ng katawan mo ang lining ng matris at ang bahaging dating kinakapitan ng inunan (placenta). Lumalabas ito bilang pagdurugo at discharge mula sa puki, na tinatawag na **lochia** (bigkas na \"LOH-kee-uh\"). Nangyayari ito pagkatapos ng normal na panganganak at ng caesarean.\n\nSa simula, karaniwan itong malakas at matingkad na pula, at maaaring may lumabas na maliliit na namuong dugo. Sa mga sumunod na araw at linggo, may tendensiya itong gumaan at magbago ng kulay, mula sa rosas o kayumanggi hanggang sa creamy o madilaw na discharge. Karaniwan itong humihinto sa loob ng humigit-kumulang anim hanggang walong linggo, bagaman maaari itong tumagal nang kaunti pa. Madalas itong paminsan-minsan lumalabas at humihinto sa halip na unti-unting nawawala nang tuloy-tuloy.\n\nMaaari kang makapansin ng mas maraming dugo kapag mas aktibo ka, o kapag nagpapasuso ka, dahil napapahigpit ng pagpapasuso ang matris. Ang paghigpit na iyon ay maaari ding maramdaman na parang pulikat ng regla, na minsan ay tinatawag na after-pains. Karaniwang ginagamit ang mga pad sa panahong ito.",
+      "deep": null,
+      "when_to_see_doctor": "Makipag-ugnayan sa iyong midwife, health visitor o family doctor kung may pagdurugo ka at alinman sa mga ito:\n\n- temperaturang higit sa 38C\n- lochia na may hindi pangkaraniwan o hindi kanais-nais na amoy\n- pananakit ng tiyan na lumalala\n- pagdurugong lumalakas o hindi humuhupa\n- mga namuong dugo, lalo na ang malalaki\n- pananakit na lumalala sa pagitan ng puki at puwit\n\nMaaaring senyales ang mga ito ng impeksyon o ng matris na hindi naghihilom gaya ng nararapat, at karaniwang nagagamot ang mga ito kapag naagapan. Kung muling lumakas ang pagdurugo matapos itong halos huminto, mainam din na tumawag.",
+      "red_flags": "- Kung biglang napakalakas ng pagdurugo, o nakararamdam ka ng panghihina, pagkahilo, o malakas na pagtibok ng puso: tumawag sa {{emergency}} o pumunta agad sa emergency department. Maaaring ito ay postpartum haemorrhage (matinding pagdurugo pagkatapos manganak) at nangangailangan ng agarang pangangalaga."
+    },
     "luteal-phase": {
       "title": "Luteal phase",
       "aliases": [
@@ -694,6 +900,21 @@
       "deep": "Ang luteal phase ay kadalasang medyo mas matatag ang haba kaysa sa unang kalahati ng siklo, madalas na nasa mga dalawang linggo, bagaman may normal na pagkakaiba-iba sa bawat tao. Dahil ang pagtatapos nito ay nakatali sa pagbaba ng progesterone, ang pagdating ng regla ay talagang nakikitang senyales na bumaba na ang antas ng mga hormone. Ang pagsubaybay sa nararamdaman mo sa buong luteal phase ay makatutulong sa iyong makilala kung alin ang pamilyar na pattern para sa iyo at kung alin ang bago o dapat pag-usapan kasama ang isang health professional.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mastitis": {
+      "title": "Mastitis",
+      "aliases": [
+        "impeksyon sa suso",
+        "masakit at mainit na suso",
+        "pamamaga ng suso",
+        "barado na daluyan ng gatas",
+        "impeksyon sa pagpapasuso"
+      ],
+      "glance": "Ang mastitis ay namamaga, mainit at masakit na suso, na madalas mangyari habang nagpapasuso. Maraming kaso ang gumagaan sa pagpapasuso at pahinga, pero ang ilan ay nangangailangan ng antibiotics.",
+      "overview": "Ang mastitis ay nangangahulugang pamamaga ng suso, at minsan ay impeksyon. Pinakakaraniwan ito sa mga nagpapasuso, madalas kapag naiipon ang gatas sa isang bahagi ng suso, halimbawa dahil sa barado na daluyan ng gatas o sanggol na hindi maayos na nauubos ang suso. Maaari rin itong mangyari kahit hindi ka nagpapasuso.\n\nKaraniwang isang suso lang ang naaapektuhan at maaari itong biglang dumating. Maaari mong mapansin ang mainit, masakit at namamagang bahagi, isang matigas na bahaging hugis-pyramid, nakapapasong sakit, o pamumula (na maaaring mas mahirap makita sa mas maitim na balat). May mga taong nakararamdam na parang may trangkaso, na may pananakit ng katawan, panginginig, lagnat at pagkapagod.\n\nKabilang sa mga banayad na bagay na karaniwang iminumungkahi ang patuloy na pagpapasuso o pagpiga para maubos ang suso, pagsuri sa posisyon at pagkakadikit ng sanggol, pagpapahinga, pagsusuot ng komportableng bra, at paggamit ng malamig na compress sa pagitan ng pagpapasuso. Maaaring palalain ng biglaang paghinto ng pagpapasuso ang kondisyon. Hindi nakatutulong ang malakas na pagmasahe o madiing pagpindot sa suso. Maaaring magpayo ang parmasyutiko o clinician tungkol sa pampawala ng sakit na angkop sa iyo habang nagpapasuso.",
+      "deep": "Kung hindi bumubuti ang mastitis, o hindi ito ginamot, minsan ay maaari itong humantong sa abscess sa suso, isang pagkakaipon ng nana na maaaring kailangang alisan. Karaniwang maaaring ipagpatuloy ang pagpapasuso habang ginagamot. Kapag kailangan ng antibiotics, makapipili ang clinician ng mga angkop habang nagpapasuso.\n\nKung paulit-ulit na bumabalik ang mastitis, maaaring may kaugnayan ito sa posisyon o pagkakadikit ng iyong sanggol sa suso. Maaaring panoorin ng midwife, health visitor o espesyalista sa pagpapasuso ang isang pagpapasuso at tulungan ka.",
+      "when_to_see_doctor": "- Magpatingin sa iyong family doctor o doktor kung hindi bumuti ang iyong mga sintomas pagkalipas ng 12 hanggang 24 na oras ng pag-aalaga sa sarili, o kung lumala ang pakiramdam mo sa anumang punto.\n- Magpatingin kung hindi bumubuti ang mga sintomas mga 48 oras matapos magsimula ng antibiotics.\n- Magpatingin kung may sintomas ka ng mastitis at hindi ka nagpapasuso.\n- Humingi ng tulong sa iyong midwife, health visitor o espesyalista sa pagpapasuso kung paulit-ulit itong bumabalik.",
+      "red_flags": "- Kung nakararamdam ka ng malubhang pagkakasakit, humingi ng agarang tulong mula sa out-of-hours na doktor o sa emergency department. Kung sobrang nanghihina ka o nahihirapang huminga, tumawag sa {{emergency}}."
     },
     "menopause": {
       "title": "Menopause",
@@ -757,6 +978,24 @@
       "when_to_see_doctor": "- Kontakin ang iyong family doctor, midwife, o early pregnancy unit (o isang doktor na tumatanggap ng pasyente sa labas ng regular na oras) kung may **pagdurugo o spotting sa ari habang buntis**, kahit kaunti lang ito at kaunti o walang pananakit — para maipatingin ito.\n- Magtanong tungkol sa pinakamalapit na **early pregnancy unit**, na itinayo mismo para sa ganitong sitwasyon.",
       "red_flags": "- Tumawag sa **{{emergency}} o pumunta sa emergency room ng ospital** kung, habang buntis, may **matinding pananakit ng tiyan, pananakit sa dulo ng balikat, malakas na pagdurugo, o pakiramdam mo ay parang hihimatayin o masamang-masama ang pakiramdam mo**. Maaaring senyales ang mga ito ng malubhang problema tulad ng ectopic pregnancy na nangangailangan ng agarang pangangalaga."
     },
+    "missed-periods": {
+      "title": "Hindi dumating o huli na regla",
+      "aliases": [
+        "hindi dumating ang regla",
+        "huli ang regla",
+        "delayed na regla",
+        "walang regla",
+        "tumigil ang regla",
+        "amenorrhoea",
+        "amenorrhea",
+        "hindi nireregla"
+      ],
+      "glance": "Maraming posibleng sanhi ang huli o hindi dumating na regla, mula sa pagbubuntis at stress hanggang sa hormone. Madalas itong hindi mapanganib, pero mainam ipasuri kung patuloy itong nangyayari.",
+      "overview": "Hindi gumagana na parang orasan ang mga cycle. Maaaring dumating ang regla nang ilang araw na mas maaga o mas huli, at normal iyon. Ang hindi dumating na regla ay hindi dumating sa inaasahan mo, at maraming dahilan nito.\n\nAng pinakakaraniwan ay pagbubuntis, kaya makatwirang unang hakbang ang pregnancy test kung nakipagtalik ka. Kabilang sa iba pang karaniwang dahilan ang stress, pagbawas o pagdagdag ng maraming timbang, napakatinding ehersisyo, at pagpapasuso. Ang hormonal contraception tulad ng pill, iniksyon, o hormonal coil ay maaari ding magpagaan, magpahindi regular, o tuluyang magpatigil ng regla.\n\nAng mga kondisyong may kaugnayan sa hormone tulad ng PCOS (polycystic ovary syndrome) ay maaaring gawing madalang o wala ang regla. Sa kalagitnaan ng iyong forties at higit pa, maaaring maging hindi regular ang regla habang lumilipat ka sa perimenopause, ang mga taon bago ang menopause.",
+      "deep": null,
+      "when_to_see_doctor": "Kausapin ang iyong family doctor o doktor kung:\n\n- tatlong sunod-sunod na regla ang hindi dumating sa iyo\n- hindi ka pa nagkakaroon ng unang regla pagsapit ng mga edad 15\n- hindi dumating ang regla mo at negatibo ang pregnancy test\n- naging hindi regular ang iyong regla at hindi malinaw kung bakit\n- napapansin mo rin ang pagkapagod, pagbabago ng timbang, dagdag na tubo ng buhok sa mukha, o pagbabago sa iyong balat\n\nMaaaring hanapin ng doktor ang sanhi at pag-usapan ang iyong mga opsyon. Karaniwan ang hindi dumating na regla at madalas ay madaling ipaliwanag, kaya hindi mo kailangang mag-alala na magtanong.",
+      "red_flags": "- Kung maaaring buntis ka at may **matinding pananakit ng tiyan sa isang gilid, pananakit sa dulo ng balikat, o malakas na pagdurugo**, humingi ng agarang tulong sa emergency department o tumawag sa **{{emergency}}**. Maaaring senyales ang mga ito ng pagbubuntis sa labas ng matris."
+    },
     "morning-sickness": {
       "title": "Morning sickness (pagduduwal habang buntis)",
       "aliases": [
@@ -773,6 +1012,21 @@
       "deep": null,
       "when_to_see_doctor": "Kontakin ang iyong midwife, family doctor, o isang doktor na tumatanggap ng pasyente sa labas ng regular na oras kung:\n\n- 24 na oras mo nang isinusuka ang lahat ng kinakain at iniinom mo, at walang nananatili sa tiyan mo\n- napakadilim ng iyong ihi, o hindi ka umiihi nang mahigit 8 oras\n- nanghihina ka nang husto, nahihilo, o parang hihimatayin kapag tumatayo\n- may pananakit ka ng tiyan, lagnat, o nagsusuka ka ng dugo\n- pumapayat ka",
       "red_flags": "- Ang pagsusuka ng lahat ng iniinom mo, kasama ng napakadilim na ihi o walang ihi, ay maaaring mangahulugang nade-dehydrate ka na (malubhang pagsusuka habang buntis) — **kontakin ang iyong midwife, family doctor o isang doktor na tumatanggap ng pasyente sa labas ng regular na oras sa araw ding iyon**, dahil maaaring kailangan mo ng gamutan para hindi ito lumala."
+    },
+    "ovarian-cysts": {
+      "title": "Cyst sa obaryo",
+      "aliases": [
+        "cyst sa obaryo",
+        "ovarian cyst",
+        "bukol sa obaryo",
+        "functional cyst",
+        "follicle cyst"
+      ],
+      "glance": "Ang ovarian cyst ay supot na may lamang likido sa ibabaw o loob ng obaryo. Karamihan ay hindi mapanganib at kusang nawawala, pero ang biglaang matinding pananakit ay nangangailangan ng agarang tulong.",
+      "overview": "Ang ovarian cyst ay supot na may lamang likido na nabubuo sa ibabaw o loob ng obaryo. Napakakaraniwan ng mga ito, at karamihan ng may cyst ay hindi alam na mayroon sila nito.\n\nAng pinakakaraniwang uri ay ang functional cyst. Nabubuo ang mga ito bilang normal na bahagi ng menstrual cycle, halimbawa kapag hindi bumukas gaya ng inaasahan ang maliit na supot na may lamang itlog. Karaniwan silang hindi mapanganib at panandalian lang, at madalas ay nawawala sa loob ng ilang buwan. May mga hindi gaanong karaniwang cyst na nabubuo dahil sa ibang dahilan, tulad ng endometriosis. Napakakaunti ang may cancer, at mas malamang ito pagkatapos ng menopause.\n\nKapag nagdudulot ng sintomas ang mga cyst, maaaring kabilang ang mapurol na pananakit o presyon sa ibabang bahagi ng tiyan sa isang gilid, pagkakabag o mabilis na pagkabusog, pananakit habang nakikipagtalik, mas madalas na pag-ihi, o mga pagbabago sa iyong regla. Karaniwang hindi nakaaapekto sa fertility ang cyst.",
+      "deep": "Madalas natutuklasan ang mga cyst nang hindi sinasadya, sa isang scan na ginawa para sa ibang dahilan. Kung may hinala ang doktor, ang ultrasound scan ang karaniwang paraan para makita ang laki at itsura nito.\n\nAng susunod na mangyayari ay nakadepende sa cyst, sa iyong mga sintomas at kung nakaranas ka na ng menopause. Madalas, ang plano ay maghintay lang at ulitin ang scan pagkalipas ng ilang buwan, dahil maraming cyst ang kusang lumiliit. Pagkatapos ng menopause, maaaring magmungkahi ang doktor ng mga scan at blood test sa mas mahabang panahon. Maaaring kailanganin ang operasyon kung malaki ang cyst, nagdudulot ng sintomas o kakaiba ang itsura, at sinisikap ng mga surgeon na protektahan ang fertility hangga't maaari.\n\nAng pananakit na biglang lumitaw ang dapat bantayan. Maaaring pumutok (rupture) ang cyst, na nagdudulot ng biglaang matalas na pananakit at kung minsan ay pagdurugo sa loob. Maaari ring maging sapat ang bigat ng cyst para umikot ang obaryo, na pumuputol sa suplay nito ng dugo at nagdudulot ng matinding pananakit, kadalasang may pagduduwal o pagsusuka. Parehong nangangailangan ng agarang medikal na pangangalaga.",
+      "when_to_see_doctor": "Mainam na magpatingin sa family doctor o doktor kung:\n\n- may tuloy-tuloy kang pananakit sa pelvis o ibabang bahagi ng tiyan, pagkakabag, o pakiramdam ng pagkabusog\n- nagbago ang iyong regla sa paraang bago sa iyo\n- bago ang pananakit habang nakikipagtalik o kapag gumagamit ng banyo\n- sinabihan kang may cyst ka at lumalala ang iyong mga sintomas\n\nHumingi ng agarang appointment o out-of-hours na doktor kung may **biglaan at matinding pananakit ng pelvis**, o pananakit ng tiyan na may pagduduwal o pagsusuka.",
+      "red_flags": "- Humingi ng **agarang** medikal na tulong — tumawag sa **{{emergency}}** o pumunta sa emergency department — kung may **biglaan at matinding pananakit ng tiyan o pelvis**, **pananakit na may lagnat o pagsusuka**, o nakararamdam ka ng **panghihina, pagkahilo, o mabilis na paghinga**. Maaaring senyales ang mga ito ng cyst na pumutok o umikot."
     },
     "ovulation": {
       "title": "Obulasyon",
@@ -838,6 +1092,23 @@
       "when_to_see_doctor": "Mainam na magpatingin sa family doctor kung may mapansin kang mga bagay na tugma sa larawan sa itaas, lalo na kung nakaaapekto ang mga ito sa nararamdaman mo araw-araw:\n\n- reglang iregular, napakadalang, o tumigil na\n- kapansin-pansing mas maraming tumutubong buhok sa mukha o katawan, tuloy-tuloy na tagihawat, o pagnipis ng buhok sa anit\n- hirap magbuntis pagkatapos sumubok nang ilang panahon\n- pagtaas ng timbang na mahirap tanggalin, kasabay ng iba pang sintomas\n\nMasusuri ng family doctor kung ano ang nangyayari, makukumpirma kung PCOS ito o iba pa, at mapag-uusapan ninyo ang planong akma sa iyo. Nauugnay rin ang PCOS sa pagkalungkot at pagkabalisa — kung nahihirapan ka sa nararamdaman mo, sabihin mo rin ito sa iyong family doctor; bahagi iyon ng larawan at may suportang makukuha.",
       "red_flags": null
     },
+    "pelvic-floor": {
+      "title": "Ang pelvic floor",
+      "aliases": [
+        "kalamnan ng pelvic floor",
+        "ehersisyo sa pelvic floor",
+        "kegel",
+        "pagtagas ng ihi",
+        "stress incontinence",
+        "tumatagas kapag umuubo",
+        "mahinang pelvic floor"
+      ],
+      "glance": "Ang pelvic floor ay mga kalamnang parang duyan na sumusuporta sa iyong pantog, bituka at matris. Makatutulong ang mga ehersisyo para palakasin ito, at karaniwan at nagagamot ang pagtagas.",
+      "overview": "Ang iyong **pelvic floor** ay grupo ng mga kalamnang nakaunat na parang duyan mula sa iyong pubic bone sa harap hanggang sa ibaba ng iyong gulugod sa likod. Sinusuportahan nito ang iyong pantog, matris at bituka, at tinutulungan kang kontrolin kung kailan ka iihi, dudumi at magpapalabas ng hangin. May papel din ito sa sex.\n\nTulad ng anumang kalamnan, maaaring humina ang pelvic floor. Maaari itong mapagod dahil sa pagbubuntis, normal na panganganak, dagdag na timbang, pangmatagalang pag-ubo, constipation at pagpupumilit, at pagtanda. Karaniwang senyales ang bahagyang pagtagas ng ihi kapag umuubo, bumabahing, tumatawa o nag-eehersisyo, na tinatawag na **stress incontinence**. Isa pa ang biglaan at matinding pagnanasang umihi na mahirap pigilan. Hindi ito mga bagay na basta mo na lang titiisin.\n\nMalawakang inirerekomenda ang mga ehersisyo sa pelvic floor para sa lahat, hindi lang pagkatapos manganak. Para mahanap ang mga kalamnan, isipin na sinusubukan mong pigilan ang pagpapalabas ng hangin o ang pagdaloy ng ihi, at pakiramdaman ang banayad na paghigpit at pag-angat sa loob. Subukan ang maiikli at mabibilis na paghigpit at mas mabagal at mas mahabang pagpigil, bitawan nang buo sa pagitan ng bawat isa, magpatuloy sa normal na paghinga, at unti-unting dagdagan. Karaniwang kailangan itong gawin nang regular sa loob ng ilang buwan bago mo mapansin ang pagbabago.",
+      "deep": "**Iba pang makatutulong.** Makababawas ng pagtagas ang pagpili ng mas mababang-impact na ehersisyo tulad ng Pilates, paghigpit ng pelvic floor bago magbuhat ng mabigat, maagang paggamot sa constipation sa halip na magpumilit, pagpapanatili ng tuloy-tuloy na pag-inom ng tubig, at pagbabawas ng caffeine at alak. Nakatutulong din ang hindi paninigarilyo, dahil napipilay ang mga kalamnan ng patuloy na pag-ubo.\n\n**Mga physiotherapist sa pelvic health.** Kung hindi mo maramdaman ang paggalaw ng mga kalamnan, hindi ka sigurado kung tama ang ginagawa mong ehersisyo, o hindi ka bumubuti, maaaring suriin ka ng physiotherapist na dalubhasa sa pelvic floor at gumawa ng programang akma sa iyo. Maaari kang i-refer ng iyong family doctor.\n\n**Pagkatapos manganak.** Maaaring magsimula nang maaga sa paggaling ang banayad na ehersisyo ng pelvic floor at malalim na kalamnan ng tiyan, at maaari kang humingi ng tulong sa iyong postnatal check. Karaniwan ang pagtagas pagkatapos manganak, pero mainam na ipasuri kung nagpapatuloy ito.",
+      "when_to_see_doctor": "- Magpatingin sa iyong family doctor kung tumatagas ang ihi mo, anuman ang uri. Makakahanap ang clinician ng sanhi at makapagmumungkahi ng mga opsyon, kabilang ang physiotherapy.\n- Magpatingin sa iyong family doctor kung nahihirapan kang kontrolin ang iyong bituka, may pakiramdam ng bigat o umbok sa puki, o pananakit habang nakikipagtalik.\n- Humingi ng tulong kung hindi bumubuti ang pagtagas pagkalipas ng ilang buwan ng regular na ehersisyo.\n- Kung may napapansin kang dugo sa ihi, hapdi kapag umiihi, o hindi mo maubos ang laman ng iyong pantog, magpatingin agad sa doktor.",
+      "red_flags": "- Kung biglang hindi ka makaihi, o may matinding pananakit ng ibabang likod o tiyan na may lagnat, makipag-ugnayan sa out-of-hours na doktor o pumunta sa emergency department."
+    },
     "perimenopause": {
       "title": "Perimenopause",
       "aliases": [
@@ -885,6 +1156,39 @@
       "deep": null,
       "when_to_see_doctor": "- Kung may **pangmatagalang kondisyon sa kalusugan** ka o umiinom ng **regular na gamot**, magpatingin sa iyong family doctor bago ka sumubok — may ilang kondisyon at gamot na kailangang planuhin. **Huwag ihinto ang anumang iniresetang gamot** nang hindi muna kinakausap ang iyong doktor.\n- Makapagpapayo rin ang family doctor tungkol sa folic acid (kasama kung kailangan mo ng mas mataas na dose) at sa pag-abot sa malusog na timbang bago magbuntis.",
       "red_flags": null
+    },
+    "pleasure-and-orgasm": {
+      "title": "Kasiyahan at orgasm",
+      "aliases": [
+        "orgasm",
+        "clitoris",
+        "vulva",
+        "rurok ng sarap",
+        "hindi maka-orgasm",
+        "sekswal na kasiyahan",
+        "anorgasmia",
+        "arousal"
+      ],
+      "glance": "Normal na bahagi ng sexual health ang kasiyahan. Magkakaiba ang mga katawan, hindi nangyayari ang orgasm sa lahat sa bawat pagkakataon, at karaniwan iyon.",
+      "overview": "Higit pa sa pag-iwas sa sakit o pagbubuntis ang sexual health. Inilalarawan ito ng World Health Organization bilang kabilang ang pagkakataong magkaroon ng kasiya-siya at ligtas na mga karanasan, malaya sa pamimilit, diskriminasyon, at pang-aabuso. Normal at malusog na bahagi ng buhay ang kasiyahan, at ikaw ang bahala kung gaano mo ito gusto, at sa anong paraan.\n\nNakatutulong ang kaunting kaalaman sa anatomiya. Ang **vulva** ay ang labas na bahagi ng ari: ang panlabas at panloob na labi (labia), ang clitoris, at ang mga bukana ng urethra (kung saan lumalabas ang ihi) at ng puki. Ang **puki** ay ang loob na daanan na papunta sa cervix. Ang **clitoris** ay napakasensitibo at puno ng mga dulo ng nerve, at kasiyahan ang layunin nito. Maliit na bahagi lang, isang munting umbok malapit sa itaas ng vulva sa ilalim ng proteksiyong tiklop ng balat, ang nakikita sa labas; ang natitira ay nasa loob ng katawan at maaaring umabot sa mga 10 cm ang haba. May iba't ibang hugis, laki, at kulay ang mga vulva, at normal ang lahat ng ito.\n\nAng orgasm ay rurok ng kasiyahan at paglaya ng naipong tensyon. Maraming tao ang nakakakita na ang paghawak sa labas ng puki, sa paligid ng clitoris, ang pinakanakatutulong sa kanila, at hindi ito laging naaabot sa penetration lang. Napakakaraniwan na magtagal ang orgasm, nakadepende sa kung gaano ka relaxed o ligtas ang pakiramdam mo, o hindi mangyari paminsan-minsan. Maaaring makahadlang ang stress, pagkapagod, mababang mood, ilang gamot, at pag-aalala sa performance.",
+      "deep": "Ang pag-alam kung ano ang masarap sa iyo, mag-isa man o kasama ang partner, ay normal na paraan para makilala ang iyong katawan. Mas nakatutulong nang malaki ang pagsasabi sa partner kung ano ang gusto mo, sa salita o sa paggabay, kaysa umasang huhulaan niya. Walang dapat makaramdam ng presyon na mag-orgasm, at maaaring maging masaya ang sex kahit wala nito.",
+      "when_to_see_doctor": "- Magpatingin sa iyong family doctor o doktor kung bumabagabag sa iyo ang hirap sa arousal o orgasm, o bigla itong nagbago. Maaari nilang suriin ang mga medikal na sanhi, kabilang ang mga gamot, at maaaring magmungkahi ng talk therapy sa espesyalista sa mga hirap sa sekswal na buhay.\n- Humingi ng payo para sa pananakit, pagdurugo, hapdi, o pantal o hindi pangkaraniwang discharge sa bahagi ng vulva.",
+      "red_flags": null
+    },
+    "pmdd": {
+      "title": "PMDD (premenstrual dysphoric disorder)",
+      "aliases": [
+        "pmdd",
+        "premenstrual dysphoric disorder",
+        "matinding pms",
+        "matinding premenstrual syndrome",
+        "matinding emosyon bago ang regla"
+      ],
+      "glance": "Ang PMDD ay mas matinding anyo ng PMS, na may malalakas na sintomas sa mood sa mga araw bago ang regla. Totoo ito, at may makukuhang tulong.",
+      "overview": "Ang PMDD ay nangangahulugang premenstrual dysphoric disorder. Ito ay malubhang anyo ng premenstrual syndrome (PMS). Kahawig ng PMS ang mga sintomas, pero mas malakas ang mga ito, at maaari nitong seryosong maapektuhan ang trabaho, pag-aaral at mga relasyon. Kaunting bahagi lang ng mga may regla ang tinatamaan nito.\n\nMadalas na mas namumukod-tangi ang emosyonal na bahagi: matinding pagkabalisa, galit o pagkairita, labis na kalungkutan, o maging mga kaisipang ayaw nang manatili rito. Maaari ding kasama ang mga pisikal na sintomas tulad ng pananakit ng ulo, pananakit ng kasukasuan o kalamnan, problema sa pagtulog at labis na pagkain. Ang pangunahing palatandaan ay ang tiyempo. Tumitindi ang mga sintomas sa mga araw bago ang iyong regla at gumagaan kapag dumating na ito.\n\nHindi lubos na malinaw ang sanhi. Tila may kaugnayan ito sa kung gaano kasensitibo ang iyong katawan at utak sa mga normal na pagbabago ng hormone sa cycle, at minsan sa mga gene na namana mo. Hindi ito kahinaan, at hindi ito gawa-gawa mo lang.",
+      "deep": "Dahil napakahalaga ng tiyempo, ang talaan ng mga sintomas ang pinakamakabuluhang kasangkapan. Ang pagsusulat ng iyong mood at iba pang sintomas araw-araw sa loob ng hindi bababa sa dalawang cycle ay nagpapakita kung sumusunod ba ang mga ito sa iyong cycle. Marami ang nakakakita na epektibo ang tracking app o kalendaryo. Maaari mong dalhin ang talaang ito sa iyong appointment.\n\nGugustuhin din ng doktor na matiyak na hindi ibang kondisyon ang mga sintomas, tulad ng depresyon o anxiety, na lumalala lang bago ang regla. Isa pa itong dahilan kung bakit nakatutulong ang malinaw na talaan.\n\nKabilang sa maaaring pag-usapan ng doktor ang mga pang-araw-araw na paraan tulad ng regular na ehersisyo, balanseng pagkain, sapat na tulog at mga paraan para mapagaan ang stress. Kung hindi sapat ang mga iyon, maaaring kabilang sa mga opsyon ang ilang hormonal contraception, talk therapy tulad ng cognitive behavioural therapy (CBT), o mga gamot na antidepressant. Sa mas matagal na mga kaso, maaaring i-refer ka ng doktor sa isang espesyalista. Limitado ang ebidensya para sa mga supplement at complementary therapy, kaya kumonsulta muna sa doktor o parmasyutiko bago magsimula ng alinman, lalo na kung umiinom ka ng ibang gamot.",
+      "when_to_see_doctor": "Mainam na magpatingin sa family doctor o doktor kung:\n\n- ang iyong mga sintomas bago ang regla, lalo na ang mababang mood, pagkabalisa o galit, ay sapat na malakas para guluhin ang pang-araw-araw mong buhay\n- hindi nakatulong ang mga pang-araw-araw na pagbabago\n- napapansin mong bumabalik ang pattern sa bawat cycle\n\nDalhin ang talaan ng iyong mga sintomas kung mayroon ka. Karapat-dapat kang seryosohin.",
+      "red_flags": "- Kung may sintomas ka ng PMDD at **may naiisip kang wakasan ang sarili mong buhay, o pakiramdam mo ay hindi mo kayang ligtasin ang sarili mo**, humingi ng tulong agad: **tumawag sa {{emergency}} o pumunta sa emergency department.** Huwag magmaneho nang mag-isa. Magpasama sa iba, o humingi ng ambulansya. Kung kaya mo, dalhin ang iyong mga gamot."
     },
     "postnatal-depression": {
       "title": "Postnatal depression (depresyon pagkapanganak)",
@@ -967,6 +1271,21 @@
       "when_to_see_doctor": "- Tawagan ang iyong **midwife o maternity unit** anumang oras na **wala ka pang 37 linggo** at hindi ka sigurado o nag-aalala ka — laging okay na magtanong at magpasuri.",
       "red_flags": "Kontakin **agad ang iyong midwife o maternity unit** — araw man o gabi — kung, **bago ang 37 linggo**, mayroon kang alinman sa mga ito:\n\n- regular na **paghilab (contractions) o paninigas ng tiyan**, o pananakit na parang sa regla\n- **biglang pagbulwak o pagtulo ng likido** mula sa iyong ari (pumutok ang panubigan)\n- **pananakit ng likod** na hindi karaniwan para sa iyo, o pakiramdam na may dumidiin sa bandang ibaba ng puson (pelvic pressure)"
     },
+    "premature-ovarian-insufficiency": {
+      "title": "Premature ovarian insufficiency",
+      "aliases": [
+        "poi",
+        "premature ovarian insufficiency",
+        "premature ovarian failure",
+        "maagang menopause",
+        "primary ovarian insufficiency"
+      ],
+      "glance": "Ang premature ovarian insufficiency (POI) ay kapag hindi na normal ang paggana ng mga obaryo bago mag-40 taong gulang. Ang pagkakaroon ng diagnosis ay nagpoprotekta sa iyong mga buto at puso.",
+      "overview": "Ang premature ovarian insufficiency, o POI, ay kapag hindi na gumagana gaya ng inaasahan ang mga obaryo bago ang edad na 40. Mas kaunting estrogen ang nagagawa ng mga obaryo, at nagiging hindi regular o humihinto ang ovulation. Maaaring maging hindi regular o tumigil ang regla. Maaari mo rin itong makitang tawaging maagang menopause, bagaman sa POI ay minsan gumagana pa rin paminsan-minsan ang mga obaryo.\n\nKabilang sa mga senyales ang hindi pagdating o hindi regular na regla, hot flushes, pagpapawis sa gabi, pagkatuyo ng puki, problema sa pagtulog, mababang mood o pagkabalisa, mas mababang gana sa sex, at hirap sa memorya o konsentrasyon. Ito ang parehong mga pagbabagong nakikita sa menopause, mas maaga lang nang husto kaysa inaasahan.\n\nMinsan ay may malinaw na sanhi, tulad ng gamutan sa cancer, operasyon sa mga obaryo, o kasaysayan sa pamilya. Maaaring may kaugnayan ang ilang autoimmune na kondisyon, kung saan naaapektuhan ng depensa ng katawan ang mga obaryo. Madalas ay walang natutuklasang sanhi. Hindi ito sanhi ng anumang ginawa mo.",
+      "deep": "Bakit mahalaga ang diagnosis? Tumutulong ang estrogen na panatilihing matibay ang mga buto at sinusuportahan nito ang puso. Ang pagtagal ng maraming taon na wala ito ay nagpapataas ng tsansa ng pagkawala ng buto (osteoporosis) at sakit sa puso. Ang pagpapalit sa nawawalang mga hormone, halimbawa sa pamamagitan ng hormone replacement therapy o ilang uri ng contraception, ay maaaring pag-usapan ng doktor sa iyo, at karaniwang itinuturing na mahalaga kapag ganito kaaga ang menopause, maliban kung may medikal na dahilan para hindi ito gawin. Nakatutulong din sa mga buto ang pananatiling aktibo at pagkain ng mga pagkaing may calcium.\n\nKaraniwang nagsisimula ang diagnosis sa pag-uusap tungkol sa iyong regla at mga sintomas, kasunod ang mga blood test, na madalas ay inuulit. Kasama rito ang pagsusuri ng mga hormone tulad ng FSH, na karaniwang mataas kapag humihina ang mga obaryo. Maaari ding hanapin ng doktor ang iba pang posibleng sanhi, kabilang ang mga problema sa thyroid.\n\nMalaking bahagi nito ang fertility. Maaaring mas mahirap ang pagbubuntis, at para sa marami ay ito ang pinagmumulan ng tunay na pagdadalamhati. May maliit na bilang ng mga may POI na nagagawa pa ring magbuntis, kaya kausapin ang doktor tungkol sa contraception kung ayaw mong mabuntis. Kung umaasa kang magkaroon ng anak, makakapag-usap ang isang fertility specialist tungkol sa mga opsyon, na maaaring kabilang ang paggamit ng donor na itlog. Makakatulong ang counselling at mga support group sa emosyonal na bahagi.",
+      "when_to_see_doctor": "Mainam na magpatingin sa family doctor o doktor kung:\n\n- nagiging hindi regular o humihinto ang iyong regla at wala ka pang 45 taong gulang (lalo na kung wala pang 40)\n- may mga sintomas ka na tulad ng sa menopause, gaya ng hot flushes o pagpapawis sa gabi, sa murang edad\n- matagal ka nang sumusubok magbuntis at hindi regular o walang regla\n- sumailalim ka sa gamutan sa cancer o operasyon sa obaryo at napapansin mo ang mga pagbabagong ito\n\nMadalas na makatwirang unang hakbang ang pregnancy test kung huminto ang regla, at maaaring ayusin ng doktor ang iba pang pagsusuri.",
+      "red_flags": "- Humingi ng agarang medikal na tulong — tumawag sa **{{emergency}}** o pumunta sa emergency department — kung kailanman ay may **naiisip kang saktan ang sarili o pakiramdam mo ay hindi mo kayang ligtasin ang sarili mo**. Totoo ang bigat ng damdamin na dala ng diagnosis na ito, at may makukuhang suporta."
+    },
     "premenstrual-syndrome": {
       "title": "PMS (premenstrual syndrome)",
       "aliases": [
@@ -1031,6 +1350,22 @@
       "when_to_see_doctor": "- Maaari kang makipag-usap nang kumpidensyal sa isang tao kapag handa ka na — isang family doctor o nars, isang anti-violence centre, o isang helpline (sa Italya, ang **1522**, libre at anumang oras). Hindi mo kailangan muna ng patunay, plano, o desisyon; nariyan sila para makinig at tulungan kang maunawaan ang iyong mga opsyon.\n- Magagamot din ng isang health professional ang anumang pinsala at tahimik kang maiuugnay sa espesyalistang suporta.",
       "red_flags": "- Kung ikaw ay nasa **agarang panganib**, kontakin ngayon din ang emergency services: **112** sa EU (kasama ang Italya), **999** sa UK, **911** sa US at Canada.\n- Sa Italya, ang **1522** — ang libreng pambansang helpline laban sa karahasan at stalking — ay bukas 24 na oras bawat araw, nang anonymous, sa telepono o chat, sa iba't ibang wika."
     },
+    "recovery-after-birth": {
+      "title": "Paggaling pagkatapos manganak",
+      "aliases": [
+        "paggaling pagkatapos manganak",
+        "postnatal recovery",
+        "postpartum recovery",
+        "pagkatapos manganak",
+        "six-week check",
+        "fourth trimester"
+      ],
+      "glance": "Kailangan ng katawan mo ng mga linggo para maghilom pagkatapos manganak. Karaniwan ang pagdurugo, pagkapagod at pabago-bagong mood, at may check sa ika-anim hanggang ika-walong linggo para sa iyo.",
+      "overview": "Malaking pangyayaring pisikal ang pagsilang, at kailangan ng oras para maghilom. Sa unang mga araw at linggo, maaaring may pagdurugo mula sa puki, pulikat habang bumabalik sa dating laki ang matris, pananakit kung nagkaroon ka ng punit, tahi o caesarean, at matinding pagkapagod. Maaari ding magbago-bago ang iyong mga damdamin. Karaniwan ang lahat ng ito.\n\nKaraniwang lumilipat ang iyong pangangalaga mula sa midwife papunta sa health visitor sa paligid ng ikalawang linggo. Sa pagitan ng mga pagbisitang iyon, okay lang magtanong tungkol sa anumang nakababahala, gaano man ito kaliit. Maaari kang magtanong sa iyong family doctor o health visitor tungkol sa pisikal na problema anumang oras, hindi lang sa naka-iskedyul na check.\n\nMadalas na bahagyang naghihiwalay ang mga kalamnan ng iyong tiyan sa pagbubuntis. Karaniwang sumasara ang puwang pagsapit ng mga walong linggo. Makakatulong ang banayad na ehersisyo ng pelvic floor at malalim na kalamnan ng tiyan, habang pinakamainam na ipagpaliban ang sit-up, plank, pagbubuhat ng mabigat at high-impact na ehersisyo hanggang makapagpa-check ka. Karaniwan din ang bahagyang pagtagas ng ihi kapag umuubo o tumatawa, at may mga bagay na makatutulong.",
+      "deep": "**Ang six-week check.** Sa paligid ng ika-anim hanggang ika-walong linggo pagkatapos manganak, dapat kang alukin ng check para sa iyo, hiwalay sa check ng iyong sanggol (maaaring sa parehong araw). Maaari ka ring humiling nito kung hindi ito iniaalok. Karaniwan itong sumasaklaw sa kalagayan ng iyong isip at mood, anumang pagdurugo o discharge, kung bumalik na ang iyong regla, kung paano naghihilom ang anumang tahi o peklat, contraception, pagpapakain, at minsan ay blood pressure kung nagkaproblema ka noong pagbubuntis o pagkatapos manganak. Ito rin ang pagkakataong banggitin ang mga problema sa pantog o bituka, o pananakit habang nakikipagtalik.\n\n**Gumawa ng listahan.** Nakatutulong na isulat muna ang iyong mga tanong. Walang masyadong maliit o nakakailang na hindi puwedeng banggitin, kasama ang kalungkutan, pag-aalala o pagtagas ng ihi.\n\n**Fertility.** Maaari kang mabuntis muli mula humigit-kumulang tatlong linggo pagkatapos manganak, kahit nagpapasuso ka at hindi pa bumabalik ang iyong regla. Kung gusto mong iwasan ang pagbubuntis, mainam na pag-isipan nang maaga ang contraception.",
+      "when_to_see_doctor": "- Maaaring tumulong ang iyong family doctor, midwife o health visitor sa anumang pisikal o emosyonal na alalahanin pagkatapos manganak. Hindi mo kailangang hintayin ang iyong check.\n- Sabihin sa kanila kung may lagnat ka, pagdurugong lumalakas o may hindi pangkaraniwang amoy, lumalalang pananakit ng tiyan, o lumalalang pananakit sa pagitan ng puki at puwit. Maaaring senyales ang mga ito ng impeksyon.\n- Sabihin sa kanila kung nalulungkot ka, balisa o hindi kaya, o kung hindi gumagaan ang mga damdamin pagkalipas ng mga dalawang linggo.\n- Kung halata pa rin ang puwang sa mga kalamnan ng iyong tiyan pagsapit ng mga walong linggo, magtanong sa iyong family doctor, na maaaring mag-refer sa iyo sa physiotherapist.",
+      "red_flags": "- Biglaan at napakalakas na pagdurugo, o pakiramdam ng panghihina, pagkahilo o malakas na pagtibok ng puso: tumawag sa {{emergency}} o pumunta sa emergency department.\n- Kung may naiisip kang saktan ang sarili o ang iyong sanggol, humingi agad ng tulong: tumawag sa {{emergency}} o pumunta sa emergency department."
+    },
     "respect-not-control": {
       "title": "Paggalang, hindi pagkontrol",
       "aliases": [
@@ -1048,6 +1383,22 @@
       "when_to_see_doctor": null,
       "red_flags": "Mga babalang senyales ng mapang-kontrol o mapang-abusong pag-uugali — dapat seryosohin, sa sarili mo man o sa isang relasyon:\n\n- **Pagmamanman o paghihiwalay sa kanya sa iba**: pagtingin sa kanyang cellphone, pagsubaybay sa kanyang lokasyon, o paglayo sa kanya sa mga kaibigan at pamilya.\n- **Pagkontrol sa kanyang mga pagpili**: pera, kung ano ang isusuot niya, kung saan siya pupunta, kung sino ang makikita niya.\n- **Selos na ipinapakitang pagmamahal**, palagiang pag-aakusa, o pangangailangang malaman kung nasaan siya sa lahat ng oras.\n- **Pangmamaliit, paninisi, o pagpaparamdam sa kanya ng takot**, pagkakasala, o na lagi siyang kinakabahang baka may magawa siyang mali.\n- **Pamimilit o pagbabanta** tungkol sa sex, pakikipaghiwalay, o pananakit sa sarili para mapasunod siya.\n- **Anumang pisikal na puwersa, pananakot, o takot.** Kung naroroon ito, pang-aabuso ito — humingi ng tulong sa itaas. Walang kailanmang dahilan para dito, at hindi ito kailanman kasalanan niya."
     },
+    "safer-sex": {
+      "title": "Mas ligtas na pakikipagtalik",
+      "aliases": [
+        "ligtas na sex",
+        "proteksyon",
+        "dental dam",
+        "panloob na condom",
+        "pag-iwas sa STI",
+        "proteksyon sa sex"
+      ],
+      "glance": "Ang mas ligtas na pakikipagtalik ay pagbabawas ng tsansa ng impeksyon at hindi planadong pagbubuntis: mga harang tulad ng condom, regular na pagpapasuri, at tapat na usapan.",
+      "overview": "Ang \"mas ligtas na pakikipagtalik\" ay ang mga hakbang na nagpapababa sa tsansang makahawa o mahawa ng sexually transmitted infection (STI), at ng hindi planadong pagbubuntis. Walang iisang hakbang na nagpoprotekta laban sa lahat, kaya karaniwan itong kombinasyon ng ilan.\n\nAng condom ang pangunahing kasangkapan. Isinusuot ito bago ang anumang kontak sa ari at dapat gamitin sa vaginal, anal, at oral sex. Gumamit ng bago sa bawat pagkakataon, suriin ang expiration date, at isa lang ang gamitin sa isang pagkakataon. Gumagana rin ang panloob na condom (isinusuot sa loob ng puki). Maaaring gamitin ang manipis na harang na tinatawag na dental dam, isang manipis na latex sheet, para sa oral sex. Sa latex na condom, pumili ng water-based o silicone na lubricant, dahil maaaring masira ng mga produktong oil-based ang latex. Kung napunit o nadulas ang condom, humingi agad ng payo sa parmasyutiko o sexual health clinic: maaaring kailanganin ang emergency contraception at STI test.\n\nAng iba pang contraception, tulad ng pill, implant, o iniksyon, ay tumutulong na maiwasan ang pagbubuntis pero hindi nagpoprotekta laban sa STI. Hindi natatakpan ng condom ang lahat ng balat sa paligid ng ari, kaya nababawasan nito ang panganib ng ilang impeksyon, tulad ng HPV, pero hindi nito ito nawawala. Nagdaragdag ng proteksyon ang mga bakuna laban sa HPV at hepatitis B.\n\nBahagi rin ng mas ligtas na pakikipagtalik ang pagpapasuri. Maraming STI ang walang sintomas, kaya ang pagpapasuri pagkatapos ng bagong partner, o kung pumalya ang condom, ay isang mapagmalasakit na gawin para sa sarili mo at sa iyong mga partner. Kumpidensyal at karaniwang libre ang mga clinic.",
+      "deep": "Nakatutulong na pag-usapan ang proteksyon bago ang sex, hindi sa mismong init ng sandali. Maaari mong sabihing \"Gusto kong gumamit tayo ng condom\" o \"magpa-test kaya tayong dalawa?\" bilang simple at mapagmalasakit na pahayag. Seseryosohin ito ng sinumang gumagalang sa iyo. Ang pagiging lasing o high ay maaaring magpahirap sa pagprotekta sa sarili, at walang dapat pumilit sa iyong laktawan ang proteksyon.",
+      "when_to_see_doctor": "- Pumunta sa sexual health clinic o sa iyong doktor kung nakipagtalik ka nang walang proteksyon, pumalya ang condom, o sinabi ng partner mo na may STI siya.\n- Magpasuri kung may napapansin kang hindi pangkaraniwang discharge, sugat, bukol, pangangati, hapdi kapag umiihi, o pananakit, bagaman maraming impeksyon ang hindi nagdudulot ng alinman dito.\n- Kung gusto mo ng contraception o condom, maaaring pag-usapan ng clinic o doktor ang mga opsyon.",
+      "red_flags": null
+    },
     "safety-plan": {
       "title": "Paggawa ng safety plan",
       "aliases": [
@@ -1062,6 +1413,21 @@
       "deep": null,
       "when_to_see_doctor": "- Kumontak ng anti-violence centre o helpline (sa Italya, ang **1522**) para gumawa ng planong akma sa iyong sitwasyon — ginagawa nila ito araw-araw, nang kumpidensyal, at makatutulong sila sa mga praktikal, legal at emosyonal na hakbang.\n- Kung nagtatago ka ng anumang talaan ng nangyayari, itago ito sa isang pribado at ligtas na lugar.",
       "red_flags": "- Kung ikaw ay nasa **agarang panganib**, kontakin ngayon din ang emergency services: **112** sa EU (kasama ang Italya), **999** sa UK, **911** sa US at Canada.\n- Sa Italya, ang **1522** — libre, bukas 24 na oras bawat araw, anonymous, may iba't ibang wika — ay makatutulong sa telepono o chat, kasama na sa agarang pagpaplano para sa kaligtasan."
+    },
+    "sex-after-birth": {
+      "title": "Pakikipagtalik pagkatapos manganak",
+      "aliases": [
+        "sex pagkatapos manganak",
+        "intimacy pagkatapos manganak",
+        "postpartum sex",
+        "masakit na sex pagkatapos manganak",
+        "mababang gana pagkatapos manganak"
+      ],
+      "glance": "Walang itinakdang panahon para magsimula muli. Gawin kapag handa ka na, dahan-dahan, at tandaang karaniwan ang pananakit, pagkatuyo at mababang gana at karaniwang gumagaan ang mga ito.",
+      "overview": "Walang patakaran kung kailan muling makikipagtalik pagkatapos magkaanak. May ilang handa na sa loob ng ilang linggo, ang iba ay inaabot ng ilang buwan, at parehong normal. Maaari kang masakit o pagod na pagod, at maaaring wala kang gana sa loob ng ilang panahon. Hindi kailangang magmadali. Maaaring kasing-halaga ang pagiging malapit at pagmamahal sa ibang paraan sa pansamantala.\n\nAng mga pagbabago ng hormone pagkatapos manganak, lalo na habang nagpapasuso, ay maaaring gawing mas tuyo kaysa karaniwan ang puki. Makakapagpaginhawa ang water-based na lubricant. Kung masakit ang penetration, okay lang huminto at sabihin sa partner mo. Maaari mong tuklasin ang ibang uri ng intimacy hanggang gumaan ang pakiramdam, at makatutulong ang dahan-dahang pagkilos, marahil simula sa sarili mong mga daliri, para malaman kung ano ang komportable.\n\nMaaari ding magbago ang iyong gana. Maaaring may papel ang pagod, nagbabagong katawan, pag-aalala sa panibagong pagbubuntis, o sa pagkasakit. Madalas na mas nakatutulong ang bukas na pakikipag-usap sa partner mo tungkol sa nararamdaman ninyong dalawa kaysa sa katahimikan.",
+      "deep": "**Pananakit.** Karaniwan ang kaunting pananakit, lalo na kung nagkaroon ka ng punit, tahi o peklat ng caesarean. Ang pananakit na hindi gumagaan, o pananakit sa pagitan ng puki at puwit, ay mainam na banggitin sa clinician. Makakatulong ang mga ehersisyo ng pelvic floor at, kung kailangan, physiotherapist na dalubhasa sa pelvic health.\n\n**Contraception.** Maaari kang mabuntis muli mula humigit-kumulang tatlong linggo pagkatapos manganak, kahit nagpapasuso ka at hindi pa bumabalik ang iyong regla. Kung ayaw mo pa ng panibagong pagbubuntis, kailangan ng contraception sa bawat pagkakataong makikipagtalik ka. Maaaring pag-usapan ng iyong clinician ang mga opsyon kasama ka.\n\n**Consent.** Ikaw ang magpapasya kung handa ka na, at gagalang sa isang \"hindi pa\" ang isang mapagmahal na partner.",
+      "when_to_see_doctor": "- Sabihin sa iyong family doctor, midwife o health visitor kung masakit pa rin ang pakikipagtalik, kung hindi gumagaan ang sakit sa paglipas ng panahon, o kung may pananakit ka sa pagitan ng puki at puwit.\n- Banggitin ang pagkatuyo, pagdurugo pagkatapos makipagtalik, pagtagas, o mga alalahanin sa pakiramdam ng iyong katawan. Karaniwan ang mga ito at ilang beses na itong narinig ng mga clinician.\n- Magandang pagkakataon ang postnatal check mo sa paligid ng ika-anim hanggang ika-walong linggo para banggitin ang alinman dito.\n- Kung naaapektuhan ng mababang mood o pagkabalisa ang iyong relasyon o buhay, sabihin ito. May makukuhang suporta.",
+      "red_flags": null
     },
     "sex-during-your-period": {
       "title": "Pakikipagtalik habang may regla",
@@ -1096,6 +1462,22 @@
       "when_to_see_doctor": "- Kausapin ang iyong **midwife o doktor** kung hindi ka sigurado kung ligtas ang pakikipagtalik para sa iyo, o kung dinadala mo ang mga alalahanin tungkol sa sex o sa iyong relasyon.\n- Kung may **anumang pagdurugo** ka habang buntis, ipatingin muna ito bago makipagtalik muli — kontakin ang iyong midwife, doktor o maternity unit.\n- Pumunta sa isang **sexual health clinic** kung ikaw o ang iyong partner ay maaaring may STI.",
       "red_flags": "- Kontakin agad ang iyong **maternity unit** kung sa tingin mo ay **pumutok na ang iyong panubigan**, at huwag makipagtalik hangga't hindi ka pa natitingnan.\n- Tumawag sa **{{emergency}} o pumunta sa emergency room ng ospital** kung may **malakas na pagdurugo** ka, lalo na kung may kasamang **matinding pananakit ng tiyan** o pakiramdam na parang hihimatayin."
     },
+    "sexual-desire": {
+      "title": "Pagnanasa sa sex (libido)",
+      "aliases": [
+        "libido",
+        "gana sa sex",
+        "mababang gana sa sex",
+        "pagkawala ng libido",
+        "mababang pagnanasa",
+        "magkaibang pagnanasa"
+      ],
+      "glance": "Natural na tumataas at bumababa ang pagnanasa sa sex (libido) sa buong buhay. Karaniwan ang mga pagbabago, at may tulong kung bumabagabag ito sa iyo.",
+      "overview": "Ang pagnanasa sa sex, tinatawag ding libido o sex drive, ay ang interes na nararamdaman mo sa sex at sa mga sekswal na kaisipan. Ginagabayan ito ng utak, at iba-iba para sa bawat tao. Walang \"normal\" na dami. Maaari rin itong magbago linggu-linggo at sa paglipas ng mga taon, at napakakaraniwan ang mas tahimik na panahon.\n\nMaraming bagay ang maaaring magpataas o magpababa ng pagnanasa. Madalas na dahilan ang stress, pagkapagod, mababang mood, pagkabalisa, at mga alalahanin sa relasyon. May papel din ang mga pagbabago ng hormone, halimbawa sa paligid ng pagbubuntis at pag-aalaga ng bagong silang na sanggol, o sa menopause, kung kailan ang pagbaba ng antas ng hormone ay maaaring magpababa ng pagnanasa at magdulot ng pagkatuyo. Maaari itong maapektuhan ng ilang gamot, kabilang ang ilang antidepressant at ilang gamot sa blood pressure, at ng ilang hormonal contraception. Ganoon din ang labis na pag-inom ng alak at mga pangmatagalang kondisyon sa kalusugan. Gumagalaw din ang mga hormone sa buong menstrual cycle, kaya may ilang napapansin na tumataas at bumababa ang kanilang pagnanasa kasabay nito, habang ang iba ay walang napapansin.\n\nNapakakaraniwan din na magkaiba ang oras o dami ng gusto ng dalawang partner na makipagtalik. Hindi iyon senyales na may mali sa alinman sa inyo. Karaniwang mas nakatutulong ang bukas na pag-uusap, nang walang paninisi, tungkol sa gusto ng bawat isa at kung ano ang masarap sa pakiramdam kaysa magkunwari o iwasan ang paksa. Hindi kailangang mangahulugan ng sex ang pagiging malapit, at hindi ka kailanman obligadong pumayag sa sex na ayaw mo.",
+      "deep": null,
+      "when_to_see_doctor": "- Magpatingin sa iyong family doctor o doktor kung bumabagabag sa iyo ang pagbabago ng pagnanasa, o kung may kasama itong pananakit, pagkatuyo, o mababang mood.\n- Banggitin ito kung sa tingin mo ay may kinalaman ang isang gamot o ang iyong contraception. Huwag ihinto nang mag-isa ang isang gamot; maaaring pag-usapan ng doktor ang mga opsyon.\n- Humingi ng payo kung hindi pa bumabalik sa karaniwan mong antas ang pagnanasa matagal na pagkatapos magkaanak.\n- Maaaring suriin ng doktor ang mga posibleng sanhi at maaaring magmungkahi ng talk therapy sa taong sinanay sa mga hirap sa sekswal na buhay (minsan ay tinatawag na psychosexual therapy). Maaaring mahaba ang paghihintay sa mga espesyalistang serbisyo, kaya mainam na magtanong nang maaga.",
+      "red_flags": null
+    },
     "sexual-violence": {
       "title": "Sekswal na karahasan at pahintulot",
       "aliases": [
@@ -1112,6 +1494,25 @@
       "deep": null,
       "when_to_see_doctor": "- Maaari kang pumunta sa isang **health service, ospital, o espesyalistang serbisyo para sa sexual assault**, na makapag-aalaga sa iyo, makagagamot sa anumang pinsala, at — kung gusto mo — makatutulong sa pag-uulat at sa pagpapanatili ng ebidensya.\n- May ilang hakbang pangkalusugan na **may takdang oras** — halimbawa ang emergency contraception, o ang pag-iwas sa impeksyon — kaya makatutulong ang paghingi ng tulong **sa lalong madaling panahon**. Pero walang takdang oras ang paghingi ng suporta, at laging ikaw ang magpapasya kung mag-uulat ka.",
       "red_flags": "- Kung ikaw ay nasa **agarang panganib**, kontakin ngayon din ang emergency services: **112** sa EU (kasama ang Italya), **999** sa UK, **911** sa US at Canada.\n- Pagkatapos ng kamakailang pag-atake, **makatutulong agad ang isang ospital o espesyalistang serbisyo**. Sa Italya, ang **1522** (libre, 24/7, anonymous, may iba't ibang wika — telepono o chat) ay makagagabay sa iyo sa tamang pangangalaga."
+    },
+    "sexually-transmitted-infections": {
+      "title": "Mga sexually transmitted infection (STI)",
+      "aliases": [
+        "STI",
+        "STD",
+        "sakit na nakukuha sa pakikipagtalik",
+        "chlamydia",
+        "gonorrhoea",
+        "herpes",
+        "syphilis",
+        "trichomoniasis",
+        "STI test"
+      ],
+      "glance": "Ang mga STI ay karaniwang impeksyon na naipapasa sa pamamagitan ng sex. Maraming walang sintomas, kaya pagpapasuri lang ang paraan para malaman, at karamihan ay nagagamot.",
+      "overview": "Ang mga sexually transmitted infection (STI) ay mga impeksyong naipapasa mula sa isang tao papunta sa iba sa pamamagitan ng sekswal na kontak, kabilang ang vaginal, anal, at oral sex at minsan ay malapitang skin-to-skin na kontak. Kabilang sa mga karaniwan ang chlamydia, gonorrhoea, trichomoniasis, genital herpes, genital warts, syphilis, HPV, at HIV. Walang sinasabi ang pagkakaroon ng isa tungkol sa iyong halaga o pagkatao. Napakakaraniwan ng mga ito at sinumang nakikipagtalik ay maaaring magkaroon nito.\n\nAng pangunahing dapat malaman ay maraming STI ang walang sintomas, o banayad lang na madaling mapagkamalang ibang bagay, tulad ng thrush o impeksyon sa ihi. Maaari kang magkaroon ng STI at maipasa ito nang hindi mo namamalayan. Kaya ang tanging paraan para makasiguro ay ang magpasuri. Ang mga sintomas, kapag lumitaw, ay maaaring kabilangan ng hindi pangkaraniwang discharge, sugat o bukol, pangangati, pananakit kapag umiihi o habang nakikipagtalik, o pananakit ng pelvis.\n\nMaraming STI ang nagagamot, madalas sa pamamagitan ng antibiotics, at ang iba ay maaaring makontrol nang mabuti sa tulong ng gamot. Kapag hindi ginamot, ang ilan, tulad ng chlamydia at gonorrhoea, ay maaaring humantong sa mga pangmatagalang problema kabilang ang hirap magbuntis, kaya mas mabuti ang mas maaga.",
+      "deep": "Karaniwang simple ang pagpapasuri: sample ng ihi, swab, o blood test, at minsan ay home kit na ipinapadala sa laboratoryo. Kung wala kang sintomas, karaniwang pinakamaaasahan ang test pagkalipas ng ilang linggo mula sa pakikipagtalik na pinag-uusapan, kaya papayuhan ka ng clinic tungkol sa tamang tiyempo. Ang sexual health clinic ang karaniwang pinupuntahan. Madalas ay hindi mo kailangan ng referral mula sa iyong family doctor, at maaari kang humiling ng clinician na may partikular na kasarian. Kumpidensyal ang mga pagbisita, at hindi ipinapaalam ng clinic sa iyong family doctor nang walang pahintulot mo. Karaniwang libre ang pagpapasuri at paggamot kung saan may magagamit na pampublikong sexual health clinic, at madalas ay libre rin ang mga condom doon. Matutulungan ka rin ng mga clinic na ipaalam sa mga dating partner nang hindi pinangangalanan ka.\n\nBinabawasan ng condom at, para sa oral sex, ng dental dam ang panganib ng karamihan ng STI. May mga bakuna laban sa HPV at hepatitis B. Hindi nagpoprotekta laban sa STI ang contraception tulad ng pill.",
+      "when_to_see_doctor": "- Magpasuri pagkatapos ng bagong partner, pagkatapos ng sex na walang condom, kung pumalya ang condom, o kung sinabi ng partner na may STI siya.\n- Pumunta sa sexual health clinic o sa iyong doktor kung may napapansin kang hindi pangkaraniwang discharge, sugat, bukol, pangangati, hapdi kapag umiihi, pananakit habang nakikipagtalik, o pagdurugo pagkatapos makipagtalik.\n- Huwag hintayin ang mga sintomas. Normal at matalinong bahagi ng pag-aalaga sa sarili ang regular na pagpapasuri.",
+      "red_flags": "- Ang matinding pananakit ng pelvis o ibabang tiyan, lalo na kung may lagnat o napakasama ng pakiramdam, ay nangangailangan ng agarang medikal na pangangalaga.\n- Kung maaaring buntis ka at may pananakit sa isang gilid o pagdurugo, humingi ng agarang tulong.\n- Sa emergency, makipag-ugnayan sa {{emergency}}."
     },
     "signs-of-labour": {
       "title": "Mga senyales ng panganganak",
@@ -1145,6 +1546,23 @@
       "deep": null,
       "when_to_see_doctor": "- Kung positibo ang test, kontakin ang isang **midwife o family doctor** para masimulan nang maaga ang iyong prenatal care.\n- Kung atrasado ang iyong regla at negatibo ang mga test pero nagpapatuloy ang mga sintomas, mainam na kumonsulta sa family doctor para matingnan kung ano pa ang maaaring nangyayari.",
       "red_flags": null
+    },
+    "sleep-with-a-newborn": {
+      "title": "Pagtulog kasama ang bagong silang na sanggol",
+      "aliases": [
+        "tulog ng bagong silang na sanggol",
+        "pagod pagkatapos manganak",
+        "pagod na bagong magulang",
+        "putol-putol na tulog",
+        "pagpapasuso sa gabi",
+        "ligtas na pagtulog",
+        "biglaang pagkamatay ng sanggol"
+      ],
+      "glance": "Normal na bahagi ng buhay kasama ang bagong silang na sanggol ang putol-putol na gabi, at gumagaan ito. Magpahinga kapag kaya, hatiin ang gawain, at humingi ng tulong kung nahihirapan ka.",
+      "overview": "Maiikling tulog ang ginagawa ng mga bagong silang na sanggol sa buong araw at gabi, kaya napuputol din ang tulog mo. Napakakaraniwan ang pakiramdam ng labis na pagod, at hindi ito senyales na may mali kang ginagawa. Pansamantala rin ito: humahaba ang tulog ng mga sanggol habang lumalaki sila.\n\nMay ilang bagay na makapagpapagaan sa mga linggong ito. Magpahinga kapag nagpapahinga ang iyong sanggol, at isipin ang pagse-set ng alarm kung nag-aalala kang baka sobrang humaba ang tulog mo. Kung may partner ka o ibang katulong, maghati sa night shift: maaari silang magpalit ng lampin, magpatulog sa sanggol, o magpainom ng bote ng piniping gatas kapag maayos na ang pagpapasuso, para makakuha ka ng mas mahabang tulog. Maaaring buhatin ng mga kaibigan at pamilya ang sanggol habang umiidlip ka. Ang maikling lakad sa labas, kahit sa tindahan lang, ay maaaring magpagaan ng pagod nang higit kaysa inaasahan mo.\n\nMaaari ding maging senyales ang mga problema sa tulog. Kung hindi ka makatulog kahit natutulog ang iyong sanggol, o nalulungkot ka, nawawalan ng pag-asa, o nawalan ng interes sa mga bagay na karaniwan mong kinagigiliwan, maaaring senyales iyon ng postnatal depression, na karaniwan at nagagamot.",
+      "deep": "**Maikling paalala sa ligtas na pagtulog para sa iyong sanggol.** Mas mahalaga, hindi mas hindi, ang mga gawi para sa ligtas na pagtulog kapag pagod ka. Ito ang payo ng mga serbisyong pangkalusugan:\n\n- Ihiga ang iyong sanggol nang nakatihaya para matulog, ang mga paa ay nasa dulong bahagi ng kuna o Moses basket.\n- Gumamit ng matigas at patag na kutson, na walang unan, duvet, bumper, maluwag na kumot, malalambot na laruan, pod o nest.\n- Ilagay ang kuna o basket ng iyong sanggol sa iyong kuwarto sa bawat tulog, hindi bababa sa unang anim na buwan.\n- Huwag kailanman makatulog kasama ang iyong sanggol sa sofa o armchair.\n- Panatilihing maginhawang malamig ang kuwarto, at gumamit ng magaan na kumot o sleeping bag ng sanggol.\n- Ilayo ang usok sa iyong sanggol.\n- Mas mapanganib ang pagtulog sa iisang kama kung maaga o maliit ang pagkasilang ng iyong sanggol, o kung ikaw o ang partner mo ay naninigarilyo, uminom ng alak, o uminom ng droga o gamot na nagpapaantok.\n\nKung sa tingin mo ay baka makaidlip ka habang nagpapasuso sa gabi, magplano nang maaga ng ligtas na lugar para sa iyong sanggol, at magtanong sa midwife o health visitor tungkol dito.",
+      "when_to_see_doctor": "- Kausapin ang iyong family doctor o health visitor kung lagi kang pagod, nahihirapan kang makaraos, o hindi ka makatulog kahit may pagkakataon.\n- Sabihin sa kanila kung nalulungkot ka, nawawalan ng pag-asa o nawalan ng interes sa mga bagay.\n- May mga support line para sa mga magulang at pamilya para sa mga sanggol na umiiyak o hindi mapakali. Maaaring ituro sa iyo ng health visitor ang mga ito sa iyong lugar.",
+      "red_flags": "- Kung may naiisip kang saktan ang sarili o ang iyong sanggol, humingi agad ng tulong: tumawag sa {{emergency}} o pumunta sa emergency department.\n- Kung huminto sa paghinga ang iyong sanggol, hindi magising, o nahihirapang huminga, tumawag agad sa {{emergency}}."
     },
     "smoking-in-pregnancy": {
       "title": "Paninigarilyo habang buntis",
@@ -1256,6 +1674,22 @@
       "when_to_see_doctor": "- Hikayatin siya (nang walang pamimilit) na kumontak ng helpline o anti-violence centre, na makagagabay sa inyong dalawa kung ano ang susunod na gagawin. Maaari kang mag-alok na tulungan siyang tumawag o hanapin ang numero.\n- Kung nasaktan siya, makatutulong ang isang family doctor o ospital — at maiuugnay siya sa mga serbisyong pang-suporta.",
       "red_flags": "- Kung siya ay nasa **agarang panganib**, tumawag sa emergency services: **112** sa EU (kasama ang Italya), **999** sa UK, **911** sa US at Canada.\n- Sa Italya, ang **1522** (libre, 24/7, anonymous, may iba't ibang wika — telepono o chat) ay makapagpapayo rin sa iyo kung paano tutulungan ang isang tao."
     },
+    "talking-about-sex-and-needs": {
+      "title": "Pag-uusap tungkol sa sex, pangangailangan at hangganan",
+      "aliases": [
+        "komunikasyon",
+        "hangganan",
+        "pagsasabi ng hindi",
+        "consent",
+        "sabihin ang gusto mo",
+        "komunikasyon sa sex"
+      ],
+      "glance": "Maaari mong sabihin kung ano ang gusto mo at ang hindi. Ang consent ay malayang oo na maaaring magbago anumang sandali, at hindi ka may utang na sex sa kaninuman.",
+      "overview": "Nakasalalay sa tapat na pag-uusap ang mabuting intimacy. Kabilang dito ang pagsasabi kung ano ang kinagigiliwan mo, kung ano ang gusto mong subukan, kung ano ang hindi ka sigurado, at kung ano ang matatag na hindi. Nakatutulong ang komunikasyon para maging komportable ang dalawang tao, at isa ito sa pinakamaaasahang paraan para maging mas masaya at mas ligtas ang sex. Normal ang makaramdam ng pagkailang; gumagaan ito sa pagsasanay.\n\nAng consent ay nangangahulugang malayang pagpayag sa nangyayari, nang walang presyon. Hindi consent ang pagiging tulog, lasing, o high, ni ang pananahimik o ang pagsasabi ng oo noon. Hindi nangangahulugang may consent na dahil may relasyon kayo o kasal. Tuloy-tuloy din ang consent: maaari itong bawiin anumang oras, kahit sa kalagitnaan ng lahat, at ang oo sa isang bagay ay hindi oo sa lahat. Ang malinaw na \"hindi\", o ang nag-aalangang \"hindi ako sigurado\", ay kumpletong sagot.\n\nSa iyo ang iyong mga hangganan. Hindi mo kailangan ng dahilan, at hindi mo kailangang magpaliwanag. Makikinig at hihinto ang partner na gumagalang sa iyo. Kung may nagmumukmok, nagpaparamdam ng pagkakasala, nananakot, o patuloy na namimilit pagkatapos ng hindi, presyon iyon, hindi consent.",
+      "deep": "Mga paraan para simulan ang usapan:\n\n- **Pumili ng kalmadong sandali** na malayo sa kuwarto, kapag walang nagmamadali o nababagabag.\n- **Gumamit ng mga pahayag na \"ako\":** \"Gusto ko kapag...\", \"Hindi pa ako handa sa...\", \"Mas ligtas ang pakiramdam ko kung gagamit tayo ng condom.\"\n- **Mag-check in habang nakikipagtalik** sa pamamagitan ng mga simpleng tanong tulad ng \"Okay ba ito?\" at pansinin din ang body language.\n- **Sabihing tigil kailanman gusto mo.** Sapat na ang mga salita; hindi mo kailangang bigyang-katwiran ang mga ito.\n- **Making sa mga sagot ng partner mo** nang hindi nagtatanggol sa sarili. Karapat-dapat sa parehong paggalang ang kanyang mga hangganan tulad ng sa iyo.\n\nMaaaring magkaiba ang iyong mga pangangailangan at ng partner mo, at okay iyon. Hindi ang layunin ay magkasundo sa lahat, kundi maghanap ng mga bagay na pareho kayong masaya.",
+      "when_to_see_doctor": "- Kung masakit ang sex, o may alalahanin ka tungkol sa pagnanasa, arousal, o orgasm, makatutulong ang doktor o sexual health clinic, nang walang panghuhusga.\n- Kung may nangyaring walang consent mo, hindi ikaw ang may kasalanan. Maaari kang makipag-usap sa iyong doktor, sa sexual health service, o sa lokal na serbisyong suporta kapag handa ka na, at walang limitasyon sa panahon.\n- Kung hindi ka ligtas ngayon, makipag-ugnayan sa {{emergency}}.",
+      "red_flags": null
+    },
     "the-coil": {
       "title": "IUD at IUS (intrauterine device)",
       "aliases": [
@@ -1288,6 +1722,39 @@
       "deep": "Ang talagang nakatutulong sa mga araw na ito:\n\n- **Pagaanin ang kanyang pasanin.** Akuin ang mga gawaing-bahay, pagluluto, o ang listahan ng mga dapat asikasuhin nang hindi na hinihiling.\n- **Pag-aalo, hindi pagtatama.** Mag-alok ng init, pahinga, hot water bag, ang paborito niyang pagkain — at hayaan siyang maramdaman ang nararamdaman niya.\n- **Makinig muna.** Kung nababalisa siya, laging mas mabuti ang “parang ang hirap talaga niyan” kaysa sa “kumalma ka nga”.\n- **Huwag magbilang ng utang.** Ang mas mahirap na araw ay hindi utang na babayaran niya sa iyo sa ibang araw.\n- **Tanungin kung ano ang kailangan niya** — may ilang gusto ng pagiging malapit, may ilang gusto ng espasyo. Parehong okay; igalang ang sagot niya.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "thrush": {
+      "title": "Thrush (yeast infection sa puki)",
+      "aliases": [
+        "thrush",
+        "yeast infection",
+        "impeksyon ng yeast sa puki",
+        "candida",
+        "candidiasis",
+        "makating discharge"
+      ],
+      "glance": "Ang thrush ay karaniwang impeksyon ng yeast na nagdudulot ng pangangati at makapal na puting discharge. Hindi ito STI at karaniwang madaling gamutin.",
+      "overview": "Ang thrush ay sanhi ng yeast na tinatawag na Candida, na normal na nabubuhay sa katawan mo nang walang problema. Minsan ay lumalaki ito nang higit sa karaniwan, lalo na sa mainit at mamasa-masang bahagi, at doon mo mapapansin ang mga sintomas. Napakakaraniwan nito at wala kang dapat ikahiya.\n\nSa puki at vulva, karaniwang nagdudulot ang thrush ng pangangati at iritasyon, at makapal at puting discharge na madalas inilalarawang parang cottage cheese at karaniwang walang amoy. Maaaring mahapdi o masakit ang pakikipagtalik o pag-ihi. May mga taong walang anumang sintomas.\n\nKabilang sa mga bagay na maaaring magpataas ng tsansa ng thrush ang antibiotics, pagbubuntis, hindi kontroladong diabetes, mahinang immune system, at iritadong balat. Hindi itinuturing na sexually transmitted infection ang thrush, bagaman minsan ay maaari itong ma-trigger o maipasa ng pakikipagtalik.",
+      "deep": "Maaaring kahawig ng ibang kondisyon ang pakiramdam ng thrush, kaya madaling magkamali sa hula. Ang bacterial vaginosis (BV) ay karaniwang nagdudulot ng malabnaw at kulay abuhing discharge na amoy malansa at madalas ay kaunti lang ang pangangati, samantalang ang thrush ay may kasamang pangangati at makapal at walang amoy na discharge. Ang ilang sexually transmitted infection ay maaari ring magdulot ng discharge at hindi komportableng pakiramdam. Dahil nagkakapatong ang mga ito, maaaring kumuha ng swab ang clinician para tingnan kung ano ang nangyayari.\n\nIsinasalarawan ang thrush bilang paulit-ulit kapag bumabalik ito nang higit sa apat na beses sa isang taon. Kung mangyari iyon, mainam na magpatingin sa doktor, na maaaring maghanap ng mga trigger tulad ng iyong regla o pakikipagtalik at pag-usapan ang mas mahabang kurso ng gamutan.",
+      "when_to_see_doctor": "Magpatingin sa family doctor o doktor kung:\n\n- ito ang unang beses na nagkaroon ka ng ganitong mga sintomas\n- wala ka pang 16 o higit 60 taong gulang\n- buntis ka o nagpapasuso\n- may diabetes ka o mahinang immune system\n- hindi umepekto ang gamutan, o paulit-ulit na bumabalik ang thrush\n- hindi ka sigurado kung thrush ito, halimbawa kung matapang ang amoy ng discharge\n\nKung na-diagnose ka na dati ng thrush at nakikilala mo ang mga sintomas, maaaring ipaliwanag ng isang parmasyutiko ang mga opsyon. Kung tila madalas mong kailanganin ng gamutan, magpakonsulta sa parmasyutiko o doktor sa halip na ulitin ito nang mag-isa. Magandang puntahan din ang isang sexual health clinic.",
+      "red_flags": null
+    },
+    "thyroid-and-periods": {
+      "title": "Thyroid at ang iyong regla",
+      "aliases": [
+        "thyroid",
+        "mabagal na thyroid",
+        "sobrang aktibong thyroid",
+        "hypothyroidism",
+        "hyperthyroidism",
+        "thyroid at regla",
+        "thyroid at fertility"
+      ],
+      "glance": "Ang thyroid, isang maliit na glandula sa iyong leeg, ay tumutulong gabayan ang iyong cycle. Ang kulang o sobrang thyroid hormone ay maaaring magbago sa iyong regla at fertility.",
+      "overview": "Ang thyroid mo ay maliit na glandulang hugis paru-paro sa harap ng iyong leeg. Gumagawa ito ng mga hormone na nagtatakda ng bilis ng paggamit ng enerhiya ng katawan, at tumutulong din ang mga ito sa pagkontrol ng iyong menstrual cycle. Kapag masyadong mabagal (underactive) o masyadong mabilis (overactive) ang paggana ng thyroid, maaaring magbago ang iyong regla.\n\nSa underactive na thyroid, mas malamang na maging malakas o hindi regular ang regla. Sa overactive na thyroid, maaari itong maging mas magaan o mas madalang. Sa parehong kaso, minsan ay maaaring tumigil muna ang regla. Ang mga problema sa thyroid ay maaari ring makagambala sa ovulation, na maaaring magpahirap sa pagbubuntis.\n\nKaraniwan ang mga kondisyong ito, natutuklasan ang mga ito sa simpleng blood test, at nagagamot ang mga ito. Ang mga pagbabago sa iyong cycle ay maaaring isa sa mga unang palatandaan, kaya nakatutulong na mapansin ang mga ito.",
+      "deep": "Ang mga senyales ng underactive na thyroid ay karaniwang unti-unting lumilitaw: matinding pagkapagod, pakiramdam na giniginaw, pagtaba, constipation, mababang mood, tuyong balat at buhok, paninipis ng buhok, hirap mag-concentrate, at paos na boses.\n\nAng mga senyales naman ng overactive na thyroid ay kinabibilangan ng pagiging kabado, balisa o iritable, hirap matulog, pakiramdam na mainit, pagpapawis, nanginginig na mga kamay, mabilis o hindi regular na tibok ng puso, at pagpayat nang hindi sinasadya.\n\nMaraming sanhi ang marami sa mga sintomas na ito, kaya hindi nila masasabi nang mag-isa kung ano ang nangyayari. Maaaring itanong ng doktor ang iyong mga sintomas at suriin ang iyong thyroid sa pamamagitan ng blood test. Kung may matuklasang kondisyon sa thyroid, maaaring pag-usapan ng doktor ang mga opsyon sa gamutan kasama ka. Kung buntis ka o nagpaplanong magbuntis, lalo na mahalagang sabihin ito sa kanila, dahil mahalaga ang antas ng thyroid sa pagbubuntis at maaaring kailanganin ng mas masusing pagsusuri.\n\nAng ilang kondisyon sa thyroid ay autoimmune, ibig sabihin ay napagkakamalang target ng depensa ng katawan ang glandula. Sa ilang tao, maaaring maapektuhan sa katulad na paraan ang mga obaryo, kaya tinitingnan ng mga doktor ang buong larawan.",
+      "when_to_see_doctor": "Mainam na magpatingin sa family doctor o doktor kung:\n\n- kapansin-pansing lumakas, gumaan, naging hindi regular o tumigil ang iyong regla, at hindi mo alam kung bakit\n- nahihirapan kang magbuntis\n- may ilan kang magkakasamang sintomas na tulad ng sa thyroid, gaya ng hindi pangkaraniwang pagkapagod, pakiramdam na giniginaw o naiinitan, pagbabago ng timbang, mababang mood o pagkabalisa, o mabilis na tibok ng puso\n- napapansin mong namamaga ang harap ng iyong leeg\n- may kilala ka nang kondisyon sa thyroid at buntis ka o nagpaplanong magbuntis",
+      "red_flags": "- Humingi ng **agarang** medikal na tulong — tumawag sa **{{emergency}}** o pumunta sa emergency department — kung may **napakabilis o hindi regular na tibok ng puso na may pananakit ng dibdib o hirap sa paghinga**, o nakararamdam ka ng **labis na pagkakasakit, pagkalito o pagkaantok** habang may kondisyon sa thyroid."
     },
     "twin-pregnancy": {
       "title": "Kambal at maramihang pagbubuntis",
@@ -1352,6 +1819,37 @@
       "deep": null,
       "when_to_see_doctor": "Magpatingin sa family doctor o sexual health clinic kung may mapansin kang:\n\n- pagbabago sa iyong discharge — sa kulay, amoy, o tekstura nito, o mas marami kaysa karaniwan\n- pangangati, hapdi, o iritasyon sa paligid ng ari o vulva\n- pagdurugo sa pagitan ng regla o pagkatapos makipagtalik\n- pananakit kapag umiihi, o pananakit sa bandang ibaba sa pagitan ng tiyan at mga hita (pelvic pain)\n\nKaraniwan ang mga ito at madalas madaling gamutin — ang pagbabago sa discharge ay maaaring mangahulugan lang ng banayad na impeksyon tulad ng yeast infection sa ari. Ang pagpapatingin ang paraan para malaman, sa halip na manghula.",
       "red_flags": null
+    },
+    "vaginismus": {
+      "title": "Vaginismus",
+      "aliases": [
+        "vaginismus",
+        "pulikat ng puki",
+        "masakit na pagpasok",
+        "hindi makagamit ng tampon",
+        "paninigas ng pelvic floor"
+      ],
+      "glance": "Ang vaginismus ay kapag kusang humihigpit ang mga kalamnan sa paligid ng puki habang may ipinapasok. Hindi ito guni-guni lang, at nagagamot ito.",
+      "overview": "Ang vaginismus ay nangangahulugang kusang humihigpit ang mga kalamnan sa paligid ng puki kapag may ipapasok. Ang \"kusang\" ay nangangahulugang hindi mo ito sinasadya at hindi mo lang basta mapipigilan sa pamamagitan ng kagustuhan. Isa itong awtomatikong reflex na pamproteksyon.\n\nMaaari nitong gawing masakit o parang imposible ang pakikipagtalik na may penetration. Maaari rin itong mangyari sa paggamit ng tampon, sa cervical screening o iba pang pagsusuri, o kahit kapag inaasahan mo pa lang ang penetration. Madalas na inilalarawan ang sakit na parang hapdi o kirot. Karaniwan itong napapansin mula huling bahagi ng teens hanggang unang bahagi ng thirties, pero maaari itong tumama sa sinumang may puki.\n\nMadalas ay hindi malinaw ang sanhi. Maaari itong iugnay sa takot o pagkabalisa tungkol sa sex o sakit, masakit o nakababagabag na karanasan noon, mahirap na pagsusuring medikal o panganganak, sekswal na pang-aatake o pang-aabuso, o masakit na kondisyon tulad ng thrush. Hindi ito senyales na may mali sa iyo, at hindi ibig sabihin nito na hindi ka makararamdam ng pagnanasa o hindi mo masisiyahan ang ibang uri ng pagiging malapit.",
+      "deep": "Ang magandang balita ay nagagamot ang vaginismus. Nakatuon ang gamutan sa pagpapagaan ng takot sa penetration at sa unti-unting pagbuo ng ginhawa, sa sarili mong bilis. Kabilang sa maaaring pag-usapan ng doktor o therapist ang:\n\n- psychosexual therapy, isang uri ng talk therapy tungkol sa sex at intimacy\n- mga relaxation technique tulad ng mabagal na paghinga, mindfulness at banayad na paghawak sa sarili\n- pag-aaral at pagsasanay sa pagpapahinga ng mga kalamnan ng pelvic floor\n- vaginal trainers, isang set ng makikinis na bagay na may iba't ibang laki na magagamit mo para masanay sa pagpasok, sa sarili mong oras\n- mga ehersisyo para muling buuin ang pagiging malapit at relaxed kasama ang partner, kung mayroon ka at gusto mo siyang isama\n\nKaraniwang magsisimula ang family doctor sa pagtatanong tungkol sa iyong mga sintomas at maaaring tingnan kung may ibang sanhi, tulad ng impeksyon. Ikaw ang may kontrol: maaari kang humiling ng babaeng doktor, magsama ng taong pinagkakatiwalaan mo, o humiling na huminto sa anumang punto. Maraming tao ang ini-refer sa isang espesyalista tulad ng sex therapist.\n\nKung may kaugnayan ang vaginismus sa isang bagay na traumatiko, maaari kang magsabi nang kasing-dami o kasing-kaunti ng gusto mo. Nariyan ang suporta kapag gusto mo na.",
+      "when_to_see_doctor": "Mainam na magpatingin sa family doctor o pumunta sa sexual health clinic kung:\n\n- hindi ka makagamit ng tampon, makipagtalik, o magpasuri dahil sa paninigas o sakit\n- masakit ang penetration o natatakot ka rito\n- naaapektuhan nito ang iyong relasyon, kumpiyansa o mood\n\nHindi mo kailangang hintaying \"sapat na ang lala.\" Madalas itong nakikita ng mga clinician at nandiyan sila para tumulong, hindi para humusga.",
+      "red_flags": "- Humingi ng medikal na tulong sa lalong madaling panahon kung matindi ang sakit o may kasamang **lagnat, hindi pangkaraniwang discharge o pagdurugo**, dahil maaaring ito ay palatandaan ng ibang sanhi na kailangang gamutin."
+    },
+    "vulvodynia": {
+      "title": "Vulvodynia",
+      "aliases": [
+        "vulvodynia",
+        "pananakit ng vulva",
+        "pananakit sa ari",
+        "vestibulodynia",
+        "mahapding vulva",
+        "talamak na pananakit ng vulva"
+      ],
+      "glance": "Ang vulvodynia ay tuloy-tuloy na pananakit ng vulva na walang malinaw na sanhi. Totoo ito, mas karaniwan kaysa inaakala ng mga tao, at may mga bagay na makatutulong.",
+      "overview": "Ang vulva ay ang panlabas na bahagi ng ari ng babae, sa paligid ng bukana ng puki. Ang vulvodynia ay nangangahulugang pananakit doon na tumatagal nang hindi bababa sa 3 buwan, karaniwang walang halatang makikita, at walang malinaw na sanhi tulad ng impeksyon.\n\nAng sakit ay maaaring pakiramdam na mahapdi, kumikirot, masakit, tumitibok o parang hilaw na sugat. Maaari itong tuloy-tuloy, o paminsan-minsan lang. Maaari nitong maapektuhan ang buong vulva o isang bahagi lang, at minsan ay kumakalat ito sa loob ng hita o sa paligid ng puwit. Para sa ilan, lumalabas lang ito kapag nahawakan ang bahaging iyon, halimbawa sa tampon, habang nakikipagtalik, sa masisikip na damit o kapag matagal na nakaupo.\n\nHindi pa alam ng mga doktor nang eksakto kung ano ang sanhi nito. Kabilang sa mga posibleng salik ang iritado o sobrang sensitibong mga nerve, mga nakaraang impeksyon, pagbabago ng hormone at masikip o mahinang mga kalamnan ng pelvic floor. Maaari nitong maapektuhan ang tulog, konsentrasyon, mood at mga relasyon, at napakahalaga na paniwalaan ka.",
+      "deep": "Walang iisang solusyon, at maraming tao ang gumagamit ng halo ng mga paraan. Itatanong ng doktor ang iyong mga sintomas at maaaring tingnan kung may impeksyon o kondisyon sa balat na maaaring magdulot ng katulad na sakit. Madalas na higit sa isang uri ng espesyalista ang kasangkot sa pangangalaga.\n\nKabilang sa maaaring pag-usapan ng doktor ang mga gamot na nagpapakalma ng sakit ng nerve o nagpapamanhid sa bahagi, pelvic floor physiotherapy, vaginal trainers na hugis tampon para mapagaan ang hindi komportableng pakiramdam, at mga sikolohikal na terapiya tulad ng CBT o psychosexual therapy, na tumutulong sa stress ng pamumuhay nang may sakit. Bihirang gamitin ang operasyon at kung hindi nakatulong ang ibang opsyon lamang.\n\nMaaaring makatulong ang ilang pang-araw-araw na gawi para maiwasan ang iritasyon: pagpili ng malambot at humihingang panloob, pag-iwas sa mga sabon at produktong may pabango, pag-iwas sa douching (paghuhugas sa loob ng puki), pag-iwas sa napakainit na paliligo, at pagpapahinga kung matagal kang nakaupo. Makakatulong sa iyong doktor ang pagtatala kung ano ang nagpapagaan o nagpapalala ng sakit.",
+      "when_to_see_doctor": "Mainam na magpatingin sa family doctor o doktor kung:\n\n- may pananakit, hapdi o kirot ka sa vulva na hindi nawawala o paulit-ulit na bumabalik\n- nagiging hindi komportable dahil dito ang paggamit ng tampon, pakikipagtalik, pagbibisikleta o pag-upo\n- naaapektuhan nito ang iyong tulog, mood o mga relasyon\n\nPuwede kang humiling ng babaeng doktor o ng may kasama ka. Kung hindi ka nakaramdam na narinig ka sa unang appointment, okay lang na humiling ng ibang opinyon o referral sa isang espesyalista.",
+      "red_flags": "- Magpatingin agad sa doktor kung may kasamang **lagnat, bagong sugat, paltos, bukol, hindi pangkaraniwang pagdurugo** o discharge ang pananakit ng vulva, o kung biglang namumula at namamaga ang bahagi, dahil maaaring senyales ang mga ito ng bagay na nangangailangan ng ibang gamutan."
     }
   },
   "categories": {

@@ -55,6 +55,21 @@
       "when_to_see_doctor": "- Hafðu samband við **ljósmóður eða heimilislækni um leið og þú kemst að því að þú ert barnshafandi** svo að umönnunin geti hafist snemma, helst í tæka tíð fyrir fyrstu skoðunina, áður en um það bil 10 til 12 vikur eru liðnar.\n- Reyndu að mæta í **allar** skoðanir í mæðravernd, jafnvel þótt þér líði fullkomlega vel: nokkrar mælingar eru einmitt hannaðar til að finna þögul vandamál snemma.",
       "red_flags": null
     },
+    "baby-blues": {
+      "title": "Sængurkvennagrátur",
+      "aliases": [
+        "sængurkvennagrátur",
+        "depurð eftir fæðingu",
+        "grátgjörn eftir fæðingu",
+        "skapsveiflur eftir fæðingu",
+        "gráta eftir fæðingu"
+      ],
+      "glance": "Sængurkvennagrátur er mjög algengur: nokkrir dagar af grátgirni, kvíða eða depurð eftir fæðingu. Hann gengur yfirleitt yfir á um tveimur vikum.",
+      "overview": "Margir nýbakaðir foreldrar eru niðurdregnir, grátgjarnir, kvíðnir eða pirraðir fyrstu dagana eftir fæðingu. Þetta er oft kallað **sængurkvennagrátur**. Hann er mjög algengur og er hvorki sjúkdómur né merki um að þú ráðir ekki við þetta.\n\nSængurkvennagráturinn kemur yfirleitt fram fyrstu vikuna, meðal annars vegna mikilla hormónabreytinga, mjög lítils svefns og þess hve stórt það er sem gerðist. Þú gætir grátið án þess að vita af hverju, verið yfirbuguð eina stundina og glöð þá næstu, eða haft áhyggjur af barninu. Yfirleitt lagast þetta af sjálfu sér á um tveimur vikum.\n\nÞað sem hjálpar er aðallega mjúkt: hvíldu þig þegar þú getur, þiggðu hagnýta hjálp, borðaðu og drekktu, og segðu einhverjum hvernig þér líður í raun. Að tala við makann, vin eða ljósmóðurina léttir oft á.",
+      "deep": "**Hvernig hann er frábrugðinn fæðingarþunglyndi.** Sængurkvennagráturinn er vægur, byrjar fyrstu dagana og dofnar af sjálfu sér á um tveimur vikum. Fæðingarþunglyndi er dýpra og varir lengur. Það getur byrjað á meðgöngu, fljótlega eftir fæðingu eða hvenær sem er á fyrsta árinu. Því geta fylgt viðvarandi depurð, minni áhugi á því sem þú nýtur venjulega, vonleysi eða sektarkennd, svefnerfiðleikar jafnvel þegar barnið sefur, stöðugur kvíði eða erfiðleikar við að tengjast barninu. Ólíkt sængurkvennagrátnum þarf það yfirleitt stuðning og oft meðferð, og það lagast vel með hjálp.\n\nEf þú getur ekki sagt til um hvort er á ferðinni er það í lagi. Þú þarft ekki að ráða fram úr því ein. Ljósmóðirin, hjúkrunarfræðingur í ungbarnavernd eða heimilislæknir geta rætt það við þig.",
+      "when_to_see_doctor": "- Talaðu við heimilislækni, ljósmóður eða hjúkrunarfræðing í ungbarnavernd ef tilfinningarnar vara lengur en í um tvær vikur, versna eða byrja síðar en fyrstu vikurnar.\n- Hafðu samband ef þér finnst erfitt að takast á við hlutina, hugsa um sjálfa þig eða barnið, eða njóta einhvers.\n- Makar geta líka orðið niðurdregnir eftir fæðingu og geta beðið um hjálp á sama hátt.",
+      "red_flags": "- Sjaldan, fyrstu daga eða vikur eftir fæðingu, getur alvarlegur sjúkdómur sem kallast **fæðingargeðrof** hafist skyndilega: að sjá eða heyra hluti sem eru ekki til staðar, trú á hluti sem eru ólíklegir til að vera sannir, að vera mjög upprifin eða ofvirk, eða mjög ringluð. Þetta er neyðartilvik: hringdu í {{emergency}} eða farðu strax á bráðamóttöku. Maki eða ættingi tekur kannski fyrst eftir því.\n- Ef þú færð hugsanir um að skaða sjálfa þig eða barnið, eða finnst aðrir myndu hafa það betra án þín, leitaðu hjálpar strax: hringdu í {{emergency}} eða farðu á bráðamóttöku. Þessar hugsanir geta verið hluti af sjúkdómi og bráð hjálp er í boði."
+    },
     "babys-movements": {
       "title": "Hreyfingar barnsins",
       "aliases": [
@@ -85,6 +100,21 @@
       "deep": null,
       "when_to_see_doctor": "Hafðu fljótt samband við **heimilislækni eða ljósmóður** ef bakverkurinn:\n\n- er **mikill**, eða byrjar á **öðrum eða þriðja þriðjungi meðgöngu** (hann getur stundum verið merki um að fæðing sé að fara af stað of snemma)\n- er samfara **hita, blæðingu úr leggöngum eða verk við þvaglát**\n- er **í síðunni (annarri eða báðum), undir rifbeinunum**",
       "red_flags": "- Hringdu í **{{emergency}} eða farðu á bráðamóttöku** ef þú **missir tilfinningu í fótleggjum, rasskinnum eða kynfærum**, eða missir stjórn á þvagblöðru eða hægðum. Þetta er sjaldgæft en krefst bráðameðferðar."
+    },
+    "bacterial-vaginosis": {
+      "title": "Bakteríusýking í leggöngum (BV)",
+      "aliases": [
+        "bakteríusýking í leggöngum",
+        "BV",
+        "fisklykt",
+        "útferð með fisklykt",
+        "leggangalykt"
+      ],
+      "glance": "BV er algeng röskun á bakteríuflóru leggangna sem getur valdið útferð með fisklykt. Hún er ekki kynsjúkdómur og hægt er að meðhöndla hana.",
+      "overview": "Bakteríusýking í leggöngum, eða BV, kemur upp þegar náttúrulegt jafnvægi baktería í leggöngunum raskast. Sérfræðingar vita ekki fyllilega af hverju það gerist. Hún er mjög algeng og þýðir ekki að þú sért óhrein.\n\nMegineinkennið er breytt útferð: hún getur orðið þynnri, grá-hvít og með sterka fisklykt, sem getur verið meira áberandi eftir kynlíf. Kláði og sviði tilheyra yfirleitt ekki BV. Margar hafa engin einkenni.\n\nBV flokkast ekki sem kynsjúkdómur og konur sem hafa aldrei stundað kynlíf geta fengið hana. Kynlíf getur samt komið henni af stað og hún getur borist á milli maka sem báðir eru með leggöng. Nýr bólfélagi, notkun lykkju eða ilmefnavörur í leggöngum eða við þau geta aukið líkurnar.",
+      "deep": "BV getur gert það auðveldara að smitast af kynsjúkdómi, því eðlilegar varnir leggangnanna eru veikari. Hún á líka til að koma aftur, oft innan fárra mánaða. Ef hún kemur sífellt aftur getur læknir hjálpað þér að leita að mynstrum, til dæmis tengslum við kynlíf eða blæðingar, og rætt leiðir til að halda henni í skefjum.\n\nÁ meðgöngu fylgir BV örlítið aukin hætta á fylgikvillum á borð við fyrirburafæðingu eða fósturlát. Flestar meðgöngur með BV verða fyrir engum áhrifum, en það er þess virði að láta skoða þetta og meðhöndla.",
+      "when_to_see_doctor": "Leitaðu til heimilislæknis eða kynheilbrigðisstöðvar ef þú heldur að þú sért með BV. Þetta er ekki neyðartilvik en meðferð borgar sig. Læknir spyr yfirleitt nokkurra spurninga, skoðar þig og tekur hugsanlega sýni til að staðfesta BV og útiloka sýkingar sem líta svipað út. Meðferðin er yfirleitt sýklalyfjakúr, sem læknirinn útskýrir fyrir þér.\n\nLáttu sérstaklega skoða þetta ef:\n\n- þú ert þunguð og útferðin hefur breyst\n- einkennin koma aftur og aftur\n- þú ert líka með verk neðarlega í kviðnum, verk við kynlíf eða blæðingar á milli blæðinga",
+      "red_flags": null
     },
     "basal-body-temperature": {
       "title": "Grunnlíkamshiti",
@@ -117,6 +147,23 @@
       "when_to_see_doctor": "- **Hafðu alltaf samband við fæðingardeildina** (eða, ef þú ert komin skemur en 20 vikur eða ert ekki með númerið þeirra, við móttöku fyrir snemmþungun eða **vaktlækni utan dagvinnutíma**) ef þú færð **einhverja** blæðingu úr leggöngum á meðgöngu, jafnvel litlar blettablæðingar, svo hægt sé að kanna orsökina.",
       "red_flags": "- Hringdu í **{{emergency}} eða farðu á bráðamóttöku** ef þú ert með **mikla blæðingu**, til dæmis ef dömubindi verður gegnblautt skömmu eftir að þú setur það á þig, sérstaklega ef henni fylgja **miklir kviðverkir, verkur í axlarbroddi, ógleði, yfirliðstilfinning, sundl eða ef þú missir meðvitund.** Þetta krefst bráðameðferðar."
     },
+    "body-image": {
+      "title": "Líkamsímynd",
+      "aliases": [
+        "líkamsímynd",
+        "líkamlegt sjálfstraust",
+        "líkamsskynjunarröskun",
+        "bera sig saman",
+        "samfélagsmiðlar og líkaminn",
+        "sjálfsmynd",
+        "áhyggjur af mat"
+      ],
+      "glance": "Líkamsímynd er hvernig þú sérð og upplifir líkama þinn. Efasemdir eru algengar og vingjarnlegar venjur og stuðningur geta hjálpað.",
+      "overview": "Líkamsímynd er hvernig þú sérð líkama þinn, hvað þú hugsar og finnur um hann og hvað þú gerir vegna þessara hugsana. Heilbrigð líkamsímynd þýðir ekki að þú elskir hvern hluta alltaf. Hún þýðir að þú sættir þig við líkama þinn jafnvel þegar hann er ekki nákvæmlega eins og þú myndir velja, og veist að þú ert miklu meira en útlit þitt.\n\nNæstum allar eru stundum óánægðar með einhvern hluta líkamans. Kynþroskaskeiðið er algengt tímabil fyrir þetta, því líkaminn breytist hratt og eðlilega, og tilfinningarnar geta komið aftur síðar eftir því sem líkaminn heldur áfram að breytast, með aldri og atburðum í lífinu. Líkamar eiga að breytast.\n\nSamfélagsmiðlar og auglýsingar geta gert þetta erfiðara. Straumur af fægðum, breyttum eða vandlega stilltum myndum býður upp á stöðugan samanburð og þessar myndir sýna oft ekki raunverulega líkama. Það getur hjálpað að draga í efa það sem þú sérð, þagga niður í eða hætta að fylgja aðgöngum sem láta þér líða verr og taka eftir því sem líkaminn gerir fyrir þig frekar en aðeins hvernig hann lítur út. Raunverulegir líkamar eru mjög mismunandi, líka hlutar sem við sjáum sjaldan, eins og ytri kynfæri, þar sem lögun hvers og eins er ólík.",
+      "deep": "Nokkrar litlar venjur sem mörgum finnst gagnlegar:\n\n- Eyddu tíma með fólki sem lætur þér líða vel með sjálfa þig.\n- Talaðu við sjálfa þig eins og þú myndir tala við vinkonu.\n- Veldu þægileg föt og athafnir sem þú nýtur, frekar en þær sem miða að því að breyta lögun þinni.\n- Taktu hlé frá samfélagsmiðlum, eða veldu hvað þú sérð í straumnum.\n- Segðu einhverjum sem þú treystir hvernig þér líður.",
+      "when_to_see_doctor": "- Talaðu við heimilislækni eða lækni ef áhyggjur af líkamanum eru erfiðar að takast á við, láta þér líða illa eða vera kvíðin, eða trufla hversdagslega hluti eins og að klæða sig, borða eða eyða tíma með öðrum.\n- Leitaðu hjálpar ef þú tekur eftir því að matar- eða hreyfivenjur breytast vegna útlits, svo sem að sleppa máltíðum, telja hitaeiningar, forðast mat eða æfa mikið án hvíldar. Þetta geta verið fyrstu merki um átröskun, sem hægt er að meðhöndla, og auðveldara er að finna stuðning snemma.\n- Ef þú getur ekki hætt að hugsa um einhvern hluta líkamans, eða forðast spegla eða félagslegar aðstæður, segðu lækni frá því. Þetta getur verið ástand sem hægt er að meðhöndla.",
+      "red_flags": "- Ef þú færð hugsanir um að skaða sjálfa þig eða binda enda á líf þitt skaltu hafa samband við {{emergency}} eða einhvern sem þú treystir núna. Þú ert ekki ein og hjálp er í boði."
+    },
     "breast-awareness": {
       "title": "Að þekkja brjóstin sín",
       "aliases": [
@@ -133,6 +180,22 @@
       "when_to_see_doctor": "Leitaðu til heimilislæknis ef þú tekur eftir breytingu sem er ekki eðlileg fyrir þig, til dæmis:\n\n- hnút eða þrota í brjósti, bringu eða handarkrika\n- breytingu á húðinni, eins og inndrætti (húðin getur líkst appelsínuberki) eða roða\n- breytingu á stærð eða lögun annars eða beggja brjósta\n- vökva sem kemur úr geirvörtu (ef þú ert ekki barnshafandi eða með barn á brjósti), en í honum getur verið blóð\n- breytingu á útliti geirvörtunnar, til dæmis að hún dragist inn\n- verk í brjósti eða handarkrika sem hverfur ekki\n\nFlestar breytingar á brjóstum eru ekki krabbamein og reynast skaðlausar, en það er alltaf þess virði að láta lækni skoða breytingu fljótt, því ef eitthvað þarfnast meðferðar hjálpar að finna það snemma.",
       "red_flags": null
     },
+    "breast-pain": {
+      "title": "Brjóstverkur",
+      "aliases": [
+        "brjóstverkur",
+        "aum brjóst",
+        "eymsli í brjóstum",
+        "brjóstaeymsli",
+        "verkur í brjósti",
+        "hringrásartengdur brjóstverkur"
+      ],
+      "glance": "Brjóstverkur er algengur og tengist yfirleitt tíðahringnum. Einn og sér er hann ólíklegur til að vera merki um krabbamein.",
+      "overview": "Sár, þung eða auðmeidd brjóst eru mjög algeng. Oftast er verkurinn hringrásartengdur, sem þýðir að hann fylgir tíðahringnum. Hann getur byrjað allt að tveimur vikum fyrir blæðingar, aukist og svo lagast þegar blæðingar byrja. Hann er yfirleitt sljór, þungur eða verkjandi, hrjáir yfirleitt bæði brjóstin og getur breiðst út í handarkrikann.\n\nVerkur sem fylgir ekki mynstri kallast ótengdur hringrás. Hann getur komið frá brjóstinu sjálfu, til dæmis vegna sýkingar eins og brjóstabólgu, eða frá nálægum svæðum, því álag á háls-, axlar- eða bakvöðva getur fundist í brjóstinu. Sum lyf, þar á meðal sumar getnaðarvarnarpillur og þunglyndislyf, meðganga og hormónabreytingar í kringum tíðahvörf geta líka valdið honum.\n\nBrjóstverkur einn og sér er ólíklegt einkenni krabbameins. Engu að síður er þetta gott tækifæri til að þekkja hvernig brjóstin líta venjulega út og finnast, svo þú takir eftir öðrum breytingum.",
+      "deep": "Einfaldir hlutir geta hjálpað: vel passandi stuðningsbrjóstahaldari á daginn og mjúkur á nóttunni, og verkjalyf án lyfseðils eða verkjastillandi gel, eins og lyfjafræðingur getur ráðlagt. Lítil sönnunargögn eru fyrir því að bætiefni eins og E-vítamín eða næturvorrósarolía geri gagn.\n\nEf þú gætir verið þunguð geta aum brjóst verið snemmbúið merki, svo þungunarpróf getur verið þess virði áður en þú ferð til læknis.",
+      "when_to_see_doctor": "Pantaðu tíma hjá heimilislækni eða lækni ef:\n\n- verkurinn lagast ekki, eða verkjalyf hjálpa ekki\n- hann truflar svefn, vinnu eða daglegt líf\n- þú ert með fjölskyldusögu um brjóstakrabbamein og vilt ræða það\n- þú heldur að þú gætir verið þunguð",
+      "red_flags": "Fáðu skjóta ráðgjöf hjá lækni eða vaktþjónustu ef þú ert með brjóstverk ásamt:\n\n- háum hita, eða finnur fyrir hita, kulda og skjálfta\n- brjósti sem er rautt, heitt eða bólgið\n- hörðum hnúði sem hreyfist ekki\n- útferð úr geirvörtu, sem getur verið blóðlituð\n- breytingu á lögun brjóstsins, skinn með dældum, útbrotum á geirvörtu eða geirvörtu sem snýst inn á við"
+    },
     "breastfeeding": {
       "title": "Brjóstagjöf",
       "aliases": [
@@ -148,6 +211,24 @@
       "deep": null,
       "when_to_see_doctor": "- Biddu **ljósmóðurina eða hjúkrunarfræðinginn í ungbarnavernd** snemma um hjálp ef brjóstagjöfin er sársaukafull eða erfið, eða ef þú hefur áhyggjur af því að barnið fái ekki nóg; stuðningur getur skipt sköpum.\n- Hvernig þú nærir barnið þitt er persónuleg ákvörðun og stuðningur er í boði hvað sem þú velur; það sem skiptir máli er að þér og barninu líði vel.",
       "red_flags": null
+    },
+    "breastfeeding-challenges": {
+      "title": "Erfiðleikar við brjóstagjöf",
+      "aliases": [
+        "sárar geirvörtur",
+        "sprungnar geirvörtur",
+        "grip barnsins",
+        "brjóstaþaninn",
+        "lítil mjólk",
+        "ekki næg mjólk",
+        "vandamál við brjóstagjöf",
+        "hjálp við brjóstagjöf"
+      ],
+      "glance": "Brjóstagjöf er færni sem þú og barnið lærið saman. Sárar geirvörtur, þanin brjóst og áhyggjur af mjólkurmagni eru algeng og hjálp er í boði.",
+      "overview": "Brjóstagjöf er náttúruleg en ekki alltaf auðveld í byrjun. Að eiga erfitt þýðir ekki að þú sért að gera eitthvað rangt. Flest vandamál í byrjun má laga, oft með litlum breytingum og svolítilli hjálp í verki.\n\n**Sárar eða sprungnar geirvörtur** stafa oftast af því hvernig barnið er staðsett eða tekur brjóstið. Að þola sársaukann getur gert hann verri, svo það borgar sig að biðja um hjálp snemma. Verkur sem varir áfram, eða kláði og breytingar á útliti geirvörtunnar, ætti að láta skoða.\n\n**Brjóstaþaninn** er þegar brjóstin verða mjög full, hörð og aum. Hann er algengur fyrstu dagana þegar mjólkin kemur, eða þegar langt líður á milli gjafa. Hann jafnar sig yfirleitt þegar mjólkurframleiðslan aðlagast þörfum barnsins. Oft er mælt með tíðum gjöfum og dálítilli handmjólkun, aðeins nóg til að létta á þrýstingnum.\n\n**Áhyggjur af mjólkurmagni** eru mjög algengar. Að gefa þegar barnið vill, bjóða bæði brjóstin og mikil húð við húð hjálpa líkamanum að framleiða mjólk. Ef þú hefur áhyggjur af því að barnið fái ekki nóg skaltu tala við einhvern sem getur fylgst með gjöf. Merki um að allt gangi vel eru kyngingarhljóð sem heyrist, rólegt barn eftir flestar gjafir, jöfn þyngdaraukning og margar blautar og skítugar bleyjur eftir fyrstu dagana.",
+      "deep": "**Grip.** Sársaukafull gjöf, eða barn sem virðist enn svangt á eftir, getur þýtt að laga þurfi gripið (hvernig barnið tekur brjóstið). Þjálfaður aðili getur sýnt þér stellingar og tök sem henta ykkur báðum.\n\n**Tunguhaft.** Stundum er húðræman undir tungu barnsins stutt og takmarkar hreyfingu hennar, sem gerir brjóstagjöf erfiðari. Heilbrigðisstarfsmaður getur skoðað það og, ef þörf krefur, útskýrt hvað hægt er að gera.\n\n**Annað sem gott er að vita.** Stífluð mjólkurrás getur valdið aumum hnúð og sveppasýking getur valdið verk í geirvörtu eða brjósti. Hvort tveggja er þess virði að láta skoða. Ef stífluð rás lagast ekki getur hún leitt til brjóstabólgu.\n\n**Hvar er hjálp að fá.** Byrjaðu á ljósmóðurinni eða hjúkrunarfræðingi í ungbarnavernd. Víða eru brjóstagjafarráðgjafar, jafningjastuðningur og símalínur. Heimilislæknir getur líka hjálpað. Að vilja blanda saman fóðrunaraðferðum, eða hætta, er líka gild ástæða til að leita stuðnings. Fóðrunarval er þitt og það sem skiptir máli er að þér og barninu líði vel.",
+      "when_to_see_doctor": "- Leitaðu til ljósmóður, hjúkrunarfræðings í ungbarnavernd eða heimilislæknis ef verkur í brjósti eða geirvörtu hverfur ekki.\n- Leitaðu ráða ef kláði er til staðar, eða ef útlit geirvörtunnar eða brjóstsins breytist.\n- Leitaðu ráða ef þú heldur að barnið fái ekki næga mjólk, til dæmis færri blautar eða skítugar bleyjur en búist var við eða léleg þyngdaraukning.\n- Ef brjóst er heitt, bólgið og aumt með flensulíkum einkennum skaltu hafa samband við heimilislækni, sérstaklega ef þér batnar ekki innan 12 til 24 klukkustunda.\n- Erfiðleikar við brjóstagjöf geta reynst tilfinningalega mjög þungir. Segðu ljósmóðurinni, hjúkrunarfræðingi í ungbarnavernd eða heimilislækni ef þú ert niðurdregin eða yfirbuguð.",
+      "red_flags": "- Ef barnið virðist mjög veikt eða er erfitt að vekja skaltu hafa samband við vaktlækni eða fara á bráðamóttöku. Ef barnið á erfitt með andardrátt skaltu hringja í {{emergency}}."
     },
     "brown-discharge": {
       "title": "Brún útferð",
@@ -327,6 +408,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "contraception-after-birth": {
+      "title": "Getnaðarvarnir eftir fæðingu",
+      "aliases": [
+        "getnaðarvarnir eftir fæðingu",
+        "getnaðarvörn eftir barnsburð",
+        "getnaðarvarnir með barn á brjósti",
+        "getnaðarvarnir eftir meðgöngu",
+        "brjóstagjöf sem getnaðarvörn",
+        "LAM"
+      ],
+      "glance": "Þú getur orðið þunguð aftur frá um þremur vikum eftir fæðingu, jafnvel með barn á brjósti. Margar aðferðir henta og læknir getur hjálpað þér að velja.",
+      "overview": "Frjósemi getur komið fyrr aftur en flestar búast við. Þú getur orðið þunguð frá um þremur vikum eftir fæðingu, jafnvel þótt þú hafir barn á brjósti og blæðingarnar séu ekki komnar aftur, því egglos verður áður en fyrstu blæðingarnar koma. Ef þú vilt ekki aðra þungun strax þarftu getnaðarvörn frá þeim tíma.\n\nÞú þarft ekki að bíða eftir eftirskoðuninni til að byrja. Ljósmóðirin ræðir yfirleitt möguleikana eftir fæðinguna og þú getur líka talað við heimilislækni, hjúkrunarfræðing í ungbarnavernd eða kynheilbrigðisstöð hvenær sem er. Heilbrigðisþjónusta mælir almennt með að bíða í að minnsta kosti eitt ár fyrir næstu þungun, því stutt bil getur aukið sumar heilsufarsáhættur.\n\nHvaða aðferðir henta þér fer eftir tímasetningu, því hvort þú hefur barn á brjósti, heilsusögu þinni og eigin óskum. Allt hér á eftir er til að ræða við lækni. Þetta eru ekki persónuleg ráð.",
+      "deep": "**Hvað er yfirleitt í boði hvenær.** Heilbrigðisþjónusta lýsir þessum tímasetningum:\n\n- **Strax eftir fæðingu, líka með barn á brjósti:** getnaðarvarnarstafur, sprauta, smápilla (eingöngu gestagen) og smokkar.\n- **Lykkja (koparlykkja eða hormónalykkja):** má setja upp innan 48 klukkustunda frá fæðingu. Annars er hún yfirleitt sett upp frá um fjórum vikum.\n- **Aðferðir með estrógeni (samsett pilla, leggöngahringur, plástur):** þær koma yfirleitt til greina frá um þremur vikum ef þú hefur ekki barn á brjósti og læknir hefur metið hættu þína á blóðtappa. Ef þú hefur barn á brjósti er venjuleg ráðlegging að bíða í að minnsta kosti sex vikur og ræða það fyrst.\n- **Hetta eða þindarhetta:** yfirleitt frá um sex vikum. Ef þú notaðir slíka áður gæti þurft að mæla hana upp á nýtt.\n\n**Brjóstagjöf sem getnaðarvörn (LAM).** Aðferðin byggir á því að brjóstagjöf seinkar egglosi. Hún virkar aðeins þegar barnið er yngra en sex mánaða, blæðingarnar eru ekki komnar aftur (jafnvel létt blettablæðing telst með) og þú gefur brjóst mjög títt og reglulega, þar sem barnið fær ekkert nema brjóstamjólk. Hún hættir að vera örugg ef gjafir verða sjaldnari, næturgjöfum er hætt, snuð, þurrmjólk eða fast fæði kemur til, eða þú mjólkar frekar en að gefa brjóst. Þegar eitthvað af þessu breytist er kominn tími til að skipta yfir í aðra aðferð.\n\n**Ef eitthvað fer úrskeiðis.** Ef þú hefur haft kynmök án varnar er neyðargetnaðarvörn í boði. Lyfjafræðingur eða læknir getur sagt þér hvað hentar eftir fæðingu og með barn á brjósti.",
+      "when_to_see_doctor": "- Spurðu ljósmóðurina, heimilislækni, hjúkrunarfræðing í ungbarnavernd eða kynheilbrigðisstöð um getnaðarvarnir snemma, áður en þú byrjar aftur að stunda kynlíf ef þú vilt forðast þungun.\n- Taktu það upp í eftirskoðuninni, þar sem yfirleitt er rætt um getnaðarvarnir.\n- Talaðu við lækni ef þú hefur sögu um blóðtappa, háan blóðþrýsting eða önnur ástönd, áður en þú notar aðferðir með estrógeni.",
+      "red_flags": null
+    },
     "contraception-and-weight": {
       "title": "Getnaðarvarnir og þyngd",
       "aliases": [
@@ -374,6 +471,22 @@
       "deep": null,
       "when_to_see_doctor": "- Leitaðu til heimilislæknis ef blæðingarnar verða óreglulegar, hætta eða breytast á þann hátt sem er ekki venjulegur hjá þér; viðvarandi breytingar geta stundum bent til einhvers sem vert er að skoða.\n- Það er líka þess virði að ræða málin ef vandamál tengd blæðingum hafa áhrif á daglegt líf þitt, svo þú getir fengið stuðning í stað þess að sætta þig bara við þau.",
       "red_flags": null
+    },
+    "cystitis": {
+      "title": "Blöðrubólga (þvagblöðrusýking)",
+      "aliases": [
+        "blöðrubólga",
+        "þvagblöðrusýking",
+        "þvagfærasýking",
+        "UTI",
+        "sviði við þvaglát",
+        "þvagfærabólga"
+      ],
+      "glance": "Blöðrubólga er algeng sýking í þvagblöðru sem gerir þvaglát sársaukafull. Oft er auðvelt að meðhöndla hana en stundum þarf að fara fljótt til læknis.",
+      "overview": "Blöðrubólga er bólga í þvagblöðrunni, oftast af völdum bakteríusýkingar. Hún er einnig kölluð þvagfærasýking. Hún er mjög algeng og er ekki merki um að þú hafir verið kærulaus eða óhrein.\n\nVenjuleg einkenni eru verkur eða sviði við þvaglát og að þurfa að fara oftar eða skyndilegar en venjulega, stundum á nóttunni. Þvagið getur verið skýjað, dekkra eða með sterka lykt og stundum er blóð í því. Þú gætir líka fundið fyrir verk neðarlega í kviðnum.\n\nVæg tilfelli geta lagast á nokkrum dögum og það hjálpar að drekka nóg svo þvagið haldist ljóst á meðan þú bíður. Sumar venjur tengjast færri sýkingum: að þerra sig framan frá og aftur, að tæma blöðruna alveg, að halda ekki í sér og að pissa fljótlega eftir kynlíf. Það getur líka hjálpað að sleppa ilmsápum og ilmvörum við kynfærin. Sumar prófa trönuber eða svipaðar vörur, en sönnunargögn fyrir þeim eru takmörkuð.",
+      "deep": "Sýkingin getur stundum borist upp frá þvagblöðrunni til nýrnanna. Nýrnasýking er alvarlegri og krefst skjótrar læknishjálpar, og þess vegna á aldrei að líta framhjá hita, hrolli eða verk í baki rétt neðan við rifbeinin.\n\nBlöðrubólga getur litið öðruvísi út hjá sumum. Hjá ungum börnum getur hún komið fram sem hiti, pirringur eða léleg matarlyst. Hjá eldra fólki, eða fólki með þvagleggi, getur hún birst sem ný ringlun eða versnandi stjórn á þvaglátum. Sumar fá sýkingar aftur og aftur og læknir getur leitað að kveikjum og rætt leiðir til að draga úr þeim.",
+      "when_to_see_doctor": "Hafðu fljótt samband við heimilislækni eða lækni, eða lyfjafræðing þar sem sú þjónusta er í boði, ef:\n\n- þú heldur að þú sért með blöðrubólgu og ert þunguð\n- þú ert karlmaður, barn eða eldri manneskja\n- þú ert með sykursýki, skert ónæmiskerfi eða þvagleggi\n- þú sérð blóð í þvaginu\n- þú ert með verk neðarlega í kviðnum eða í baki\n- einkennin versna hratt eða hafa ekki batnað eftir nokkra daga\n- þú færð sýkingar aftur og aftur, til dæmis tvær innan sex mánaða\n\nÁ sumum stöðum getur lyfjafræðingur metið og hjálpað með einfalda sýkingu hjá fullorðnum konum sem eru ekki þungaðar. Spurðu hvað er í boði þar sem þú býrð.",
+      "red_flags": "- Leitaðu **tafarlaust** læknishjálpar, hjá vaktlækni eða á bráðamóttöku, ef þú ert með **háan hita, skjálfta eða verk í baki eða síðu** samhliða einkennum frá þvagfærum. Þetta geta verið merki um nýrnasýkingu.\n- Hringdu í **{{emergency}}** eða farðu á bráðamóttöku ef þú eða einhver hjá þér er **ringlaður, mjög syfjaður eða á erfitt með að tala**."
     },
     "economic-abuse": {
       "title": "Fjárhagslegt ofbeldi",
@@ -501,6 +614,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "fibroids": {
+      "title": "Separ í legi (vöðvahnútar)",
+      "aliases": [
+        "separ í legi",
+        "vöðvahnútar",
+        "legsepar",
+        "vöðvaæxli í legi",
+        "góðkynja æxli í legi"
+      ],
+      "glance": "Separ í legi eru algengir, góðkynja vextir í eða við legið. Margar hafa engin einkenni; sumar fá miklar eða sársaukafullar blæðingar.",
+      "overview": "Separ í legi eru vextir úr vöðvavef sem myndast í eða við legið. Þeir eru mjög algengir, nánast alltaf góðkynja og hrjá aðallega konur sem hafa ekki enn farið úr barneign. Þeir geta verið einn eða fleiri og allt frá agnarlitlum upp í nokkuð stóra.\n\nMargar vita aldrei að þær eru með sepa. Þegar þeir valda einkennum eru algengust miklar eða sársaukafullar blæðingar. Önnur einkenni eru verkur neðarlega í kvið eða mjóbaki, tilfinning um þyngsli eða þrýsting í grindarholi, tíðari þvaglát, hægðatregða, uppþemba og verkur við kynlíf.\n\nEnginn veit nákvæmlega hvað veldur sepum í legi. Þeir eru líklegri ef náinn ættingi er með þá, ef þú ert of þung, ef þú ert með háan blóðþrýsting eða sykursýki, eða ef þú ert af afrískum eða asískum uppruna. Þeir þurfa ekki alltaf meðferð.",
+      "deep": "Separ í legi geta þrýst á nálæg líffæri. Þrýstingur á þvagblöðru getur þýtt tíðari eða skyndilegri þörf fyrir klósettið. Þrýstingur á ristil getur valdið hægðatregðu eða óþægindum. Mjög stórir separ geta látið neðri hluta kviðar líta út fyrir að vera stærri.\n\nMiklar blæðingar eru þess virði að taka alvarlega, því mikið blóðtap yfir tíma getur leitt til blóðleysis vegna járnskorts, sem veldur þreytu og mæði. Separ finnast stundum líka þegar farið er í myndgreiningu vegna einhvers annars.\n\nLæknir spyr um einkennin og skoðar hugsanlega kvið og grindarhol. Ómskoðun er yfirleitt næsta skref og sýnir hversu margir separnir eru, hversu stórir og hvar þeir sitja.\n\nMeðferð fer eftir einkennum, stærð og staðsetningu sepanna og því hvort þú vonast til að verða þunguð. Ef þú ert einkennalaus þarftu hugsanlega enga meðferð. Meðal þess sem læknir getur rætt eru verkjalyf, lyf eða hormónaaðferðir til að draga úr blæðingum, aðgerð sem lokar fyrir blóðflæði til sepanna svo þeir skreppi saman, og skurðaðgerð til að fjarlægja sepana eða legið. Sumar meðferðir geta haft áhrif á frjósemi, svo það hjálpar að segja frá áformum þínum um barneignir.",
+      "when_to_see_doctor": "Það er þess virði að leita til heimilislæknis eða læknis ef:\n\n- þú ert með miklar eða sársaukafullar blæðingar, eða önnur einkenni sem gætu stafað af sepum í legi\n- einkennin hafa áhrif á daglegt líf, vinnu eða sambönd\n- verkjalyf duga ekki\n- þú ert oft þreytt eða móð, sem getur verið merki um lágt járn\n- þér gengur illa að verða þunguð, eða þú ert þunguð og veist að þú ert með sepa",
+      "red_flags": "- Leitaðu **tafarlaust** læknishjálpar – hafðu samband við lækni eða **vaktþjónustu**, eða hringdu í **{{emergency}}** / farðu á bráðamóttöku ef ástandið er alvarlegt – ef þú **blæðir svo mikið að þú gegnbleytir dömubindi eða meira á hverri klukkustund í nokkra tíma**, eða færð **skyndilegan, mikinn verk í grindarholi**, eða finnur fyrir **yfirliðstilfinningu, svima eða mæði**."
+    },
     "first-period": {
       "title": "Fyrstu blæðingarnar",
       "aliases": [
@@ -515,6 +643,22 @@
       "overview": "Fyrstu blæðingarnar, stundum kallaðar tíðabyrjun, eru þegar tíðahringurinn fer af stað í fyrsta sinn. Flestar byrja um 12 ára aldur, en allt frá um 8 til 17 ára er eðlilegt. Þær koma oft um það bil tveimur árum eftir að brjóstin byrja að þroskast.\n\nYfirleitt eru merki um að þær séu í nánd: hár fer að vaxa í handarkrikum og á kynfærasvæði, og smá tær eða hvít útferð kemur mánuðina á undan. Að vita af þessu fyrir fram getur gert það að verkum að fyrstu blæðingarnar koma minna á óvart.\n\nÍ byrjun eru blæðingar oft óreglulegar: bilið á milli getur verið langt eða stutt og það getur tekið líkamann nokkra mánuði, jafnvel eitt til tvö ár, að komast í stöðugri takt. Þegar það gerist koma blæðingarnar yfirleitt á um það bil 23 til 35 daga fresti og standa í um 2 til 7 daga. Óregla í byrjun er eðlileg og ekkert til að hafa áhyggjur af.",
       "deep": null,
       "when_to_see_doctor": "- Leitaðu til heimilislæknis ef blæðingar **eru ekki byrjaðar við 15 ára aldur**, eða við **13 ára aldur ef engin önnur merki um kynþroska eru komin fram** (eins og brjóstavöxtur eða líkamshár). Þetta er bara til að athuga hvort þroskinn sé eins og búist er við; yfirleitt er allt í lagi.",
+      "red_flags": null
+    },
+    "first-time-sex": {
+      "title": "Fyrsta skiptið sem þú stundar kynlíf",
+      "aliases": [
+        "fyrsta skiptið",
+        "missa sveindóminn",
+        "meydómur",
+        "fyrsta kynlífið",
+        "meyjarhaft",
+        "tilbúin í kynlíf"
+      ],
+      "glance": "Það er enginn réttur tími eða rétt leið til að stunda kynlíf í fyrsta sinn. Það á að vera þitt val, óskað af öllum og með vörn.",
+      "overview": "Það er enginn ákveðinn aldur eða augnablik þegar þú „átt“ að stunda kynlíf í fyrsta sinn. Eina góða ástæðan er að þú viljir það og hin manneskjan líka. Það er eðlilegt að vera stressuð. Ef þér finnst þú vera þrýst, ert óviss eða undir álagi er í lagi að hægja á eða bíða. Margir bíða og það er fullkomlega heilbrigt val.\n\nSamþykki skiptir máli frá upphafi og allan tímann. Það þýðir að allir samþykkja af fúsum og frjálsum vilja, án þrýstings. Að segja já einu sinni þýðir ekki já við öllu og þú getur skipt um skoðun hvenær sem er, jafnvel eftir að byrjað er. Enginn skuldar neinum kynlíf, hvað sem hefur gerst áður eða hvert sem sambandið er. Samþykkisaldur er mismunandi eftir löndum, svo það er þess virði að þekkja lögin þar sem þú býrð.\n\nNokkur atriði er gott að vita fyrirfram. Fyrsta skiptið getur verið dálítið vandræðalegt eða óþægilegt, en það á ekki að vera mjög sársaukafullt. Sumar blæða örlítið í fyrsta sinn og margar ekki; hvort tveggja er eðlilegt, og þunna húðfellingin við op leggangnanna (meyjarhaftið) getur teygst á marga vegu, meðal annars við íþróttir eða túrtappa. Það er ekki „sönnun“ fyrir neinu. Mikill verkur, eða verkur sem kemur aftur og aftur, er þess virði að ræða við lækni.\n\nÞú getur orðið þunguð og smitast af kynsjúkdómi í fyrsta skiptið, rétt eins og í hvert annað. Smokkar hjálpa til við að verjast hvoru tveggja. Ef smokkur rennur af eða kynlíf var án varnar getur neyðargetnaðarvörn hjálpað til við að koma í veg fyrir þungun ef hún er tekin nógu fljótt, og það er góð hugmynd að fara í kynsjúkdómaskoðun.",
+      "deep": "Áður en þú ferð í fyrsta skiptið getur hjálpað að hugsa um nokkrar spurningar. Vil ég þetta, eða er ég að gera það vegna þrýstings frá maka, vinum eða því sem ég sé á netinu? Finnst mér ég geta sagt stopp? Höfum við rætt um vörn? Getnaðarvarnir og smokkar eru víða ókeypis og trúnaðarmál hjá kynheilbrigðisþjónustu, líka fyrir ungt fólk.\n\nEf eitthvað gerðist sem þú vildir ekki, eða þú ert ekki viss, er það ekki þér að kenna. Stuðningur er í boði þegar þú ert tilbúin, og þú þarft ekki að ákveða neitt strax.",
+      "when_to_see_doctor": "- Leitaðu til læknis eða kynheilbrigðisstöðvar ef kynlíf er sársaukafullt, eða ef verkurinn dregur ekki úr með tímanum, slökun og því að fara hægt.\n- Leitaðu ráða ef þú stundaðir kynlíf án varnar eða smokkur brást: neyðargetnaðarvörn virkar best því fyrr sem hún er tekin og mælt gæti verið með skoðun fyrir kynsjúkdómum.\n- Talaðu við einhvern sem þú treystir, lækninn þinn eða stuðningsþjónustu á þínu svæði ef þér fannst þú þrýst eða ef eitthvað gerðist án þíns samþykkis.",
       "red_flags": null
     },
     "folic-acid": {
@@ -625,6 +769,22 @@
       "when_to_see_doctor": "- Ef þér er sagt að þú berir keðjukokka af flokki B, nú eða á fyrri meðgöngu, **láttu ljósmóðurina eða fæðingarteymið vita**, svo hægt sé að skipuleggja sýklalyfjagjöf í fæðingu. Þetta er einfalt skref sem skiptir raunverulegu máli.",
       "red_flags": null
     },
+    "healthy-relationships": {
+      "title": "Heilbrigð sambönd",
+      "aliases": [
+        "heilbrigt samband",
+        "óheilbrigt samband",
+        "viðvörunarmerki í samböndum",
+        "afbrýðisemi",
+        "stjórnsamur maki",
+        "eitrað samband"
+      ],
+      "glance": "Í heilbrigðu sambandi finnst þér þú örugg, virt og frjáls til að vera þú sjálf. Ótti, stjórnun og einangrun eru viðvörunarmerki.",
+      "overview": "Heilbrigt samband, hvort sem það er rómantískt, kynferðislegt eða vinátta, byggir á opnum samskiptum, heiðarleika, trausti, jafnrétti og virðingu. Þú getur notið þess að vera saman og að vera í sundur. Stórar ákvarðanir eru teknar saman og báðir aðilar hafa jafnt að segja. Þið getið verið ósammála, og jafnvel rifist, án ótta og án þess að vera niðurlægð.\n\nÞað er líka eðlilegt að sambönd hafi hæðir og lægðir. Það sem skiptir máli er hvernig komið er fram við þig og hvernig þér líður: að mestu örugg, metin að verðleikum og frjáls til að segja nei, eiga eigin vini og áhugamál og vera þú sjálf.\n\nSumt hegðunarmynstur eru viðvörunarmerki. Þar á meðal maki sem er mjög afbrýðisamur eða athugar stöðugt hvar þú ert, les skilaboðin þín eða fylgist með símanum þínum; sem niðurlægir þig eða kennir þér um hegðun sína; sem reynir að einangra þig frá vinum og fjölskyldu; sem stjórnar peningum þínum, fötum eða vali; sem þrýstir á þig til kynlífs; eða sem hótar þér eða meiðir þig. Annað merki er að vera hrædd við makann, eða breyta hegðun þinni til að forðast viðbrögð hans.\n\nÞetta mynstur getur byggst upp hægt og blandast góðvild og afsökunarbeiðnum, sem gerir erfitt að sjá það innan frá. Engin tegund ofbeldis er ásættanleg, hvert sem kyn þitt, kynhneigð eða aldur er, og það er aldrei þér að kenna.",
+      "deep": "Ef þú kannast við eitthvað af þessu þarftu ekki að vera viss eða hafa „sönnun“ áður en þú leitar til annarra. Þú getur talað við vinkonu, fullorðna manneskju sem þú treystir, lækni eða hjúkrunarfræðing, eða stuðningsþjónustu á þínu svæði, á þínum hraða. Stuðningur er til fyrir fólk af öllum kynjum og kynhneigðum, og fyrir fólk sem hefur áhyggjur af eigin hegðun og vill breytast.",
+      "when_to_see_doctor": "- Talaðu við lækninn þinn eða hjúkrunarfræðing í trúnaði ef samband hefur áhrif á heilsu þína, svefn, líðan eða öryggi, eða ef þú hefur verið meidd. Þeir geta meðhöndlað áverka og tengt þig við sérhæfðan stuðning.\n- Stuðningsþjónusta eða hjálparlína á þínu svæði getur hjálpað þér að hugsa málið án nokkurs þrýstings um að ákveða neitt.",
+      "red_flags": "- Ef þú eða einhver annar er í yfirvofandi hættu skaltu hafa samband við {{emergency}}.\n- Hótanir um að meiða eða drepa þig, kyrking eða köfnun, að vera elt eða áreitt, eða ótti um börnin þín eru merki um alvarlega hættu. Leitaðu hjálpar strax og lestu meira undir „Hvar hægt er að fá hjálp“."
+    },
     "heartburn-in-pregnancy": {
       "title": "Brjóstsviði og meltingartruflanir á meðgöngu",
       "aliases": [
@@ -658,6 +818,37 @@
       "when_to_see_doctor": "Leitaðu til heimilislæknis ef:\n\n- miklar blæðingar hafa áhrif á daglegt líf þitt\n- þér blæðir mikið í margar klukkustundir eða blæðingarnar standa lengi yfir\n- þú ert líka með mikla túrverki eða verki við kynlíf, þvaglát eða hægðalosun\n- þú færð blæðingu á milli tíða eða eftir kynlíf\n- þú ert oft þreytt eða móð (þetta getur verið merki um járnskort)\n\nHeimilislæknir getur leitað að orsök og farið yfir hvað gæti hjálpað.",
       "red_flags": "- Leitaðu **tafarlaust** læknishjálpar, hafðu samband við lækni eða **vaktþjónustu utan dagvinnutíma**, eða hringdu í **{{emergency}}** / farðu á bráðamóttöku ef ástandið er alvarlegt, ef **blæðingin er svo mikil að eitt dömubindi eða fleiri verða gegnblaut á hverri klukkustund fáeinar klukkustundir í röð**, eða ef þú finnur fyrir **yfirliðstilfinningu, sundli eða mæði**. Þetta geta verið merki um að þú sért að missa of mikið blóð."
     },
+    "hpv": {
+      "title": "HPV (human papillomavirus)",
+      "aliases": [
+        "HPV",
+        "papillomaveira",
+        "kynfæravörtur",
+        "HPV-bólusetning",
+        "forvörn gegn leghálskrabbameini"
+      ],
+      "glance": "HPV er mjög algeng veira sem hverfur yfirleitt af sjálfu sér. Sumar gerðir valda vörtum eða, sjaldan, leghálskrabbameini; bólusetning og skimun verja þig.",
+      "overview": "Human papillomavirus (HPV) er mjög algengur hópur veira með yfir 100 gerðir. Hún smitast með snertingu húðar við húð á kynfærasvæðinu, þar á meðal við samfarir, endaþarms- og munnmök og með því að deila kynlífstækjum. Innsetning er ekki nauðsynleg og flestir sem stunda kynlíf kynnast HPV einhvern tímann. Hún veldur yfirleitt engum einkennum, svo fólk veit sjaldan að það er með hana, og í flestum tilfellum hreinsar líkaminn hana á um tveimur árum.\n\nSumar gerðir valda kynfæravörtum, sem eru sársaukalausir hnúðar eða vextir við kynfæri eða endaþarm. Aðrar „áhættumiklar“ gerðir geta, á mörgum árum, valdið frumubreytingum sem geta þróast í krabbamein ef þær finnast ekki. Nánast öll leghálskrabbamein stafa af HPV og hún tengist líka sumum krabbameinum í skapabörmum, leggöngum, endaþarmi, getnaðarlim, munni og hálsi. Þess vegna er sýkingin tekin alvarlega, þótt krabbamein sé sjaldgæft og þróist hægt.\n\nÞú hefur tvær sterkar varnir. HPV-bólusetningin ver gegn gerðunum sem standa að baki flestum kynfæravörtum og leghálskrabbameinum og er víða boðin ungum unglingum, með eftirfylgni fyrir sum eldri aldurshópa. Og leghálsskimun leitar að áhættumiklum HPV-gerðum og frumubreytingum svo hægt sé að meðhöndla öll vandamál snemma. Bólusettar konur þurfa samt skimun, því bóluefnið nær ekki yfir allar gerðir.",
+      "deep": "Engin blóðprufa er til fyrir HPV. Hún finnst með leghálsskimun, sem er boðin konum með legháls frá 20 ára aldri eða um miðjan tvítugsaldur, eftir því hvar þú býrð. Smokkar draga úr líkum á að smitast af HPV en þekja ekki alla húð, svo þeir veita ekki fulla vörn. Að reykja ekki hjálpar líka, því reykingar veikja getu ónæmiskerfisins til að hreinsa veiruna. Að fá að vita að þú sért með HPV er ekki merki um ótrúmennsku: veiran getur legið í dvala í líkamanum árum saman.",
+      "when_to_see_doctor": "- Þiggðu boð í leghálsskimun og spurðu lækninn ef þú ert ekki viss um hvort komið sé að þér.\n- Spurðu lækninn eða skólaheilsugæsluna um HPV-bólusetningu ef þú hefur ekki fengið hana og ert óviss um hvort þú átt rétt á henni.\n- Leitaðu til kynheilbrigðisstöðvar eða læknis ef þú tekur eftir hnúðum eða vexti við kynfæri eða endaþarm.\n- Leitaðu til læknis vegna blæðinga á milli blæðinga, eftir kynlíf eða eftir tíðahvörf, eða óvenjulegrar útferðar.",
+      "red_flags": null
+    },
+    "iron-deficiency-anaemia": {
+      "title": "Blóðleysi vegna járnskorts",
+      "aliases": [
+        "blóðleysi vegna járnskorts",
+        "járnskortur",
+        "blóðleysi",
+        "lágt járn",
+        "þreyta",
+        "lágur blóðrauði"
+      ],
+      "glance": "Blóðleysi vegna járnskorts þýðir að ekki er nóg járn í blóðinu til að flytja súrefni vel. Miklar blæðingar og meðganga eru algengar orsakir.",
+      "overview": "Líkaminn notar járn til að búa til blóðrauða, þann hluta rauðu blóðkornanna sem flytur súrefni um líkamann. Ef þú færð ekki nóg járn getur þú orðið blóðlaus (fá rauð blóðkorn). Þetta er algengasta tegund blóðleysis.\n\nAlgengustu einkennin eru þreyta, orkuleysi, mæði, þungur eða óreglulegur hjartsláttur, höfuðverkur og föl húð. Sjaldnar getur komið fram sár tunga, hárlos, stökkar eða skeiðlaga neglur, eða löngun í að borða hluti sem eru ekki matur, svo sem klaka eða mold. Einkennin læðast oft hægt að, svo auðvelt er að skrifa þau á annasamt líf.\n\nTvær algengustu orsakirnar hjá konum eru miklar blæðingar og meðganga, þegar líkaminn þarf meira járn. Blæðing einhvers staðar í meltingarvegi getur líka valdið þessu, til dæmis vegna sumra verkjalyfja eða magasára, og þess vegna borgar sig að finna orsökina frekar en að giska.",
+      "deep": "Læknirinn spyr yfirleitt um blæðingar, mataræði og heilsusögu og lætur taka blóðprufu sem kallast heildarblóðtalning og mælir rauðu blóðkornin. Ef orsökin er óljós getur hann leitað að földu blóði í hægðasýni eða vísað þér til sérfræðings. Ef miklar blæðingar liggja að baki getur hjálpað að meðhöndla þær, svo nefndu hversu miklar þínar eru.\n\nÓmeðhöndlað getur blóðleysi lagt álag á hjartað og á meðgöngu getur það aukið áhættu í kringum fæðinguna, svo það er þess virði að láta skoða þetta.",
+      "when_to_see_doctor": "Pantaðu tíma hjá heimilislækni eða lækni, þetta er ekki neyðartilvik, ef þú ert oft þreytt, móð eða föl, einkum ef blæðingar eru miklar eða þú ert þunguð eða ætlar að verða það. Ekki byrja á járnbætiefnum upp á eigin spýtur áður en þú ferð í rannsókn, því læknir getur athugað hvað raunverulega liggur að baki einkennunum.",
+      "red_flags": "- Leitaðu tafarlaust læknishjálpar, hjá vaktlækni eða á bráðamóttöku, ef þú færð **brjóstverk, yfirlið eða mikla mæði**. Hringdu í **{{emergency}}** ef ástandið er alvarlegt."
+    },
     "lh": {
       "title": "Gulbúsörvandi hormón (LH)",
       "aliases": [
@@ -689,6 +880,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lochia": {
+      "title": "Blæðing eftir fæðingu (barnsfararútferð)",
+      "aliases": [
+        "barnsfararútferð",
+        "blæðing eftir fæðingu",
+        "útferð eftir fæðingu",
+        "blæðing eftir barnsburð",
+        "sængurlegublæðing"
+      ],
+      "glance": "Barnsfararútferð er blæðingin og útferðin eftir fæðingu. Hún léttist smám saman á nokkrum vikum, en mikil blæðing, hiti eða vond lykt þarf að láta skoða.",
+      "overview": "Eftir að þú fæðir hreinsar líkaminn legslímhúðina og svæðið þar sem fylgjan var fest. Þetta kemur út sem blæðing og útferð úr leggöngum, kölluð **barnsfararútferð** (lochia). Hún verður bæði eftir fæðingu um leggöng og eftir keisaraskurð.\n\nÍ fyrstu er hún yfirleitt mikil og skærrauð og þú gætir losað litla blóðköggla. Næstu daga og vikur léttist hún yfirleitt og breytir um lit, fer úr bleikum eða brúnum í rjómalitaða eða gulleita útferð. Hún hættir yfirleitt innan um sex til átta vikna, þó hún geti varað örlítið lengur. Hún kemur oft og fer frekar en að dofna í beinni línu.\n\nÞú gætir tekið eftir meiri blæðingu þegar þú hefur verið virkari, eða þegar þú gefur brjóst, því gjöfin lætur legið dragast saman. Þessi samdráttur getur líka fundist eins og túrverkir, stundum kallað eftirhríðir. Dömubindi eru almennt notuð á þessum tíma.",
+      "deep": null,
+      "when_to_see_doctor": "Hafðu samband við ljósmóður, hjúkrunarfræðing í ungbarnavernd eða heimilislækni ef þú ert með blæðingu og eitthvað af þessu:\n\n- hita yfir 38°C\n- barnsfararútferð með óvenjulega eða vonda lykt\n- kviðverk sem eru að versna\n- blæðing sem eykst eða dregur ekki úr\n- blóðköggla, sérstaklega stóra\n- vaxandi verk milli legganga og endaþarms\n\nÞetta geta verið merki um sýkingu eða að legið sé ekki að gróa eins og það á að gera, og yfirleitt er hægt að meðhöndla það ef það finnst snemma. Ef blæðingin kemur aftur mikil eftir að hún var nánast hætt er líka rétt að hringja.",
+      "red_flags": "- Blæðing sem verður skyndilega mjög mikil, eða þér finnst þú vera að líða út af, ert með svima eða hjartslátturinn er ákafur: hringdu í {{emergency}} eða farðu strax á bráðamóttöku. Þetta gæti verið mikil blæðing eftir fæðingu og krefst bráðrar umönnunar."
+    },
     "luteal-phase": {
       "title": "Gulbúsfasi",
       "aliases": [
@@ -702,6 +908,21 @@
       "deep": "Gulbúsfasinn er yfirleitt aðeins stöðugri að lengd en fyrri hluti tíðahringsins og stendur oft í um það bil tvær vikur, þótt eðlilegur munur sé milli kvenna. Þar sem lok hans tengjast lækkun prógesteróns eru blæðingarnar í raun sýnilega merkið um að hormónamagnið hafi lækkað. Að fylgjast með líðan þinni yfir gulbúsfasann getur hjálpað þér að greina á milli þess sem er kunnuglegt mynstur hjá þér og þess sem er nýtt eða vert að ræða við heilbrigðisstarfsmann.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mastitis": {
+      "title": "Brjóstabólga",
+      "aliases": [
+        "brjóstabólga",
+        "brjóstasýking",
+        "heitt og sárt brjóst",
+        "stífluð mjólkurrás",
+        "sýking við brjóstagjöf"
+      ],
+      "glance": "Brjóstabólga er bólgið, heitt og sárt brjóst, oftast við brjóstagjöf. Mörg tilfelli lagast með gjöfum og hvíld, en sum þurfa sýklalyf.",
+      "overview": "Brjóstabólga þýðir bólga í brjósti, og stundum sýking. Hún er algengust hjá konum með barn á brjósti, oft þegar mjólk safnast upp í hluta brjóstsins, til dæmis vegna stíflaðrar mjólkurrásar eða barns sem tæmir brjóstið ekki vel. Hún getur líka komið þegar þú ert ekki með barn á brjósti.\n\nHún hrjáir yfirleitt annað brjóstið og getur komið fljótt. Þú gætir tekið eftir heitu, auðmeiddu, bólgnu svæði, fleyglaga hörðum bletti, sviðaverk eða roða (sem getur verið erfiðara að sjá á dekkri húð). Sumar finna fyrir flensueinkennum, með verkjum, hrolli, hita og þreytu.\n\nMildar aðferðir sem oft er mælt með eru að halda áfram að gefa eða mjólka svo brjóstið tæmist, athuga stöðu barnsins og grip, hvíla sig, nota þægilegan brjóstahaldara og setja kaldan bakstur á milli gjafa. Að hætta brjóstagjöf skyndilega getur gert þetta verra. Fast nudd eða að þrýsta fast á brjóstið hjálpar ekki. Lyfjafræðingur eða læknir getur ráðlagt verkjalyf sem henta þér á meðan þú ert með barn á brjósti.",
+      "deep": "Ef brjóstabólga lagast ekki, eða er ekki meðhöndluð, getur hún stundum leitt til ígerðar í brjósti, safns af greftri sem gæti þurft að tæma. Yfirleitt má halda brjóstagjöf áfram meðan á meðferð stendur. Þegar þörf er á sýklalyfjum getur læknir valið lyf sem henta með barn á brjósti.\n\nEf brjóstabólga kemur aftur og aftur getur það tengst því hvernig barnið er staðsett eða tekur brjóstið. Ljósmóðir, hjúkrunarfræðingur í ungbarnavernd eða brjóstagjafarráðgjafi getur fylgst með gjöf og hjálpað.",
+      "when_to_see_doctor": "- Leitaðu til heimilislæknis eða læknis ef einkennin hafa ekki lagast eftir 12 til 24 klukkustundir af eigin umönnun, eða ef þér versnar hvenær sem er.\n- Leitaðu til þeirra ef einkennin lagast ekki um 48 klukkustundum eftir að sýklalyf voru hafin.\n- Leitaðu til þeirra ef þú ert með einkenni brjóstabólgu og ert ekki með barn á brjósti.\n- Biddu ljósmóður, hjúkrunarfræðing í ungbarnavernd eða brjóstagjafarráðgjafa um hjálp ef hún kemur aftur og aftur.",
+      "red_flags": "- Ef þér líður alvarlega illa skaltu leita bráðrar hjálpar hjá vaktlækni eða á bráðamóttöku. Ef þú ert mjög máttfarin eða átt erfitt með andardrátt skaltu hringja í {{emergency}}."
     },
     "menopause": {
       "title": "Tíðahvörf",
@@ -764,6 +985,23 @@
       "when_to_see_doctor": "- Hafðu samband við heimilislækni, ljósmóður eða móttöku fyrir snemmþungun (eða vaktlækni utan dagvinnutíma) ef þú færð **blæðingu eða blettablæðingu úr leggöngum á meðgöngu**, jafnvel þótt hún sé lítil og þú sért með lítinn eða engan verk, svo hægt sé að skoða það.\n- Spurðu hvar næsta **móttaka fyrir snemmþungun** er, en hún er einmitt ætluð fyrir þetta.",
       "red_flags": "- Hringdu í **{{emergency}} eða farðu á bráðamóttöku** ef þú ert barnshafandi og færð **mikla kviðverki, verk í axlarbroddi, mikla blæðingu eða ef þú finnur fyrir yfirliðstilfinningu eða líður mjög illa**. Þetta geta verið merki um alvarlegt vandamál, eins og utanlegsþungun, sem krefst bráðrar meðferðar."
     },
+    "missed-periods": {
+      "title": "Seinkaðar eða fallnar blæðingar",
+      "aliases": [
+        "blæðingar féllu úr",
+        "seinkaðar blæðingar",
+        "blæðingar seinka",
+        "engar blæðingar",
+        "blæðingar hafa hætt",
+        "tíðateppa",
+        "tíðaleysi"
+      ],
+      "glance": "Seinkaðar eða fallnar blæðingar hafa margar mögulegar orsakir, allt frá þungun og streitu til hormóna. Oft er þetta meinlaust en þess virði að athuga ef það gerist ítrekað.",
+      "overview": "Tíðahringir ganga ekki eins og klukka. Blæðingar geta komið nokkrum dögum of snemma eða of seint og það er eðlilegt. Fallnar blæðingar eru þær sem koma ekki þegar þú bjóst við þeim og það eru til margar ástæður.\n\nAlgengasta ástæðan er þungun, svo þungunarpróf er skynsamlegt fyrsta skref ef þú hefur stundað kynlíf. Aðrar algengar ástæður eru streita, mikið þyngdartap eða þyngdaraukning, mjög ákafar æfingar og brjóstagjöf. Hormónagetnaðarvarnir eins og pillan, sprautan eða hormónalykkja geta líka gert blæðingar léttari, óreglulegar eða stöðvað þær alveg.\n\nHormónatengd ástönd eins og PCOS (fjölblöðrueggjastokkaheilkenni) geta valdið því að blæðingar eru sjaldgæfar eða vantar. Um miðjan fimmtugsaldur og eftir það geta blæðingar orðið óreglulegar þegar þú ferð inn í aðdraganda tíðahvarfa, árin fyrir tíðahvörf.",
+      "deep": null,
+      "when_to_see_doctor": "Talaðu við heimilislækni eða lækni ef:\n\n- þrennar blæðingar í röð hafa fallið úr\n- þú hefur ekki fengið fyrstu blæðingarnar um 15 ára aldur\n- blæðingar hafa fallið úr og þungunarprófið er neikvætt\n- blæðingarnar hafa orðið óreglulegar og ekki er ljóst af hverju\n- þú tekur líka eftir þreytu, þyngdarbreytingum, auknum hárvexti í andliti eða breytingum á húð\n\nLæknir getur leitað orsaka og rætt möguleikana við þig. Fallnar blæðingar eru algengar og oft auðvelt að útskýra, svo þú þarft ekki að hafa áhyggjur af því að spyrja.",
+      "red_flags": "- Ef þú gætir verið þunguð og ert með **mikinn verk öðrum megin í kvið, verk í öxl eða mikla blæðingu**, leitaðu bráðrar hjálpar á bráðamóttöku eða hringdu í **{{emergency}}**. Þetta geta verið merki um þungun utan legs."
+    },
     "morning-sickness": {
       "title": "Morgunógleði",
       "aliases": [
@@ -780,6 +1018,21 @@
       "deep": null,
       "when_to_see_doctor": "Hafðu samband við ljósmóðurina þína, heimilislækni eða vaktlækni utan dagvinnutíma ef þú:\n\n- kastar upp öllum mat og drykk og getur ekki haldið neinu niðri í 24 klukkustundir\n- ert með mjög dökkt þvag eða hefur ekki pissað í meira en 8 klukkustundir\n- finnur fyrir miklum slappleika, sundli eða yfirliðstilfinningu þegar þú stendur upp\n- ert með kviðverki, hita eða kastar upp blóði\n- ert að léttast",
       "red_flags": "- Ef þú getur ekki haldið vökva niðri, heldur kastar honum upp aftur, og þvagið er mjög dökkt eða ekkert, getur það þýtt að þú sért að fá vökvaskort (alvarleg meðgönguógleði). **Hafðu samband við ljósmóðurina þína, heimilislækni eða vaktlækni utan dagvinnutíma samdægurs**, því þú gætir þurft meðferð til að koma í veg fyrir að ástandið versni."
+    },
+    "ovarian-cysts": {
+      "title": "Eggjastokkablöðrur",
+      "aliases": [
+        "eggjastokkablaðra",
+        "eggjastokkablöðrur",
+        "blaðra á eggjastokk",
+        "eggbúsblaðra",
+        "blaðra í eggjastokki"
+      ],
+      "glance": "Eggjastokkablöðrur eru vökvafylltir belgir á eða í eggjastokk. Flestar eru meinlausar og hverfa af sjálfu sér, en skyndilegur mikill verkur krefst tafarlausrar hjálpar.",
+      "overview": "Eggjastokkablaðra er vökvafylltur belgur sem myndast á eða inni í eggjastokki. Þær eru mjög algengar og flestar konur með blöðru vita aldrei af henni.\n\nAlgengasta tegundin er starfræn blaðra. Hún myndast sem eðlilegur hluti tíðahringsins, til dæmis þegar litli belgurinn sem geymir eggið opnast ekki eins og til stóð. Þær eru yfirleitt meinlausar og skammvinnar og hverfa oft innan fárra mánaða. Sjaldgæfari blöðrur myndast af öðrum ástæðum, til dæmis vegna legslímuflakks. Örfáar eru krabbamein, og það er líklegra eftir tíðahvörf.\n\nÞegar blöðrur valda einkennum geta þau verið sljór verkur eða þrýstingur neðarlega í kviðnum öðrum megin, uppþemba eða að verða fljótt södd, verkur við kynlíf, tíðari þvaglát eða breytingar á blæðingum. Blaðra hefur yfirleitt ekki áhrif á frjósemi.",
+      "deep": "Blöðrur finnast oft fyrir tilviljun, í skoðun vegna einhvers annars. Ef læknir grunar blöðru er ómskoðun venjuleg leið til að skoða stærð hennar og útlit.\n\nHvað gerist næst fer eftir blöðrunni, einkennum þínum og því hvort þú ert komin yfir tíðahvörf. Oft er áætlunin einfaldlega að bíða og endurtaka ómskoðun eftir nokkra mánuði, því margar blöðrur minnka af sjálfu sér. Eftir tíðahvörf getur læknir lagt til myndgreiningu og blóðprufur yfir lengri tíma. Skurðaðgerð getur verið nauðsynleg ef blaðra er stór, veldur einkennum eða lítur óvenjulega út, og skurðlæknar reyna að vernda frjósemi eins og hægt er.\n\nÞað sem helst ber að vara sig á er verkur sem kemur skyndilega. Blaðra getur sprungið, sem veldur skyndilegum, stingandi verk og stundum blæðingu inni í líkamanum. Blaðra getur líka verið nógu þung til að snúa upp á eggjastokkinn, sem sker á blóðflæði hans og veldur miklum verk, oft með ógleði eða uppköstum. Hvort tveggja krefst skjótrar læknishjálpar.",
+      "when_to_see_doctor": "Það er þess virði að leita til heimilislæknis eða læknis ef:\n\n- þú ert með viðvarandi verk í grindarholi eða neðarlega í kviðnum, uppþembu eða seddutilfinningu\n- blæðingarnar breytast á hátt sem er nýr fyrir þig\n- verkur við kynlíf eða á klósettinu er nýr\n- þér hefur verið sagt að þú sért með blöðru og einkennin versna\n\nBiddu um tíma strax eða hafðu samband við vaktlækni ef þú færð **skyndilegan, mikinn verk í grindarholi**, eða kviðverk með ógleði eða uppköstum.",
+      "red_flags": "- Leitaðu **tafarlaust** læknishjálpar – hringdu í **{{emergency}}** eða farðu á bráðamóttöku – ef þú færð **skyndilegan, mikinn verk í kvið eða grindarholi**, **verk með hita eða uppköstum**, eða finnur fyrir **yfirliðstilfinningu, svima, slappleika eða andar hratt**. Þetta geta verið merki um blöðru sem hefur sprungið eða snúist."
     },
     "ovulation": {
       "title": "Egglos",
@@ -845,6 +1098,23 @@
       "when_to_see_doctor": "Það er þess virði að leita til heimilislæknis ef þú tekur eftir einhverju sem passar við lýsinguna hér að ofan, sérstaklega ef það hefur áhrif á líðan þína frá degi til dags:\n\n- blæðingar sem eru óreglulegar, mjög strjálar eða hafa hætt\n- greinilega meiri hárvöxtur í andliti eða á líkama, þrálátar bólur eða hárþynning á höfði\n- erfiðleikar við að verða þunguð eftir að hafa reynt í nokkurn tíma\n- þyngdaraukning sem erfitt er að losna við, ásamt öðrum einkennum\n\nHeimilislæknir getur kannað hvað er á seyði, staðfest hvort um PCOS eða eitthvað annað er að ræða og farið yfir áætlun sem hentar þér. PCOS tengist líka depurð og kvíða; ef þér líður illa skaltu líka segja heimilislækninum frá því, það er hluti af myndinni og stuðningur er í boði.",
       "red_flags": null
     },
+    "pelvic-floor": {
+      "title": "Grindarbotninn",
+      "aliases": [
+        "grindarbotnsvöðvar",
+        "grindarbotnsæfingar",
+        "Kegel-æfingar",
+        "þvagleki",
+        "álagsþvagleki",
+        "leki þegar ég hósta",
+        "veikur grindarbotn"
+      ],
+      "glance": "Grindarbotninn er vöðvaslaufa sem styður við þvagblöðru, ristil og leg. Æfingar geta styrkt hann og leki er algengur og hægt að meðhöndla.",
+      "overview": "**Grindarbotninn** er hópur vöðva sem liggur eins og hengirúm frá lífbeininu að framan að neðri hluta hryggjarins að aftan. Hann styður við þvagblöðru, leg og ristil og hjálpar þér að stjórna því hvenær þú pissar, hefur hægðir og losar vind. Hann gegnir líka hlutverki í kynlífi.\n\nEins og aðrir vöðvar getur grindarbotninn veikst. Meðganga, fæðing um leggöng, aukaþyngd, langvinnur hósti, hægðatregða og rembingur og hækkandi aldur geta allt lagt álag á hann. Algengt merki er að missa smávegis þvag þegar þú hóstar, hnerrar, hlærð eða hreyfir þig, sem kallast **álagsþvagleki**. Annað er skyndileg sterk þvaglátsþörf sem erfitt er að halda aftur af. Hvorugt er eitthvað sem þú þarft bara að sætta þig við.\n\nGrindarbotnsæfingar eru víða ráðlagðar fyrir allar konur, ekki aðeins eftir fæðingu. Til að finna vöðvana skaltu ímynda þér að þú reynir að halda aftur af vindi eða stöðva þvagbununa og finna mjúkan herping og lyftingu inni í þér. Prófaðu stutta, hraða herpinga og hægari, lengri haldanir, slakaðu alveg á milli, haltu áfram að anda eðlilega og auktu smám saman. Yfirleitt þarf að gera þær reglulega í nokkra mánuði áður en þú tekur eftir breytingu.",
+      "deep": "**Annað sem hjálpar.** Að velja hreyfingu með minna álagi eins og pilates, herpa grindarbotninn áður en þú lyftir einhverju þungu, meðhöndla hægðatregðu snemma frekar en að rembast, drekka jafnt og þétt og draga úr koffíni og áfengi getur allt dregið úr leka. Að reykja ekki hjálpar líka, því viðvarandi hósti reynir á vöðvana.\n\n**Sjúkraþjálfarar í grindarbotnsheilsu.** Ef þú finnur ekki vöðvana vinna, ert ekki viss um að þú gerir æfingarnar rétt eða batnar ekki, getur sjúkraþjálfari sem sérhæfir sig í grindarbotni metið þig og sniðið æfingaáætlun. Heimilislæknirinn getur vísað þér.\n\n**Eftir fæðingu.** Mildar grindarbotns- og djúpar kviðæfingar má byrja snemma í bataferlinu og þú getur beðið um hjálp í eftirskoðuninni. Leki eftir fæðingu er algengur, en það er þess virði að láta athuga hann ef hann heldur áfram.",
+      "when_to_see_doctor": "- Leitaðu til heimilislæknis ef þú missir þvag, hvaða tegund sem er. Læknir getur fundið orsökina og lagt til úrræði, þar á meðal sjúkraþjálfun.\n- Leitaðu til heimilislæknis ef þú átt erfitt með að stjórna hægðum, finnur fyrir þyngslum eða bungu í leggöngum eða verk við kynlíf.\n- Biddu um hjálp ef leki lagast ekki eftir nokkra mánuði af reglulegum æfingum.\n- Ef þú tekur eftir blóði í þvagi, sviða við þvaglát eða getur ekki tæmt blöðruna skaltu leita fljótt til læknis.",
+      "red_flags": "- Ef þú getur skyndilega ekki pissað, eða ert með mikinn verk í mjóbaki eða kvið ásamt hita, hafðu samband við vaktlækni eða farðu á bráðamóttöku."
+    },
     "perimenopause": {
       "title": "Breytingaskeið (aðdragandi tíðahvarfa)",
       "aliases": [
@@ -893,6 +1163,38 @@
       "deep": null,
       "when_to_see_doctor": "- Ef þú ert með **langvinnan sjúkdóm** eða tekur **lyf að staðaldri** skaltu hitta heimilislækninn áður en þú byrjar að reyna; sumir sjúkdómar og lyf krefjast skipulagningar. **Ekki hætta á neinu ávísuðu lyfi** án þess að ræða fyrst við lækninn þinn.\n- Heimilislæknir getur líka ráðlagt þér um fólínsýru (þar á meðal hvort þú þurfir stærri skammt) og um að ná heilbrigðri þyngd fyrir meðgöngu.",
       "red_flags": null
+    },
+    "pleasure-and-orgasm": {
+      "title": "Unaður og fullnæging",
+      "aliases": [
+        "fullnæging",
+        "snípur",
+        "ytri kynfæri",
+        "hápunktur",
+        "næ ekki fullnægingu",
+        "kynferðislegur unaður",
+        "örvun"
+      ],
+      "glance": "Unaður er eðlilegur hluti af kynheilbrigði. Líkamar eru ólíkir, fullnæging kemur ekki hjá öllum í hvert sinn og það er algengt.",
+      "overview": "Kynheilbrigði snýst um meira en að forðast sjúkdóma eða þungun. Alþjóðaheilbrigðismálastofnunin lýsir því sem að í því felist möguleikinn á ánægjulegri og öruggri reynslu, án þrýstings, mismununar og ofbeldis. Unaður er eðlilegur, heilbrigður hluti af lífinu, og það er þitt að ákveða hversu mikið þú vilt hann og á hvaða hátt.\n\nÖrlítil líffærafræði hjálpar. **Ytri kynfæri** (vulva) eru ytri hluti kynfæranna: ytri og innri skapabarmar, snípurinn og op þvagrásar (þar sem þvagið kemur út) og leggangna. **Leggöngin** eru innri gangurinn sem liggur að leghálsinum. **Snípurinn** er mjög næmur og fullur af taugaendum og tilgangur hans er unaður. Aðeins lítill hluti, lítil bunga nálægt efri hluta ytri kynfæranna undir verndandi húðhettu, sést utan frá; restin liggur inni í líkamanum og getur verið um 10 cm löng. Ytri kynfæri eru af mörgum lögunum, stærðum og litum, og allt er það eðlilegt.\n\nFullnæging er hápunktur unaðar og losun uppsafnaðrar spennu. Mörgum finnst snerting utan leggangna, í kringum snípinn, hjálpa sér mest, og að fullnæging náist ekki alltaf með innsetningu einni saman. Það er mjög algengt að fullnæging taki tíma, að hún ráðist af því hversu afslöppuð eða örugg þú ert, eða að hún komi stundum alls ekki. Streita, þreyta, depurð, sum lyf og áhyggjur af frammistöðu geta allt staðið í vegi.",
+      "deep": "Að læra hvað þér finnst gott, ein eða með maka, er eðlileg leið til að kynnast líkama sínum. Að segja maka hvað þér líkar, með orðum eða með því að leiðbeina honum, hjálpar miklu meira en að vona að hann giski. Enginn ætti að finna fyrir þrýstingi til að fá fullnægingu og kynlíf getur verið gott án hennar.",
+      "when_to_see_doctor": "- Leitaðu til heimilislæknis eða læknis ef erfiðleikar með örvun eða fullnægingu trufla þig, eða hafa breyst skyndilega. Þeir geta athugað hvort læknisfræðilegar orsakir séu til staðar, þar á meðal lyf, og geta lagt til samtalsmeðferð hjá sérfræðingi í kynlífsvanda.\n- Leitaðu ráða vegna verkjar, blæðingar, eymsla, útbrota eða óvenjulegrar útferðar á ytri kynfærum.",
+      "red_flags": null
+    },
+    "pmdd": {
+      "title": "PMDD (alvarleg fyrirtíðaröskun)",
+      "aliases": [
+        "pmdd",
+        "alvarleg fyrirtíðaröskun",
+        "mikil fyrirtíðaspenna",
+        "alvarleg fyrirtíðaspenna",
+        "fyrirtíðaþunglyndi"
+      ],
+      "glance": "PMDD er mun sterkara form fyrirtíðaspennu, með miklum geðrænum einkennum dagana fyrir blæðingar. Þetta er raunverulegt og hjálp er í boði.",
+      "overview": "PMDD stendur fyrir premenstrual dysphoric disorder, alvarlega fyrirtíðaröskun. Þetta er alvarlegt form fyrirtíðaspennu (PMS). Einkennin eru svipuð og við fyrirtíðaspennu en miklu sterkari og geta haft alvarleg áhrif á vinnu, nám og sambönd. Aðeins lítill hluti kvenna sem hafa blæðingar fær þetta.\n\nTilfinningahliðin er oft áberandi: mikill kvíði, reiði eða pirringur, mikil depurð eða jafnvel hugsanir um að vilja ekki vera til. Líkamleg einkenni á borð við höfuðverk, lið- eða vöðvaverki, svefnvandamál og ofát geta líka komið. Lykilvísbendingin er tímasetningin. Einkennin magnast dagana fyrir blæðingar og lagast þegar þær byrja.\n\nOrsökin er ekki fyllilega ljós. Hún virðist tengjast því hversu næmt líkami þinn og heili bregðast við eðlilegum hormónabreytingum tíðahringsins, og stundum erfðum. Þetta er ekki veikleiki og ekki eitthvað sem þú ert að ímynda þér.",
+      "deep": "Þar sem tímasetningin skiptir svo miklu máli er einkennaskráning gagnlegasta verkfærið. Ef þú skráir líðan og önnur einkenni á hverjum degi í að minnsta kosti tvo tíðahringi sést hvort þau fylgja hringnum þínum. Mörgum finnst smáforrit eða dagatal henta vel. Þú getur tekið skráninguna með þér í tímann.\n\nLæknir vill líka ganga úr skugga um að einkennin séu ekki annað ástand, svo sem þunglyndi eða kvíði, sem versnar einfaldlega fyrir blæðingar. Þess vegna hjálpar skýr skráning enn frekar.\n\nMeðal þess sem læknir getur rætt eru hversdagslegar ráðstafanir eins og regluleg hreyfing, hollar máltíðir, góður svefn og leiðir til að draga úr streitu. Ef það dugar ekki geta möguleikar verið ákveðnar hormónagetnaðarvarnir, samtalsmeðferð eins og hugræn atferlismeðferð (HAM), eða þunglyndislyf. Í langvinnari tilfellum getur læknir vísað þér til sérfræðings. Sönnunargögn fyrir bætiefnum og óhefðbundnum meðferðum eru takmörkuð, svo ráðfærðu þig við lækni eða lyfjafræðing áður en þú byrjar á slíku, sérstaklega ef þú tekur önnur lyf.",
+      "when_to_see_doctor": "Það er þess virði að leita til heimilislæknis eða læknis ef:\n\n- einkennin fyrir blæðingar, einkum depurð, kvíði eða reiði, eru nógu sterk til að trufla daglegt líf\n- hversdagslegar breytingar hafa ekki hjálpað\n- þú tekur eftir því að mynstrið kemur aftur í hverjum tíðahring\n\nTaktu einkennaskráninguna með þér ef þú átt hana. Þú átt skilið að á þig sé hlustað.",
+      "red_flags": "- Ef þú ert með PMDD-einkenni og **hugsar um að svipta þig lífi, eða finnst þú ekki geta haldið þér öruggri**, leitaðu hjálpar strax: **hringdu í {{emergency}} eða farðu á bráðamóttöku.** Ekki keyra sjálf. Biddu einhvern að fara með þig, eða biddu um sjúkrabíl. Taktu lyfin þín með ef þú getur."
     },
     "postnatal-depression": {
       "title": "Fæðingarþunglyndi",
@@ -975,6 +1277,21 @@
       "when_to_see_doctor": "- Hringdu í **ljósmóðurina þína eða fæðingardeildina** hvenær sem er ef þú ert komin **skemur en 37 vikur** og ert óviss eða hefur áhyggjur; það er alltaf í lagi að hringja og athuga.",
       "red_flags": "Hafðu **strax samband við ljósmóðurina þína eða fæðingardeildina**, dag eða nótt, ef þú finnur fyrir einhverju af eftirfarandi **fyrir 37. viku**:\n\n- reglulegum **samdráttum eða herpingi**, eða verkjum sem líkjast túrverkjum\n- **gusu eða seytli af vökva** úr leggöngunum (legvatnið að fara)\n- **bakverk** sem er ekki venjulegur fyrir þig, eða þrýstingstilfinningu neðarlega í grindinni"
     },
+    "premature-ovarian-insufficiency": {
+      "title": "Ótímabær eggjastokkabilun",
+      "aliases": [
+        "ótímabær eggjastokkabilun",
+        "POI",
+        "snemmbúin tíðahvörf",
+        "ótímabær tíðahvörf",
+        "eggjastokkabilun fyrir fertugt"
+      ],
+      "glance": "Ótímabær eggjastokkabilun (POI) þýðir að eggjastokkarnir hætta að starfa eðlilega fyrir 40 ára aldur. Greining verndar bein og hjarta.",
+      "overview": "Ótímabær eggjastokkabilun, eða POI, er þegar eggjastokkarnir hætta að starfa eins og vera ber fyrir 40 ára aldur. Eggjastokkarnir framleiða minna estrógen og egglos verður óreglulegt eða hættir. Blæðingar geta orðið óreglulegar eða hætt. Þetta er líka kallað ótímabær tíðahvörf, þótt eggjastokkarnir geti stundum enn starfað öðru hverju við POI.\n\nEinkenni geta verið vantar blæðingar eða óreglulegar blæðingar, hitakóf, nætursviti, þurrkur í leggöngum, svefnvandamál, depurð eða kvíði, minni kynhvöt og erfiðleikar með minni eða einbeitingu. Þetta eru sömu breytingar og verða við tíðahvörf, bara miklu fyrr en búist er við.\n\nStundum er orsökin augljós, svo sem krabbameinsmeðferð, aðgerð á eggjastokkum eða fjölskyldusaga. Sumir sjálfsofnæmissjúkdómar, þar sem varnarkerfi líkamans ræðst á eggjastokkana, geta tengst þessu. Oft finnst engin orsök. Þetta stafar ekki af neinu sem þú gerðir.",
+      "deep": "Af hverju skiptir greining máli? Estrógen hjálpar til við að halda beinum sterkum og styður hjartað. Mörg ár án þess auka hættu á beinþynningu og hjartasjúkdómum. Læknir getur rætt við þig að bæta upp hormónin sem vantar, til dæmis með hormónameðferð eða ákveðnum gerðum getnaðarvarna, og það er yfirleitt talið mikilvægt þegar tíðahvörf koma svo snemma, nema læknisfræðileg ástæða mæli gegn því. Að vera virk og borða kalkríka fæðu hjálpar líka beinunum.\n\nGreining hefst yfirleitt á samtali um blæðingar og einkenni, síðan blóðprufum sem eru oft endurteknar. Þær mæla meðal annars hormón eins og FSH, sem er yfirleitt hátt þegar eggjastokkarnir eru að hægja á sér. Læknir getur líka leitað að öðrum mögulegum orsökum, þar á meðal vandamálum í skjaldkirtli.\n\nFrjósemi er stór hluti af þessu. Það getur verið erfiðara að verða þunguð og fyrir marga er það uppspretta raunverulegrar sorgar. Fáar konur með POI verða þó þungaðar, svo ræddu við lækni um getnaðarvarnir ef þú vilt ekki verða þunguð. Ef þú vonast til að eignast börn getur frjósemissérfræðingur rætt möguleika, sem geta falið í sér gjafaegg. Ráðgjöf og stuðningshópar geta hjálpað þér í gegnum tilfinningahliðina.",
+      "when_to_see_doctor": "Það er þess virði að leita til heimilislæknis eða læknis ef:\n\n- blæðingarnar verða óreglulegar eða hætta og þú ert yngri en 45 ára (og sérstaklega yngri en 40)\n- þú ert með einkenni tíðahvarfa, svo sem hitakóf eða nætursvita, á ungum aldri\n- þú hefur verið að reyna að verða þunguð um tíma og ert með óreglulegar blæðingar eða engar\n- þú hefur farið í krabbameinsmeðferð eða aðgerð á eggjastokkum og tekur eftir þessum breytingum\n\nÞungunarpróf er oft skynsamlegt fyrsta skref ef blæðingar hætta, og læknir getur séð um aðrar rannsóknir.",
+      "red_flags": "- Leitaðu tafarlaust læknishjálpar – hringdu í **{{emergency}}** eða farðu á bráðamóttöku – ef þú færð einhvern tímann **hugsanir um að skaða sjálfa þig eða finnst þú ekki geta haldið þér öruggri**. Tilfinningalegt álag þessarar greiningar er raunverulegt og stuðningur er í boði."
+    },
     "premenstrual-syndrome": {
       "title": "Fyrirtíðaspenna (PMS)",
       "aliases": [
@@ -1039,6 +1356,22 @@
       "when_to_see_doctor": "- Þú getur talað við einhvern í trúnaði hvenær sem þú ert tilbúin: heimilislækni eða hjúkrunarfræðing, miðstöð fyrir þolendur ofbeldis eða hjálparsíma (á Ítalíu **1522**, gjaldfrjálst og hvenær sem er). Þú þarft ekki að hafa sannanir, áætlun eða ákvörðun fyrst; þau eru til staðar til að hlusta og hjálpa þér að skilja hvaða möguleika þú hefur.\n- Heilbrigðisstarfsmaður getur líka meðhöndlað áverka og komið þér í samband við sérhæfðan stuðning í kyrrþey.",
       "red_flags": "- Ef þú ert í **bráðri hættu** skaltu hafa samband við neyðarþjónustu strax: **112** í ESB (þar á meðal á Ítalíu), **999** í Bretlandi, **911** í Bandaríkjunum og Kanada.\n- Á Ítalíu er **1522**, gjaldfrjáls landsbundinn hjálparsími gegn ofbeldi og eltihrellingum, opinn 24 tíma á sólarhring, nafnlaust, í síma eða á netspjalli, á nokkrum tungumálum."
     },
+    "recovery-after-birth": {
+      "title": "Bati eftir fæðingu",
+      "aliases": [
+        "bati eftir fæðingu",
+        "sængurlega",
+        "eftir barnsburð",
+        "sex vikna skoðun",
+        "eftirskoðun eftir fæðingu",
+        "fjórði þriðjungurinn"
+      ],
+      "glance": "Líkaminn þarf vikur til að jafna sig eftir fæðingu. Blæðing, þreyta og skapsveiflur eru algeng og skoðun eftir sex til átta vikur er til staðar fyrir þig.",
+      "overview": "Fæðing er stór líkamlegur atburður og það tekur tíma að jafna sig. Fyrstu dagana og vikurnar gætir þú fundið fyrir blæðingu úr leggöngum, samdráttarverkjum þegar legið skreppur saman, eymslum ef þú fékkst rifu, saum eða keisaraskurð og mikilli þreytu. Tilfinningarnar geta líka sveiflast. Allt þetta er algengt.\n\nUmönnun þín færist yfirleitt frá ljósmóður til hjúkrunarfræðings í ungbarnavernd um tveimur vikum eftir fæðingu. Á milli heimsókna er í lagi að spyrja um allt sem veldur áhyggjum, hversu smávægilegt sem það er. Þú getur leitað til heimilislæknis eða hjúkrunarfræðings í ungbarnavernd vegna líkamlegs vandamáls hvenær sem er, ekki aðeins í bókuðum skoðunum.\n\nKviðvöðvarnir gliðna oft örlítið á meðgöngu. Bilið lokast yfirleitt á um átta vikum. Mildar grindarbotns- og djúpar kviðæfingar geta hjálpað, en uppsetur, planki, þung lyfting og átakamikil hreyfing bíða best þar til þú hefur farið í skoðunina. Að missa smávegis þvag þegar þú hóstar eða hlærð er líka algengt og það er ýmislegt sem hjálpar.",
+      "deep": "**Skoðunin eftir sex vikur.** Um sex til átta vikum eftir fæðingu ætti að bjóða þér skoðun fyrir þig, aðskilda frá skoðun barnsins (þær geta verið sama dag). Þú getur líka beðið um hana ef hún hefur ekki verið boðin. Hún nær yfirleitt til andlegrar líðanar og skaps, blæðingar eða útferðar, hvort blæðingar eru komnar aftur, hvernig saumar eða ör gróa, getnaðarvarna, fóðrunar og stundum blóðþrýstings ef vandamál komu upp á meðgöngu eða eftir fæðingu. Þetta er líka tækifærið til að nefna vandamál með þvagblöðru eða ristil, eða verk við kynlíf.\n\n**Gerðu lista.** Það hjálpar að skrifa spurningarnar niður fyrirfram. Ekkert er of lítið eða of vandræðalegt til að taka upp, þar á meðal sorg, áhyggjur eða leki.\n\n**Frjósemi.** Þú getur orðið þunguð aftur frá um þremur vikum eftir fæðingu, jafnvel þótt þú hafir barn á brjósti og blæðingarnar séu ekki komnar aftur. Ef þú vilt forðast þungun er þess virði að hugsa snemma um getnaðarvarnir.",
+      "when_to_see_doctor": "- Heimilislæknir, ljósmóðir eða hjúkrunarfræðingur í ungbarnavernd getur hjálpað með allar líkamlegar eða tilfinningalegar áhyggjur eftir fæðingu. Þú þarft ekki að bíða eftir skoðuninni.\n- Segðu þeim ef þú ert með hita, blæðingu sem eykst eða lyktar óvenjulega, versnandi kviðverk eða vaxandi verk milli legganga og endaþarms. Þetta geta verið merki um sýkingu.\n- Segðu þeim ef þú ert niðurdregin, kvíðin eða ræður ekki við hlutina, eða ef tilfinningarnar lagast ekki eftir um tvær vikur.\n- Ef bilið í kviðvöðvunum finnst enn greinilegt eftir um átta vikur skaltu spyrja heimilislækninn, sem getur vísað þér til sjúkraþjálfara.",
+      "red_flags": "- Skyndileg, mjög mikil blæðing, eða þér finnst þú vera að líða út af, ert með svima eða hjartslátturinn er ákafur: hringdu í {{emergency}} eða farðu á bráðamóttöku.\n- Ef þú færð hugsanir um að skaða sjálfa þig eða barnið skaltu leita hjálpar strax: hringdu í {{emergency}} eða farðu á bráðamóttöku."
+    },
     "respect-not-control": {
       "title": "Virðing, ekki stjórnun",
       "aliases": [
@@ -1056,6 +1389,23 @@
       "when_to_see_doctor": null,
       "red_flags": "Hættumerki um stjórnandi hegðun eða ofbeldi, sem vert er að taka alvarlega hvort sem er í eigin fari eða í sambandi:\n\n- **Eftirlit eða einangrun**: að skoða símann hennar, fylgjast með staðsetningu hennar eða slíta hana úr tengslum við vini og fjölskyldu.\n- **Stjórn á vali hennar**: peningum, hverju hún klæðist, hvert hún fer, hverja hún hittir.\n- **Afbrýðisemi sem er sögð vera ást**, stöðugar ásakanir eða þörf á að vita alltaf hvar hún er.\n- **Niðurlæging, ásakanir eða að láta hana finna fyrir ótta**, sektarkennd eða að hún þurfi að „ganga á eggjaskurn“.\n- **Þrýstingur eða hótanir** varðandi kynlíf, sambandsslit eða sjálfsskaða til að fá hana til að hlýða.\n- **Hvers kyns líkamleg valdbeiting, ógnanir eða ótti.** Ef þetta er til staðar er það ofbeldi: leitaðu hjálparinnar hér að ofan. Það er aldrei til afsökun og það er aldrei henni að kenna."
     },
+    "safer-sex": {
+      "title": "Öruggara kynlíf",
+      "aliases": [
+        "öruggt kynlíf",
+        "vörn",
+        "dental dam",
+        "latexhimna við munnmök",
+        "kvensmokkur",
+        "koma í veg fyrir kynsjúkdóma",
+        "kynlífsvarnir"
+      ],
+      "glance": "Öruggara kynlíf þýðir að draga úr líkum á sýkingu og óskipulagðri þungun: hindranir eins og smokkar, regluleg próf og hreinskilin samtöl.",
+      "overview": "„Öruggara kynlíf“ vísar til þeirra skrefa sem draga úr líkum á að smitast af eða smita kynsjúkdóm og á óskipulagðri þungun. Ekkert eitt skref ver gegn öllu, svo yfirleitt er um blöndu nokkurra að ræða.\n\nSmokkar eru helsta verkfærið. Þeir eru settir á áður en nokkur snerting kynfæra á sér stað og ætti að nota við samfarir, endaþarmsmök og munnmök. Notaðu nýjan í hvert sinn, athugaðu síðasta söludag og notaðu aðeins einn í einu. Kvensmokkar (sem eru notaðir inni í leggöngunum) virka líka. Þunn hindrun sem kallast dental dam, þunn latexhimna, má nota við munnmök. Með latexsmokkum skaltu velja sleipiefni sem er vatns- eða sílikongrunn, því olíugrunduð efni geta skemmt latex. Ef smokkur rifnar eða rennur af skaltu fá ráð fljótt hjá lyfjafræðingi eða kynheilbrigðisstöð: neyðargetnaðarvörn og kynsjúkdómapróf gætu verið nauðsynleg.\n\nAðrar getnaðarvarnir, svo sem pillan, stafurinn eða sprautan, hjálpa til við að koma í veg fyrir þungun en verja ekki gegn kynsjúkdómum. Smokkar þekja ekki alla húðina í kringum kynfærin, svo þeir draga úr hættu á sumum sýkingum, svo sem HPV, án þess að útrýma henni. Bólusetningar gegn HPV og lifrarbólgu B bæta við vernd.\n\nPróf eru líka hluti af öruggara kynlífi. Margir kynsjúkdómar hafa engin einkenni, svo að láta athuga sig eftir nýjan bólfélaga, eða ef smokkur brást, er umhyggjusamt fyrir þig sjálfa og maka þína. Kynheilbrigðisstöðvar eru trúnaðarmál og yfirleitt ókeypis.",
+      "deep": "Það hjálpar að ræða vörn fyrir kynlíf, ekki í hita leiksins. Þú getur sagt „mig langar að við notum smokk“ eða „eigum við bæði að fara í próf?“ sem einfaldar, umhyggjusamar yfirlýsingar. Hver sem ber virðingu fyrir þér tekur því alvarlega. Ölvun eða vímuástand getur gert erfiðara að verja sig og enginn á að þrýsta á þig að sleppa vörn.",
+      "when_to_see_doctor": "- Leitaðu til kynheilbrigðisstöðvar eða læknis ef þú stundaðir kynlíf án varnar, smokkur brást eða maki segir þér að hann sé með kynsjúkdóm.\n- Láttu athuga þig ef þú tekur eftir óvenjulegri útferð, sárum, hnúðum, kláða, sviða við þvaglát eða verk, þó margar sýkingar valdi engu af þessu.\n- Ef þú vilt getnaðarvörn eða smokka getur kynheilbrigðisstöð eða læknir rætt möguleikana við þig.",
+      "red_flags": null
+    },
     "safety-plan": {
       "title": "Að gera öryggisáætlun",
       "aliases": [
@@ -1071,6 +1421,21 @@
       "deep": null,
       "when_to_see_doctor": "- Hafðu samband við miðstöð fyrir þolendur ofbeldis eða hjálparsíma (á Ítalíu **1522**) til að gera áætlun sem hentar þínum aðstæðum; þau gera þetta á hverjum degi, í trúnaði, og geta hjálpað með hagnýt, lagaleg og tilfinningaleg skref.\n- Ef þú heldur skrá yfir það sem er að gerast skaltu geyma hana á öruggum stað þar sem enginn annar kemst í hana.",
       "red_flags": "- Ef þú ert í **bráðri hættu** skaltu hafa samband við neyðarþjónustu strax: **112** í ESB (þar á meðal á Ítalíu), **999** í Bretlandi, **911** í Bandaríkjunum og Kanada.\n- Á Ítalíu getur **1522**, gjaldfrjáls, opinn 24 tíma á sólarhring, nafnlaus og á mörgum tungumálum, hjálpað í síma eða á netspjalli, þar á meðal við gerð öryggisáætlunar í bráðatilvikum."
+    },
+    "sex-after-birth": {
+      "title": "Kynlíf eftir fæðingu",
+      "aliases": [
+        "kynlíf eftir barnsburð",
+        "nánd eftir fæðingu",
+        "kynlíf eftir meðgöngu",
+        "sársaukafullt kynlíf eftir fæðingu",
+        "lítil kynlöngun eftir barn"
+      ],
+      "glance": "Enginn ákveðinn tími er réttur til að byrja aftur. Gerðu það þegar þú ert tilbúin, farðu varlega og vittu að eymsli, þurrkur og lítil kynlöngun eru algeng og lagast yfirleitt.",
+      "overview": "Engar reglur eru til um hvenær á að stunda kynlíf aftur eftir barn. Sumar eru tilbúnar eftir fáeinar vikur, aðrar þurfa mánuði, og hvort tveggja er eðlilegt. Þú gætir verið aum eða mjög þreytt og haft enga löngun um tíma. Það er engin ástæða til að flýta sér. Nánd og blíða á annan hátt getur verið jafn þýðingarmikil á meðan.\n\nHormónabreytingar eftir fæðingu, einkum meðan á brjóstagjöf stendur, geta gert leggöngin þurrari en venjulega. Vatnsgrunnað sleipiefni getur gert hlutina þægilegri. Ef innsetning er sár er í lagi að hætta og segja makanum frá því. Þú getur kannað aðrar tegundir nándar þar til það verður betra, og að fara hægt, kannski byrja með eigin fingrum, getur hjálpað þér að finna hvað er þægilegt.\n\nKynlöngun þín getur líka breyst. Þreyta, líkami í breytingum, áhyggjur af annarri þungun eða af því að meiða þig geta allt átt þátt í því. Að ræða opinskátt við makann um hvernig ykkur báðum líður hjálpar oft meira en þögn.",
+      "deep": "**Verkur.** Einhver eymsli eru algeng, einkum ef þú fékkst rifu, sauma eða keisaraskurðarör. Verkur sem lagast ekki, eða verkur milli legganga og endaþarms, er þess virði að nefna við lækni. Grindarbotnsæfingar og, þar sem þörf er á, sjúkraþjálfari sem sérhæfir sig í grindarbotnsheilsu geta hjálpað.\n\n**Getnaðarvarnir.** Þú getur orðið þunguð aftur frá um þremur vikum eftir fæðingu, jafnvel þótt þú hafir barn á brjósti og blæðingarnar séu ekki komnar aftur. Ef þú vilt ekki aðra þungun strax þarftu getnaðarvörn í hvert skipti sem þú stundar kynlíf. Læknir getur rætt möguleikana við þig.\n\n**Samþykki.** Að vera tilbúin er þín ákvörðun og elskandi maki virðir „ekki alveg strax“.",
+      "when_to_see_doctor": "- Segðu heimilislækni, ljósmóður eða hjúkrunarfræðingi í ungbarnavernd frá ef kynlíf er áfram sársaukafullt, ef verkurinn lagast ekki með tímanum eða ef þú ert með verk milli legganga og endaþarms.\n- Taktu upp þurrk, blæðingu eftir kynlíf, leka eða áhyggjur af því hvernig líkaminn upplifir sig. Þetta er algengt og læknar hafa heyrt það oft.\n- Eftirskoðunin um sex til átta vikum eftir fæðingu er gott tækifæri til að taka þetta upp.\n- Ef depurð eða kvíði hefur áhrif á sambandið eða líf þitt skaltu segja frá því. Stuðningur er í boði.",
+      "red_flags": null
     },
     "sex-during-your-period": {
       "title": "Kynlíf á blæðingum",
@@ -1105,6 +1470,22 @@
       "when_to_see_doctor": "- Ræddu við **ljósmóðurina eða lækninn** ef þú ert ekki viss um hvort kynlíf sé öruggt fyrir þig, eða ef áhyggjur af kynlífi eða sambandinu hvíla á þér.\n- Ef þú færð **einhverja blæðingu** á meðgöngu skaltu láta skoða hana áður en þú stundar kynlíf aftur: hafðu samband við ljósmóðurina, lækninn eða fæðingardeildina.\n- Farðu á **kynheilbrigðismóttöku** ef þú eða maki þinn gætuð verið með kynsjúkdóm.",
       "red_flags": "- Hafðu strax samband við **fæðingardeildina** ef þú heldur að **legvatnið sé farið**, og ekki stunda kynlíf fyrr en þú hefur farið í skoðun.\n- Hringdu í **{{emergency}} eða farðu á bráðamóttöku** ef þú færð **mikla blæðingu**, sérstaklega ef henni fylgja **miklir kviðverkir** eða yfirliðstilfinning."
     },
+    "sexual-desire": {
+      "title": "Kynlöngun (kynhvöt)",
+      "aliases": [
+        "kynhvöt",
+        "kynlöngun",
+        "lítil kynhvöt",
+        "kynhvöt dvínar",
+        "áhugaleysi á kynlífi",
+        "ólík kynhvöt"
+      ],
+      "glance": "Kynlöngun (kynhvöt) sveiflast eðlilega upp og niður í gegnum lífið. Breytingar eru algengar og hjálp er til ef þær trufla þig.",
+      "overview": "Kynlöngun, einnig kölluð kynhvöt, er áhuginn sem þú finnur fyrir kynlífi og kynferðislegum hugsunum. Hún er stýrð af heilanum og er ólík hjá hverri og einni. Það er ekkert „eðlilegt“ magn. Hún getur líka breyst frá viku til viku og með árunum, og rólegra tímabil er mjög algengt.\n\nMargt getur aukið eða minnkað löngunina. Streita, þreyta, depurð, kvíði og áhyggjur í sambandi eru tíðar ástæður. Hormónabreytingar eiga líka þátt, til dæmis í kringum meðgöngu og umönnun nýbura, eða við tíðahvörf, þegar lækkandi hormónagildi geta dregið úr löngun og valdið þurrki. Sum lyf, þar á meðal ákveðin þunglyndislyf og sum blóðþrýstingslyf, og sumar hormónagetnaðarvarnir geta haft áhrif. Það getur mikil áfengisneysla og langvinnir sjúkdómar líka. Hormón sveiflast einnig yfir tíðahringinn, svo sumar taka eftir því að löngunin rís og hnígur með honum, á meðan aðrar taka ekki eftir neinu.\n\nÞað er líka mjög algengt að tveir makar vilji kynlíf á ólíkum tímum eða í ólíku magni. Það er ekki merki um að neitt sé að ykkur. Að ræða opinskátt, án sakbendinga, um hvað hvort ykkar vill og hvað er gott hjálpar yfirleitt meira en að láta eins og eða forðast umræðuefnið. Nánd þarf ekki að þýða kynlíf og þú þarft aldrei að samþykkja kynlíf sem þú vilt ekki.",
+      "deep": null,
+      "when_to_see_doctor": "- Leitaðu til heimilislæknis eða læknis ef breyting á löngun truflar þig, eða ef henni fylgir verkur, þurrkur eða depurð.\n- Nefndu það ef þú heldur að lyf eða getnaðarvörnin þín geti átt þátt í því. Hættu ekki á lyfi upp á eigin spýtur; læknir getur rætt möguleikana.\n- Leitaðu ráða ef löngunin hefur ekki náð sínu venjulega stigi löngu eftir að þú eignaðist barn.\n- Læknir getur skoðað mögulegar orsakir og getur lagt til samtalsmeðferð hjá einhverjum sem er þjálfaður í kynlífsvanda (stundum kölluð kynlífssálfræðimeðferð). Biðtími eftir sérfræðiþjónustu getur verið langur, svo það er þess virði að spyrja snemma.",
+      "red_flags": null
+    },
     "sexual-violence": {
       "title": "Kynferðisofbeldi og samþykki",
       "aliases": [
@@ -1121,6 +1502,24 @@
       "deep": null,
       "when_to_see_doctor": "- Þú getur leitað til **heilbrigðisþjónustu, sjúkrahúss eða sérhæfðrar þjónustu fyrir þolendur kynferðisofbeldis**, sem getur annast þig, meðhöndlað áverka og, ef þú vilt, hjálpað við að kæra og tryggja sönnunargögn.\n- Sum heilbrigðisskref **þola ekki bið**, til dæmis neyðargetnaðarvörn eða varnir gegn sýkingu, svo það getur hjálpað að leita til einhvers **fljótt**. En það eru engin tímamörk á því að fá stuðning og það er alltaf þitt val hvort þú kærir.",
       "red_flags": "- Ef þú ert í **bráðri hættu** skaltu hafa samband við neyðarþjónustu strax: **112** í ESB (þar á meðal á Ítalíu), **999** í Bretlandi, **911** í Bandaríkjunum og Kanada.\n- Eftir nýlega árás getur **sjúkrahús eða sérhæfð þjónusta hjálpað strax**. Á Ítalíu getur **1522** (gjaldfrjálst, 24/7, nafnlaust, á mörgum tungumálum; sími eða netspjall) vísað þér á rétta umönnun."
+    },
+    "sexually-transmitted-infections": {
+      "title": "Kynsjúkdómar",
+      "aliases": [
+        "kynsjúkdómar",
+        "kynsjúkdómasýkingar",
+        "klamydía",
+        "lekandi",
+        "herpes",
+        "sárasótt",
+        "trichomonas-sýking",
+        "kynsjúkdómapróf"
+      ],
+      "glance": "Kynsjúkdómar eru algengar sýkingar sem berast við kynlíf. Margir valda engum einkennum, svo próf er eina leiðin til að vita, og flesta er hægt að meðhöndla.",
+      "overview": "Kynsjúkdómar eru sýkingar sem berast á milli fólks við kynferðislega snertingu, þar á meðal samfarir, endaþarmsmök og munnmök og stundum nána snertingu húðar við húð. Meðal þeirra algengu eru klamydía, lekandi, trichomonas-sýking, kynfæraherpes, kynfæravörtur, sárasótt, HPV og HIV. Að vera með einn segir ekkert um virði þitt eða karakter. Þeir eru mjög algengir og allir sem stunda kynlíf geta fengið þá.\n\nLykilatriðið er að margir kynsjúkdómar valda alls engum einkennum, eða aðeins vægum sem auðvelt er að rugla saman við annað, svo sem sveppasýkingu eða þvagfærasýkingu. Þú getur verið með kynsjúkdóm og smitað aðra án þess að átta þig á því. Þess vegna er eina örugga leiðin að fara í próf. Einkenni, þegar þau koma fram, geta verið óvenjuleg útferð, sár eða hnúðar, kláði, verkur við þvaglát eða kynlíf eða verkur í grindarholi.\n\nMarga kynsjúkdóma er hægt að lækna, oft með sýklalyfjum, og aðra er hægt að halda vel í skefjum með lyfjum. Ómeðhöndlaðir geta sumir, svo sem klamydía og lekandi, leitt til langvinnari vandamála, þar á meðal erfiðleika við að verða þunguð, svo fyrr er betra.",
+      "deep": "Próf eru yfirleitt einföld: þvagsýni, strok eða blóðprufa, og stundum heimapróf sem er sent á rannsóknarstofu. Ef þú ert einkennalaus er próf yfirleitt áreiðanlegast nokkrum vikum eftir kynmökin sem um ræðir, svo stöðin ráðleggur um tímasetningu. Kynheilbrigðisstöð er venjulegur staður til að fara á. Oft þarftu ekki tilvísun frá heimilislækni og þú getur beðið um lækni af ákveðnu kyni. Heimsóknir eru trúnaðarmál og stöðin lætur ekki heimilislækninn vita án þíns leyfis. Próf og meðferð eru almennt ókeypis þar sem opinberar kynheilbrigðisstöðvar eru í boði, og smokkar eru þar oft ókeypis líka. Stöðvar geta einnig hjálpað til við að láta fyrri maka vita án þess að nafn þitt sé nefnt.\n\nSmokkar og, við munnmök, dental dam (þunn latexhimna) draga úr hættu á flestum kynsjúkdómum. Bóluefni eru til gegn HPV og lifrarbólgu B. Getnaðarvörn eins og pillan ver ekki gegn kynsjúkdómum.",
+      "when_to_see_doctor": "- Farðu í próf eftir nýjan bólfélaga, eftir kynlíf án smokks, ef smokkur brást eða ef maki segir þér að hann sé með kynsjúkdóm.\n- Leitaðu til kynheilbrigðisstöðvar eða læknis ef þú tekur eftir óvenjulegri útferð, sárum, hnúðum, kláða, sviða við þvaglát, verk við kynlíf eða blæðingu eftir kynlíf.\n- Ekki bíða eftir einkennum. Regluleg próf eru eðlilegur, skynsamlegur hluti af því að hugsa um sjálfa sig.",
+      "red_flags": "- Mikill verkur í grindarholi eða neðarlega í kvið, einkum með hita eða mikilli vanlíðan, krefst bráðrar læknishjálpar.\n- Ef þú gætir verið þunguð og ert með verk öðrum megin eða blæðingu skaltu leita bráðrar hjálpar.\n- Í neyðartilviki skaltu hafa samband við {{emergency}}."
     },
     "signs-of-labour": {
       "title": "Merki um að fæðing sé að hefjast",
@@ -1154,6 +1553,23 @@
       "deep": null,
       "when_to_see_doctor": "- Ef prófið er jákvætt skaltu hafa samband við **ljósmóður eða heimilislækni** til að hefja mæðravernd snemma.\n- Ef blæðingarnar eru seinar og prófin neikvæð en einkennin halda áfram er þess virði að leita til heimilislæknis til að skoða hvað annað gæti verið á seyði.",
       "red_flags": null
+    },
+    "sleep-with-a-newborn": {
+      "title": "Svefn með nýfætt barn",
+      "aliases": [
+        "svefn nýbura",
+        "þreyta eftir fæðingu",
+        "úrvinda nýbakað foreldri",
+        "slitróttur svefn",
+        "næturgjafir",
+        "öruggur svefn",
+        "vöggudauði"
+      ],
+      "glance": "Slitróttar nætur eru eðlilegur hluti af lífinu með nýbura og þær skána. Hvíldu þig þegar þú getur, deildu álaginu og biddu um hjálp ef þú átt erfitt.",
+      "overview": "Nýburar sofa í stuttum lotum allan sólarhringinn og því verður svefn þinn líka slitróttur. Að vera úrvinda er mjög algengt og er ekki merki um að þú sért að gera eitthvað rangt. Það er líka tímabundið: börn sofa lengur í senn eftir því sem þau stækka.\n\nNokkur atriði geta gert vikurnar auðveldari. Hvíldu þig þegar barnið hvílist og íhugaðu að stilla vekjara ef þú hefur áhyggjur af að sofa yfir þig. Ef þú átt maka eða annan hjálpara skuluð þið skipta næturvaktinni: hann gæti séð um bleyjur, róað barnið eða gefið pela með afmjólkaðri mjólk þegar brjóstagjöfin gengur vel, svo þú fáir lengri samfelldan svefn. Vinir og fjölskylda geta haldið á barninu meðan þú leggur þig. Stutt gönguferð úti, jafnvel í búðina, getur dregið úr þreytu meira en þú gætir búist við.\n\nSvefnvandamál geta líka verið vísbending. Ef þú getur ekki sofið jafnvel þegar barnið sefur, eða þú ert niðurdregin, vonlaus eða hefur misst áhuga á því sem þú nýtur venjulega, getur það verið merki um fæðingarþunglyndi, sem er algengt og hægt að meðhöndla.",
+      "deep": "**Stutt áminning um öruggan svefn barnsins.** Þreyta gerir venjur um öruggan svefn mikilvægari, ekki minna. Heilbrigðisþjónusta ráðleggur:\n\n- Leggðu barnið á bakið til að sofa, með fæturna að fótagafli vöggunnar eða körfunnar.\n- Notaðu fasta, flata dýnu, án kodda, sængur, kantpúða, lausra teppa, mjúkra leikfanga, hreiðra eða púða.\n- Hafðu vöggu eða körfu barnsins í herberginu þínu í hverjum svefni, í að minnsta kosti fyrstu sex mánuðina.\n- Sofnaðu aldrei með barnið í sófa eða hægindastól.\n- Hafðu herbergið þægilega svalt og notaðu létt rúmföt eða svefnpoka fyrir börn.\n- Haltu reyk frá barninu.\n- Það er áhættusamara að deila rúmi ef barnið fæddist fyrir tímann eða smátt, eða ef þú eða makinn reykið, hafið drukkið áfengi eða tekið vímuefni eða lyf sem gera ykkur syfjuð.\n\nEf þú heldur að þú gætir dottað við næturgjöf skaltu skipuleggja fyrirfram öruggan stað fyrir barnið og ræða það við ljósmóður eða hjúkrunarfræðing í ungbarnavernd.",
+      "when_to_see_doctor": "- Talaðu við heimilislækni eða hjúkrunarfræðing í ungbarnavernd ef þú ert þreytt allan tímann, átt erfitt með að ráða við hlutina eða getur ekki sofið jafnvel þegar tækifæri gefst.\n- Segðu þeim ef þú ert niðurdregin, vonlaus eða hefur misst áhuga á hlutum.\n- Til eru stuðningslínur fyrir foreldra og fjölskyldur vegna gráts eða óværra barna. Hjúkrunarfræðingur í ungbarnavernd getur bent þér á þær á þínu svæði.",
+      "red_flags": "- Ef þú færð hugsanir um að skaða sjálfa þig eða barnið skaltu leita hjálpar strax: hringdu í {{emergency}} eða farðu á bráðamóttöku.\n- Ef barnið hættir að anda, vaknar ekki eða á erfitt með að anda skaltu hringja tafarlaust í {{emergency}}."
     },
     "smoking-in-pregnancy": {
       "title": "Reykingar á meðgöngu",
@@ -1268,6 +1684,22 @@
       "when_to_see_doctor": "- Hvettu hana (án þrýstings) til að hafa samband við hjálparsíma eða miðstöð gegn ofbeldi, sem getur leiðbeint ykkur báðum um næstu skref. Þú getur boðist til að hjálpa henni að hringja eða finna númerið.\n- Ef hún er slösuð getur heimilislæknir eða sjúkrahús hjálpað og komið henni í samband við stuðningsþjónustu.",
       "red_flags": "- Ef hún er í **bráðri hættu** skaltu hringja í neyðarþjónustu: **112** í ESB (þar á meðal á Ítalíu), **999** í Bretlandi, **911** í Bandaríkjunum og Kanada.\n- Á Ítalíu getur **1522** (gjaldfrjálst, 24/7, nafnlaust, á mörgum tungumálum; sími eða netspjall) líka ráðlagt þér um hvernig þú getur hjálpað öðrum."
     },
+    "talking-about-sex-and-needs": {
+      "title": "Að tala um kynlíf, þarfir og mörk",
+      "aliases": [
+        "samskipti",
+        "mörk",
+        "að segja nei",
+        "samþykki",
+        "biðja um það sem þú vilt",
+        "samskipti um kynlíf"
+      ],
+      "glance": "Þú mátt segja hvað þú vilt og hvað ekki. Samþykki er frjálst já sem getur breyst hvenær sem er og þú skuldar engum kynlíf.",
+      "overview": "Góð nánd byggir á hreinskilnum samtölum. Það felur í sér að segja hvað þú nýtur, hvað þig langar að prófa, hvað þú ert óviss um og hvað er skýrt nei. Samskipti hjálpa báðum að líða vel og eru ein áreiðanlegasta leiðin til að gera kynlíf ánægjulegra og öruggara. Það er eðlilegt að finnast þetta vandræðalegt; það verður auðveldara með æfingu.\n\nSamþykki þýðir að samþykkja frjálslega það sem er að gerast, án þrýstings. Að sofa, vera ölvuð eða í vímu er ekki samþykki, né heldur að þegja eða hafa sagt já áður. Að vera í sambandi, eða giftur, þýðir ekki að samþykki sé veitt. Samþykki er líka viðvarandi: hægt er að draga það til baka hvenær sem er, jafnvel í miðjum klíðum, og já við einu er ekki já við öllu. Skýrt „nei“, eða hikandi „ég er ekki viss“, er fullt svar.\n\nMörkin þín eru þín. Þú þarft enga ástæðu og þarft ekki að útskýra. Maki sem ber virðingu fyrir þér hlustar og hættir. Ef einhver fer í fýlu, vekur sektarkennd, hótar eða heldur áfram að þrýsta eftir að þú sagðir nei, er það þrýstingur, ekki samþykki.",
+      "deep": "Leiðir til að hefja samtalið:\n\n- **Veldu rólega stund** fjarri svefnherberginu, þegar enginn er að flýta sér eða í uppnámi.\n- **Notaðu „ég“-setningar:** „mér finnst gott þegar...“, „ég er ekki tilbúin í...“, „mér myndi líða öruggari ef við notuðum smokk.“\n- **Athugaðu með hinn aðilann meðan á kynlífi stendur** með einföldum spurningum eins og „er þetta í lagi?“ og taktu líka eftir líkamstjáningu.\n- **Segðu stopp hvenær sem þú vilt.** Orðin nægja; þú þarft aldrei að réttlæta þau.\n- **Hlustaðu á svör makans** án þess að verjast. Mörk hans eiga skilið sömu virðingu og þín.\n\nÞarfir þínar og makans geta verið ólíkar og það er í lagi. Markmiðið er ekki að vera sammála um allt, heldur að finna hluti sem ykkur báðum líður vel með.",
+      "when_to_see_doctor": "- Ef kynlíf er sársaukafullt, eða þú hefur áhyggjur af löngun, örvun eða fullnægingu, getur læknir eða kynheilbrigðisstöð hjálpað, án fordóma.\n- Ef eitthvað gerðist án þíns samþykkis ert þú ekki sek. Þú getur talað við lækninn þinn, kynheilbrigðisþjónustu eða stuðningsþjónustu á þínu svæði þegar þú ert tilbúin, og enginn tímafrestur er til.\n- Ef þér finnst þú ekki örugg núna skaltu hafa samband við {{emergency}}.",
+      "red_flags": null
+    },
     "the-coil": {
       "title": "Lykkjan (koparlykkja og hormónalykkja)",
       "aliases": [
@@ -1302,6 +1734,39 @@
       "deep": "Það sem raunverulega hjálpar þessa daga:\n\n- **Léttu byrðina hennar.** Taktu að þér heimilisstörf, eldamennsku eða hugræna verkefnalistann án þess að hún þurfi að biðja um það.\n- **Huggun, ekki leiðrétting.** Bjóddu hlýju, hvíld, hitapoka, uppáhaldsmatinn hennar, og leyfðu henni að finna það sem hún finnur.\n- **Hlustaðu fyrst.** Ef hún er í uppnámi er „þetta hljómar virkilega erfitt“ alltaf betra en „róaðu þig“.\n- **Ekki halda bókhald.** Erfiðari dagur er ekki skuld sem hún þarf að greiða þér seinna.\n- **Spurðu hvað hún þarf**: sumar vilja nánd, aðrar rými. Hvort tveggja er í lagi; virtu svarið hennar.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "thrush": {
+      "title": "Sveppasýking í leggöngum",
+      "aliases": [
+        "sveppasýking",
+        "sveppasýking í leggöngum",
+        "candida",
+        "hvítsveppur",
+        "kláði og útferð",
+        "gersveppasýking"
+      ],
+      "glance": "Sveppasýking er algeng gersýking sem veldur kláða og þykkri hvítri útferð. Hún er ekki kynsjúkdómur og er yfirleitt auðvelt að meðhöndla.",
+      "overview": "Sveppasýking stafar af gersveppi sem kallast Candida og lifir venjulega á líkamanum án vandræða. Stundum vex hann meira en venjulega, einkum á hlýjum og rökum stöðum, og þá færðu einkenni. Hún er mjög algeng og ekkert til að skammast sín fyrir.\n\nÍ leggöngum og á skapabörmum veldur sveppasýking yfirleitt kláða og ertingu og þykkri, hvítri útferð sem oft er líkt við kotasælu og lyktar yfirleitt ekki. Kynlíf eða þvaglát geta sviðið eða verið sár. Sumar hafa engin einkenni.\n\nMeðal þess sem getur gert sveppasýkingu líklegri eru sýklalyf, meðganga, illa stjórnuð sykursýki, skert ónæmiskerfi og pirruð húð. Sveppasýking flokkast ekki sem kynsjúkdómur, þótt kynlíf geti stundum komið henni af stað eða borið hana á milli.",
+      "deep": "Sveppasýking getur fundist svipuð og önnur ástand, svo auðvelt er að giska rangt. Bakteríusýking í leggöngum (BV) veldur yfirleitt þunnri, grárri útferð með fisklykt og oft litlum kláða, en sveppasýking er venjulega kláðafull með þykkri, lyktarlausri útferð. Sumir kynsjúkdómar geta líka valdið útferð og óþægindum. Þar sem þetta skarast getur læknir tekið sýni til að athuga hvað er á seyði.\n\nSveppasýking kallast endurtekin þegar hún kemur aftur oftar en fjórum sinnum á ári. Ef það gerist er þess virði að leita til læknis, sem getur leitað að kveikjum eins og blæðingum eða kynlífi og rætt lengri meðferðarkúr.",
+      "when_to_see_doctor": "Leitaðu til heimilislæknis eða læknis ef:\n\n- þetta er í fyrsta sinn sem þú færð þessi einkenni\n- þú ert yngri en 16 eða eldri en 60 ára\n- þú ert þunguð eða með barn á brjósti\n- þú ert með sykursýki eða skert ónæmiskerfi\n- meðferð hefur ekki virkað, eða sveppasýkingin kemur aftur og aftur\n- þú ert ekki viss um að þetta sé sveppasýking, til dæmis ef útferðin er með sterka lykt\n\nEf þú hefur áður fengið greiningu á sveppasýkingu og þekkir einkennin getur lyfjafræðingur farið yfir möguleikana með þér. Ef þú virðist þurfa meðferð oft skaltu ráðfæra þig við lyfjafræðing eða lækni frekar en að endurtaka hana upp á eigin spýtur. Kynheilbrigðisstöð er líka góður staður til að leita til.",
+      "red_flags": null
+    },
+    "thyroid-and-periods": {
+      "title": "Skjaldkirtillinn og blæðingarnar",
+      "aliases": [
+        "skjaldkirtill",
+        "vanvirkur skjaldkirtill",
+        "ofvirkur skjaldkirtill",
+        "skjaldvakaskortur",
+        "skjaldvakaóhóf",
+        "skjaldkirtill og blæðingar",
+        "skjaldkirtill og frjósemi"
+      ],
+      "glance": "Skjaldkirtillinn, lítill kirtill í hálsinum, hjálpar til við að stýra tíðahringnum. Of lítið eða of mikið af skjaldkirtilshormóni getur breytt blæðingum og frjósemi.",
+      "overview": "Skjaldkirtillinn er lítill, fiðrildalaga kirtill framan á hálsinum. Hann framleiðir hormón sem stýra hraða orkunotkunar líkamans og hjálpa líka til við að stjórna tíðahringnum. Þegar skjaldkirtillinn starfar of hægt (vanvirkur) eða of hratt (ofvirkur) geta blæðingarnar breyst.\n\nVið vanvirkan skjaldkirtil eru blæðingar líklegri til að vera miklar eða óreglulegar. Við ofvirkan skjaldkirtil geta þær orðið léttari eða sjaldnar. Í báðum tilfellum geta blæðingar stundum hætt um tíma. Skjaldkirtilsvandamál geta líka truflað egglos, sem getur gert erfiðara að verða þunguð.\n\nÞessi ástönd eru algeng, þau finnast með einfaldri blóðprufu og hægt er að halda þeim í skefjum. Breytingar á tíðahringnum geta verið ein af fyrstu vísbendingunum, og þess vegna er gagnlegt að taka eftir þeim.",
+      "deep": "Merki um vanvirkan skjaldkirtil koma yfirleitt hægt fram: mikil þreyta, kuldatilfinning, þyngdaraukning, hægðatregða, depurð, þurr húð og hár, hárþynning, einbeitingarerfiðleikar og hás rödd.\n\nMerki um ofvirkan skjaldkirtil eru meðal annars taugaóstyrkur, kvíði eða pirringur, svefnerfiðleikar, hitatilfinning, sviti, skjálfandi hendur, hraður eða óreglulegur hjartsláttur og þyngdartap án þess að reyna.\n\nMörg þessara einkenna hafa aðrar orsakir, svo þau geta ekki ein og sér sagt þér hvað er á seyði. Læknir getur spurt um einkennin og athugað skjaldkirtilinn með blóðprufu. Ef skjaldkirtilssjúkdómur finnst getur læknir rætt meðferðarmöguleika við þig. Ef þú ert þunguð eða ætlar að verða það er sérstaklega mikilvægt að segja honum frá því, því skjaldkirtilsgildi skipta máli á meðgöngu og gætu þurft nánara eftirlit.\n\nSumir skjaldkirtilssjúkdómar eru sjálfsofnæmissjúkdómar, sem þýðir að varnarkerfi líkamans ræðst fyrir mistök á kirtilinn. Hjá sumum geta eggjastokkarnir orðið fyrir svipuðum áhrifum, og það er ein ástæða þess að læknar líta á heildarmyndina.",
+      "when_to_see_doctor": "Það er þess virði að leita til heimilislæknis eða læknis ef:\n\n- blæðingarnar hafa greinilega orðið meiri, minni, óreglulegar eða hætt og þú veist ekki af hverju\n- þér gengur illa að verða þunguð\n- þú ert með nokkur einkenni skjaldkirtilssjúkdóms saman, svo sem óvenjulega þreytu, kulda- eða hitatilfinningu, þyngdarbreytingar, depurð eða kvíða, eða hjartslátt á fleygiferð\n- þú tekur eftir bólgu framan á hálsinum\n- þú ert með þekktan skjaldkirtilssjúkdóm og ert þunguð eða ætlar að verða það",
+      "red_flags": "- Leitaðu **tafarlaust** læknishjálpar – hringdu í **{{emergency}}** eða farðu á bráðamóttöku – ef þú ert með **mjög hraðan eða óreglulegan hjartslátt ásamt brjóstverk eða öndunarerfiðleikum**, eða finnst þér **líða afar illa, ert ringluð eða mjög syfjuð** og ert með skjaldkirtilssjúkdóm."
     },
     "twin-pregnancy": {
       "title": "Tvíbura- og fjölburameðganga",
@@ -1367,6 +1832,38 @@
       "deep": null,
       "when_to_see_doctor": "Leitaðu til heimilislæknis eða kynheilbrigðismóttöku ef þú tekur eftir:\n\n- breytingu á útferðinni, lit hennar, lykt eða áferð, eða miklu meiri útferð en venjulega\n- kláða, eymslum eða ertingu í kringum leggöngin eða píkuna\n- blæðingu á milli tíða eða eftir kynlíf\n- verk við þvaglát, eða verk neðarlega á milli kviðar og læra (verk í grindarholi)\n\nÞetta er algengt og oft auðvelt að meðhöndla: breyting á útferð getur einfaldlega þýtt væga sýkingu eins og sveppasýkingu í leggöngum. Að láta lækni skoða þetta er leiðin til að vita, frekar en að giska.",
       "red_flags": null
+    },
+    "vaginismus": {
+      "title": "Leggangakrampi (vaginismus)",
+      "aliases": [
+        "leggangakrampi",
+        "vaginismus",
+        "krampi í leggöngum",
+        "sársaukafull samfarir",
+        "get ekki notað túrtappa",
+        "spenna í grindarbotni"
+      ],
+      "glance": "Leggangakrampi er þegar vöðvarnir í kringum leggöngin herpast ósjálfrátt þegar eitthvað er sett inn. Þetta er ekki ímyndun og hægt er að meðhöndla það.",
+      "overview": "Leggangakrampi þýðir að vöðvarnir í kringum leggöngin herpast ósjálfrátt þegar til stendur að setja eitthvað inn. „Ósjálfrátt“ þýðir að þú gerir það ekki viljandi og getur ekki einfaldlega viljað því að hætta. Þetta er sjálfvirkt verndarviðbragð.\n\nÞað getur gert samfarir sársaukafullar eða virst ómögulegar. Það getur líka gerst við notkun túrtappa, í leghálsskoðun eða öðrum skoðunum, eða jafnvel þegar þú býst bara við innsetningu. Verkurinn er oft lýst sem brunaverk eða sviða. Það kemur oftast í ljós frá síðari unglingsárum fram á þrítugsaldur, en getur hrjáð allar konur.\n\nOft er orsökin óljós. Það getur tengst ótta eða kvíða við kynlíf eða sársauka, sársaukafullri eða erfiðri reynslu, erfiðri læknisskoðun eða fæðingu, kynferðisofbeldi eða misnotkun, eða sársaukafullu ástandi eins og sveppasýkingu. Það er ekki merki um að eitthvað sé að þér og þýðir ekki að þú getir ekki fundið fyrir löngun eða notið annarrar nándar.",
+      "deep": "Góðu fréttirnar eru þær að hægt er að meðhöndla leggangakrampa. Meðferðin snýst um að draga úr ótta við innsetningu og byggja upp vellíðan skref fyrir skref, á þínum hraða. Meðal þess sem læknir eða meðferðaraðili getur rætt eru:\n\n- kynlífssálfræðimeðferð (psychosexual therapy), tegund samtalsmeðferðar um kynlíf og nánd\n- slökunaraðferðir eins og hæg öndun, núvitund og mild snerting við sjálfa sig\n- að læra og æfa slökun á grindarbotnsvöðvum\n- leggangaþjálfa, röð misstórra, sléttra hluta sem þú getur notað til að venjast innsetningu, á þínum tíma\n- æfingar til að byggja upp nánd og slökun með maka, ef þú átt hann og vilt hafa hann með\n\nHeimilislæknir byrjar yfirleitt á að spyrja um einkennin og getur athugað hvort önnur orsök sé til staðar, svo sem sýking. Þú ræður ferðinni: þú getur beðið um kvenkyns lækni, tekið með þér einhvern sem þú treystir eða beðið um að hætta hvenær sem er. Margar eru sendar til sérfræðings, svo sem kynlífsráðgjafa.\n\nEf leggangakrampinn tengist einhverju áfallandi geturðu sagt eins mikið eða lítið og þú vilt. Stuðningur er í boði þegar þú vilt.",
+      "when_to_see_doctor": "Það er þess virði að leita til heimilislæknis eða fara á kynheilbrigðisstöð ef:\n\n- þú getur ekki notað túrtappa, stundað kynlíf eða farið í skoðun vegna herpings eða verkjar\n- innsetning er sársaukafull eða þú ert hrædd við hana\n- þetta hefur áhrif á sambandið þitt, sjálfstraust eða líðan\n\nÞú þarft ekki að bíða þar til það er „nógu slæmt“. Læknar sjá þetta oft og eru til staðar til að hjálpa, ekki til að dæma.",
+      "red_flags": "- Leitaðu læknishjálpar fljótt ef verkurinn er mikill eða honum fylgir **hiti, óvenjuleg útferð eða blæðing**, því það getur bent til annarrar orsakar sem þarf að meðhöndla."
+    },
+    "vulvodynia": {
+      "title": "Verkir á skapabörmum (vulvodynia)",
+      "aliases": [
+        "vulvodynia",
+        "verkir á skapabörmum",
+        "sársauki í ytri kynfærum",
+        "vestibulodynia",
+        "sviði á skapabörmum",
+        "langvinnur verkur í ytri kynfærum"
+      ],
+      "glance": "Vulvodynia er viðvarandi verkur á skapabörmum án augljósrar orsakar. Hann er raunverulegur, algengari en fólk heldur og það er ýmislegt sem getur hjálpað.",
+      "overview": "Skapabarmar og ytri kynfæri eru ytri hluti kynfæra kvenna, í kringum op leggangnanna. Vulvodynia þýðir verkur þar sem varir í að minnsta kosti 3 mánuði, yfirleitt án þess að neitt sjáist og án augljósrar orsakar eins og sýkingar.\n\nVerkurinn getur verið eins og sviði, stingur, eymsli, sláttur eða rýrð. Hann getur verið stöðugur eða komið og farið. Hann getur náð yfir öll ytri kynfærin eða einn blett og stundum breiðist hann út í innanverð læri eða svæðið í kringum endaþarminn. Hjá sumum kemur hann aðeins fram þegar svæðið er snert, til dæmis með túrtappa, við kynlíf, í þröngum fötum eða þegar setið er lengi.\n\nLæknar vita ekki enn nákvæmlega hvað veldur þessu. Mögulegir þættir eru pirraðar eða ofurnæmar taugar, fyrri sýkingar, hormónabreytingar og spenntir eða veikir grindarbotnsvöðvar. Þetta getur haft áhrif á svefn, einbeitingu, líðan og sambönd, og það skiptir miklu máli að á þig sé trúað.",
+      "deep": "Engin ein lausn er til og margar nota blöndu af aðferðum. Læknir spyr um einkennin og getur athugað hvort sýkingar eða húðsjúkdómar gætu valdið svipuðum verk. Meðferð felur oft í sér fleiri en eina tegund sérfræðinga.\n\nMeðal þess sem læknir getur rætt eru lyf sem róa taugaverki eða deyfa svæðið, sjúkraþjálfun fyrir grindarbotn, leggangaþjálfar í laginu eins og túrtappi til að draga úr óþægindum, og sálfræðilegar meðferðir eins og HAM eða kynlífssálfræðimeðferð, sem hjálpa við álagið sem fylgir því að lifa með verk. Skurðaðgerð er sjaldan notuð og aðeins ef annað hefur ekki hjálpað.\n\nSumar hversdagslegar venjur geta komið í veg fyrir ertingu: að velja mjúk og andar nærföt, sleppa ilmsápum og ilmvörum, forðast skolun inni í leggöngum, sleppa mjög heitum böðum og taka hlé ef þú situr lengi. Að skrifa hjá sér hvað lætur verkinn batna eða versna getur hjálpað lækninum.",
+      "when_to_see_doctor": "Það er þess virði að leita til heimilislæknis eða læknis ef:\n\n- þú ert með verk, sviða eða eymsli á skapabörmum sem hverfa ekki eða koma aftur og aftur\n- það gerir notkun túrtappa, kynlíf, hjólreiðar eða setu óþægilega\n- það hefur áhrif á svefn, líðan eða sambönd\n\nÞú getur beðið um kvenkyns lækni eða að hafa einhvern með þér. Ef fyrsti tíminn lætur þér ekki finnast á þig hlustað er í lagi að biðja um annað álit eða tilvísun til sérfræðings.",
+      "red_flags": "- Leitaðu fljótt til læknis ef verknum á skapabörmum fylgir **hiti, ný sár, blöðrur, hnúður, óvenjuleg blæðing** eða útferð, eða ef svæðið verður skyndilega rautt og bólgið, því það getur bent til einhvers sem þarf aðra meðferð."
     }
   },
   "categories": {

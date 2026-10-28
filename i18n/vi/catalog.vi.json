@@ -57,6 +57,21 @@
       "when_to_see_doctor": "- Hãy liên hệ **nữ hộ sinh hoặc bác sĩ gia đình ngay khi bạn biết mình có thai** để việc chăm sóc được bắt đầu sớm — lý tưởng là kịp cho buổi hẹn đầu tiên trước khoảng tuần 10 đến tuần 12.\n- Cố gắng đi **đầy đủ** các buổi khám thai, kể cả khi bạn cảm thấy hoàn toàn khỏe — nhiều bước kiểm tra được thiết kế để phát hiện sớm những vấn đề thầm lặng.",
       "red_flags": null
     },
+    "baby-blues": {
+      "title": "Buồn thoáng qua sau sinh (baby blues)",
+      "aliases": [
+        "buồn sau sinh",
+        "baby blues",
+        "chán nản sau sinh",
+        "dễ khóc sau sinh",
+        "tâm trạng thất thường sau sinh"
+      ],
+      "glance": "Baby blues rất phổ biến: vài ngày cảm thấy dễ khóc, lo lắng hoặc chán nản sau khi sinh. Thường qua đi trong khoảng hai tuần.",
+      "overview": "Nhiều bậc cha mẹ mới cảm thấy buồn bã, dễ khóc, lo lắng hoặc cáu gắt trong những ngày đầu sau sinh. Tình trạng này thường được gọi là **baby blues**. Nó rất phổ biến, không phải là bệnh và cũng không phải dấu hiệu cho thấy bạn không thể xoay xở.\n\nBaby blues thường xuất hiện trong tuần đầu, một phần do nội tiết thay đổi lớn, ngủ rất ít và vì những gì vừa xảy ra là một chuyện hết sức lớn lao. Bạn có thể khóc mà không biết vì sao, phút trước thấy choáng ngợp phút sau lại vui, hoặc lo lắng cho con. Thường thì tình trạng này tự dịu đi trong khoảng hai tuần.\n\nĐiều giúp ích hầu hết là những việc nhẹ nhàng: nghỉ ngơi khi có thể, nhận sự giúp đỡ thực tế, ăn uống đầy đủ và nói với ai đó về cảm giác thật của bạn. Trò chuyện với bạn đời, một người bạn hoặc nữ hộ sinh thường làm lòng nhẹ đi.",
+      "deep": "**Khác với trầm cảm sau sinh như thế nào.** Baby blues nhẹ, bắt đầu trong những ngày đầu và tự mờ đi trong khoảng hai tuần. Trầm cảm sau sinh sâu hơn và kéo dài hơn. Nó có thể bắt đầu trong thai kỳ, ngay sau sinh hoặc bất cứ lúc nào trong năm đầu. Bạn có thể thấy tâm trạng thấp không cải thiện, mất hứng thú với những điều bạn thường thích, cảm thấy tuyệt vọng hoặc tội lỗi, khó ngủ ngay cả khi con ngủ, lo âu liên tục hoặc khó gắn bó với con. Không như baby blues, trầm cảm sau sinh thường cần được hỗ trợ và thường cần điều trị, và bệnh cải thiện tốt khi có sự giúp đỡ.\n\nNếu bạn không phân biệt được mình đang gặp tình trạng nào, điều đó không sao. Bạn không cần tự mình tìm ra câu trả lời. Nữ hộ sinh, điều dưỡng chăm sóc sức khỏe trẻ em tại nhà hoặc bác sĩ gia đình có thể cùng bạn trao đổi.",
+      "when_to_see_doctor": "- Hãy nói chuyện với bác sĩ gia đình, nữ hộ sinh hoặc điều dưỡng chăm sóc sức khỏe trẻ em tại nhà nếu cảm giác kéo dài hơn khoảng hai tuần, nặng hơn, hoặc bắt đầu muộn hơn những tuần đầu.\n- Hãy tìm đến sự giúp đỡ nếu bạn thấy khó xoay xở, khó chăm sóc bản thân hoặc con, hoặc không còn thấy vui với điều gì.\n- Người bạn đời cũng có thể thấy chán nản sau khi vợ sinh, và cũng có thể nhờ giúp đỡ theo cách tương tự.",
+      "red_flags": "- Hiếm khi, trong những ngày hoặc tuần đầu sau sinh, một bệnh nghiêm trọng gọi là **rối loạn loạn thần sau sinh** có thể khởi phát đột ngột: nhìn thấy hoặc nghe thấy những điều không có thật, tin vào những điều khó có thể đúng, cảm thấy hưng phấn hoặc hoạt động quá mức, hoặc rất lú lẫn. Đây là tình trạng cấp cứu y tế: hãy gọi {{emergency}} hoặc đến khoa cấp cứu ngay lập tức. Người bạn đời hoặc người thân có thể là người nhận ra trước.\n- Nếu bạn có suy nghĩ làm hại bản thân hoặc con, hoặc cảm thấy mọi người sẽ tốt hơn nếu không có bạn, hãy tìm sự giúp đỡ ngay: gọi {{emergency}} hoặc đến khoa cấp cứu. Những suy nghĩ này có thể là một phần của bệnh và sự giúp đỡ khẩn cấp luôn sẵn có."
+    },
     "babys-movements": {
       "title": "Cử động của em bé",
       "aliases": [
@@ -90,6 +105,21 @@
       "when_to_see_doctor": "Hãy liên hệ sớm với **bác sĩ gia đình hoặc nữ hộ sinh** nếu cơn đau lưng của bạn:\n\n- **dữ dội**, hoặc xuất hiện trong **ba tháng giữa hoặc ba tháng cuối** của thai kỳ (đôi khi đây có thể là dấu hiệu chuyển dạ sớm)\n- kèm theo **sốt, ra máu âm đạo, hoặc đau khi đi tiểu**\n- **ở một hoặc hai bên hông, dưới xương sườn**",
       "red_flags": "- Gọi **{{emergency}} hoặc đến khoa cấp cứu** nếu bạn **mất cảm giác ở chân, mông hoặc bộ phận sinh dục**, hoặc mất kiểm soát việc tiểu tiện hay đại tiện. Tình trạng này hiếm gặp nhưng cần được cấp cứu."
     },
+    "bacterial-vaginosis": {
+      "title": "Viêm âm đạo do vi khuẩn (BV)",
+      "aliases": [
+        "viêm âm đạo do vi khuẩn",
+        "BV",
+        "mùi tanh",
+        "khí hư có mùi tanh",
+        "âm đạo có mùi"
+      ],
+      "glance": "BV là sự thay đổi thường gặp của hệ vi khuẩn trong âm đạo, có thể gây khí hư mùi tanh. Đây không phải bệnh lây truyền qua đường tình dục và có thể điều trị được.",
+      "overview": "Viêm âm đạo do vi khuẩn, hay BV, xảy ra khi sự cân bằng tự nhiên của vi khuẩn trong âm đạo bị lệch đi. Các chuyên gia chưa hiểu hết vì sao bệnh khởi phát. Bệnh rất phổ biến và không có nghĩa là bạn không sạch sẽ.\n\nDấu hiệu chính là khí hư thay đổi: có thể loãng hơn, màu trắng xám và có mùi tanh nồng, thường dễ nhận thấy hơn sau khi quan hệ tình dục. Ngứa và rát thường không phải là triệu chứng của BV. Nhiều người hoàn toàn không có triệu chứng.\n\nBV không được xếp vào nhóm bệnh lây truyền qua đường tình dục, và người chưa từng quan hệ cũng có thể mắc. Tuy vậy, quan hệ tình dục vẫn có thể khởi phát bệnh, và bệnh có thể lây giữa các bạn tình đều có âm đạo. Có bạn tình mới, dùng vòng tránh thai (dụng cụ tử cung) hoặc dùng sản phẩm có mùi hương trong hay quanh âm đạo có thể làm tăng khả năng mắc bệnh.",
+      "deep": "BV có thể khiến bạn dễ mắc bệnh lây truyền qua đường tình dục hơn, vì hàng rào bảo vệ thông thường của âm đạo yếu đi. Bệnh cũng hay tái phát, thường trong vòng vài tháng. Nếu bệnh cứ quay lại, nhân viên y tế có thể giúp bạn tìm ra quy luật, chẳng hạn mối liên quan với quan hệ tình dục hoặc kỳ kinh, và cùng bạn bàn các cách kiểm soát.\n\nTrong thai kỳ, BV làm tăng nhẹ nguy cơ biến chứng như sinh non hoặc sảy thai. Hầu hết các thai kỳ có BV không bị ảnh hưởng, nhưng vẫn nên đi khám và điều trị.",
+      "when_to_see_doctor": "Hãy đến gặp bác sĩ gia đình hoặc phòng khám sức khỏe tình dục nếu bạn nghĩ mình bị BV. Đây không phải là tình trạng khẩn cấp, nhưng điều trị là xứng đáng. Nhân viên y tế thường sẽ hỏi bạn vài câu, khám cho bạn và có thể lấy mẫu phết để xác nhận BV và loại trừ những bệnh nhiễm trùng trông giống BV. Điều trị thường là một đợt thuốc kháng sinh, và nhân viên y tế sẽ giải thích cho bạn.\n\nĐặc biệt hãy đi khám nếu:\n\n- bạn đang mang thai và khí hư đã thay đổi\n- các triệu chứng cứ quay lại\n- bạn còn bị đau bụng dưới, đau khi quan hệ hoặc ra máu giữa các kỳ kinh",
+      "red_flags": null
+    },
     "basal-body-temperature": {
       "title": "Nhiệt độ cơ thể cơ bản",
       "aliases": [
@@ -122,6 +152,23 @@
       "when_to_see_doctor": "- **Hãy luôn liên hệ khoa sản** (hoặc, nếu thai dưới 20 tuần hay bạn không có số của họ, hãy liên hệ phòng khám thai sớm hoặc **bác sĩ trực ngoài giờ**) nếu bạn có **bất kỳ** hiện tượng ra máu âm đạo nào khi mang thai, kể cả ra máu lấm tấm nhẹ — để được kiểm tra nguyên nhân.",
       "red_flags": "- Gọi **{{emergency}} hoặc đến khoa cấp cứu** nếu bạn **ra máu nhiều** — ví dụ băng vệ sinh bị thấm đẫm máu ngay sau khi vừa thay — đặc biệt khi kèm theo **đau bụng dữ dội, đau ở đầu vai, hoặc cảm thấy buồn nôn, choáng như sắp ngất, chóng mặt hay mất ý thức.** Tình trạng này cần được cấp cứu."
     },
+    "body-image": {
+      "title": "Hình ảnh cơ thể",
+      "aliases": [
+        "hình ảnh cơ thể",
+        "tự tin về cơ thể",
+        "rối loạn nhận thức về cơ thể",
+        "so sánh bản thân",
+        "mạng xã hội và cơ thể",
+        "lòng tự trọng",
+        "lo lắng về ăn uống"
+      ],
+      "glance": "Hình ảnh cơ thể là cách bạn nhìn nhận và cảm nhận về cơ thể mình. Hoài nghi là chuyện thường gặp, và những thói quen tử tế cùng sự hỗ trợ có thể giúp ích.",
+      "overview": "Hình ảnh cơ thể là cách bạn nhìn cơ thể mình, bạn nghĩ và cảm nhận gì về nó, và bạn làm gì vì những suy nghĩ đó. Hình ảnh cơ thể lành mạnh không có nghĩa là yêu từng bộ phận mọi lúc. Nó có nghĩa là chấp nhận cơ thể mình ngay cả khi nó không hoàn toàn như bạn chọn, và biết rằng bạn còn nhiều hơn rất nhiều so với vẻ bề ngoài.\n\nGần như ai cũng có lúc không hài lòng với một phần nào đó của cơ thể. Tuổi dậy thì là thời điểm thường gặp, vì cơ thể thay đổi nhanh một cách tự nhiên, và những cảm xúc này có thể quay lại về sau khi cơ thể tiếp tục thay đổi, theo tuổi tác và những biến cố trong cuộc sống. Cơ thể vốn dĩ sẽ thay đổi.\n\nMạng xã hội và quảng cáo có thể khiến mọi thứ khó hơn. Thấy một dòng hình ảnh được trau chuốt, chỉnh sửa hoặc tạo dáng cẩn thận mời gọi sự so sánh liên tục, và những hình ảnh đó thường không cho thấy cơ thể thật. Có thể hữu ích khi đặt câu hỏi về những gì bạn thấy, tắt tiếng hoặc bỏ theo dõi những tài khoản khiến bạn thấy tệ hơn, và chú ý đến những gì cơ thể làm cho bạn thay vì chỉ vẻ ngoài của nó. Cơ thể thật rất đa dạng, kể cả những phần chúng ta hiếm khi thấy, như âm hộ, nơi hình dạng của mỗi người đều khác nhau.",
+      "deep": "Một vài thói quen nhỏ mà nhiều người thấy hữu ích:\n\n- Dành thời gian cho những người khiến bạn cảm thấy tốt về bản thân.\n- Nói với chính mình như cách bạn nói với một người bạn.\n- Chọn quần áo thoải mái và những hoạt động bạn thích, thay vì những thứ nhằm thay đổi vóc dáng.\n- Nghỉ ngơi khỏi mạng xã hội, hoặc chọn lọc lại nội dung bạn theo dõi.\n- Chia sẻ cảm xúc của bạn với một người bạn tin tưởng.",
+      "when_to_see_doctor": "- Hãy nói chuyện với bác sĩ gia đình hoặc bác sĩ nếu những lo lắng về cơ thể khiến bạn khó đối phó, làm bạn thấy chán nản hoặc lo âu, hoặc cản trở những việc hằng ngày như mặc quần áo, ăn uống hay dành thời gian với người khác.\n- Hãy tìm sự giúp đỡ nếu bạn nhận thấy thói quen ăn uống hay tập luyện thay đổi vì vẻ ngoài, chẳng hạn bỏ bữa, đếm calo, tránh một số món ăn, hoặc tập luyện nhiều mà không nghỉ. Đây có thể là dấu hiệu sớm của rối loạn ăn uống, vốn điều trị được, và dễ tìm được sự hỗ trợ hơn khi còn sớm.\n- Nếu bạn không thể ngừng nghĩ về một bộ phận cơ thể, hoặc tránh gương hay các tình huống xã hội, hãy nói với bác sĩ. Đây có thể là một tình trạng điều trị được.",
+      "red_flags": "- Nếu bạn có suy nghĩ làm hại bản thân hoặc kết thúc cuộc sống, hãy liên hệ {{emergency}} hoặc một người bạn tin tưởng ngay bây giờ. Bạn không cô đơn và có sự giúp đỡ dành cho bạn."
+    },
     "breast-awareness": {
       "title": "Tự theo dõi bầu ngực",
       "aliases": [
@@ -139,6 +186,22 @@
       "when_to_see_doctor": "Hãy đi khám bác sĩ gia đình nếu bạn nhận thấy bất kỳ thay đổi nào không bình thường với bạn, chẳng hạn như:\n\n- một khối u hoặc chỗ sưng ở vú, ngực hoặc nách\n- thay đổi trên da, như da bị lõm (có thể trông giống vỏ cam) hoặc ửng đỏ\n- thay đổi về kích thước hoặc hình dạng của một hoặc cả hai bên vú\n- tiết dịch ở núm vú (nếu bạn không mang thai hay cho con bú), có thể lẫn máu\n- thay đổi về hình dạng núm vú, chẳng hạn núm vú bị tụt vào trong\n- đau ở vú hoặc nách không hết\n\nPhần lớn các thay đổi ở vú không phải ung thư và hóa ra là vô hại — nhưng luôn nên đi kiểm tra sớm khi có thay đổi, vì nếu có điều gì cần chú ý thì phát hiện sớm sẽ có lợi.",
       "red_flags": null
     },
+    "breast-pain": {
+      "title": "Đau ngực",
+      "aliases": [
+        "đau ngực",
+        "đau vú",
+        "ngực đau nhức",
+        "ngực căng đau",
+        "đau tuyến vú",
+        "đau vú theo chu kỳ"
+      ],
+      "glance": "Đau ngực là chuyện thường gặp và thường liên quan đến chu kỳ của bạn. Riêng nó thì ít có khả năng là dấu hiệu của ung thư.",
+      "overview": "Ngực đau nhức, nặng hoặc căng tức là chuyện rất phổ biến. Thường thì cơn đau theo chu kỳ, nghĩa là đi theo chu kỳ kinh nguyệt của bạn. Nó có thể bắt đầu từ hai tuần trước kỳ kinh, tăng dần rồi dịu đi khi kinh bắt đầu. Cảm giác thường âm ỉ, nặng hoặc nhức, thường ảnh hưởng cả hai bên ngực, và có thể lan lên nách.\n\nCơn đau không theo quy luật gọi là không theo chu kỳ. Nó có thể xuất phát từ chính bầu ngực, ví dụ do nhiễm trùng như viêm vú, hoặc từ vùng lân cận, vì cơ cổ, vai hoặc lưng bị căng có thể cảm nhận ở ngực. Một số loại thuốc, bao gồm vài loại thuốc tránh thai và thuốc chống trầm cảm, thai kỳ, và những thay đổi nội tiết quanh mãn kinh cũng có thể gây ra.\n\nRiêng đau ngực thì ít có khả năng là triệu chứng của ung thư. Dù vậy, đây là lúc tốt để biết bầu ngực của bạn thường trông và cảm giác như thế nào, để bạn nhận ra những thay đổi khác.",
+      "deep": "Những điều đơn giản có thể giúp ích: một chiếc áo ngực vừa vặn, nâng đỡ tốt vào ban ngày và một chiếc mềm vào ban đêm, và thuốc giảm đau không cần kê đơn hoặc gel giảm đau, theo tư vấn của dược sĩ. Có rất ít bằng chứng cho thấy các thực phẩm bổ sung như vitamin E hay dầu hoa anh thảo tạo ra khác biệt.\n\nNếu bạn có thể đang mang thai, ngực đau có thể là dấu hiệu sớm, vì vậy có thể nên thử thai trước khi đi khám bác sĩ.",
+      "when_to_see_doctor": "Hãy đặt lịch hẹn với bác sĩ gia đình hoặc bác sĩ nếu:\n\n- cơn đau không đỡ hơn, hoặc thuốc giảm đau không giúp ích\n- nó cản trở giấc ngủ, công việc hay cuộc sống hằng ngày\n- bạn có tiền sử gia đình mắc ung thư vú và muốn trao đổi\n- bạn nghĩ mình có thể đang mang thai",
+      "red_flags": "Hãy tìm lời khuyên kịp thời từ bác sĩ hoặc dịch vụ trực ngoài giờ nếu bạn bị đau ngực kèm theo:\n\n- sốt cao, hoặc cảm thấy nóng, lạnh và run rẩy\n- một bên ngực đỏ, nóng hoặc sưng\n- một khối cứng không di động\n- tiết dịch ở núm vú, có thể lẫn máu\n- thay đổi hình dạng bầu ngực, da lõm như vỏ cam, phát ban ở núm vú, hoặc núm vú thụt vào trong"
+    },
     "breastfeeding": {
       "title": "Nuôi con bằng sữa mẹ",
       "aliases": [
@@ -154,6 +217,23 @@
       "deep": null,
       "when_to_see_doctor": "- Hãy nhờ **nữ hộ sinh hoặc điều dưỡng thăm khám tại nhà** giúp đỡ sớm nếu việc cho bú gây đau hoặc khó khăn, hoặc bạn lo rằng bé không bú đủ — sự hỗ trợ có thể tạo ra khác biệt thực sự.\n- Cách bạn nuôi con là quyết định của riêng bạn, và bạn luôn được hỗ trợ dù chọn cách nào; điều quan trọng là bạn và em bé đều khỏe mạnh.",
       "red_flags": null
+    },
+    "breastfeeding-challenges": {
+      "title": "Khó khăn khi cho con bú",
+      "aliases": [
+        "đau núm vú",
+        "nứt núm vú",
+        "ngậm bắt vú",
+        "căng sữa",
+        "ít sữa",
+        "không đủ sữa",
+        "khó khăn khi cho con bú"
+      ],
+      "glance": "Cho con bú là một kỹ năng bạn và con cùng học. Đau núm vú, ngực căng đầy và lo lắng về lượng sữa là chuyện thường gặp, và luôn có sự giúp đỡ.",
+      "overview": "Cho con bú là điều tự nhiên, nhưng không phải lúc nào cũng dễ dàng lúc đầu. Gặp khó khăn không có nghĩa là bạn làm sai. Hầu hết các vấn đề ban đầu có thể cải thiện, thường chỉ cần những thay đổi nhỏ và một chút hướng dẫn trực tiếp.\n\n**Đau hoặc nứt núm vú** thường do tư thế của bé hoặc cách bé ngậm bắt vú. Cố chịu đau có thể làm tình trạng tệ hơn, vì vậy nên nhờ giúp đỡ sớm. Cơn đau kéo dài, hoặc ngứa và thay đổi về hình dạng núm vú, cần được kiểm tra.\n\n**Căng sữa** là khi ngực trở nên rất đầy, cứng và đau. Tình trạng này thường gặp trong những ngày đầu khi sữa về, hoặc khi các cữ bú thưa ra. Thường thì nó dịu đi khi lượng sữa của bạn khớp với nhu cầu của bé. Cho bú thường xuyên và vắt nhẹ bằng tay một chút, chỉ vừa đủ để giảm áp lực, là điều thường được khuyên.\n\n**Lo lắng về lượng sữa** rất phổ biến. Cho bú bất cứ khi nào bé muốn, cho bú cả hai bên và da kề da thật nhiều đều giúp cơ thể bạn tạo sữa. Nếu bạn lo bé không bú đủ, hãy nói chuyện với người có thể quan sát một cữ bú. Những dấu hiệu cho thấy mọi thứ đang tốt gồm nghe được tiếng bé nuốt, bé yên bình sau hầu hết các cữ bú, tăng cân đều và nhiều tã ướt, tã bẩn sau vài ngày đầu.",
+      "deep": "**Cách ngậm bắt vú.** Một cữ bú đau, hoặc em bé có vẻ vẫn đói sau đó, có thể có nghĩa là cách ngậm bắt vú (cách bé ngậm bầu vú) cần điều chỉnh. Người được đào tạo có thể chỉ cho bạn các tư thế và cách bế phù hợp với cả hai mẹ con.\n\n**Dính thắng lưỡi.** Đôi khi dải da dưới lưỡi bé ngắn và hạn chế cử động lưỡi, khiến việc bú khó hơn. Nhân viên y tế có thể kiểm tra và, nếu cần, giải thích có thể làm gì.\n\n**Những điều khác nên biết.** Tắc ống dẫn sữa có thể gây một cục đau, và nhiễm nấm như nấm candida có thể gây đau núm vú hoặc ngực. Cả hai đều nên được khám. Nếu tắc tia sữa không cải thiện, có thể dẫn đến viêm vú.\n\n**Tìm sự giúp đỡ ở đâu.** Hãy bắt đầu với nữ hộ sinh hoặc điều dưỡng chăm sóc sức khỏe trẻ em tại nhà. Nhiều nơi có chuyên gia tư vấn cho con bú, những người hỗ trợ cùng cảnh ngộ và các đường dây điện thoại trợ giúp. Bác sĩ gia đình cũng có thể giúp. Muốn kết hợp các cách nuôi con, hoặc muốn ngừng cho bú, cũng là lý do chính đáng để tìm hỗ trợ. Việc chọn cách nuôi con là của bạn, và điều quan trọng là mẹ và con đều khỏe mạnh.",
+      "when_to_see_doctor": "- Hãy đến gặp nữ hộ sinh, điều dưỡng chăm sóc sức khỏe trẻ em tại nhà hoặc bác sĩ gia đình nếu đau ngực hoặc đau núm vú không hết.\n- Hãy tìm lời khuyên nếu bạn bị ngứa, hoặc thấy núm vú hay bầu ngực thay đổi hình dạng.\n- Hãy tìm lời khuyên nếu bạn nghĩ bé không bú đủ sữa, ví dụ số tã ướt hoặc tã bẩn ít hơn dự kiến hay bé tăng cân kém.\n- Nếu một bên ngực nóng, sưng và đau kèm triệu chứng giống cảm cúm, hãy liên hệ bác sĩ gia đình, đặc biệt nếu bạn không đỡ trong vòng 12 đến 24 giờ.\n- Khó khăn khi cho con bú có thể rất nặng nề về mặt cảm xúc. Hãy nói với nữ hộ sinh, điều dưỡng chăm sóc sức khỏe trẻ em tại nhà hoặc bác sĩ gia đình nếu bạn thấy chán nản hoặc choáng ngợp.",
+      "red_flags": "- Nếu bé có vẻ rất không khỏe hoặc khó đánh thức, hãy liên hệ bác sĩ trực ngoài giờ hoặc đến khoa cấp cứu. Nếu bé khó thở, hãy gọi {{emergency}}."
     },
     "brown-discharge": {
       "title": "Khí hư màu nâu",
@@ -341,6 +421,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "contraception-after-birth": {
+      "title": "Tránh thai sau sinh",
+      "aliases": [
+        "tránh thai sau sinh",
+        "tránh thai sau khi sinh con",
+        "ngừa thai sau sinh",
+        "tránh thai khi cho con bú",
+        "vô kinh do cho con bú",
+        "LAM"
+      ],
+      "glance": "Bạn có thể mang thai lại từ khoảng ba tuần sau sinh, kể cả khi đang cho con bú. Có nhiều phương pháp phù hợp, và nhân viên y tế có thể giúp bạn chọn.",
+      "overview": "Khả năng sinh sản có thể trở lại sớm hơn hầu hết mọi người nghĩ. Bạn có thể có thai từ khoảng ba tuần sau khi sinh, kể cả khi bạn đang cho con bú và kinh nguyệt chưa trở lại, vì bạn rụng trứng trước kỳ kinh đầu tiên. Nếu bạn chưa muốn mang thai lần nữa, bạn sẽ cần biện pháp tránh thai từ lúc đó.\n\nBạn không cần chờ đến buổi khám hậu sản mới bắt đầu. Nữ hộ sinh thường sẽ trao đổi về các lựa chọn sau khi sinh, và bạn cũng có thể nói chuyện với bác sĩ gia đình, điều dưỡng chăm sóc sức khỏe trẻ em tại nhà, hoặc phòng khám sức khỏe tình dục bất cứ lúc nào. Các cơ quan y tế thường khuyên nên chờ ít nhất một năm trước khi mang thai lần tiếp theo, vì khoảng cách quá ngắn có thể làm tăng một số nguy cơ sức khỏe.\n\nPhương pháp nào phù hợp với bạn phụ thuộc vào thời điểm, việc bạn có đang cho con bú hay không, tiền sử sức khỏe và lựa chọn của riêng bạn. Mọi nội dung dưới đây là để bạn trao đổi với nhân viên y tế. Đây không phải lời khuyên cá nhân.",
+      "deep": "**Thường có thể dùng phương pháp nào vào lúc nào.** Các cơ quan y tế mô tả những mốc thời gian sau:\n\n- **Ngay sau sinh, kể cả khi cho con bú:** que cấy tránh thai, thuốc tiêm tránh thai, viên thuốc chỉ chứa progestogen và bao cao su.\n- **Dụng cụ tử cung (vòng tránh thai IUD hoặc IUS):** có thể đặt trong vòng 48 giờ sau sinh. Nếu không, thường được đặt từ khoảng bốn tuần.\n- **Các phương pháp có estrogen (thuốc tránh thai kết hợp, vòng âm đạo, miếng dán):** thường được cân nhắc từ khoảng ba tuần nếu bạn không cho con bú và nhân viên y tế đã kiểm tra nguy cơ huyết khối của bạn. Nếu bạn đang cho con bú, lời khuyên thông thường là chờ ít nhất sáu tuần và trao đổi trước.\n- **Màng ngăn hoặc mũ chụp cổ tử cung:** thường từ khoảng sáu tuần. Nếu trước đây bạn đã dùng, có thể cần đo lại kích cỡ.\n\n**Cho con bú như một biện pháp tránh thai (LAM).** Phương pháp vô kinh do cho con bú dựa vào việc cho con bú để trì hoãn rụng trứng. Phương pháp này chỉ hiệu quả khi con bạn dưới sáu tháng tuổi, kinh nguyệt chưa trở lại (kể cả ra máu nhẹ cũng tính), và bạn cho bú rất thường xuyên, đều đặn, em bé không ăn gì ngoài sữa mẹ. Phương pháp không còn đáng tin cậy nếu cữ bú thưa đi, bỏ cữ bú đêm, dùng núm vú giả, sữa công thức hoặc thức ăn đặc, hoặc bạn vắt sữa thay vì cho bú trực tiếp. Khi có bất kỳ thay đổi nào trong số này, đã đến lúc chuyển sang phương pháp khác.\n\n**Nếu có sự cố.** Nếu bạn đã quan hệ tình dục không an toàn, có thể dùng biện pháp tránh thai khẩn cấp. Dược sĩ hoặc nhân viên y tế có thể cho biết loại nào phù hợp với bạn sau sinh và khi cho con bú.",
+      "when_to_see_doctor": "- Hãy hỏi nữ hộ sinh, bác sĩ gia đình, điều dưỡng chăm sóc sức khỏe trẻ em tại nhà hoặc phòng khám sức khỏe tình dục về biện pháp tránh thai sớm, trước khi bạn quan hệ tình dục trở lại nếu bạn muốn tránh mang thai.\n- Hãy nêu vấn đề này trong buổi khám hậu sản, thường có bao gồm nội dung tránh thai.\n- Hãy nói chuyện với nhân viên y tế nếu bạn từng có tiền sử huyết khối, huyết áp cao hoặc các bệnh khác, trước khi dùng các phương pháp có estrogen.",
+      "red_flags": null
+    },
     "contraception-and-weight": {
       "title": "Tránh thai và cân nặng",
       "aliases": [
@@ -389,6 +485,22 @@
       "deep": null,
       "when_to_see_doctor": "- Hãy đi khám bác sĩ gia đình nếu kỳ kinh trở nên không đều, ngừng hẳn, hoặc thay đổi theo cách không bình thường với bạn — những thay đổi kéo dài đôi khi có thể cho thấy điều gì đó cần tìm hiểu.\n- Bạn cũng nên trao đổi với bác sĩ nếu các vấn đề về kinh nguyệt đang ảnh hưởng đến cuộc sống hằng ngày, để bạn được hỗ trợ thay vì chỉ cố chịu đựng.",
       "red_flags": null
+    },
+    "cystitis": {
+      "title": "Viêm bàng quang (nhiễm trùng bàng quang)",
+      "aliases": [
+        "viêm bàng quang",
+        "nhiễm trùng bàng quang",
+        "nhiễm trùng tiểu",
+        "nhiễm trùng đường tiết niệu",
+        "tiểu buốt",
+        "đi tiểu rát"
+      ],
+      "glance": "Viêm bàng quang là một bệnh nhiễm trùng bàng quang thường gặp, khiến việc đi tiểu bị đau. Bệnh thường dễ điều trị, nhưng một số tình huống cần gặp bác sĩ nhanh.",
+      "overview": "Viêm bàng quang là tình trạng bàng quang bị viêm, thường do nhiễm khuẩn. Bạn cũng có thể nghe gọi là nhiễm trùng đường tiết niệu. Bệnh rất phổ biến và không phải dấu hiệu cho thấy bạn bất cẩn hay không sạch sẽ.\n\nDấu hiệu thường gặp là đau hoặc rát khi đi tiểu, và muốn đi tiểu thường xuyên hơn hoặc đột ngột hơn bình thường, đôi khi cả về đêm. Nước tiểu có thể đục, sẫm màu hơn hoặc có mùi nồng, và có thể lẫn máu. Bạn cũng có thể thấy đau âm ỉ ở bụng dưới.\n\nCác trường hợp nhẹ có thể dịu đi sau vài ngày, và uống đủ nước để nước tiểu có màu nhạt có thể giúp bạn trong lúc chờ. Một số thói quen hằng ngày có liên quan đến việc ít bị nhiễm trùng hơn: lau từ trước ra sau, đi tiểu hết bàng quang, không nhịn tiểu khi buồn, và đi tiểu sớm sau khi quan hệ tình dục. Cũng nên tránh xà phòng và sản phẩm có mùi hương ở vùng kín. Một số người thử nam việt quất hoặc các sản phẩm tương tự, nhưng bằng chứng về hiệu quả còn hạn chế.",
+      "deep": "Đôi khi nhiễm trùng có thể lan từ bàng quang lên thận. Nhiễm trùng thận nghiêm trọng hơn và cần được chăm sóc y tế kịp thời, vì vậy sốt, ớn lạnh hoặc đau lưng ngay dưới xương sườn không bao giờ nên bị xem nhẹ.\n\nViêm bàng quang có thể biểu hiện khác nhau ở từng người. Ở trẻ nhỏ, bệnh có thể biểu hiện bằng sốt, quấy khóc hoặc bú kém. Ở người lớn tuổi hoặc người đặt ống thông tiểu, bệnh có thể xuất hiện dưới dạng lú lẫn mới xuất hiện hoặc kiểm soát bàng quang kém đi. Một số người bị nhiễm trùng hết lần này đến lần khác, và nhân viên y tế có thể tìm các yếu tố khởi phát và cùng bạn bàn cách giảm bớt.",
+      "when_to_see_doctor": "Hãy liên hệ ngay với bác sĩ gia đình hoặc bác sĩ, hoặc dược sĩ nếu nơi bạn sống có dịch vụ này, nếu:\n\n- bạn nghĩ mình bị viêm bàng quang và đang mang thai\n- bạn là nam giới, trẻ em hoặc người lớn tuổi\n- bạn bị tiểu đường, suy giảm miễn dịch hoặc đang đặt ống thông tiểu\n- bạn thấy có máu trong nước tiểu\n- bạn bị đau ở bụng dưới hoặc lưng\n- triệu chứng nặng lên nhanh chóng hoặc không cải thiện sau vài ngày\n- bạn hay bị nhiễm trùng, ví dụ hai lần trong vòng sáu tháng\n\nỞ một số nơi, dược sĩ có thể đánh giá và hỗ trợ một đợt nhiễm trùng đơn giản ở phụ nữ trưởng thành không mang thai. Hãy hỏi xem nơi bạn sống có dịch vụ gì.",
+      "red_flags": "- Hãy tìm sự trợ giúp y tế khẩn cấp, từ bác sĩ trực ngoài giờ hoặc khoa cấp cứu, nếu bạn có **sốt cao, run rẩy hoặc đau ở lưng hay hông** cùng với các triệu chứng đường tiểu. Đây có thể là dấu hiệu của nhiễm trùng thận.\n- Hãy gọi **{{emergency}}** hoặc đến khoa cấp cứu nếu bạn hoặc người đi cùng **lú lẫn, buồn ngủ nhiều hoặc khó nói**."
     },
     "economic-abuse": {
       "title": "Bạo hành kinh tế",
@@ -522,6 +634,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "fibroids": {
+      "title": "U xơ tử cung",
+      "aliases": [
+        "u xơ tử cung",
+        "u xơ",
+        "bướu xơ tử cung",
+        "u cơ tử cung",
+        "fibroid"
+      ],
+      "glance": "U xơ tử cung là những khối u lành tính thường gặp trong hoặc quanh tử cung. Nhiều người không có triệu chứng nào; một số có kinh nguyệt ra nhiều hoặc đau.",
+      "overview": "U xơ tử cung là những khối u cấu tạo từ cơ, hình thành trong hoặc quanh tử cung. Chúng rất phổ biến, hầu như luôn lành tính và chủ yếu gặp ở người chưa mãn kinh. Có thể có một hoặc nhiều khối, kích thước từ rất nhỏ đến khá lớn.\n\nNhiều người không bao giờ biết mình có u xơ. Khi gây triệu chứng, thường gặp nhất là kinh nguyệt ra nhiều hoặc đau. Các triệu chứng khác gồm đau ở bụng dưới hoặc thắt lưng, cảm giác đầy hoặc nặng tức vùng chậu, đi tiểu thường xuyên hơn, táo bón, đầy bụng và đau khi quan hệ tình dục.\n\nChưa ai biết chính xác nguyên nhân gây u xơ. Bạn dễ mắc hơn nếu có người thân ruột thịt bị u xơ, nếu thừa cân, nếu bị huyết áp cao hoặc tiểu đường, hoặc nếu bạn là người gốc Phi hay gốc Á. U xơ không phải lúc nào cũng cần điều trị.",
+      "deep": "U xơ có thể chèn ép các cơ quan lân cận. Chèn ép bàng quang có thể khiến bạn phải đi vệ sinh thường xuyên hoặc đột ngột hơn. Chèn ép ruột có thể gây táo bón hoặc khó chịu. U xơ rất lớn có thể làm bụng dưới trông to hơn.\n\nKinh nguyệt ra nhiều đáng được quan tâm nghiêm túc, vì mất nhiều máu kéo dài có thể dẫn đến thiếu máu do thiếu sắt, gây mệt mỏi và khó thở. Đôi khi u xơ cũng được phát hiện tình cờ khi bạn siêu âm vì lý do khác.\n\nBác sĩ sẽ hỏi về triệu chứng của bạn và có thể khám bụng cũng như vùng chậu. Siêu âm thường là bước tiếp theo, cho biết có bao nhiêu khối u xơ, kích thước và vị trí của chúng.\n\nĐiều trị phụ thuộc vào triệu chứng, kích thước và vị trí của u xơ, và việc bạn có hy vọng mang thai hay không. Nếu bạn không có triệu chứng, có thể bạn không cần điều trị gì. Những điều bác sĩ có thể bàn với bạn gồm thuốc giảm đau, thuốc hoặc các phương pháp nội tiết để giảm lượng máu kinh, một thủ thuật làm tắc nguồn cấp máu cho u xơ để chúng teo lại, và phẫu thuật cắt bỏ u xơ hoặc tử cung. Một số phương pháp có thể ảnh hưởng đến khả năng sinh sản, vì vậy hãy chia sẻ dự định sinh con của bạn.",
+      "when_to_see_doctor": "Bạn nên đi khám bác sĩ gia đình hoặc bác sĩ nếu:\n\n- bạn có kinh nguyệt ra nhiều hoặc đau, hoặc các triệu chứng khác có thể do u xơ\n- triệu chứng ảnh hưởng đến cuộc sống hằng ngày, công việc hoặc các mối quan hệ của bạn\n- thuốc giảm đau không còn hiệu quả\n- bạn thường xuyên cảm thấy mệt hoặc khó thở, đây có thể là dấu hiệu thiếu sắt\n- bạn khó có thai, hoặc bạn đang mang thai và biết mình có u xơ",
+      "red_flags": "- Hãy tìm sự trợ giúp y tế **khẩn cấp** — liên hệ bác sĩ hoặc **dịch vụ trực ngoài giờ**, hoặc gọi **{{emergency}}** / đến khoa cấp cứu nếu tình trạng nặng — nếu bạn **ra máu nhiều đến mức thấm đẫm một miếng băng vệ sinh trở lên mỗi giờ trong vài giờ liền**, hoặc **đau vùng chậu dữ dội đột ngột**, hoặc cảm thấy **choáng váng, chóng mặt hay khó thở**."
+    },
     "first-period": {
       "title": "Bắt đầu có kinh (kỳ kinh đầu tiên)",
       "aliases": [
@@ -536,6 +663,22 @@
       "overview": "Kỳ kinh đầu tiên — đôi khi gọi là hành kinh lần đầu — là khi chu kỳ kinh nguyệt bắt đầu lần đầu tiên. Hầu hết mọi người bắt đầu vào khoảng 12 tuổi, nhưng bất kỳ lúc nào từ khoảng 8 đến 17 tuổi đều bình thường. Nó thường đến khoảng hai năm sau khi ngực bắt đầu phát triển.\n\nThường có những dấu hiệu báo trước: lông nách và lông mu mọc nhiều hơn, và ra một ít khí hư trong hoặc trắng trong những tháng trước đó. Biết trước những điều này có thể giúp kỳ kinh đầu tiên bớt đột ngột.\n\nLúc đầu, kỳ kinh thường không đều — khoảng cách giữa các kỳ có thể dài hoặc ngắn, và cơ thể có thể mất vài tháng, thậm chí một hai năm, để đi vào nhịp ổn định hơn. Khi đã ổn định, kỳ kinh thường đến khoảng mỗi 23 đến 35 ngày và kéo dài khoảng 2 đến 7 ngày. Việc không đều trong thời gian đầu là bình thường và không có gì đáng lo.",
       "deep": null,
       "when_to_see_doctor": "- Hãy đi khám bác sĩ gia đình nếu **đến 15 tuổi vẫn chưa có kinh**, hoặc **đến 13 tuổi mà chưa có dấu hiệu dậy thì nào khác** (như ngực phát triển hoặc mọc lông trên cơ thể). Việc này chỉ để kiểm tra rằng mọi thứ đang phát triển như mong đợi — thường thì mọi thứ đều ổn.",
+      "red_flags": null
+    },
+    "first-time-sex": {
+      "title": "Lần đầu quan hệ tình dục",
+      "aliases": [
+        "lần đầu",
+        "lần đầu quan hệ",
+        "mất trinh",
+        "trinh tiết",
+        "màng trinh",
+        "sẵn sàng quan hệ"
+      ],
+      "glance": "Không có thời điểm hay cách nào là đúng cho lần quan hệ tình dục đầu tiên. Đó phải là lựa chọn của bạn, được mọi người mong muốn và có biện pháp bảo vệ.",
+      "overview": "Không có độ tuổi hay thời điểm cố định nào mà bạn “nên” quan hệ tình dục lần đầu. Lý do chính đáng duy nhất là bạn muốn, và người kia cũng muốn. Cảm thấy hồi hộp là bình thường. Nếu bạn cảm thấy bị thúc ép, không chắc chắn hoặc căng thẳng, hoàn toàn có thể chậm lại hoặc chờ đợi. Nhiều người chọn chờ, và đó là một lựa chọn hoàn toàn lành mạnh.\n\nSự đồng thuận quan trọng ngay từ đầu và suốt cả quá trình. Nó có nghĩa là mọi người đều tự nguyện đồng ý, không bị áp lực. Đồng ý một lần không có nghĩa là đồng ý với mọi thứ, và bạn có thể đổi ý bất cứ lúc nào, kể cả khi mọi chuyện đã bắt đầu. Không ai nợ ai chuyện quan hệ tình dục, dù trước đó đã xảy ra chuyện gì hay mối quan hệ là gì. Độ tuổi đồng thuận khác nhau tùy từng quốc gia, vì vậy nên biết luật nơi bạn sống.\n\nCó một vài điều đáng biết trước. Lần đầu có thể hơi ngượng ngùng hoặc khó chịu, nhưng không nên đau nhiều. Một số người chảy ít máu lần đầu và nhiều người thì không; cả hai đều bình thường, và nếp da mỏng ở lối vào âm đạo (màng trinh) có thể giãn ra theo nhiều cách, kể cả khi chơi thể thao hay dùng tampon. Đó không phải là “bằng chứng” cho bất cứ điều gì. Nếu bạn đau dữ dội hoặc đau lặp đi lặp lại, nên trao đổi với bác sĩ.\n\nBạn có thể có thai và có thể mắc bệnh lây truyền qua đường tình dục ngay lần đầu, giống như bất cứ lần nào khác. Bao cao su giúp bảo vệ khỏi cả hai. Nếu bao cao su bị tuột hoặc đã quan hệ không bảo vệ, thuốc tránh thai khẩn cấp có thể giúp ngăn mang thai nếu dùng đủ sớm, và nên kiểm tra các bệnh lây truyền qua đường tình dục.",
+      "deep": "Trước lần đầu tiên, có thể hữu ích khi tự hỏi một vài câu. Mình có muốn điều này không, hay mình đang làm vì áp lực từ bạn tình, bạn bè hoặc những gì mình thấy trên mạng? Mình có cảm thấy đủ sức nói dừng lại không? Chúng ta đã nói về việc bảo vệ chưa? Ở nhiều nơi, các dịch vụ sức khỏe tình dục cung cấp biện pháp tránh thai và bao cao su miễn phí và bảo mật, kể cả cho người trẻ.\n\nNếu đã có chuyện gì xảy ra mà bạn không muốn, hoặc bạn không chắc chắn, đó không phải lỗi của bạn. Sự hỗ trợ luôn sẵn có khi bạn cảm thấy sẵn sàng, và bạn không phải quyết định điều gì ngay.",
+      "when_to_see_doctor": "- Hãy đến gặp bác sĩ hoặc phòng khám sức khỏe tình dục nếu quan hệ bị đau, hoặc nếu cơn đau không giảm dù đã thư giãn, đi chậm và để thời gian trôi qua.\n- Hãy tìm lời khuyên nếu bạn đã quan hệ không bảo vệ hoặc bao cao su bị hỏng: thuốc tránh thai khẩn cấp hiệu quả nhất khi dùng càng sớm, và có thể được khuyên kiểm tra các bệnh lây truyền qua đường tình dục.\n- Hãy nói chuyện với một người bạn tin tưởng, bác sĩ của bạn hoặc dịch vụ hỗ trợ địa phương nếu bạn cảm thấy bị ép buộc hoặc nếu có chuyện gì xảy ra mà bạn không đồng ý.",
       "red_flags": null
     },
     "folic-acid": {
@@ -652,6 +795,22 @@
       "when_to_see_doctor": "- Nếu bạn được cho biết mình mang liên cầu khuẩn nhóm B — ở thai kỳ này hay một thai kỳ trước — **hãy báo cho nữ hộ sinh hoặc đội ngũ sản khoa**, để việc dùng kháng sinh trong lúc chuyển dạ được lên kế hoạch. Đây là một bước đơn giản nhưng tạo ra khác biệt thực sự.",
       "red_flags": null
     },
+    "healthy-relationships": {
+      "title": "Mối quan hệ lành mạnh",
+      "aliases": [
+        "mối quan hệ lành mạnh",
+        "mối quan hệ không lành mạnh",
+        "dấu hiệu cảnh báo trong tình yêu",
+        "ghen tuông",
+        "bạn đời kiểm soát",
+        "mối quan hệ độc hại"
+      ],
+      "glance": "Trong một mối quan hệ lành mạnh, bạn cảm thấy an toàn, được tôn trọng và tự do là chính mình. Sợ hãi, kiểm soát và bị cô lập là những dấu hiệu cảnh báo.",
+      "overview": "Một mối quan hệ lành mạnh, dù là tình yêu, tình dục hay tình bạn, được xây dựng trên sự giao tiếp cởi mở, trung thực, tin tưởng, bình đẳng và tôn trọng. Bạn có thể tận hưởng thời gian bên nhau và cả thời gian xa nhau. Các quyết định lớn được cùng chia sẻ, và mỗi người có tiếng nói ngang nhau. Bạn có thể bất đồng, thậm chí cãi nhau, mà không sợ hãi và không bị hạ thấp.\n\nCác mối quan hệ có lúc thăng lúc trầm cũng là điều bình thường. Điều quan trọng là bạn được đối xử ra sao và bạn cảm thấy thế nào: phần lớn thời gian cảm thấy an toàn, được trân trọng, tự do nói không, có bạn bè và sở thích riêng, và được là chính mình.\n\nMột số hành vi là dấu hiệu cảnh báo. Chúng gồm: bạn đời rất hay ghen hoặc liên tục kiểm tra bạn đang ở đâu, đọc tin nhắn của bạn hoặc theo dõi điện thoại của bạn; hạ thấp bạn hoặc đổ lỗi cho bạn về hành vi của họ; cố cắt đứt bạn với bạn bè và gia đình; kiểm soát tiền bạc, quần áo hoặc lựa chọn của bạn; ép bạn quan hệ tình dục; hoặc đe dọa, làm đau bạn. Một dấu hiệu khác là cảm thấy sợ bạn đời, hoặc thay đổi cách cư xử của mình để tránh phản ứng của họ.\n\nNhững khuôn mẫu này có thể hình thành chậm và xen lẫn với sự tử tế và lời xin lỗi, khiến khó nhận ra từ bên trong. Không hình thức lạm dụng nào là chấp nhận được, bất kể giới tính, xu hướng tính dục hay tuổi tác của bạn, và đó không bao giờ là lỗi của bạn.",
+      "deep": "Nếu bạn nhận ra một vài điều trong số này, bạn không cần phải chắc chắn hay có “bằng chứng” mới tìm đến sự giúp đỡ. Bạn có thể nói chuyện với một người bạn, một người lớn đáng tin cậy, bác sĩ hoặc y tá, hay dịch vụ hỗ trợ địa phương, theo nhịp độ của riêng bạn. Có sự hỗ trợ cho người thuộc mọi giới tính và xu hướng tính dục, và cho những người lo lắng về hành vi của chính mình và muốn thay đổi.",
+      "when_to_see_doctor": "- Hãy nói chuyện kín đáo với bác sĩ hoặc y tá nếu một mối quan hệ đang ảnh hưởng đến sức khỏe, giấc ngủ, tâm trạng hoặc sự an toàn của bạn, hoặc nếu bạn đã bị tổn thương. Họ có thể điều trị chấn thương và kết nối bạn với sự hỗ trợ chuyên biệt.\n- Dịch vụ hỗ trợ địa phương hoặc đường dây trợ giúp có thể giúp bạn suy nghĩ thấu đáo mà không có áp lực phải quyết định điều gì.",
+      "red_flags": "- Nếu bạn hoặc ai đó đang gặp nguy hiểm tức thì, hãy liên hệ {{emergency}}.\n- Bị đe dọa làm đau hoặc giết, bị bóp cổ hay nghẹt thở, bị theo dõi hoặc đeo bám, hoặc lo sợ cho con của bạn là những dấu hiệu của nguy cơ nghiêm trọng. Hãy tìm sự giúp đỡ khẩn cấp và đọc thêm trong mục “Tìm sự giúp đỡ ở đâu”."
+    },
     "heartburn-in-pregnancy": {
       "title": "Ợ nóng & khó tiêu khi mang thai",
       "aliases": [
@@ -684,6 +843,38 @@
       "deep": null,
       "when_to_see_doctor": "Hãy đi khám bác sĩ gia đình nếu:\n\n- kinh nguyệt ra nhiều đang ảnh hưởng đến cuộc sống hằng ngày của bạn\n- bạn ra máu nhiều trong nhiều giờ liền, hoặc kỳ kinh kéo dài lâu\n- bạn còn bị đau bụng kinh dữ dội, hoặc đau khi quan hệ tình dục, khi đi tiểu hay đi đại tiện\n- bạn ra máu giữa các kỳ kinh hoặc sau khi quan hệ tình dục\n- bạn thường cảm thấy mệt mỏi hoặc hụt hơi (đây có thể là dấu hiệu thiếu sắt)\n\nBác sĩ gia đình có thể tìm nguyên nhân và trao đổi với bạn về những cách có thể giúp ích.",
       "red_flags": "- Hãy tìm trợ giúp y tế **khẩn cấp** — liên hệ bác sĩ hoặc **dịch vụ y tế ngoài giờ**, hoặc gọi **{{emergency}}** / đến khoa cấp cứu nếu tình trạng nghiêm trọng — nếu bạn **ra máu nhiều đến mức thấm đẫm một miếng băng vệ sinh trở lên mỗi giờ, liên tục trong vài giờ**, hoặc bạn cảm thấy **choáng như sắp ngất, chóng mặt hoặc hụt hơi**. Đây có thể là dấu hiệu mất quá nhiều máu."
+    },
+    "hpv": {
+      "title": "HPV (vi-rút gây u nhú ở người)",
+      "aliases": [
+        "HPV",
+        "vi-rút u nhú ở người",
+        "mụn cóc sinh dục",
+        "sùi mào gà",
+        "vắc-xin HPV",
+        "phòng ngừa ung thư cổ tử cung"
+      ],
+      "glance": "HPV là một loại vi-rút rất phổ biến và thường tự biến mất. Một số loại gây mụn cóc hoặc hiếm khi gây ung thư cổ tử cung; vắc-xin và tầm soát sẽ bảo vệ bạn.",
+      "overview": "Vi-rút gây u nhú ở người (HPV) là một nhóm vi-rút rất phổ biến, với hơn 100 loại. Vi-rút lây qua tiếp xúc da kề da ở vùng sinh dục, bao gồm quan hệ qua đường âm đạo, hậu môn và miệng cũng như dùng chung đồ chơi tình dục. Không cần có sự thâm nhập, và hầu hết những người có quan hệ tình dục sẽ gặp HPV vào một lúc nào đó. Vi-rút thường không gây triệu chứng, nên hiếm ai biết mình bị nhiễm, và trong hầu hết các trường hợp, cơ thể tự loại bỏ nó trong vòng khoảng hai năm.\n\nMột số loại gây mụn cóc sinh dục, là những khối u hoặc nốt không đau quanh bộ phận sinh dục hoặc hậu môn. Những loại “nguy cơ cao” khác có thể, qua nhiều năm, gây ra thay đổi ở tế bào và có thể trở thành ung thư nếu không được phát hiện. Hầu như mọi ung thư cổ tử cung đều do HPV gây ra, và vi-rút cũng liên quan đến một số ung thư âm hộ, âm đạo, hậu môn, dương vật, miệng và họng. Đó là lý do nhiễm trùng này được xem trọng, dù ung thư hiếm gặp và phát triển chậm.\n\nBạn có hai cách bảo vệ hiệu quả. Vắc-xin HPV bảo vệ khỏi các loại gây ra phần lớn mụn cóc sinh dục và ung thư cổ tử cung, và được tiêm ở nhiều quốc gia cho thanh thiếu niên nhỏ tuổi, kèm tiêm bù cho một số nhóm lớn tuổi hơn. Và tầm soát cổ tử cung kiểm tra HPV nguy cơ cao và những thay đổi tế bào để mọi vấn đề được điều trị sớm. Người đã tiêm vắc-xin vẫn cần tầm soát, vì vắc-xin không bao phủ mọi loại.",
+      "deep": "Không có xét nghiệm máu cho HPV. Vi-rút được phát hiện qua tầm soát cổ tử cung, được đề nghị cho người có cổ tử cung từ độ tuổi 20 hoặc giữa độ tuổi 20, tùy nơi bạn sống. Bao cao su làm giảm khả năng nhiễm HPV nhưng không che phủ hết vùng da, nên không bảo vệ hoàn toàn. Không hút thuốc cũng giúp ích, vì hút thuốc làm yếu khả năng loại bỏ vi-rút của hệ miễn dịch. Việc được cho biết mình có HPV không phải là dấu hiệu của sự không chung thủy: vi-rút có thể nằm yên trong cơ thể nhiều năm.",
+      "when_to_see_doctor": "- Hãy nhận lời mời tầm soát cổ tử cung, và hỏi bác sĩ nếu bạn không chắc mình đã đến kỳ chưa.\n- Hãy hỏi bác sĩ hoặc dịch vụ y tế trường học về vắc-xin HPV nếu bạn chưa tiêm và không chắc mình có đủ điều kiện hay không.\n- Hãy đến phòng khám sức khỏe tình dục hoặc bác sĩ nếu bạn thấy khối u hoặc nốt quanh bộ phận sinh dục hay hậu môn.\n- Hãy đến gặp bác sĩ nếu ra máu giữa các kỳ kinh, sau khi quan hệ hoặc sau mãn kinh, hoặc có khí hư bất thường.",
+      "red_flags": null
+    },
+    "iron-deficiency-anaemia": {
+      "title": "Thiếu máu do thiếu sắt",
+      "aliases": [
+        "thiếu máu do thiếu sắt",
+        "thiếu máu",
+        "thiếu sắt",
+        "mệt mỏi",
+        "xanh xao",
+        "bị thiếu máu"
+      ],
+      "glance": "Thiếu máu do thiếu sắt nghĩa là máu của bạn không đủ sắt để vận chuyển oxy tốt. Kinh nguyệt ra nhiều và mang thai là những nguyên nhân thường gặp.",
+      "overview": "Cơ thể dùng sắt để tạo ra huyết sắc tố, thành phần của hồng cầu có nhiệm vụ vận chuyển oxy đi khắp cơ thể. Nếu không có đủ sắt, bạn có thể bị thiếu máu (số lượng hồng cầu thấp). Đây là loại thiếu máu phổ biến nhất.\n\nCác dấu hiệu thường gặp là mệt mỏi, thiếu năng lượng, cảm giác khó thở, tim đập mạnh hoặc loạn nhịp, đau đầu và da xanh xao hơn bình thường. Ít gặp hơn, bạn có thể bị đau lưỡi, rụng tóc, móng giòn hoặc móng hình thìa, hoặc thèm ăn những thứ không phải thức ăn như đá hay đất. Các triệu chứng thường đến từ từ, nên dễ bị cho là do cuộc sống bận rộn.\n\nHai trong số những nguyên nhân phổ biến nhất ở phụ nữ là kinh nguyệt ra nhiều và mang thai, khi cơ thể cần nhiều sắt hơn. Chảy máu ở đâu đó trong hệ tiêu hóa cũng có thể gây ra tình trạng này, chẳng hạn do một số thuốc giảm đau hoặc loét dạ dày, đó là một lý do vì sao nên tìm ra nguyên nhân thay vì đoán mò.",
+      "deep": "Bác sĩ thường sẽ hỏi về kinh nguyệt, chế độ ăn và tiền sử sức khỏe của bạn, rồi cho làm xét nghiệm máu gọi là công thức máu, kiểm tra các tế bào hồng cầu. Nếu chưa rõ nguyên nhân, họ có thể kiểm tra máu ẩn trong mẫu phân hoặc giới thiệu bạn đến bác sĩ chuyên khoa. Nếu nguyên nhân là kinh nguyệt ra nhiều, điều trị tình trạng này có thể giúp ích, vì vậy hãy cho bác sĩ biết kinh của bạn ra nhiều đến mức nào.\n\nNếu không được điều trị, thiếu máu có thể làm tim phải gắng sức, và trong thai kỳ có thể làm tăng các nguy cơ khi sinh, vì vậy nên đi khám.",
+      "when_to_see_doctor": "Hãy đặt lịch hẹn không khẩn cấp với bác sĩ gia đình hoặc bác sĩ nếu bạn thường xuyên cảm thấy mệt, khó thở hoặc xanh xao, đặc biệt nếu kinh nguyệt của bạn ra nhiều hoặc bạn đang mang thai hay dự định mang thai. Xin đừng tự ý bắt đầu uống viên sắt trước khi xét nghiệm, vì bác sĩ có thể kiểm tra xem nguyên nhân thật sự đằng sau triệu chứng của bạn là gì.",
+      "red_flags": "- Hãy tìm sự trợ giúp y tế khẩn cấp, từ bác sĩ trực ngoài giờ hoặc khoa cấp cứu, nếu bạn bị **đau ngực, ngất xỉu hoặc khó thở nặng**. Hãy gọi **{{emergency}}** nếu tình trạng nghiêm trọng."
     },
     "lh": {
       "title": "Nội tiết tố hoàng thể hóa (LH)",
@@ -718,6 +909,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lochia": {
+      "title": "Ra máu sau sinh (sản dịch)",
+      "aliases": [
+        "sản dịch",
+        "ra máu sau sinh",
+        "chảy máu hậu sản",
+        "máu sau khi sinh",
+        "khí hư sau sinh"
+      ],
+      "glance": "Sản dịch là máu và dịch ra sau sinh. Lượng ra giảm dần trong vài tuần, nhưng ra máu nhiều, sốt hoặc có mùi hôi cần được kiểm tra.",
+      "overview": "Sau khi sinh, cơ thể bạn đào thải lớp niêm mạc tử cung và vùng nơi nhau thai từng bám vào. Chúng thoát ra dưới dạng máu và dịch từ âm đạo, gọi là **sản dịch**. Điều này xảy ra sau cả sinh thường lẫn sinh mổ.\n\nLúc đầu sản dịch thường ra nhiều và có màu đỏ tươi, và bạn có thể ra một vài cục máu nhỏ. Trong những ngày và tuần sau đó, sản dịch thường nhạt dần và đổi màu, từ hồng hoặc nâu sang dịch màu kem hoặc hơi vàng. Thường sản dịch hết trong khoảng sáu đến tám tuần, dù có thể kéo dài thêm một chút. Nó thường lúc có lúc không chứ không giảm dần theo một đường thẳng.\n\nBạn có thể thấy ra máu nhiều hơn khi vận động nhiều hơn, hoặc khi cho con bú, vì việc cho bú làm tử cung co lại. Sự co thắt đó cũng có thể gây cảm giác đau quặn giống đau bụng kinh, đôi khi gọi là đau sau sinh. Trong thời gian này thường dùng băng vệ sinh.",
+      "deep": null,
+      "when_to_see_doctor": "Hãy liên hệ nữ hộ sinh, điều dưỡng chăm sóc sức khỏe trẻ em tại nhà hoặc bác sĩ gia đình nếu bạn đang ra máu và có bất kỳ điều nào sau đây:\n\n- sốt trên 38°C\n- sản dịch có mùi lạ hoặc khó chịu\n- đau bụng ngày càng nặng\n- ra máu nhiều hơn hoặc không giảm\n- có cục máu đông, đặc biệt là cục lớn\n- đau tăng dần giữa âm đạo và hậu môn\n\nĐây có thể là dấu hiệu của nhiễm trùng hoặc tử cung không hồi phục như bình thường, và thường điều trị được nếu phát hiện sớm. Nếu máu ra nhiều trở lại sau khi gần như đã hết, bạn cũng nên gọi điện hỏi.",
+      "red_flags": "- Nếu ra máu đột ngột rất nhiều, hoặc bạn cảm thấy choáng váng, chóng mặt hay tim đập thình thịch: hãy gọi {{emergency}} hoặc đến khoa cấp cứu ngay lập tức. Đây có thể là băng huyết sau sinh (chảy máu nhiều sau khi sinh) và cần được chăm sóc khẩn cấp."
+    },
     "luteal-phase": {
       "title": "Giai đoạn hoàng thể",
       "aliases": [
@@ -732,6 +938,22 @@
       "deep": "Độ dài giai đoạn hoàng thể thường ổn định hơn một chút so với nửa đầu chu kỳ, thường vào khoảng hai tuần, dù có sự khác biệt bình thường giữa mỗi người. Vì thời điểm kết thúc gắn với sự sụt giảm progesterone, việc kỳ kinh đến thực chất là dấu hiệu dễ thấy cho thấy nồng độ nội tiết tố đã giảm. Theo dõi cảm nhận của bạn trong suốt giai đoạn hoàng thể có thể giúp bạn phân biệt đâu là quy luật quen thuộc với mình và đâu là điều mới hoặc đáng để trao đổi với nhân viên y tế.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mastitis": {
+      "title": "Viêm vú",
+      "aliases": [
+        "viêm vú",
+        "nhiễm trùng vú",
+        "vú nóng đau",
+        "tắc tia sữa",
+        "tắc ống dẫn sữa",
+        "nhiễm trùng khi cho con bú"
+      ],
+      "glance": "Viêm vú là tình trạng vú sưng, nóng, đau, thường gặp nhất khi đang cho con bú. Nhiều trường hợp dịu đi nhờ cho bú và nghỉ ngơi, nhưng một số cần dùng kháng sinh.",
+      "overview": "Viêm vú nghĩa là vú bị viêm, và đôi khi bị nhiễm trùng. Bệnh thường gặp nhất ở người đang cho con bú, thường khi sữa tích tụ ở một phần của vú, ví dụ do tắc ống dẫn sữa hoặc em bé bú không hết sữa. Bệnh cũng có thể xảy ra khi bạn không cho con bú.\n\nBệnh thường ảnh hưởng một bên vú và có thể khởi phát nhanh. Bạn có thể thấy một vùng nóng, đau, sưng, một mảng cứng hình nêm, cơn đau rát hoặc da đỏ (có thể khó thấy hơn trên da sẫm màu). Một số người thấy như bị cảm cúm, với đau nhức, ớn lạnh, sốt và mệt mỏi.\n\nNhững việc nhẹ nhàng thường được khuyên gồm tiếp tục cho bú hoặc vắt sữa để vú được làm trống, kiểm tra tư thế và cách ngậm bắt vú của bé, nghỉ ngơi, mặc áo ngực thoải mái và chườm lạnh giữa các cữ bú. Ngừng cho bú đột ngột có thể làm bệnh tệ hơn. Xoa bóp mạnh hoặc ấn mạnh lên vú không giúp ích. Dược sĩ hoặc nhân viên y tế có thể tư vấn loại thuốc giảm đau phù hợp với bạn khi đang cho con bú.",
+      "deep": "Nếu viêm vú không cải thiện hoặc không được điều trị, đôi khi có thể dẫn đến áp xe vú, một ổ mủ có thể cần được dẫn lưu. Thường vẫn có thể tiếp tục cho con bú trong khi điều trị. Khi cần kháng sinh, nhân viên y tế có thể chọn loại phù hợp khi đang cho con bú.\n\nNếu viêm vú cứ tái phát, có thể liên quan đến tư thế hoặc cách bé ngậm bắt vú. Nữ hộ sinh, điều dưỡng chăm sóc sức khỏe trẻ em tại nhà hoặc chuyên gia tư vấn cho con bú có thể quan sát một cữ bú và giúp bạn.",
+      "when_to_see_doctor": "- Hãy đến gặp bác sĩ gia đình hoặc bác sĩ nếu triệu chứng chưa cải thiện sau 12 đến 24 giờ tự chăm sóc, hoặc nếu bạn cảm thấy tệ hơn vào bất cứ lúc nào.\n- Hãy đến gặp họ nếu triệu chứng không cải thiện sau khoảng 48 giờ kể từ khi bắt đầu dùng kháng sinh.\n- Hãy đến gặp họ nếu bạn có triệu chứng viêm vú mà không cho con bú.\n- Hãy nhờ nữ hộ sinh, điều dưỡng chăm sóc sức khỏe trẻ em tại nhà hoặc chuyên gia tư vấn cho con bú giúp đỡ nếu bệnh cứ tái phát.",
+      "red_flags": "- Nếu bạn cảm thấy rất không khỏe, hãy tìm sự giúp đỡ khẩn cấp từ bác sĩ trực ngoài giờ hoặc khoa cấp cứu. Nếu bạn rất choáng váng hoặc khó thở, hãy gọi {{emergency}}."
     },
     "menopause": {
       "title": "Mãn kinh",
@@ -799,6 +1021,22 @@
       "when_to_see_doctor": "- Hãy liên hệ bác sĩ gia đình, nữ hộ sinh hoặc phòng khám thai sớm (hoặc bác sĩ trực ngoài giờ) nếu bạn **ra máu hoặc ra máu lấm tấm âm đạo khi mang thai**, kể cả khi chỉ ra ít và đau ít hoặc không đau — để được kiểm tra.\n- Hãy hỏi về **phòng khám thai sớm** gần nhất, nơi được thiết lập chính cho những trường hợp như thế này.",
       "red_flags": "- Gọi **{{emergency}} hoặc đến khoa cấp cứu** nếu, khi đang mang thai, bạn bị **đau bụng dữ dội, đau ở đầu vai, ra máu nhiều, hoặc cảm thấy như sắp ngất hay rất không khỏe**. Đây có thể là dấu hiệu của một vấn đề nghiêm trọng như mang thai ngoài tử cung, cần được chăm sóc khẩn cấp."
     },
+    "missed-periods": {
+      "title": "Trễ kinh hoặc mất kinh",
+      "aliases": [
+        "trễ kinh",
+        "chậm kinh",
+        "mất kinh",
+        "không có kinh",
+        "vô kinh",
+        "kinh nguyệt ngừng"
+      ],
+      "glance": "Trễ kinh hoặc mất kinh có nhiều nguyên nhân có thể có, từ mang thai và căng thẳng đến nội tiết. Thường vô hại, nhưng nên kiểm tra nếu cứ lặp lại.",
+      "overview": "Chu kỳ không chạy đều như đồng hồ. Kỳ kinh có thể đến sớm hoặc muộn vài ngày, và điều đó bình thường. Mất kinh là khi kinh không đến vào lúc bạn mong đợi, và có rất nhiều lý do.\n\nLý do thường gặp nhất là mang thai, vì vậy thử thai là bước đầu hợp lý nếu bạn đã quan hệ tình dục. Các lý do phổ biến khác gồm căng thẳng, sụt hoặc tăng nhiều cân, tập luyện quá cường độ và cho con bú. Các biện pháp tránh thai nội tiết như thuốc tránh thai, thuốc tiêm hay vòng tránh thai nội tiết cũng có thể làm kinh nhẹ hơn, không đều hoặc mất hẳn.\n\nCác bệnh liên quan đến nội tiết như PCOS (hội chứng buồng trứng đa nang) có thể làm kinh nguyệt thưa hoặc mất. Từ giữa độ tuổi bốn mươi trở đi, kinh nguyệt có thể trở nên không đều khi bạn bước vào giai đoạn tiền mãn kinh, những năm trước khi mãn kinh.",
+      "deep": null,
+      "when_to_see_doctor": "Hãy nói chuyện với bác sĩ gia đình hoặc bác sĩ nếu:\n\n- bạn trễ ba kỳ kinh liên tiếp\n- bạn chưa có kỳ kinh đầu tiên vào khoảng 15 tuổi\n- bạn trễ kinh và que thử thai âm tính\n- kinh nguyệt của bạn trở nên không đều mà không rõ lý do\n- bạn còn thấy mệt mỏi, thay đổi cân nặng, mọc nhiều lông trên mặt hoặc da thay đổi\n\nBác sĩ có thể tìm nguyên nhân và cùng bạn bàn các lựa chọn. Trễ kinh là chuyện thường gặp và thường dễ giải thích, nên bạn không cần lo ngại khi hỏi.",
+      "red_flags": "- Nếu bạn có thể đang mang thai và bị **đau bụng dữ dội một bên, đau ở đầu vai hoặc ra máu nhiều**, hãy tìm sự giúp đỡ khẩn cấp tại khoa cấp cứu hoặc gọi **{{emergency}}**. Đây có thể là dấu hiệu của thai ngoài tử cung."
+    },
     "morning-sickness": {
       "title": "Ốm nghén",
       "aliases": [
@@ -815,6 +1053,21 @@
       "deep": null,
       "when_to_see_doctor": "Hãy liên hệ nữ hộ sinh, bác sĩ gia đình hoặc bác sĩ trực ngoài giờ nếu bạn:\n\n- ăn hay uống bất cứ thứ gì cũng nôn ra hết suốt 24 giờ\n- nước tiểu rất sẫm màu, hoặc không đi tiểu trong hơn 8 giờ\n- cảm thấy rất yếu, chóng mặt hoặc như sắp ngất khi đứng dậy\n- bị đau bụng, sốt, hoặc nôn ra máu\n- đang bị sụt cân",
       "red_flags": "- Uống gì cũng nôn ra hết, kèm nước tiểu rất sẫm màu hoặc không đi tiểu, có thể có nghĩa là bạn đang bị mất nước (nôn nghén nặng) — **hãy liên hệ nữ hộ sinh, bác sĩ gia đình hoặc bác sĩ trực ngoài giờ ngay trong ngày**, vì bạn có thể cần được điều trị để tình trạng không nặng thêm."
+    },
+    "ovarian-cysts": {
+      "title": "U nang buồng trứng",
+      "aliases": [
+        "u nang buồng trứng",
+        "nang buồng trứng",
+        "nang trên buồng trứng",
+        "nang cơ năng",
+        "nang noãn"
+      ],
+      "glance": "U nang buồng trứng là những túi chứa dịch trên hoặc trong buồng trứng. Hầu hết vô hại và tự biến mất, nhưng cơn đau dữ dội đột ngột cần được giúp đỡ khẩn cấp.",
+      "overview": "U nang buồng trứng là một túi chứa dịch hình thành trên hoặc bên trong buồng trứng. Chúng rất phổ biến, và hầu hết những người có u nang không bao giờ biết mình có.\n\nLoại thường gặp nhất là nang cơ năng. Chúng hình thành như một phần bình thường của chu kỳ kinh nguyệt, chẳng hạn khi túi nhỏ chứa trứng không mở ra như bình thường. Chúng thường vô hại, tồn tại ngắn và hay tự biến mất trong vòng vài tháng. Những u nang ít gặp hơn hình thành vì các lý do khác, chẳng hạn lạc nội mạc tử cung. Một số rất ít là ung thư, và khả năng này cao hơn sau mãn kinh.\n\nKhi u nang gây ra triệu chứng, đó có thể là đau âm ỉ hoặc cảm giác nặng tức ở bụng dưới về một bên, đầy hơi hoặc nhanh no, đau khi quan hệ tình dục, đi tiểu thường xuyên hơn hoặc kinh nguyệt thay đổi. U nang thường không ảnh hưởng đến khả năng sinh sản.",
+      "deep": "U nang thường được phát hiện tình cờ khi siêu âm vì lý do khác. Nếu bác sĩ nghi ngờ có u nang, siêu âm là cách thường dùng để xem kích thước và hình dạng của nó.\n\nBước tiếp theo phụ thuộc vào u nang, triệu chứng của bạn và việc bạn đã mãn kinh hay chưa. Thông thường kế hoạch chỉ đơn giản là chờ và siêu âm lại sau vài tháng, vì nhiều u nang tự nhỏ đi. Sau mãn kinh, bác sĩ có thể đề nghị siêu âm và xét nghiệm máu theo dõi trong thời gian dài hơn. Có thể cần phẫu thuật nếu u nang lớn, gây triệu chứng hoặc trông bất thường, và các bác sĩ phẫu thuật cố gắng bảo vệ khả năng sinh sản bất cứ khi nào có thể.\n\nĐiều cần để ý là cơn đau xuất hiện đột ngột. U nang có thể vỡ, gây đau nhói đột ngột và đôi khi chảy máu bên trong. U nang cũng có thể đủ nặng để làm buồng trứng xoắn lại, cắt đứt nguồn cấp máu và gây đau dữ dội, thường kèm buồn nôn hoặc nôn. Cả hai trường hợp đều cần được chăm sóc y tế kịp thời.",
+      "when_to_see_doctor": "Bạn nên đi khám bác sĩ gia đình hoặc bác sĩ nếu:\n\n- bạn bị đau vùng chậu hoặc bụng dưới kéo dài, đầy hơi hoặc cảm giác đầy bụng\n- kinh nguyệt thay đổi theo cách mới đối với bạn\n- đau khi quan hệ tình dục hoặc khi đi vệ sinh là điều mới xuất hiện\n- bạn đã được cho biết mình có u nang và triệu chứng đang nặng hơn\n\nHãy xin hẹn khám khẩn hoặc gặp bác sĩ trực ngoài giờ nếu bạn bị **đau vùng chậu dữ dội đột ngột**, hoặc đau bụng kèm buồn nôn hay nôn.",
+      "red_flags": "- Hãy tìm sự trợ giúp y tế **khẩn cấp** — gọi **{{emergency}}** hoặc đến khoa cấp cứu — nếu bạn bị **đau bụng hoặc đau vùng chậu dữ dội đột ngột**, **đau kèm sốt hoặc nôn**, hoặc cảm thấy **choáng váng, chóng mặt, yếu sức hay thở nhanh**. Đây có thể là dấu hiệu của u nang bị vỡ hoặc xoắn."
     },
     "ovulation": {
       "title": "Rụng trứng",
@@ -883,6 +1136,23 @@
       "when_to_see_doctor": "Bạn nên đi khám bác sĩ gia đình nếu nhận thấy những điều phù hợp với mô tả trên, đặc biệt nếu chúng ảnh hưởng đến cảm nhận hằng ngày của bạn:\n\n- kinh nguyệt không đều, rất thưa, hoặc đã ngừng\n- lông mọc nhiều hơn rõ rệt trên mặt hoặc cơ thể, mụn trứng cá dai dẳng, hoặc tóc trên da đầu thưa dần\n- khó có thai sau khi đã cố gắng một thời gian\n- tăng cân khó giảm, kèm theo các triệu chứng khác\n\nBác sĩ gia đình có thể tìm hiểu điều gì đang xảy ra, xác nhận đó có phải là PCOS hay nguyên nhân khác, và trao đổi về một kế hoạch phù hợp với bạn. PCOS cũng liên quan đến tâm trạng sa sút và lo âu — nếu bạn đang gặp khó khăn với cảm xúc của mình, hãy nói với bác sĩ gia đình; đó là một phần của bức tranh và luôn có sự hỗ trợ.",
       "red_flags": null
     },
+    "pelvic-floor": {
+      "title": "Sàn chậu",
+      "aliases": [
+        "cơ sàn chậu",
+        "bài tập sàn chậu",
+        "bài tập Kegel",
+        "tiểu són",
+        "tiểu không tự chủ khi gắng sức",
+        "són tiểu khi ho",
+        "sàn chậu yếu"
+      ],
+      "glance": "Sàn chậu là một dải cơ nâng đỡ bàng quang, ruột và tử cung của bạn. Các bài tập có thể làm nó khỏe hơn, và tiểu són là chuyện thường gặp và điều trị được.",
+      "overview": "**Sàn chậu** của bạn là một nhóm cơ căng như chiếc võng từ xương mu ở phía trước đến đáy cột sống ở phía sau. Nó nâng đỡ bàng quang, tử cung và ruột, đồng thời giúp bạn kiểm soát việc đi tiểu, đi đại tiện và xì hơi. Nó cũng có vai trò trong quan hệ tình dục.\n\nGiống như mọi cơ khác, sàn chậu có thể yếu đi. Mang thai, sinh thường, thừa cân, ho kéo dài, táo bón và rặn mạnh, cũng như tuổi tác đều có thể gây áp lực lên nó. Một dấu hiệu thường gặp là són một ít nước tiểu khi ho, hắt hơi, cười hoặc tập thể dục, gọi là **tiểu không tự chủ khi gắng sức**. Một dấu hiệu khác là buồn tiểu đột ngột, mạnh và khó nhịn. Không điều nào trong số đó là thứ bạn đơn giản phải chịu đựng.\n\nCác bài tập sàn chậu được khuyên rộng rãi cho mọi người, không chỉ sau sinh. Để tìm đúng nhóm cơ, hãy hình dung bạn đang cố nhịn xì hơi hoặc cố ngắt dòng tiểu, và cảm nhận một cái siết nhẹ và nâng lên bên trong. Hãy thử siết nhanh ngắn và giữ chậm lâu hơn, thả lỏng hoàn toàn giữa mỗi lần, vẫn thở bình thường, và tăng dần. Thường cần tập đều đặn trong vài tháng mới thấy thay đổi.",
+      "deep": "**Những điều khác giúp ích.** Chọn các môn vận động ít tác động mạnh như Pilates, siết sàn chậu trước khi nâng vật nặng, điều trị táo bón sớm thay vì rặn, uống nước đều đặn, và giảm caffeine cùng rượu đều có thể làm giảm tiểu són. Không hút thuốc cũng giúp ích, vì ho dai dẳng làm căng các cơ.\n\n**Nhà vật lý trị liệu sức khỏe vùng chậu.** Nếu bạn không cảm nhận được các cơ hoạt động, không chắc mình tập đúng cách, hoặc không khá hơn, một nhà vật lý trị liệu chuyên về sàn chậu có thể đánh giá bạn và xây dựng chương trình phù hợp. Bác sĩ gia đình có thể giới thiệu bạn.\n\n**Sau sinh.** Các bài tập nhẹ nhàng cho sàn chậu và cơ bụng sâu có thể bắt đầu sớm trong quá trình hồi phục, và bạn có thể nhờ giúp đỡ ở buổi khám sau sinh. Tiểu són sau sinh là chuyện thường gặp, nhưng nếu kéo dài thì nên đi khám.",
+      "when_to_see_doctor": "- Hãy đến gặp bác sĩ gia đình nếu bạn bị són tiểu, bất kể loại nào. Nhân viên y tế có thể tìm nguyên nhân và đề nghị các lựa chọn, bao gồm vật lý trị liệu.\n- Hãy đến gặp bác sĩ gia đình nếu bạn khó kiểm soát đại tiện, có cảm giác nặng tức hoặc có khối phồng trong âm đạo, hoặc đau khi quan hệ tình dục.\n- Hãy nhờ giúp đỡ nếu tiểu són không cải thiện sau vài tháng tập luyện đều đặn.\n- Nếu bạn thấy có máu trong nước tiểu, rát khi đi tiểu, hoặc không thể làm trống bàng quang, hãy đi khám bác sĩ sớm.",
+      "red_flags": "- Nếu bạn đột nhiên không thể đi tiểu, hoặc đau dữ dội ở lưng dưới hay bụng kèm sốt, hãy liên hệ bác sĩ trực ngoài giờ hoặc đến khoa cấp cứu."
+    },
     "perimenopause": {
       "title": "Tiền mãn kinh",
       "aliases": [
@@ -932,6 +1202,38 @@
       "deep": null,
       "when_to_see_doctor": "- Nếu bạn có **bệnh lý mạn tính** hoặc đang **dùng thuốc thường xuyên**, hãy gặp bác sĩ gia đình trước khi bắt đầu cố gắng có thai — một số bệnh lý và loại thuốc cần được lên kế hoạch phù hợp. **Đừng tự ý ngừng bất kỳ loại thuốc được kê đơn nào** khi chưa trao đổi với bác sĩ.\n- Bác sĩ gia đình cũng có thể tư vấn về axit folic (bao gồm việc bạn có cần liều cao hơn hay không) và cách đạt cân nặng khỏe mạnh trước khi mang thai.",
       "red_flags": null
+    },
+    "pleasure-and-orgasm": {
+      "title": "Khoái cảm và cực khoái",
+      "aliases": [
+        "cực khoái",
+        "âm vật",
+        "âm hộ",
+        "đỉnh điểm khoái cảm",
+        "không đạt cực khoái",
+        "khoái cảm tình dục",
+        "hưng phấn"
+      ],
+      "glance": "Khoái cảm là một phần bình thường của sức khỏe tình dục. Cơ thể mỗi người khác nhau, không phải ai cũng đạt cực khoái mỗi lần, và điều đó rất thường gặp.",
+      "overview": "Sức khỏe tình dục không chỉ là tránh bệnh tật hay mang thai ngoài ý muốn. Tổ chức Y tế Thế giới mô tả nó bao gồm cơ hội có những trải nghiệm thú vị và an toàn, không bị áp lực, phân biệt đối xử hay lạm dụng. Khoái cảm là một phần bình thường, lành mạnh của cuộc sống, và bạn muốn nó nhiều hay ít, theo cách nào, là tùy bạn.\n\nMột chút giải phẫu sẽ có ích. **Âm hộ** là phần bên ngoài của cơ quan sinh dục: môi lớn và môi bé, âm vật, và lỗ niệu đạo (nơi nước tiểu thoát ra) cùng lối vào âm đạo. **Âm đạo** là đường dẫn bên trong dẫn đến cổ tử cung. **Âm vật** rất nhạy cảm và đầy các đầu mút thần kinh, và chức năng của nó là mang lại khoái cảm. Chỉ một phần nhỏ, một nụ nhỏ gần phía trên âm hộ dưới lớp bao da bảo vệ, lộ ra bên ngoài; phần còn lại nằm bên trong cơ thể và có thể dài khoảng 10 cm. Âm hộ có nhiều hình dạng, kích thước và màu sắc khác nhau, và tất cả đều bình thường.\n\nCực khoái là đỉnh điểm của khoái cảm và là sự giải phóng căng thẳng đã tích tụ. Nhiều người thấy rằng chạm vào bên ngoài âm đạo, quanh âm vật, là điều giúp họ nhiều nhất, và không phải lúc nào cũng đạt được chỉ bằng thâm nhập. Việc cực khoái cần thời gian, phụ thuộc vào mức độ thư giãn hay an toàn của bạn, hoặc đôi khi không xảy ra là rất thường gặp. Căng thẳng, mệt mỏi, tâm trạng thấp, một số loại thuốc và lo lắng về việc “thể hiện” đều có thể cản trở.",
+      "deep": "Tìm hiểu điều gì mang lại cảm giác dễ chịu cho bạn, một mình hoặc cùng bạn tình, là cách bình thường để hiểu cơ thể mình. Nói với bạn tình điều bạn thích, bằng lời hoặc bằng cách hướng dẫn họ, hữu ích hơn nhiều so với việc hy vọng họ tự đoán ra. Không ai nên cảm thấy bị áp lực phải đạt cực khoái, và chuyện ấy vẫn có thể rất tuyệt dù không có cực khoái.",
+      "when_to_see_doctor": "- Hãy đi khám bác sĩ gia đình hoặc bác sĩ nếu khó hưng phấn hay khó đạt cực khoái làm bạn bận tâm, hoặc nếu tình trạng này thay đổi đột ngột. Họ có thể kiểm tra các nguyên nhân y khoa, kể cả thuốc đang dùng, và có thể đề nghị trị liệu bằng trò chuyện với chuyên gia về các khó khăn tình dục.\n- Hãy tìm lời khuyên nếu bạn bị đau, chảy máu, rát hoặc nổi ban, hay có khí hư bất thường ở vùng âm hộ.",
+      "red_flags": null
+    },
+    "pmdd": {
+      "title": "PMDD (rối loạn khí sắc tiền kinh nguyệt)",
+      "aliases": [
+        "PMDD",
+        "rối loạn tiền kinh nguyệt",
+        "rối loạn khí sắc tiền kinh nguyệt",
+        "hội chứng tiền kinh nguyệt nặng",
+        "PMS nặng"
+      ],
+      "glance": "PMDD là dạng nặng hơn nhiều của hội chứng tiền kinh nguyệt (PMS), với các triệu chứng tâm trạng mạnh trong những ngày trước kỳ kinh. Đây là bệnh có thật, và có sự hỗ trợ dành cho bạn.",
+      "overview": "PMDD là viết tắt của rối loạn khí sắc tiền kinh nguyệt (premenstrual dysphoric disorder). Đây là dạng nặng của hội chứng tiền kinh nguyệt (PMS). Các triệu chứng giống PMS nhưng mạnh hơn nhiều, và có thể ảnh hưởng nghiêm trọng đến công việc, việc học và các mối quan hệ. Chỉ một số ít người có kinh nguyệt bị ảnh hưởng.\n\nPhần cảm xúc thường nổi bật: lo âu dữ dội, giận dữ hoặc cáu gắt, cảm thấy rất chán nản, hoặc thậm chí có suy nghĩ không muốn tồn tại. Các triệu chứng thể chất như đau đầu, đau khớp hoặc đau cơ, rối loạn giấc ngủ và ăn quá nhiều cũng có thể xuất hiện. Manh mối quan trọng là thời điểm. Các triệu chứng tăng dần trong những ngày trước kỳ kinh và dịu đi khi kinh đến.\n\nNguyên nhân chưa hoàn toàn rõ ràng. Có vẻ bệnh liên quan đến mức độ nhạy cảm của cơ thể và não bộ với những thay đổi nội tiết bình thường của chu kỳ, và đôi khi liên quan đến gen di truyền. Đó không phải là sự yếu đuối, và cũng không phải điều bạn tự bịa ra.",
+      "deep": "Vì thời điểm rất quan trọng, bản ghi chép triệu chứng là công cụ hữu ích nhất. Ghi lại tâm trạng và các triệu chứng khác mỗi ngày trong ít nhất hai chu kỳ sẽ cho thấy chúng có theo chu kỳ của bạn hay không. Nhiều người thấy ứng dụng theo dõi hoặc một cuốn lịch rất hiệu quả. Bạn có thể mang bản ghi này đến buổi khám.\n\nBác sĩ cũng sẽ muốn chắc chắn rằng các triệu chứng không phải do một bệnh khác, chẳng hạn trầm cảm hoặc lo âu, đang nặng hơn trước kỳ kinh. Đây là thêm một lý do vì sao bản ghi rõ ràng rất hữu ích.\n\nNhững điều bác sĩ có thể bàn với bạn gồm các biện pháp hằng ngày như tập thể dục đều đặn, ăn uống cân bằng, ngủ đủ và cách giảm căng thẳng. Nếu chưa đủ, các lựa chọn có thể gồm một số loại thuốc tránh thai nội tiết, liệu pháp trò chuyện như liệu pháp nhận thức hành vi (CBT), hoặc thuốc chống trầm cảm. Với những trường hợp kéo dài hơn, bác sĩ có thể giới thiệu bạn đến bác sĩ chuyên khoa. Thực phẩm bổ sung và các liệu pháp bổ trợ có ít bằng chứng, vì vậy hãy hỏi bác sĩ hoặc dược sĩ trước khi bắt đầu dùng bất cứ loại nào, đặc biệt nếu bạn đang dùng thuốc khác.",
+      "when_to_see_doctor": "Bạn nên đi khám bác sĩ gia đình hoặc bác sĩ nếu:\n\n- các triệu chứng tiền kinh nguyệt của bạn, đặc biệt là tâm trạng thấp, lo âu hoặc giận dữ, đủ mạnh để làm xáo trộn cuộc sống hằng ngày\n- những thay đổi trong sinh hoạt hằng ngày chưa giúp ích\n- bạn nhận thấy quy luật này quay lại mỗi chu kỳ\n\nHãy mang theo bản ghi triệu chứng nếu bạn có. Bạn xứng đáng được coi trọng.",
+      "red_flags": "- Nếu bạn có triệu chứng PMDD và **có ý định tự tử, hoặc cảm thấy không thể giữ an toàn cho bản thân**, hãy tìm sự giúp đỡ ngay lập tức: **gọi {{emergency}} hoặc đến khoa cấp cứu.** Đừng tự lái xe. Hãy nhờ người đưa bạn đi, hoặc gọi xe cấp cứu. Nếu có thể, hãy mang theo thuốc của bạn."
     },
     "postnatal-depression": {
       "title": "Trầm cảm sau sinh",
@@ -1017,6 +1319,22 @@
       "when_to_see_doctor": "- Hãy gọi cho **nữ hộ sinh hoặc khoa sản** bất cứ lúc nào nếu thai của bạn **chưa đến 37 tuần** và bạn không chắc chắn hoặc lo lắng — việc gọi để kiểm tra luôn là điều nên làm.",
       "red_flags": "Hãy liên hệ **ngay lập tức với nữ hộ sinh hoặc khoa sản** — dù ngày hay đêm — nếu, **trước tuần 37**, bạn có bất kỳ dấu hiệu nào sau đây:\n\n- **cơn co thắt hoặc cơn gò** đều đặn, hoặc đau giống như đau bụng kinh\n- **dịch trào ra hoặc rỉ ra** từ âm đạo (vỡ ối)\n- **đau lưng** khác với bình thường, hoặc cảm giác bị đè nặng ở vùng bụng dưới"
     },
+    "premature-ovarian-insufficiency": {
+      "title": "Suy buồng trứng sớm",
+      "aliases": [
+        "suy buồng trứng sớm",
+        "POI",
+        "suy buồng trứng nguyên phát",
+        "mãn kinh sớm",
+        "mãn kinh trước tuổi",
+        "buồng trứng ngừng hoạt động sớm"
+      ],
+      "glance": "Suy buồng trứng sớm (POI) nghĩa là buồng trứng ngừng hoạt động bình thường trước tuổi 40. Được chẩn đoán sẽ giúp bảo vệ xương và tim của bạn.",
+      "overview": "Suy buồng trứng sớm, hay POI, là khi buồng trứng ngừng hoạt động như bình thường trước tuổi 40. Buồng trứng tạo ra ít estrogen hơn, và sự rụng trứng trở nên không đều hoặc ngừng hẳn. Kinh nguyệt có thể không đều, hoặc mất hẳn. Bạn cũng có thể thấy tên gọi mãn kinh sớm, tuy nhiên với POI, buồng trứng đôi khi vẫn có thể hoạt động thỉnh thoảng.\n\nCác dấu hiệu có thể gồm trễ kinh hoặc kinh không đều, bốc hỏa, đổ mồ hôi ban đêm, khô âm đạo, rối loạn giấc ngủ, tâm trạng thấp hoặc lo âu, giảm ham muốn tình dục, và khó nhớ hoặc khó tập trung. Đây cũng chính là những thay đổi gặp ở thời kỳ mãn kinh, chỉ là đến sớm hơn nhiều so với dự kiến.\n\nĐôi khi có nguyên nhân rõ ràng, chẳng hạn điều trị ung thư, phẫu thuật trên buồng trứng, hoặc tiền sử gia đình. Một số bệnh tự miễn, khi hệ miễn dịch của cơ thể tác động lên buồng trứng, có thể có liên quan. Thường thì không tìm ra nguyên nhân. Bệnh không phải do bất cứ điều gì bạn đã làm.",
+      "deep": "Vì sao việc chẩn đoán quan trọng? Estrogen giúp giữ xương chắc khỏe và hỗ trợ tim. Nhiều năm thiếu estrogen làm tăng nguy cơ mất xương (loãng xương) và bệnh tim. Bổ sung lượng nội tiết còn thiếu, ví dụ bằng liệu pháp thay thế nội tiết hoặc một số hình thức tránh thai, là điều bác sĩ có thể bàn với bạn, và thường được xem là quan trọng khi mãn kinh đến sớm như vậy, trừ khi có lý do y khoa để không dùng. Duy trì vận động và ăn thực phẩm giàu canxi cũng tốt cho xương.\n\nViệc chẩn đoán thường bắt đầu bằng cuộc trò chuyện về kinh nguyệt và triệu chứng của bạn, sau đó là xét nghiệm máu, thường được làm lặp lại. Các xét nghiệm này gồm kiểm tra các nội tiết như FSH, thường cao khi buồng trứng đang chậm lại. Bác sĩ cũng có thể tìm các nguyên nhân khác, bao gồm các vấn đề về tuyến giáp.\n\nKhả năng sinh sản là một phần lớn của vấn đề này. Việc mang thai có thể khó hơn, và với nhiều người đó là nguồn nỗi buồn thật sự. Một số ít người bị POI vẫn có thai, vì vậy hãy hỏi bác sĩ về biện pháp tránh thai nếu bạn không muốn mang thai. Nếu bạn mong có con, bác sĩ chuyên khoa hiếm muộn có thể trao đổi các lựa chọn, có thể bao gồm dùng trứng hiến tặng. Tư vấn tâm lý và các nhóm hỗ trợ có thể giúp bạn vượt qua phần cảm xúc.",
+      "when_to_see_doctor": "Bạn nên đi khám bác sĩ gia đình hoặc bác sĩ nếu:\n\n- kinh nguyệt của bạn trở nên không đều hoặc mất hẳn và bạn dưới 45 tuổi (đặc biệt là dưới 40)\n- bạn có các triệu chứng kiểu mãn kinh như bốc hỏa hoặc đổ mồ hôi ban đêm khi còn trẻ\n- bạn đã cố gắng có thai một thời gian và kinh nguyệt không đều hoặc không có\n- bạn đã điều trị ung thư hoặc phẫu thuật buồng trứng và nhận thấy những thay đổi này\n\nThử thai thường là bước đầu hợp lý nếu mất kinh, và bác sĩ có thể sắp xếp các xét nghiệm khác.",
+      "red_flags": "- Hãy tìm sự trợ giúp y tế khẩn cấp — gọi **{{emergency}}** hoặc đến khoa cấp cứu — nếu bạn có bất cứ lúc nào **suy nghĩ làm hại bản thân hoặc cảm thấy không thể giữ an toàn cho mình**. Gánh nặng cảm xúc của chẩn đoán này là có thật, và có sự hỗ trợ dành cho bạn."
+    },
     "premenstrual-syndrome": {
       "title": "PMS (hội chứng tiền kinh nguyệt)",
       "aliases": [
@@ -1084,6 +1402,22 @@
       "when_to_see_doctor": "- Bạn có thể nói chuyện bảo mật với ai đó bất cứ khi nào bạn sẵn sàng — bác sĩ gia đình hoặc điều dưỡng, trung tâm chống bạo lực, hoặc đường dây hỗ trợ (ở Ý là **1522**, miễn phí và hoạt động mọi lúc). Bạn không cần có bằng chứng, kế hoạch hay quyết định trước; họ ở đó để lắng nghe và giúp bạn hiểu các lựa chọn của mình.\n- Nhân viên y tế cũng có thể điều trị các vết thương và âm thầm kết nối bạn với sự hỗ trợ chuyên biệt.",
       "red_flags": "- Nếu bạn đang gặp **nguy hiểm tức thời**, hãy liên hệ dịch vụ khẩn cấp ngay: **112** ở EU (bao gồm Ý), **999** ở Vương quốc Anh, **911** ở Mỹ và Canada.\n- Ở Ý, **1522** — đường dây quốc gia miễn phí chống bạo lực và đeo bám — hoạt động 24 giờ mỗi ngày, ẩn danh, qua điện thoại hoặc trò chuyện trực tuyến, bằng nhiều ngôn ngữ."
     },
+    "recovery-after-birth": {
+      "title": "Hồi phục sau sinh",
+      "aliases": [
+        "hồi phục sau sinh",
+        "chăm sóc sau sinh",
+        "sau khi sinh con",
+        "khám sau sinh",
+        "khám hậu sản sáu tuần",
+        "quý tư thai kỳ"
+      ],
+      "glance": "Cơ thể bạn cần nhiều tuần để lành lại sau sinh. Ra máu, mệt mỏi và tâm trạng thất thường là chuyện thường gặp, và buổi khám sau sáu đến tám tuần là dành cho bạn.",
+      "overview": "Sinh con là một sự kiện lớn đối với cơ thể, và việc hồi phục cần thời gian. Trong những ngày và tuần đầu, bạn có thể ra máu từ âm đạo, đau quặn khi tử cung co nhỏ lại, đau nhức nếu bạn bị rách, khâu vết thương hoặc mổ lấy thai, và rất mệt. Cảm xúc của bạn cũng có thể lên xuống thất thường. Tất cả những điều này đều thường gặp.\n\nViệc chăm sóc bạn thường chuyển từ nữ hộ sinh sang điều dưỡng chăm sóc sức khỏe trẻ em tại nhà vào khoảng hai tuần. Giữa các lần thăm khám đó, bạn hoàn toàn có thể hỏi về bất cứ điều gì khiến bạn lo lắng, dù nhỏ đến đâu. Bạn có thể hỏi bác sĩ gia đình hoặc điều dưỡng về một vấn đề thể chất bất cứ lúc nào, không chỉ ở lần khám theo lịch.\n\nCác cơ bụng của bạn thường tách ra một chút trong thai kỳ. Khoảng cách này thường khép lại vào khoảng tám tuần. Các bài tập nhẹ nhàng cho cơ sàn chậu và cơ bụng sâu có thể giúp ích, còn gập bụng, plank, nâng vật nặng và tập luyện cường độ mạnh nên để đến sau buổi khám của bạn. Tiểu són một chút khi ho hoặc cười cũng là chuyện thường gặp, và có những cách giúp cải thiện.",
+      "deep": "**Buổi khám sáu tuần.** Khoảng sáu đến tám tuần sau sinh, bạn nên được đề nghị một buổi khám dành cho riêng bạn, tách biệt với buổi khám của em bé (có thể cùng ngày). Bạn cũng có thể yêu cầu nếu chưa được đề nghị. Buổi khám thường bao gồm tinh thần và tâm trạng của bạn, tình trạng ra máu hoặc khí hư, kinh nguyệt đã trở lại chưa, các vết khâu hoặc vết sẹo lành ra sao, tránh thai, nuôi con, và đôi khi cả huyết áp nếu bạn có vấn đề trong thai kỳ hoặc sau sinh. Đây cũng là lúc để nói về các vấn đề bàng quang hoặc ruột, hay đau khi quan hệ tình dục.\n\n**Hãy lập một danh sách.** Sẽ hữu ích nếu bạn ghi sẵn các câu hỏi từ trước. Không có điều gì quá nhỏ hay quá ngại để nêu ra, kể cả nỗi buồn, nỗi lo hoặc tiểu són.\n\n**Khả năng sinh sản.** Bạn có thể mang thai lại từ khoảng ba tuần sau sinh, kể cả khi đang cho con bú và kinh nguyệt chưa trở lại. Nếu bạn muốn tránh mang thai, nên nghĩ đến biện pháp tránh thai từ sớm.",
+      "when_to_see_doctor": "- Bác sĩ gia đình, nữ hộ sinh hoặc điều dưỡng chăm sóc sức khỏe trẻ em tại nhà có thể giúp bạn với bất kỳ nỗi lo nào về thể chất hay cảm xúc sau sinh. Bạn không cần chờ đến buổi khám.\n- Hãy cho họ biết nếu bạn bị sốt, ra máu nhiều hơn hoặc có mùi lạ, đau bụng ngày càng nặng, hoặc đau tăng dần giữa âm đạo và hậu môn. Đây có thể là dấu hiệu nhiễm trùng.\n- Hãy cho họ biết nếu bạn cảm thấy chán nản, lo âu hoặc không thể xoay xở, hoặc nếu cảm xúc không khá lên sau khoảng hai tuần.\n- Nếu khoảng hở ở các cơ bụng vẫn còn rõ vào khoảng tám tuần, hãy hỏi bác sĩ gia đình, người có thể giới thiệu bạn đến nhà vật lý trị liệu.",
+      "red_flags": "- Ra máu đột ngột rất nhiều, hoặc cảm thấy choáng váng, chóng mặt hay tim đập thình thịch: hãy gọi {{emergency}} hoặc đến khoa cấp cứu.\n- Nếu bạn có suy nghĩ làm hại bản thân hoặc con, hãy tìm sự giúp đỡ ngay: gọi {{emergency}} hoặc đến khoa cấp cứu."
+    },
     "respect-not-control": {
       "title": "Tôn trọng, không kiểm soát",
       "aliases": [
@@ -1102,6 +1436,23 @@
       "when_to_see_doctor": null,
       "red_flags": "Những dấu hiệu cảnh báo của hành vi kiểm soát hoặc bạo hành — đáng được coi trọng, dù ở chính bạn hay trong một mối quan hệ:\n\n- **Theo dõi hoặc cô lập**: kiểm tra điện thoại của cô ấy, theo dõi vị trí, hoặc cắt đứt cô ấy khỏi bạn bè và gia đình.\n- **Kiểm soát các lựa chọn**: tiền bạc, cô ấy mặc gì, đi đâu, gặp ai.\n- **Ghen tuông được khoác áo tình yêu**, buộc tội liên tục, hoặc lúc nào cũng phải biết cô ấy đang ở đâu.\n- **Hạ thấp, đổ lỗi, hoặc khiến cô ấy sợ hãi**, cảm thấy tội lỗi, hay lúc nào cũng phải “dè chừng từng bước”.\n- **Gây áp lực hoặc đe dọa** về tình dục, chia tay, hoặc tự làm hại bản thân để ép cô ấy phải nghe theo.\n- **Bất kỳ hành vi dùng vũ lực, đe dọa uy hiếp hay gây sợ hãi nào.** Nếu có điều này, đó là bạo hành — hãy tìm đến sự giúp đỡ nêu trên. Không bao giờ có lý do bào chữa, và đó không bao giờ là lỗi của cô ấy."
     },
+    "safer-sex": {
+      "title": "Quan hệ tình dục an toàn hơn",
+      "aliases": [
+        "quan hệ tình dục an toàn",
+        "tình dục an toàn",
+        "bảo vệ",
+        "dental dam",
+        "bao cao su nữ",
+        "phòng bệnh lây qua đường tình dục",
+        "bảo vệ khi quan hệ"
+      ],
+      "glance": "Quan hệ tình dục an toàn hơn nghĩa là giảm khả năng nhiễm bệnh và mang thai ngoài ý muốn: dùng rào chắn như bao cao su, xét nghiệm đều đặn và trò chuyện thẳng thắn.",
+      "overview": "“Quan hệ tình dục an toàn hơn” là những bước làm giảm khả năng mắc hoặc lây bệnh lây truyền qua đường tình dục, cũng như mang thai ngoài ý muốn. Không có một bước nào bảo vệ khỏi mọi thứ, nên thường là sự kết hợp của vài bước.\n\nBao cao su là công cụ chính. Hãy đeo trước mọi tiếp xúc sinh dục và dùng cho cả quan hệ qua đường âm đạo, hậu môn và miệng. Dùng cái mới mỗi lần, kiểm tra hạn sử dụng và chỉ dùng một cái mỗi lần. Bao cao su nữ (đặt bên trong âm đạo) cũng có tác dụng. Một lớp rào chắn mỏng gọi là dental dam, một miếng latex mỏng, có thể dùng cho quan hệ bằng miệng. Với bao cao su latex, hãy chọn chất bôi trơn gốc nước hoặc silicone, vì các sản phẩm gốc dầu có thể làm hỏng latex. Nếu bao cao su bị rách hoặc tuột, hãy nhanh chóng hỏi ý kiến dược sĩ hoặc phòng khám sức khỏe tình dục: có thể cần thuốc tránh thai khẩn cấp và xét nghiệm các bệnh lây truyền qua đường tình dục.\n\nCác biện pháp tránh thai khác, như thuốc tránh thai, que cấy hay thuốc tiêm, giúp ngăn mang thai nhưng không bảo vệ khỏi các bệnh lây truyền qua đường tình dục. Bao cao su không che phủ hết vùng da quanh bộ phận sinh dục, nên làm giảm nguy cơ một số bệnh nhiễm trùng, như HPV, chứ không loại bỏ hoàn toàn. Vắc-xin phòng HPV và viêm gan B bổ sung thêm sự bảo vệ.\n\nXét nghiệm cũng là một phần của quan hệ tình dục an toàn hơn. Nhiều bệnh lây truyền qua đường tình dục không có triệu chứng, nên kiểm tra sau khi có bạn tình mới, hoặc khi bao cao su bị hỏng, là điều quan tâm đến bản thân và bạn tình. Các phòng khám đảm bảo bảo mật và thường miễn phí.",
+      "deep": "Sẽ hữu ích nếu nói về việc bảo vệ trước khi quan hệ, chứ không phải trong lúc đang nồng nhiệt. Bạn có thể nói “Mình muốn chúng ta dùng bao cao su” hoặc “Hay là cả hai cùng đi xét nghiệm nhé?” như những câu nói đơn giản, quan tâm. Bất kỳ ai tôn trọng bạn đều sẽ coi trọng điều đó. Say rượu hoặc phê thuốc có thể khiến việc tự bảo vệ khó hơn, và không ai được ép bạn bỏ qua việc bảo vệ.",
+      "when_to_see_doctor": "- Hãy đến phòng khám sức khỏe tình dục hoặc bác sĩ nếu bạn đã quan hệ không bảo vệ, bao cao su bị hỏng, hoặc bạn tình cho biết họ mắc bệnh lây truyền qua đường tình dục.\n- Hãy đi kiểm tra nếu bạn thấy khí hư bất thường, vết loét, khối u, ngứa, rát khi đi tiểu hoặc đau, dù nhiều bệnh nhiễm trùng không gây ra những dấu hiệu này.\n- Nếu bạn muốn dùng biện pháp tránh thai hoặc bao cao su, phòng khám hoặc bác sĩ có thể trao đổi các lựa chọn.",
+      "red_flags": null
+    },
     "safety-plan": {
       "title": "Lập kế hoạch an toàn",
       "aliases": [
@@ -1117,6 +1468,21 @@
       "deep": null,
       "when_to_see_doctor": "- Hãy liên hệ một trung tâm chống bạo lực hoặc đường dây hỗ trợ (ở Ý là **1522**) để lập một kế hoạch phù hợp với hoàn cảnh của bạn — họ làm việc này hằng ngày, một cách bảo mật, và có thể giúp bạn về các bước thực tế, pháp lý và tinh thần.\n- Nếu bạn đang lưu giữ bất kỳ ghi chép nào về những gì đang xảy ra, hãy cất ở nơi riêng tư và an toàn.",
       "red_flags": "- Nếu bạn đang gặp **nguy hiểm tức thời**, hãy liên hệ dịch vụ khẩn cấp ngay: **112** ở EU (bao gồm Ý), **999** ở Vương quốc Anh, **911** ở Mỹ và Canada.\n- Ở Ý, **1522** — miễn phí, 24 giờ mỗi ngày, ẩn danh, hỗ trợ nhiều ngôn ngữ — có thể giúp bạn qua điện thoại hoặc trò chuyện trực tuyến, kể cả việc lập kế hoạch an toàn khẩn cấp."
+    },
+    "sex-after-birth": {
+      "title": "Quan hệ tình dục sau sinh",
+      "aliases": [
+        "quan hệ sau sinh",
+        "quan hệ tình dục sau khi sinh con",
+        "gần gũi sau sinh",
+        "đau khi quan hệ sau sinh",
+        "giảm ham muốn sau sinh"
+      ],
+      "glance": "Không có mốc thời gian cố định để bắt đầu lại. Hãy bắt đầu khi bạn thấy sẵn sàng, nhẹ nhàng, và biết rằng đau rát, khô và giảm ham muốn là chuyện thường gặp và thường sẽ đỡ dần.",
+      "overview": "Không có quy tắc nào về thời điểm quan hệ tình dục trở lại sau khi sinh con. Một số người thấy sẵn sàng sau vài tuần, người khác cần vài tháng, và cả hai đều bình thường. Bạn có thể còn đau rát hoặc rất mệt, và có thể chưa muốn trong một thời gian. Không cần vội. Trong lúc này, sự gần gũi và âu yếm theo những cách khác cũng có thể mang nhiều ý nghĩa không kém.\n\nNội tiết thay đổi sau sinh, đặc biệt khi đang cho con bú, có thể khiến âm đạo khô hơn bình thường. Chất bôi trơn gốc nước có thể giúp thoải mái hơn. Nếu thâm nhập bị đau, bạn hoàn toàn có thể dừng lại và nói với bạn đời. Bạn có thể khám phá những hình thức thân mật khác cho đến khi cảm thấy dễ chịu hơn, và đi chậm, có thể bắt đầu bằng chính ngón tay của mình, có thể giúp bạn tìm ra điều thoải mái.\n\nHam muốn của bạn cũng có thể thay đổi. Mệt mỏi, cơ thể thay đổi, lo lắng về việc mang thai lần nữa, hoặc sợ bị đau đều có thể góp phần. Trò chuyện cởi mở với bạn đời về cảm giác của cả hai thường giúp ích hơn sự im lặng.",
+      "deep": "**Đau.** Đau rát nhẹ là thường gặp, đặc biệt nếu bạn bị rách, khâu vết thương hoặc có sẹo mổ lấy thai. Cơn đau không giảm, hoặc đau giữa âm đạo và hậu môn, nên được nói với nhân viên y tế. Các bài tập cơ sàn chậu và, khi cần, một nhà vật lý trị liệu chuyên về sức khỏe vùng chậu có thể giúp ích.\n\n**Tránh thai.** Bạn có thể mang thai lại từ khoảng ba tuần sau sinh, kể cả khi đang cho con bú và kinh nguyệt chưa trở lại. Nếu bạn chưa muốn mang thai lần nữa, cần dùng biện pháp tránh thai mỗi lần quan hệ. Nhân viên y tế có thể cùng bạn trao đổi các lựa chọn.\n\n**Sự đồng thuận.** Việc sẵn sàng là quyết định của bạn, và một người bạn đời yêu thương sẽ tôn trọng câu “chưa phải lúc”.",
+      "when_to_see_doctor": "- Hãy nói với bác sĩ gia đình, nữ hộ sinh hoặc điều dưỡng chăm sóc sức khỏe trẻ em tại nhà nếu quan hệ vẫn đau, nếu cơn đau không cải thiện theo thời gian, hoặc nếu bạn đau giữa âm đạo và hậu môn.\n- Hãy nêu ra tình trạng khô, ra máu sau khi quan hệ, tiểu són, hoặc những lo lắng về cảm giác của cơ thể. Đây là những chuyện thường gặp và nhân viên y tế đã nghe nhiều lần.\n- Buổi khám sau sinh vào khoảng sáu đến tám tuần là lúc thích hợp để nêu bất kỳ điều nào trong số này.\n- Nếu tâm trạng thấp hoặc lo âu đang ảnh hưởng đến mối quan hệ hay cuộc sống của bạn, hãy nói ra. Sự hỗ trợ luôn sẵn có.",
+      "red_flags": null
     },
     "sex-during-your-period": {
       "title": "Quan hệ tình dục trong kỳ kinh",
@@ -1151,6 +1517,22 @@
       "when_to_see_doctor": "- Hãy trao đổi với **nữ hộ sinh hoặc bác sĩ** nếu bạn không chắc quan hệ tình dục có an toàn với mình không, hoặc nếu những lo lắng về chuyện chăn gối hay mối quan hệ đang đè nặng lên bạn.\n- Nếu bạn có **bất kỳ hiện tượng ra máu nào** khi mang thai, hãy đi kiểm tra trước khi quan hệ lại — liên hệ nữ hộ sinh, bác sĩ hoặc khoa sản.\n- Hãy đến **phòng khám sức khỏe tình dục** nếu bạn hoặc bạn đời có thể mắc bệnh lây truyền qua đường tình dục.",
       "red_flags": "- Hãy liên hệ **khoa sản** ngay lập tức nếu bạn nghĩ mình đã **vỡ ối**, và đừng quan hệ cho đến khi bạn đã được khám.\n- Gọi **{{emergency}} hoặc đến khoa cấp cứu** nếu bạn **ra máu nhiều**, đặc biệt khi kèm theo **đau bụng dữ dội** hoặc cảm giác như sắp ngất."
     },
+    "sexual-desire": {
+      "title": "Ham muốn tình dục (libido)",
+      "aliases": [
+        "ham muốn tình dục",
+        "libido",
+        "nhu cầu tình dục",
+        "giảm ham muốn",
+        "mất ham muốn",
+        "ham muốn không đồng điệu"
+      ],
+      "glance": "Ham muốn tình dục (libido) tự nhiên lúc tăng lúc giảm trong cuộc đời. Thay đổi là chuyện thường gặp, và có sự giúp đỡ nếu bạn thấy bận tâm.",
+      "overview": "Ham muốn tình dục, còn gọi là libido, là sự quan tâm bạn cảm thấy đối với tình dục và những suy nghĩ về tình dục. Nó do não bộ điều khiển, và mỗi người một khác. Không có mức độ nào là “bình thường”. Nó cũng có thể thay đổi từng tuần và qua các năm, và có những giai đoạn lắng xuống là rất thường gặp.\n\nNhiều yếu tố có thể làm ham muốn tăng hoặc giảm. Căng thẳng, mệt mỏi, tâm trạng thấp, lo âu và những lo lắng trong mối quan hệ là các lý do thường gặp. Nội tiết cũng đóng vai trò, ví dụ quanh thai kỳ và khi chăm sóc em bé sơ sinh, hoặc trong thời kỳ mãn kinh, khi nồng độ nội tiết giảm có thể làm giảm ham muốn và gây khô âm đạo. Một số loại thuốc, bao gồm vài loại thuốc chống trầm cảm và một số thuốc điều trị huyết áp, cũng như một số biện pháp tránh thai nội tiết có thể ảnh hưởng. Việc uống nhiều rượu và các bệnh mạn tính cũng vậy. Nội tiết còn thay đổi theo chu kỳ kinh nguyệt, nên một số người thấy ham muốn lên xuống theo chu kỳ, trong khi những người khác không thấy gì cả.\n\nViệc hai người muốn quan hệ vào thời điểm khác nhau hoặc với mức độ khác nhau cũng rất phổ biến. Đó không phải dấu hiệu cho thấy một trong hai người có vấn đề. Trò chuyện cởi mở, không đổ lỗi, về điều mỗi người muốn và điều gì mang lại cảm giác dễ chịu thường giúp ích hơn việc giả vờ hay né tránh chủ đề này. Gần gũi không nhất thiết có nghĩa là quan hệ tình dục, và bạn không bao giờ phải đồng ý với chuyện tình dục mà bạn không muốn.",
+      "deep": null,
+      "when_to_see_doctor": "- Hãy đi khám bác sĩ gia đình hoặc bác sĩ nếu sự thay đổi trong ham muốn làm bạn bận tâm, hoặc nếu nó đi kèm đau, khô hay tâm trạng thấp.\n- Hãy nói ra nếu bạn nghĩ thuốc đang dùng hoặc biện pháp tránh thai của bạn có liên quan. Đừng tự ý ngừng thuốc; bác sĩ có thể cùng bạn trao đổi các lựa chọn.\n- Hãy xin lời khuyên nếu ham muốn chưa trở lại mức bình thường của bạn sau một thời gian dài kể từ khi sinh con.\n- Bác sĩ có thể tìm các nguyên nhân có thể có và có thể đề nghị trị liệu bằng trò chuyện với người được đào tạo về các khó khăn tình dục (đôi khi gọi là liệu pháp tâm lý tình dục). Thời gian chờ các dịch vụ chuyên khoa có thể lâu, vì vậy nên hỏi sớm.",
+      "red_flags": null
+    },
     "sexual-violence": {
       "title": "Bạo lực tình dục & sự đồng thuận",
       "aliases": [
@@ -1168,6 +1550,25 @@
       "deep": null,
       "when_to_see_doctor": "- Bạn có thể đến **cơ sở y tế, bệnh viện, hoặc dịch vụ chuyên hỗ trợ nạn nhân bị tấn công tình dục**, nơi có thể chăm sóc bạn, điều trị các vết thương, và — nếu bạn muốn — giúp bạn trình báo và lưu giữ bằng chứng.\n- Một số bước chăm sóc sức khỏe **phụ thuộc vào thời gian** — ví dụ tránh thai khẩn cấp, hoặc phòng ngừa nhiễm trùng — nên tìm đến sự giúp đỡ **sớm** có thể có ích. Nhưng không có giới hạn thời gian nào cho việc nhận hỗ trợ, và việc có trình báo hay không luôn là lựa chọn của bạn.",
       "red_flags": "- Nếu bạn đang gặp **nguy hiểm tức thời**, hãy liên hệ dịch vụ khẩn cấp ngay: **112** ở EU (bao gồm Ý), **999** ở Vương quốc Anh, **911** ở Mỹ và Canada.\n- Sau một vụ tấn công vừa xảy ra, **bệnh viện hoặc dịch vụ chuyên biệt có thể giúp đỡ khẩn cấp**. Ở Ý, **1522** (miễn phí, 24/7, ẩn danh, nhiều ngôn ngữ — điện thoại hoặc chat) có thể hướng dẫn bạn đến nơi chăm sóc phù hợp."
+    },
+    "sexually-transmitted-infections": {
+      "title": "Các bệnh lây truyền qua đường tình dục",
+      "aliases": [
+        "bệnh lây truyền qua đường tình dục",
+        "STI",
+        "bệnh tình dục",
+        "chlamydia",
+        "bệnh lậu",
+        "mụn rộp sinh dục",
+        "giang mai",
+        "trùng roi âm đạo",
+        "xét nghiệm bệnh tình dục"
+      ],
+      "glance": "Các bệnh lây truyền qua đường tình dục là những bệnh nhiễm trùng phổ biến lây qua quan hệ. Nhiều bệnh không gây triệu chứng, nên xét nghiệm là cách duy nhất để biết, và hầu hết đều điều trị được.",
+      "overview": "Các bệnh lây truyền qua đường tình dục là những bệnh nhiễm trùng lây từ người này sang người khác qua tiếp xúc tình dục, bao gồm quan hệ qua đường âm đạo, hậu môn và miệng, và đôi khi qua tiếp xúc da kề da gần gũi. Những bệnh thường gặp gồm chlamydia, bệnh lậu, trùng roi âm đạo, mụn rộp sinh dục, mụn cóc sinh dục, giang mai, HPV và HIV. Mắc bệnh không nói lên giá trị hay con người bạn. Các bệnh này rất phổ biến và bất kỳ ai quan hệ tình dục đều có thể mắc.\n\nĐiều quan trọng cần biết là nhiều bệnh lây truyền qua đường tình dục hoàn toàn không gây triệu chứng, hoặc chỉ gây triệu chứng nhẹ dễ nhầm với bệnh khác, như nấm âm đạo hay nhiễm trùng tiểu. Bạn có thể mắc bệnh và lây cho người khác mà không biết. Vì vậy cách duy nhất để chắc chắn là xét nghiệm. Khi có triệu chứng, đó có thể là khí hư bất thường, vết loét hoặc khối u, ngứa, đau khi đi tiểu hoặc khi quan hệ, hay đau vùng chậu.\n\nNhiều bệnh có thể chữa khỏi, thường bằng kháng sinh, và những bệnh khác có thể kiểm soát tốt bằng thuốc. Nếu không điều trị, một số bệnh, như chlamydia và bệnh lậu, có thể dẫn đến các vấn đề lâu dài bao gồm khó mang thai, vì vậy càng sớm càng tốt.",
+      "deep": "Xét nghiệm thường đơn giản: mẫu nước tiểu, mẫu phết hoặc xét nghiệm máu, và đôi khi là bộ xét nghiệm tại nhà gửi đến phòng thí nghiệm. Nếu bạn không có triệu chứng, xét nghiệm thường đáng tin cậy nhất sau vài tuần kể từ lần quan hệ liên quan, vì vậy phòng khám sẽ tư vấn về thời điểm. Phòng khám sức khỏe tình dục là nơi thường đến. Thường bạn không cần giấy giới thiệu của bác sĩ gia đình, và bạn có thể yêu cầu nhân viên y tế thuộc một giới tính nhất định. Các lần khám được bảo mật, và phòng khám không báo cho bác sĩ gia đình của bạn nếu không có sự cho phép. Xét nghiệm và điều trị nhìn chung miễn phí ở những nơi có phòng khám sức khỏe tình dục công, và bao cao su ở đó thường cũng miễn phí. Phòng khám cũng có thể giúp báo cho các bạn tình cũ mà không nêu tên bạn.\n\nBao cao su và, với quan hệ bằng miệng, dental dam làm giảm nguy cơ của hầu hết các bệnh lây truyền qua đường tình dục. Có vắc-xin phòng HPV và viêm gan B. Các biện pháp tránh thai như thuốc tránh thai không bảo vệ khỏi các bệnh này.",
+      "when_to_see_doctor": "- Hãy xét nghiệm sau khi có bạn tình mới, sau khi quan hệ không dùng bao cao su, khi bao cao su bị hỏng, hoặc khi bạn tình cho biết họ mắc bệnh lây truyền qua đường tình dục.\n- Hãy đến phòng khám sức khỏe tình dục hoặc bác sĩ nếu bạn thấy khí hư bất thường, vết loét, khối u, ngứa, rát khi đi tiểu, đau khi quan hệ hoặc ra máu sau khi quan hệ.\n- Đừng chờ đến khi có triệu chứng. Kiểm tra đều đặn là một phần bình thường, hợp lý của việc chăm sóc bản thân.",
+      "red_flags": "- Đau dữ dội ở vùng chậu hoặc bụng dưới, đặc biệt kèm sốt hoặc cảm thấy rất không khỏe, cần được chăm sóc y tế khẩn cấp.\n- Nếu bạn có thể đang mang thai và bị đau một bên hoặc ra máu, hãy tìm sự chăm sóc khẩn cấp.\n- Trong trường hợp khẩn cấp, hãy liên hệ {{emergency}}."
     },
     "signs-of-labour": {
       "title": "Dấu hiệu chuyển dạ",
@@ -1202,6 +1603,23 @@
       "deep": null,
       "when_to_see_doctor": "- Nếu que thử cho kết quả dương tính, hãy liên hệ **nữ hộ sinh hoặc bác sĩ gia đình** để sớm bắt đầu chăm sóc thai kỳ (trước sinh).\n- Nếu bạn bị trễ kinh và thử thai âm tính nhưng các triệu chứng vẫn tiếp diễn, bạn nên đi khám bác sĩ gia đình để xem có điều gì khác đang xảy ra.",
       "red_flags": null
+    },
+    "sleep-with-a-newborn": {
+      "title": "Giấc ngủ khi có em bé sơ sinh",
+      "aliases": [
+        "giấc ngủ của trẻ sơ sinh",
+        "mệt mỏi sau sinh",
+        "cha mẹ mới kiệt sức",
+        "ngủ gián đoạn",
+        "cho bú đêm",
+        "ngủ an toàn",
+        "đột tử ở trẻ sơ sinh"
+      ],
+      "glance": "Những đêm ngủ chập chờn là một phần bình thường của cuộc sống với trẻ sơ sinh và sẽ dần đỡ hơn. Hãy nghỉ khi có thể, chia sẻ việc nhà và nhờ giúp đỡ nếu bạn thấy quá sức.",
+      "overview": "Trẻ sơ sinh ngủ thành từng đoạn ngắn suốt ngày đêm, nên giấc ngủ của bạn cũng bị chia nhỏ. Cảm thấy kiệt sức là rất thường gặp và không phải dấu hiệu cho thấy bạn làm sai điều gì. Tình trạng này cũng chỉ là tạm thời: em bé sẽ ngủ được những đoạn dài hơn khi lớn lên.\n\nMột vài điều có thể giúp những tuần này dễ chịu hơn. Hãy nghỉ khi con nghỉ, và cân nhắc đặt báo thức nếu bạn lo ngủ quên. Nếu có bạn đời hoặc người khác giúp đỡ, hãy chia ca đêm: họ có thể thay tã, dỗ bé, hoặc cho bé bú bình bằng sữa mẹ đã vắt khi việc cho con bú đã ổn định, để bạn có một quãng ngủ dài hơn. Bạn bè và người thân có thể bế bé trong lúc bạn chợp mắt. Một đoạn đi bộ ngắn ngoài trời, dù chỉ ra cửa hàng, có thể xua đi mệt mỏi hơn bạn nghĩ.\n\nVấn đề về giấc ngủ cũng có thể là một tín hiệu. Nếu bạn không ngủ được ngay cả khi con đang ngủ, hoặc cảm thấy chán nản, tuyệt vọng, hay mất hứng thú với những điều bạn thường thích, đó có thể là dấu hiệu của trầm cảm sau sinh, một tình trạng phổ biến và điều trị được.",
+      "deep": "**Nhắc nhở ngắn về giấc ngủ an toàn cho em bé.** Khi mệt mỏi, các thói quen ngủ an toàn càng quan trọng hơn chứ không kém đi. Các cơ quan y tế khuyên:\n\n- Đặt bé nằm ngửa khi ngủ, chân hướng về phía cuối nôi hoặc giỏ ngủ.\n- Dùng nệm phẳng, chắc, không có gối, chăn bông, thanh chắn nôi, chăn rời, thú bông, ổ nằm hay tổ lót.\n- Để nôi hoặc giỏ ngủ của bé trong phòng bạn cho mọi giấc ngủ, ít nhất sáu tháng đầu.\n- Không bao giờ ngủ thiếp đi cùng bé trên ghế sofa hoặc ghế bành.\n- Giữ phòng mát vừa phải, và dùng chăn mỏng hoặc túi ngủ cho bé.\n- Giữ khói thuốc tránh xa bé.\n- Ngủ chung giường nguy hiểm hơn nếu bé sinh non hoặc nhẹ cân, hoặc nếu bạn hay bạn đời hút thuốc, đã uống rượu, hoặc đã dùng ma túy hay thuốc gây buồn ngủ.\n\nNếu bạn nghĩ mình có thể ngủ gật khi cho bé bú đêm, hãy lên kế hoạch trước về một chỗ an toàn cho bé, và hỏi nữ hộ sinh hoặc điều dưỡng chăm sóc sức khỏe trẻ em tại nhà về việc này.",
+      "when_to_see_doctor": "- Hãy nói chuyện với bác sĩ gia đình hoặc điều dưỡng chăm sóc sức khỏe trẻ em tại nhà nếu bạn lúc nào cũng mệt, khó xoay xở, hoặc không ngủ được ngay cả khi có cơ hội.\n- Hãy cho họ biết nếu bạn cảm thấy chán nản, tuyệt vọng hoặc mất hứng thú với mọi thứ.\n- Có các đường dây hỗ trợ cha mẹ và gia đình khi bé khóc nhiều hoặc quấy. Điều dưỡng chăm sóc sức khỏe trẻ em tại nhà có thể chỉ cho bạn những đường dây ở khu vực của bạn.",
+      "red_flags": "- Nếu bạn có suy nghĩ làm hại bản thân hoặc con, hãy tìm sự giúp đỡ ngay: gọi {{emergency}} hoặc đến khoa cấp cứu.\n- Nếu bé ngừng thở, không đánh thức được hoặc khó thở, hãy gọi {{emergency}} ngay lập tức."
     },
     "smoking-in-pregnancy": {
       "title": "Hút thuốc khi mang thai",
@@ -1320,6 +1738,22 @@
       "when_to_see_doctor": "- Hãy khuyến khích họ (không gây áp lực) liên hệ một đường dây hỗ trợ hoặc trung tâm chống bạo lực, nơi có thể hướng dẫn cả hai bạn nên làm gì tiếp theo. Bạn có thể đề nghị giúp họ gọi điện hoặc tìm số điện thoại.\n- Nếu họ bị thương, bác sĩ gia đình hoặc bệnh viện có thể giúp — và kết nối họ với các dịch vụ hỗ trợ.",
       "red_flags": "- Nếu họ đang gặp **nguy hiểm tức thời**, hãy gọi dịch vụ khẩn cấp: **112** ở EU (bao gồm Ý), **999** ở Vương quốc Anh, **911** ở Mỹ và Canada.\n- Ở Ý, **1522** (miễn phí, 24/7, ẩn danh, nhiều ngôn ngữ — điện thoại hoặc chat) cũng có thể tư vấn cho bạn cách giúp đỡ một người khác."
     },
+    "talking-about-sex-and-needs": {
+      "title": "Nói về tình dục, nhu cầu và ranh giới",
+      "aliases": [
+        "giao tiếp",
+        "ranh giới cá nhân",
+        "nói không",
+        "sự đồng thuận",
+        "nói điều mình muốn",
+        "giao tiếp về tình dục"
+      ],
+      "glance": "Bạn có thể nói điều bạn muốn và điều bạn không muốn. Đồng thuận là một lời đồng ý tự nguyện có thể thay đổi bất cứ lúc nào, và bạn không bao giờ nợ ai chuyện quan hệ tình dục.",
+      "overview": "Sự thân mật tốt đẹp dựa trên những cuộc trò chuyện trung thực. Điều đó bao gồm nói ra điều bạn thích, điều bạn muốn thử, điều bạn chưa chắc và điều bạn dứt khoát từ chối. Giao tiếp giúp cả hai người thấy thoải mái, và là một trong những cách đáng tin cậy nhất để chuyện ấy thú vị và an toàn hơn. Cảm thấy ngượng khi nói về nó là bình thường; sẽ dễ dàng hơn khi bạn luyện tập.\n\nĐồng thuận nghĩa là tự nguyện đồng ý với những gì đang diễn ra, không bị áp lực. Đang ngủ, say rượu hay phê thuốc không phải là đồng thuận, im lặng hay đã từng nói đồng ý trước đó cũng không phải. Đang trong một mối quan hệ, hay đã kết hôn, không có nghĩa là đã đồng thuận. Đồng thuận cũng liên tục: có thể rút lại bất cứ lúc nào, kể cả giữa chừng, và đồng ý với một điều không có nghĩa là đồng ý với mọi điều. Một lời “không” rõ ràng, hay một câu ngập ngừng “mình không chắc”, đều là một câu trả lời trọn vẹn.\n\nRanh giới của bạn là của bạn. Bạn không cần lý do, và không phải giải thích. Một người bạn đời tôn trọng bạn sẽ lắng nghe và dừng lại. Nếu ai đó hờn dỗi, làm bạn cảm thấy có lỗi, đe dọa, hoặc tiếp tục thúc ép sau khi bạn đã nói không, đó là sự áp lực chứ không phải đồng thuận.",
+      "deep": "Một số cách để bắt đầu cuộc trò chuyện:\n\n- **Chọn một lúc bình tĩnh** ngoài phòng ngủ, khi không ai vội vàng hay buồn bực.\n- **Dùng câu bắt đầu bằng “mình”:** “Mình thích khi...”, “Mình chưa sẵn sàng cho...”, “Mình sẽ thấy an toàn hơn nếu chúng ta dùng bao cao su.”\n- **Hỏi han trong lúc quan hệ** bằng những câu đơn giản như “Như thế này ổn không?” và để ý cả ngôn ngữ cơ thể.\n- **Nói dừng lại bất cứ khi nào bạn muốn.** Chỉ cần lời nói là đủ; bạn không bao giờ cần biện minh.\n- **Lắng nghe câu trả lời của bạn đời** mà không tự vệ. Ranh giới của họ xứng đáng được tôn trọng như của bạn.\n\nNhu cầu của bạn và của bạn đời có thể khác nhau, và điều đó không sao. Mục tiêu không phải là đồng ý về mọi thứ, mà là tìm những điều cả hai đều cảm thấy tốt.",
+      "when_to_see_doctor": "- Nếu quan hệ tình dục bị đau, hoặc bạn lo lắng về ham muốn, hưng phấn hay cực khoái, bác sĩ hoặc phòng khám sức khỏe tình dục có thể giúp bạn, không phán xét.\n- Nếu có chuyện xảy ra mà không có sự đồng thuận của bạn, bạn không có lỗi. Bạn có thể nói chuyện với bác sĩ, dịch vụ sức khỏe tình dục hoặc dịch vụ hỗ trợ địa phương khi cảm thấy sẵn sàng, và không có giới hạn thời gian.\n- Nếu bạn đang cảm thấy không an toàn, hãy liên hệ {{emergency}}.",
+      "red_flags": null
+    },
     "the-coil": {
       "title": "Vòng tránh thai (IUD và IUS)",
       "aliases": [
@@ -1353,6 +1787,38 @@
       "deep": "Điều thực sự giúp ích trong những ngày này:\n\n- **San sẻ gánh nặng với cô ấy.** Nhận làm việc nhà, nấu ăn, hoặc lo những việc cần nhớ mà không cần đợi nhờ.\n- **An ủi, không phải chỉnh sửa.** Mang đến sự ấm áp, nghỉ ngơi, túi chườm nóng, món ăn cô ấy thích — và để cô ấy được cảm nhận những gì cô ấy đang cảm nhận.\n- **Lắng nghe trước.** Nếu cô ấy buồn bực, câu “nghe có vẻ vất vả thật” lúc nào cũng tốt hơn “bình tĩnh đi”.\n- **Đừng tính toán thiệt hơn.** Một ngày khó khăn hơn không phải là món nợ cô ấy phải trả bạn sau này.\n- **Hỏi xem cô ấy cần gì** — có người muốn gần gũi, có người muốn không gian riêng. Cả hai đều ổn; hãy tôn trọng câu trả lời của cô ấy.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "thrush": {
+      "title": "Nấm âm đạo (nhiễm nấm men âm đạo)",
+      "aliases": [
+        "nấm âm đạo",
+        "nhiễm nấm âm đạo",
+        "nấm men",
+        "nấm candida",
+        "viêm âm đạo do nấm",
+        "khí hư ngứa"
+      ],
+      "glance": "Nấm âm đạo là một bệnh nhiễm nấm men thường gặp, gây ngứa và khí hư trắng đặc. Đây không phải bệnh lây truyền qua đường tình dục và thường dễ điều trị.",
+      "overview": "Nấm âm đạo do một loại nấm men gọi là Candida gây ra, vốn sống bình thường trên cơ thể bạn mà không gây vấn đề gì. Đôi khi nó phát triển nhiều hơn bình thường, đặc biệt ở những nơi ấm và ẩm, và khi đó bạn nhận thấy triệu chứng. Bệnh rất phổ biến và không có gì phải ngại.\n\nỞ âm đạo và âm hộ, nấm thường gây ngứa và khó chịu, cùng khí hư trắng đặc, hay được mô tả giống như phô mai tươi và thường không có mùi. Quan hệ tình dục hoặc đi tiểu có thể bị xót hay đau rát. Một số người hoàn toàn không có triệu chứng.\n\nNhững yếu tố có thể làm nấm dễ xảy ra hơn gồm thuốc kháng sinh, mang thai, tiểu đường kiểm soát kém, suy giảm miễn dịch và da bị kích ứng. Nấm âm đạo không được xếp vào nhóm bệnh lây truyền qua đường tình dục, mặc dù quan hệ tình dục đôi khi có thể khởi phát hoặc lây bệnh.",
+      "deep": "Nấm âm đạo có thể giống một số bệnh khác, nên dễ đoán sai. Viêm âm đạo do vi khuẩn (BV) thường gây khí hư loãng, màu xám với mùi tanh và thường ít ngứa, trong khi nấm có xu hướng gây ngứa với khí hư đặc, không mùi. Một số bệnh lây truyền qua đường tình dục cũng có thể gây khí hư và khó chịu. Vì các bệnh này có những điểm giống nhau, nhân viên y tế có thể lấy mẫu phết để kiểm tra chính xác.\n\nNấm âm đạo được gọi là tái phát khi quay lại hơn bốn lần trong một năm. Nếu điều đó xảy ra, bạn nên đi khám bác sĩ, người có thể tìm các yếu tố khởi phát như kỳ kinh hoặc quan hệ tình dục và bàn về một đợt điều trị dài hơn.",
+      "when_to_see_doctor": "Hãy đi khám bác sĩ gia đình hoặc bác sĩ nếu:\n\n- đây là lần đầu bạn có những triệu chứng này\n- bạn dưới 16 hoặc trên 60 tuổi\n- bạn đang mang thai hoặc cho con bú\n- bạn bị tiểu đường hoặc suy giảm miễn dịch\n- điều trị không hiệu quả, hoặc nấm cứ quay lại\n- bạn không chắc đó là nấm, ví dụ khí hư có mùi nồng\n\nNếu trước đây bạn đã được chẩn đoán nấm âm đạo và nhận ra các triệu chứng, dược sĩ có thể hướng dẫn bạn các lựa chọn. Nếu bạn dường như cần điều trị thường xuyên, hãy hỏi dược sĩ hoặc bác sĩ thay vì tự lặp lại điều trị. Phòng khám sức khỏe tình dục cũng là một nơi tốt để đến.",
+      "red_flags": null
+    },
+    "thyroid-and-periods": {
+      "title": "Tuyến giáp và kinh nguyệt của bạn",
+      "aliases": [
+        "tuyến giáp",
+        "suy giáp",
+        "cường giáp",
+        "tuyến giáp và kinh nguyệt",
+        "tuyến giáp và khả năng sinh sản",
+        "rối loạn tuyến giáp"
+      ],
+      "glance": "Tuyến giáp, một tuyến nhỏ ở cổ, giúp điều khiển chu kỳ của bạn. Quá ít hoặc quá nhiều hormone tuyến giáp có thể làm thay đổi kinh nguyệt và khả năng sinh sản.",
+      "overview": "Tuyến giáp của bạn là một tuyến nhỏ hình con bướm nằm ở phía trước cổ. Nó tạo ra các hormone điều chỉnh nhịp độ sử dụng năng lượng của cơ thể, và chúng cũng giúp điều hòa chu kỳ kinh nguyệt. Khi tuyến giáp hoạt động quá chậm (suy giáp) hoặc quá nhanh (cường giáp), kinh nguyệt của bạn có thể thay đổi.\n\nVới suy giáp, kinh nguyệt dễ ra nhiều hoặc không đều hơn. Với cường giáp, kinh có thể nhẹ hơn hoặc thưa hơn. Trong cả hai trường hợp, kinh nguyệt đôi khi có thể ngừng một thời gian. Các vấn đề về tuyến giáp cũng có thể cản trở sự rụng trứng, khiến việc mang thai khó hơn.\n\nNhững tình trạng này khá phổ biến, được phát hiện bằng một xét nghiệm máu đơn giản và có thể kiểm soát được. Thay đổi trong chu kỳ có thể là một trong những manh mối sớm, vì vậy việc để ý đến chúng rất hữu ích.",
+      "deep": "Các dấu hiệu gợi ý suy giáp thường đến từ từ: rất mệt mỏi, sợ lạnh, tăng cân, táo bón, tâm trạng thấp, da và tóc khô, tóc thưa đi, khó tập trung và giọng khàn.\n\nCác dấu hiệu gợi ý cường giáp gồm cảm thấy bồn chồn, lo âu hoặc cáu gắt, khó ngủ, cảm thấy nóng, đổ mồ hôi, tay run, tim đập nhanh hoặc không đều, và sụt cân dù không chủ ý.\n\nNhiều triệu chứng này có nguyên nhân khác, nên chúng không thể tự cho bạn biết chuyện gì đang xảy ra. Bác sĩ có thể hỏi về triệu chứng của bạn và kiểm tra tuyến giáp bằng xét nghiệm máu. Nếu phát hiện có bệnh tuyến giáp, bác sĩ có thể bàn với bạn các lựa chọn điều trị. Nếu bạn đang mang thai hoặc dự định mang thai, đặc biệt nên cho bác sĩ biết, vì nồng độ hormone tuyến giáp rất quan trọng đối với thai kỳ và có thể cần được kiểm tra sát hơn.\n\nMột số bệnh tuyến giáp là bệnh tự miễn, nghĩa là hệ miễn dịch của cơ thể tấn công nhầm vào tuyến. Ở một số người, buồng trứng cũng có thể bị ảnh hưởng theo cách tương tự, đó là một lý do vì sao bác sĩ xem xét toàn bộ bức tranh.",
+      "when_to_see_doctor": "Bạn nên đi khám bác sĩ gia đình hoặc bác sĩ nếu:\n\n- kinh nguyệt của bạn trở nên ra nhiều hơn, nhẹ hơn, không đều hoặc mất hẳn rõ rệt mà bạn không biết lý do\n- bạn khó có thai\n- bạn có cùng lúc nhiều triệu chứng kiểu tuyến giáp, như mệt mỏi bất thường, sợ lạnh hoặc sợ nóng, thay đổi cân nặng, tâm trạng thấp hoặc lo âu, hay tim đập nhanh\n- bạn thấy sưng ở phía trước cổ\n- bạn đã biết mình có bệnh tuyến giáp và đang mang thai hoặc dự định mang thai",
+      "red_flags": "- Hãy tìm sự trợ giúp y tế **khẩn cấp** — gọi **{{emergency}}** hoặc đến khoa cấp cứu — nếu bạn có **tim đập rất nhanh hoặc không đều kèm đau ngực hay khó thở**, hoặc cảm thấy **rất không khỏe, lú lẫn hay buồn ngủ nhiều** khi có bệnh tuyến giáp."
     },
     "twin-pregnancy": {
       "title": "Mang thai đôi & đa thai",
@@ -1421,6 +1887,37 @@
       "deep": null,
       "when_to_see_doctor": "Hãy đi khám bác sĩ gia đình hoặc phòng khám sức khỏe tình dục nếu bạn nhận thấy:\n\n- khí hư thay đổi — về màu sắc, mùi hoặc độ đặc, hoặc ra nhiều hơn bình thường\n- ngứa, đau rát hoặc kích ứng quanh âm đạo hoặc âm hộ\n- ra máu giữa các kỳ kinh hoặc sau khi quan hệ tình dục\n- đau khi đi tiểu, hoặc đau ở vùng thấp giữa bụng dưới và đùi (đau vùng chậu)\n\nNhững điều này thường gặp và thường dễ điều trị — khí hư thay đổi có thể đơn giản chỉ là một bệnh nhiễm trùng nhẹ như nấm âm đạo. Đi kiểm tra là cách để biết rõ, thay vì tự đoán.",
       "red_flags": null
+    },
+    "vaginismus": {
+      "title": "Co thắt âm đạo",
+      "aliases": [
+        "co thắt âm đạo",
+        "vaginismus",
+        "đau khi thâm nhập",
+        "không dùng được tampon",
+        "cơ sàn chậu căng cứng"
+      ],
+      "glance": "Co thắt âm đạo là khi các cơ quanh âm đạo tự siết chặt lại lúc có vật đưa vào. Đó không phải do tâm lý bạn tưởng tượng ra, và có thể điều trị được.",
+      "overview": "Co thắt âm đạo nghĩa là các cơ quanh âm đạo siết chặt lại ngoài ý muốn khi sắp có vật gì đó đưa vào. “Ngoài ý muốn” nghĩa là bạn không cố tình làm vậy và không thể chỉ bằng ý chí mà làm cho nó dừng lại. Đó là một phản xạ bảo vệ tự động.\n\nTình trạng này có thể khiến quan hệ tình dục có thâm nhập bị đau hoặc có cảm giác không thể thực hiện. Nó cũng có thể xảy ra khi dùng tampon, khi tầm soát cổ tử cung hoặc các lần thăm khám khác, thậm chí chỉ khi bạn lường trước sẽ có sự thâm nhập. Cơn đau thường được mô tả là rát hoặc xót. Tình trạng này thường được nhận ra nhất từ cuối tuổi thiếu niên đến đầu những năm ba mươi, nhưng có thể xảy ra với bất kỳ ai có âm đạo.\n\nThường thì nguyên nhân không rõ ràng. Nó có thể liên quan đến nỗi sợ hoặc lo âu về tình dục hay cơn đau, một trải nghiệm đau đớn hoặc đáng buồn trong quá khứ, một lần khám bệnh hay sinh nở khó khăn, bị tấn công hoặc lạm dụng tình dục, hoặc một tình trạng gây đau như nấm âm đạo. Đó không phải dấu hiệu cho thấy có điều gì sai với bạn, và không có nghĩa là bạn không thể có ham muốn hay tận hưởng những hình thức gần gũi khác.",
+      "deep": "Tin tốt là co thắt âm đạo có thể điều trị được. Việc điều trị tập trung vào giảm nỗi sợ về sự thâm nhập và xây dựng sự thoải mái từng bước, theo nhịp độ của riêng bạn. Những điều bác sĩ hoặc nhà trị liệu có thể bàn với bạn gồm:\n\n- liệu pháp tâm lý tình dục, một dạng trị liệu bằng trò chuyện về tình dục và sự thân mật\n- các kỹ thuật thư giãn như thở chậm, chánh niệm và tự chạm nhẹ nhàng\n- tìm hiểu và luyện tập thư giãn cơ sàn chậu\n- bộ dụng cụ tập âm đạo, một bộ các vật nhẵn có kích cỡ tăng dần mà bạn có thể dùng để làm quen với việc đưa vào, vào lúc thuận tiện cho bạn\n- các bài tập xây dựng lại sự gần gũi và thư giãn với bạn đời, nếu bạn có và muốn cùng tham gia\n\nBác sĩ gia đình thường sẽ bắt đầu bằng việc hỏi về triệu chứng của bạn và có thể kiểm tra xem có nguyên nhân khác không, chẳng hạn nhiễm trùng. Bạn là người nắm quyền kiểm soát: bạn có thể yêu cầu bác sĩ nữ, đưa theo người bạn tin tưởng hoặc yêu cầu dừng lại bất cứ lúc nào. Nhiều người được giới thiệu đến chuyên gia như nhà trị liệu tình dục.\n\nNếu co thắt âm đạo liên quan đến một chấn thương tâm lý, bạn có thể chia sẻ nhiều hay ít tùy ý. Sự hỗ trợ luôn sẵn sàng khi bạn cần.",
+      "when_to_see_doctor": "Bạn nên đi khám bác sĩ gia đình hoặc đến phòng khám sức khỏe tình dục nếu:\n\n- bạn không thể dùng tampon, quan hệ tình dục hoặc đi khám vì cơ bị siết chặt hay đau\n- sự thâm nhập gây đau hoặc bạn cảm thấy sợ hãi\n- tình trạng này đang ảnh hưởng đến mối quan hệ, sự tự tin hoặc tâm trạng của bạn\n\nBạn không cần phải chờ đến khi tình trạng “đủ nặng”. Nhân viên y tế gặp tình trạng này thường xuyên và ở đó để giúp đỡ chứ không phải để phán xét.",
+      "red_flags": "- Hãy tìm sự giúp đỡ y tế sớm nếu cơn đau dữ dội hoặc kèm theo **sốt, khí hư bất thường hay chảy máu**, vì đó có thể là dấu hiệu của một nguyên nhân khác cần được điều trị."
+    },
+    "vulvodynia": {
+      "title": "Đau âm hộ mạn tính",
+      "aliases": [
+        "đau âm hộ",
+        "đau âm hộ mạn tính",
+        "vulvodynia",
+        "đau tiền đình âm hộ",
+        "rát âm hộ",
+        "âm hộ nóng rát"
+      ],
+      "glance": "Đau âm hộ mạn tính là cơn đau kéo dài ở âm hộ mà không có nguyên nhân rõ ràng. Cơn đau là có thật, phổ biến hơn người ta nghĩ, và có những cách giúp ích.",
+      "overview": "Âm hộ là phần bên ngoài của cơ quan sinh dục nữ, quanh lối vào âm đạo. Đau âm hộ mạn tính nghĩa là cơn đau ở đó kéo dài ít nhất 3 tháng, thường không có gì rõ ràng để nhìn thấy, và không có nguyên nhân rõ ràng như nhiễm trùng.\n\nCơn đau có thể là cảm giác nóng rát, xót, đau nhức, đau giật hoặc rát như trầy xước. Cơn đau có thể liên tục hoặc lúc có lúc không. Nó có thể ảnh hưởng toàn bộ âm hộ hoặc chỉ một điểm, và đôi khi lan xuống mặt trong đùi hoặc vùng quanh hậu môn. Với một số người, cơn đau chỉ xuất hiện khi vùng này bị chạm vào, ví dụ khi dùng tampon, khi quan hệ tình dục, khi mặc quần áo chật hoặc khi ngồi lâu.\n\nCác bác sĩ chưa biết chính xác nguyên nhân. Các yếu tố có thể góp phần gồm dây thần kinh bị kích ứng hoặc quá nhạy cảm, các lần nhiễm trùng trước đây, thay đổi nội tiết và cơ sàn chậu căng cứng hoặc yếu. Tình trạng này có thể ảnh hưởng đến giấc ngủ, khả năng tập trung, tâm trạng và các mối quan hệ, và việc được tin tưởng có ý nghĩa rất lớn.",
+      "deep": "Không có một cách chữa duy nhất, và nhiều người kết hợp nhiều phương pháp. Bác sĩ sẽ hỏi về triệu chứng của bạn và có thể kiểm tra xem có nhiễm trùng hoặc bệnh về da gây đau tương tự hay không. Việc chăm sóc thường có sự tham gia của nhiều hơn một loại chuyên gia.\n\nNhững điều bác sĩ có thể bàn với bạn gồm các loại thuốc làm dịu đau thần kinh hoặc làm tê vùng đó, vật lý trị liệu cơ sàn chậu, dụng cụ tập âm đạo hình tampon để giảm khó chịu, và các liệu pháp tâm lý như CBT hoặc liệu pháp tâm lý tình dục, giúp bạn đối phó với căng thẳng khi sống chung với cơn đau. Phẫu thuật hiếm khi được dùng và chỉ khi các lựa chọn khác không giúp ích.\n\nMột số thói quen hằng ngày có thể giúp tránh kích ứng: chọn đồ lót mềm, thoáng khí, tránh xà phòng và sản phẩm có mùi hương, tránh thụt rửa (rửa bên trong âm đạo), không tắm nước quá nóng, và nghỉ ngơi nếu bạn ngồi lâu. Ghi lại điều gì làm cơn đau tốt lên hoặc tệ đi có thể giúp bác sĩ của bạn.",
+      "when_to_see_doctor": "Bạn nên đi khám bác sĩ gia đình hoặc bác sĩ nếu:\n\n- bạn bị đau, rát hoặc xót ở âm hộ không hết hoặc cứ quay lại\n- tình trạng này khiến việc dùng tampon, quan hệ tình dục, đạp xe hoặc ngồi trở nên khó chịu\n- nó đang ảnh hưởng đến giấc ngủ, tâm trạng hoặc các mối quan hệ của bạn\n\nBạn có thể yêu cầu bác sĩ nữ hoặc có người đi cùng. Nếu buổi hẹn đầu tiên khiến bạn không cảm thấy được lắng nghe, bạn hoàn toàn có thể xin ý kiến khác hoặc xin giới thiệu đến chuyên gia.",
+      "red_flags": "- Hãy đi khám bác sĩ sớm nếu cơn đau âm hộ kèm theo **sốt, vết loét mới, mụn nước, khối u, chảy máu bất thường** hoặc khí hư, hay nếu vùng đó đột nhiên đỏ và sưng, vì đó có thể là dấu hiệu của một tình trạng cần điều trị khác."
     }
   },
   "categories": {

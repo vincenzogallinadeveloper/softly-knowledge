@@ -55,6 +55,21 @@
       "when_to_see_doctor": "- Jarri harremanetan **emaginarekin edo familia-medikuarekin haurdun zaudela jakin bezain laster**, zure zaintza goiz has dadin, ahal dela 10-12 aste inguru bete aurretik lehen hitzordu hori izateko garaiz.\n- Saiatu haurdunaldiko hitzordu **guztietara** joaten, guztiz ondo sentitzen bazara ere: kontrol batzuk sintomarik ematen ez duten arazoak goiz antzemateko pentsatuta daude.",
       "red_flags": null
     },
+    "baby-blues": {
+      "title": "Erditu osteko tristura arina (baby blues)",
+      "aliases": [
+        "baby blues",
+        "erditu osteko tristura",
+        "erditu ondoren negarrez",
+        "aldarte-aldaketak erditu ondoren",
+        "erditu ondoren negar egitea"
+      ],
+      "glance": "Erditu osteko tristura arina oso ohikoa da: erditu ondoren egun batzuetan negarrez, antsietatez edo triste sentitzea. Normalean bi aste inguruan igarotzen da.",
+      "overview": "Guraso berri askok triste, negarrez, antsiatsu edo suminkor sentitzen dira erditu ondorengo lehen egunetan. Askotan **baby blues** edo erditu osteko tristura arina esaten zaio. Oso ohikoa da, eta ez da gaixotasun bat, ezta aurrera ezin duzunaren seinale ere.\n\nTristura hau lehen astean agertu ohi da, neurri batean aldaketa hormonal handiengatik, lo oso gutxiengatik eta gertatu denaren neurri handiagatik. Zergatik jakin gabe negar egin dezakezu, une batean gainezka eta hurrengoan pozik sentitu zaitezke, edo zure haurraz kezkatuta egon zaitezke. Normalean berez arintzen da bi aste inguruan.\n\nLagungarria dena batez ere leuna da: atseden hartu ahal duzunean, laguntza praktikoa onartu, jan eta edan, eta norbaiti benetan nola sentitzen zaren esan. Bikotekidearekin, lagun batekin edo emaginarekin hitz egiteak askotan arintzen du.",
+      "deep": "**Erditu osteko depresioarekiko aldea.** Erditu osteko tristura arina arin samarra da, lehen egunetan hasten da, eta berez desagertzen da bi aste inguruan. Erditu osteko depresioa sakonagoa da eta luzeago irauten du. Haurdunaldian, erditu eta laster edo lehen urteko edozein unetan hasi daiteke. Aldarte baxua ekar dezake, ez dena altxatzen; ohi zenituen gauzez gozatzeari uztea; etsipena edo errua sentitzea; lo egiteko zailtasuna zure haurra lo dagoenean ere; etengabeko antsietatea; edo zure haurrarekin lotura sortzeko zailtasuna. Tristura arinak ez bezala, normalean laguntza eta askotan tratamendua behar du, eta laguntzarekin ondo hobetzen da.\n\nZein den ez badakizu bereizten, ez da ezer gertatzen. Ez duzu bakarrik asmatu behar. Zure emaginak, osasun-bisitariak edo familia-medikuak zurekin hitz egin dezake.",
+      "when_to_see_doctor": "- Hitz egin zure familia-medikuarekin, emaginarekin edo osasun-bisitariarekin sentimenduak bi aste inguru baino gehiago irauten badute, okerrera egiten badute, edo lehen asteak baino geroago hasten badira.\n- Jo laguntza bila aurrera egiteko, zeure burua edo zure haurra zaintzeko, edo ezerez gozatzeko zailtasunak badituzu.\n- Bikotekideek ere triste senti daitezke erditu baten ondoren, eta modu berean eska dezakete laguntza.",
+      "red_flags": "- Gutxitan, erditu ondorengo lehen egun edo asteetan, **erditu osteko psikosia** izeneko gaixotasun larri bat bat-batean has daiteke: ez dauden gauzak ikustea edo entzutea, egia izateko litekeen ez diren sinesmenak, oso goratuta edo gehiegi aktibo sentitzea, edo oso nahasita egotea. Larrialdi medikoa da: deitu {{emergency}} zenbakira edo joan larrialdietara berehala. Bikotekide batek edo senide batek nabaritu dezake lehenik.\n- Zeure buruari edo zure haurrari kalte egiteko pentsamenduak badituzu, edo besteak zu gabe hobeto egongo liratekeela sentitzen baduzu, jaso laguntza berehala: deitu {{emergency}} zenbakira edo joan larrialdietara. Pentsamendu horiek gaixotasun baten parte izan daitezke, eta berehalako laguntza dago."
+    },
     "babys-movements": {
       "title": "Zure haurraren mugimenduak",
       "aliases": [
@@ -85,6 +100,21 @@
       "deep": null,
       "when_to_see_doctor": "Jarri harremanetan berehala zure **familia-medikuarekin edo emaginarekin** bizkarreko mina:\n\n- **bizia** bada, edo **bigarren edo hirugarren hiruhilekoan** hasten bada (batzuetan erditze goiztiarraren seinale izan daiteke)\n- **sukarrarekin, baginako odoljarioarekin edo pixa egitean minarekin** batera badator\n- **alboan (edo bi alboetan), saihetsen azpian** badago",
       "red_flags": "- Deitu **{{emergency}} zenbakira edo joan ospitaleko larrialdi-zerbitzura** **hanketan, ipurmasailetan edo genitaletan sentsibilitatea galtzen baduzu**, edo maskuriaren edo hesteen kontrola galtzen baduzu. Arraroa da, baina larrialdiko arreta behar du."
+    },
+    "bacterial-vaginosis": {
+      "title": "Bakteria-baginosia (BV)",
+      "aliases": [
+        "bakteria-baginosia",
+        "BV",
+        "arrain-usaina",
+        "isuri arrain-usaina duena",
+        "baginako usaina"
+      ],
+      "glance": "BV baginako bakterioen ohiko aldaketa bat da, eta arrain-usaina duen isuria eragin dezake. Ez da sexu bidez kutsatzen den infekzioa, eta tratatu daiteke.",
+      "overview": "Bakteria-baginosia edo BV baginako bakterioen berezko oreka aldatzen denean gertatzen da. Adituek ez dute guztiz ulertzen zergatik hasten den. Oso ohikoa da, eta ez du esan nahi zikina zarenik.\n\nSeinale nagusia isuriaren aldaketa da: mehea, zuri-grisaxka eta arrain-usain sendokoa izan daiteke, sexu-harremanen ondoren nabarmenagoa. Azkura eta erredura ez dira BVren ohiko zati. Askok ez dute sintomarik batere.\n\nBV ez da sexu bidez kutsatzen den infekziotzat hartzen, eta sekula sexurik izan ez duten pertsonek ere izan dezakete. Hala ere, sexuak piztu dezake, eta baginadun bikotekideen artean pasa daiteke. Bikotekide berria izateak, DIU (espiral bat) erabiltzeak edo baginan edo inguruan usaindun produktuak erabiltzeak aukerak handitu ditzake.",
+      "deep": "BVk sexu bidez kutsatzen den infekzio bat harrapatzea errazago egin dezake, baginaren ohiko defentsak ahulago daudelako. Gainera, maiz itzultzen da, askotan hilabete gutxiren buruan. Behin eta berriz itzultzen bada, osasun-profesional batek ereduak bilatzen lagun zaitzake, adibidez sexuarekin edo hilekoarekin lotura bat, eta kudeatzeko moduez hitz egin.\n\nHaurdunaldian, BVk konplikazioak izateko arrisku txiki bat gehitzen du, hala nola goiz erditzea edo abortua. BV duten haurdunaldi gehienei ez die eragiten, baina merezi du aztertzea eta tratatzea.",
+      "when_to_see_doctor": "Joan familia-medikuarengana edo sexu-osasuneko zentro batera BV duzula uste baduzu. Ez da larrialdia, baina tratamenduak merezi du. Osasun-profesionalak galdera batzuk egingo dizkizu normalean, miatuko zaitu, eta frotis bat har dezake BV baieztatzeko eta antzeko itxura duten infekzioak baztertzeko. Tratamendua antibiotikoen kura bat izan ohi da, eta osasun-profesionalak azalduko dizu.\n\nBereziki, azter zaitzatela:\n\n- haurdun bazaude eta isuria aldatu bada\n- sintomak behin eta berriz itzultzen badira\n- sabel azpiko mina, sexu-harremanetan mina edo hilekoen artean odoljarioa ere baduzu",
+      "red_flags": null
     },
     "basal-body-temperature": {
       "title": "Oinarrizko gorputz-tenperatura",
@@ -117,6 +147,23 @@
       "when_to_see_doctor": "- **Jarri beti harremanetan zure amatasun-unitatearekin** (edo, 20 aste baino gutxiago badituzu edo haien telefono-zenbakia ez baduzu, haurdunaldiaren hasierako unitate batekin edo **guardiako mediku batekin**) haurdunaldian baginako odoljario **edozein** baduzu, odol-orban arinak badira ere, kausa azter dezaten.",
       "red_flags": "- Deitu **{{emergency}} zenbakira edo joan ospitaleko larrialdi-zerbitzura** **odoljario handia** baduzu (adibidez, konpresa bat jarri eta gutxira guztiz blaituta geratzen bada), batez ere **sabeleko min biziarekin, sorbalda-puntako minarekin, edo goragalea, konortea galtzeko sentsazioa edo zorabioa baduzu, edo konortea galtzen baduzu.** Horrek larrialdiko arreta behar du."
     },
+    "body-image": {
+      "title": "Gorputz-irudia",
+      "aliases": [
+        "gorputz-irudia",
+        "gorputzarekiko konfiantza",
+        "gorputzaren dismorfia",
+        "zeure burua alderatzea",
+        "sare sozialak eta gorputza",
+        "autoestimua",
+        "jateko kezkak"
+      ],
+      "glance": "Gorputz-irudia zure gorputza nola ikusten eta sentitzen duzun da. Zalantzak ohikoak dira, eta ohitura goxoek eta laguntzak lagun dezakete.",
+      "overview": "Gorputz-irudia zure gorputza nola ikusten duzun da, horretaz zer pentsatzen eta sentitzen duzun, eta pentsamendu horiengatik zer egiten duzun. Gorputz-irudi osasuntsu batek ez du esan nahi zati guztiak beti maitatzea. Esan nahi du zure gorputza onartzea zuk aukeratuko zenukeena ez denean ere, eta zure itxura baino askoz gehiago zarela jakitea.\n\nIa denek sentitzen dute noizbait zure gorputzaren zati batekin nahigabe. Nerabezaroa une ohikoa da horretarako, gorputza azkar eta modu naturalean aldatzen delako, eta sentimenduak geroago itzul daitezke gorputzak aldatzen jarraitzen duen heinean, adinarekin eta bizitzako gertakariekin. Gorputzak aldatzeko eginak daude.\n\nSare sozialek eta publizitateak zailagoa egin dezakete. Irudi leun, editatu edo kontu handiz posatuen jario bati begiratzeak etengabeko alderaketa eragiten du, eta irudi horiek askotan ez dituzte benetako gorputzak erakusten. Lagungarria izan daiteke ikusten duzuna zalantzan jartzea, okerrago sentiarazten zaituzten kontuak isilaraztea edo jarraitzeari uztea, eta zure gorputzak zuregatik egiten duena nabaritzea itxura bakarrik beharrean. Benetako gorputzak asko aldatzen dira, gutxitan ikusten ditugun zatiak ere barne, hala nola bulba, non pertsona bakoitzaren forma desberdina den.",
+      "deep": "Askok lagungarri ikusten dituzten ohitura txiki batzuk:\n\n- Eman denbora zeure buruaz ondo sentiarazten zaituzten pertsonekin.\n- Hitz egin zeure buruarekin lagun batekin hitz egingo zenukeen moduan.\n- Aukeratu arropa erosoak eta gozatzen dituzun jarduerak, zure forma aldatzera zuzendutakoak baino.\n- Hartu atsedenaldiak sare sozialetatik, edo moldatu zure jarioak.\n- Partekatu nola sentitzen zaren konfiantzazko norbaitekin.",
+      "when_to_see_doctor": "- Hitz egin familia-medikuarekin edo medikuarekin zure gorputzari buruzko kezkak jasateko zailak badira, triste edo antsiatsu sentiarazten bazaituzte, edo janztea, jatea edo besteekin denbora pasatzea bezalako eguneroko gauzak oztopatzen badituzte.\n- Eskatu laguntza zure itxuragatik elikadura- edo ariketa-ohiturak aldatzen ari direla nabaritzen baduzu, hala nola otorduak saltatzea, kaloriak kontatzea, janariak saihestea, edo atsedenik gabe asko ariketa egitea. Jateko arazo baten hasierako seinaleak izan daitezke, tratatu daitekeena, eta laguntza errazagoa da goiz aurkitzea.\n- Zure gorputzaren zati bati buruz pentsatzeari uzten ezin badiozu, edo ispiluak edo egoera sozialak saihesten badituzu, esan medikuari. Tratatu daitekeen egoera bat izan daiteke.",
+      "red_flags": "- Zeure buruari kalte egiteko edo bizitza amaitzeko pentsamenduak badituzu, jarri harremanetan {{emergency}} zenbakiarekin edo konfiantzazko norbaitekin orain. Ez zaude bakarrik eta laguntza dago."
+    },
     "breast-awareness": {
       "title": "Zure bularrak ezagutzea",
       "aliases": [
@@ -133,6 +180,22 @@
       "when_to_see_doctor": "Joan familia-medikuarengana zuretzat normala ez den aldaketaren bat nabaritzen baduzu, adibidez:\n\n- koskor edo hantura bat bularrean, bularraldean edo galtzarbean\n- azalean aldaketa bat, hala nola zulotxoak (laranja-azalaren itxura izan dezake) edo gorritasuna\n- bular baten edo bien tamainan edo forman aldaketa bat\n- titiburutik jarioa (haurdun ez bazaude edo bularra ematen ari ez bazara), odola izan dezakeena\n- titiburuaren itxuran aldaketa bat, adibidez barrurantz sartzea\n- bularrean edo galtzarbean desagertzen ez den mina\n\nBularreko aldaketa gehienak ez dira minbizia, eta kaltegabeak izaten dira; hala ere, beti merezi du aldaketa bat medikuak laster aztertzea, zerbaitek arreta behar badu, goiz aurkitzeak laguntzen baitu.",
       "red_flags": null
     },
+    "breast-pain": {
+      "title": "Bularreko mina",
+      "aliases": [
+        "bularreko mina",
+        "bular mingarriak",
+        "bular samurrak",
+        "bularren samurtasuna",
+        "mastalgia",
+        "bularreko min ziklikoa"
+      ],
+      "glance": "Bularreko mina ohikoa da eta normalean zure zikloarekin lotuta dago. Bere kabuz, ez da litekeena minbiziaren seinale izatea.",
+      "overview": "Bular mingarriak, astunak edo samurrak oso ohikoak dira. Gehienetan mina ziklikoa da, hau da, hilekoaren zikloari jarraitzen dio. Hilekoaren aurretik bi aste arte has daiteke, areagotu, eta hilekoa hasten denean arindu. Normalean motela, astuna edo mina sentitzen da, bi bularrei eragiten die ohi, eta besapera zabaldu daiteke.\n\nEredurik jarraitzen ez duen mina ez-ziklikoa deritzo. Bularretik beretik etor daiteke, adibidez mastitisa bezalako infekzio batetik, edo inguruko guneetatik, lepoko, sorbaldako edo bizkarreko giharreko tentsio bat bularrean senti daitekeelako. Botika batzuek, kontrazeptibo-pilula batzuk eta antidepresibo batzuk barne, haurdunaldiak eta menopausiaren inguruko aldaketa hormonalek ere eragin dezakete.\n\nBularreko mina bere kabuz ez da litekeena minbiziaren sintoma izatea. Hala ere, une ona da zure ohiko itxura eta ukimena ezagutzeko, beste aldaketak nabaritu ahal izan ditzazun.",
+      "deep": "Gauza xumeek lagun dezakete: eguneko euskarri ona ematen duen sujetadore egokia eta gauerako leuna, eta errezetarik gabeko min-arintzaileak edo min-arintzeko gel bat, farmazialari batek aholkatu dezakeen bezala. Froga gutxi dago E bitamina edo gaueko ordoki-olioa bezalako osagarriek aldea egiten dutenik.\n\nHaurdun egon zaitezkeela uste baduzu, bular mingarriak hasierako seinale bat izan daitezke, beraz medikuarengana joan aurretik haurdunaldi-proba bat egitea merezi dezake.",
+      "when_to_see_doctor": "Eskatu hitzordua familia-medikuarekin edo medikuarekin:\n\n- mina hobetzen ez bada, edo min-arintzaileek laguntzen ez badute\n- loa, lana edo eguneroko bizitza oztopatzen badu\n- bularreko minbiziaren familia-aurrekariak badituzu eta hitz egin nahi baduzu\n- haurdun egon zaitezkeela uste baduzu",
+      "red_flags": "Jaso aholku azkarra medikuarengandik edo guardiako zerbitzutik bularreko minarekin batera hauetakoren bat baduzu:\n\n- tenperatura handia, edo bero, hotz eta dardara sentitzea\n- bular gorri, bero edo hantura\n- mugitzen ez den bultzada gogor bat\n- titi-muturreko isuria, odol-marrak izan ditzakeena\n- bularraren formaren aldaketa, azal zimurtua, titi-muturreko erupzioa, edo barrurantz biratzen den titi-muturra"
+    },
     "breastfeeding": {
       "title": "Edoskitzea",
       "aliases": [
@@ -148,6 +211,24 @@
       "deep": null,
       "when_to_see_doctor": "- Eskatu laguntza goiz zure **emaginari edo pediatriako erizainari** bularra ematea mingarria edo zaila bada, edo zure haurrak nahikoa hartzen ez duela kezkatzen bazaitu: laguntzak benetako aldea egin dezake.\n- Haurrari nola eman jaten erabaki pertsonala da, eta laguntza hor dago aukeratzen duzuna aukeratzen duzula; garrantzitsua da zu eta zure haurra ondo egotea.",
       "red_flags": null
+    },
+    "breastfeeding-challenges": {
+      "title": "Bularra emateko zailtasunak",
+      "aliases": [
+        "titi-muturreko mina",
+        "titi-muturrak pitzatuta",
+        "bularra hartzea",
+        "bularraren gainezkatzea",
+        "esne gutxi",
+        "esne nahikorik ez",
+        "bularra emateko arazoak",
+        "bularra emateko laguntza"
+      ],
+      "glance": "Bularra ematea zuk eta zure haurrak elkarrekin ikasten duzuen trebetasuna da. Titi-muturreko mina, bular beteak eta esnearen kezkak ohikoak dira, eta laguntza dago.",
+      "overview": "Bularra ematea naturala da, baina hasieran ez da beti erraza. Zailtasunak izateak ez du esan nahi gaizki egiten ari zarenik. Hasierako arazo gehienak hobetu daitezke, askotan aldaketa txikiekin eta eskuzko laguntza apur batekin.\n\n**Titi-muturreko mina edo pitzadurak** gehienetan zure haurra bularrean kokatzeko edo lotzeko moduak eragiten ditu. Mina jasateak okertu dezake, beraz, merezi du laguntza goiz eskatzea. Jarraitzen duen minak, edo titi-muturraren azkurak eta itxura aldaketek, aztertu behar dira.\n\n**Bularraren gainezkatzea** zure bularrak oso beteak, gogorrak eta samurrak bihurtzen direnean gertatzen da. Ohikoa da lehen egunetan esnea jaisten denean, edo hartualdiak urrunduta daudenean. Normalean lasaitzen da zure esne-hornidura zure haurrak behar duenarekin bat datorrenean. Maiz bularra emateko eta eskuzko ateratze apur bat egiteko iradokitzen da, presioa arintzeko adina bakarrik.\n\n**Esne-hornidurari buruzko kezkak** oso ohikoak dira. Zure haurrak nahi duenean bularra ematea, bi bularrak eskaintzea eta azal-azaleko kontaktu asko izatea lagungarria da gorputzak esnea egiteko. Zure haurrak nahikoa hartzen ez duela kezkatzen bazaitu, hitz egin hartualdi bat behatu dezakeen norbaitekin. Gauzak ondo doazen seinaleak dira: entzun daitekeen irenstea, hartualdi gehienen ondoren haur lasaia, pisu-irabazi egonkorra, eta pixa-oihal eta kaka-oihal asko lehen egunak igaro direnean.",
+      "deep": "**Bularra hartzea.** Hartualdi mingarri batek, edo ondoren oraindik gosea duela dirudien haur batek, bularra hartzeko modua (zure haurrak bularra hartzen duen modua) doitu behar dela esan nahi dezake. Prestatutako pertsona batek zuentzat egokiak diren posizioak eta heltzeko moduak erakutsi ditzake.\n\n**Mihi-lotura.** Batzuetan haurraren mihiaren azpiko azal-zerrenda laburra da eta mugimendua mugatzen du, jatea zailduz. Osasun-profesional batek egiaztatu dezake eta, behar bada, zer egin daitekeen azaldu.\n\n**Jakin beharreko beste gauza batzuk.** Esne-hodi blokeatu batek bultzada samurra eragin dezake, eta kandidiasia bezalako onddo-infekzio batek titi-muturreko edo bularreko mina eragin dezake. Biak aztertzea merezi du. Hodi blokeatu bat hobetzen ez bada, mastitisa ekar dezake.\n\n**Non aurkitu laguntza.** Hasi zure emaginarekin edo osasun-bisitariarekin. Eremu askotan bularra emateko espezialistak, kideen laguntzaileak eta telefono bidezko laguntza-lerroak daude. Zure familia-medikuak ere lagun dezake. Elikatzeko moduak konbinatu nahi izatea, edo uztea, laguntza eskatzeko arrazoi baliozkoa ere bada. Elikatzeko aukerak zureak dira, eta zu eta zure haurra ondo egotea da axola duena.",
+      "when_to_see_doctor": "- Joan zure emaginarengana, osasun-bisitarigana edo familia-medikuarengana bularreko edo titi-muturreko mina joaten ez bada.\n- Eskatu aholkua azkura baduzu, edo titi-muturraren edo bularraren itxuran aldaketak badituzu.\n- Eskatu aholkua zure haurrak esne nahikorik hartzen ez duela uste baduzu, adibidez espero baino pixa-oihal edo kaka-oihal gutxiago edo pisu-irabazi eskasa.\n- Bularra bero, hanturik eta mingarria badago gripearen antzeko sintomekin, jarri harremanetan zure familia-medikuarekin, bereziki 12 eta 24 ordu barru hobetzen ez bazara.\n- Bularra emateko zailtasunak oso gogorrak izan daitezke emozionalki. Esan zure emaginari, osasun-bisitariari edo familia-medikuari triste edo gainezka sentitzen bazara.",
+      "red_flags": "- Zure haurra oso gaixo dagoela iruditzen bazaizu edo esnatzea zaila bada, jarri harremanetan guardiako medikuarekin edo joan larrialdietara. Zure haurrak arnasa hartzeko zailtasunak baditu, deitu {{emergency}} zenbakira."
     },
     "brown-discharge": {
       "title": "Jario marroia",
@@ -332,6 +413,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "contraception-after-birth": {
+      "title": "Antisorgailuak erditu ondoren",
+      "aliases": [
+        "antisorgailuak haurra izan ondoren",
+        "erditu osteko antisorgailuak",
+        "jaiotza-kontrola erditu ondoren",
+        "antisorgailuak bularra ematen duzun bitartean",
+        "LAM",
+        "amenorrea laktazionala"
+      ],
+      "glance": "Berriro haurdun geratu zaitezke erditu eta hiru aste inguru geroztik, bularra ematen ari zaren bitartean ere. Metodo asko egokiak dira, eta osasun-profesional batek aukeratzen lagun zaitzake.",
+      "overview": "Ugalkortasuna jende gehienak espero baino lehenago itzul daiteke. Haurdun geratu zaitezke erditu eta hiru aste inguru geroztik, bularra ematen ari bazara eta hilekoak itzuli ez badira ere, lehen hilekoaren aurretik obulatzen duzulako. Beste haurdunaldirik nahi ez baduzu oraindik, ordutik aurrera antisorgailua beharko duzu.\n\nEz duzu zain egon behar erditu osteko kontrola arte hasteko. Zure emaginak, normalean, erditzearen ondoren aukerei buruz hitz egingo du, eta familia-medikuarekin, osasun-bisitariarekin edo sexu-osasuneko zentro batekin ere hitz egin dezakezu edozein unetan. Osasun-zerbitzuek, oro har, hurrengo haurdunaldiaren aurretik gutxienez urtebete uztea iradokitzen dute, tarte laburrek osasun-arrisku batzuk handitu ditzaketelako.\n\nZein metodo datorkizun denboraren, bularra ematen ari zaren ala ez, zure osasun-historiaren eta zure lehentasunen araberakoa da. Jarraian dagoen guztia osasun-profesional batekin hitz egiteko da. Ez da aholku pertsonala.",
+      "deep": "**Zer dagoen ohikoki eskuragarri noiz.** Osasun-zerbitzuek denbora hauek azaltzen dituzte:\n\n- **Erditu eta berehala, bularra ematen duzunean ere:** inplantea, injekzioa, progestogeno soileko pilula eta preserbatiboak.\n- **Espiral bat (DIU edo SIU):** erditu eta 48 orduko epean jarri daiteke. Ez bada, normalean lau aste inguru geroztik jartzen da.\n- **Estrogenoa duten metodoak (pilula konbinatua, baginako eraztuna, partxea):** normalean hiru aste inguru geroztik kontuan hartzen dira bularra ematen ez baduzu eta osasun-profesional batek odol-koagulu arriskua egiaztatu badu. Bularra ematen ari bazara, ohiko aholkua gutxienez sei aste itxarotea eta aurretik hitz egitea da.\n- **Diafragma edo txanoa:** normalean sei aste inguru geroztik. Lehen bat erabili baduzu, tamainagatik berriro doitu beharko da agian.\n\n**Bularra ematea antisorgailu gisa (LAM).** Amenorrea laktazionalaren metodoak bularra ematean oinarritzen da obulazioa atzeratzeko. Soilik funtzionatzen du zure haurrak sei hilabete baino gutxiago dituenean, hilekoak itzuli ez direnean (odoljario arin txikiak ere kontatzen dira), eta oso maiz eta erregularki ematen ari zarenean, haurrak bularreko esnea baino ez duela hartuz. Fidagarria izateari uzten dio hartualdiak gutxitzen badira, gaueko hartualdiak gelditzen badira, txupetea, esne-hautsa edo janari solidoak sartzen badira, edo esnea ateratzen baduzu elikatu ordez. Horietakoren bat aldatzen denean, beste metodo batera aldatzeko garaia da.\n\n**Zerbait gaizki ateratzen bada.** Babesik gabe sexua izan baduzu, larrialdiko antisorgailua eskuragarri dago. Farmazialari edo osasun-profesional batek esan dezake zer datorkizun erditu ondoren eta bularra ematen ari zaren bitartean.",
+      "when_to_see_doctor": "- Galdetu zure emaginari, familia-medikuari, osasun-bisitariari edo sexu-osasuneko zentro bati antisorgailuei buruz goiz, berriro sexua izaten hasi aurretik haurdunaldia saihestu nahi baduzu.\n- Aipatu erditu osteko kontrolean, normalean antisorgailuak ere barne hartzen dituena.\n- Hitz egin osasun-profesional batekin odol-koagulu, hipertentsio edo bestelako gaixotasunen aurrekariak badituzu, estrogenoa duten metodoak erabili aurretik.",
+      "red_flags": null
+    },
     "contraception-and-weight": {
       "title": "Antisorgailuak eta pisua",
       "aliases": [
@@ -378,6 +475,21 @@
       "deep": null,
       "when_to_see_doctor": "- Joan familia-medikuarengana zure hilekoak irregular bihurtzen badira, desagertzen badira edo zuretzat ohikoa ez den moduan aldatzen badira: aldaketa iraunkorrek batzuetan aztertzea merezi duen zerbait adieraz dezakete.\n- Hilekoaren arazoek zure eguneroko bizitzari eragiten badiote ere merezi du hitz egitea, laguntza jaso dezazun, besterik gabe jasan beharrean.",
       "red_flags": null
+    },
+    "cystitis": {
+      "title": "Zistitisa (maskuriko infekzioa)",
+      "aliases": [
+        "zistitisa",
+        "maskuriko infekzioa",
+        "gernu-infekzioa",
+        "gernu-bideetako infekzioa",
+        "pixa egitean erredura"
+      ],
+      "glance": "Zistitisa maskuriko infekzio arrunta da, eta pixa egitea mingarria egiten du. Askotan erraz tratatzen da, baina egoera batzuetan medikuarengana azkar joan behar da.",
+      "overview": "Zistitisa maskuriaren hantura da, gehienetan bakteria-infekzio batek eragina. Gernu-bideetako infekzio edo GBI ere esaten zaio. Oso ohikoa da, eta ez du esan nahi zabarra edo zikina izan zarenik.\n\nOhiko seinaleak hauek dira: pixa egitean mina edo erredura, eta ohi baino maizago edo bat-batean pixa egin beharra, batzuetan gauez. Pixa lainotsu, ilunagoa edo usain sendokoa izan daiteke, eta odola ere izan dezake. Sabel azpian mina ere izan dezakezu.\n\nKasu arinak egun gutxian hobetu daitezke, eta nahikoa likido edateak, pixa argia izan dadin, lagun dezake itxaroten duzun bitartean. Eguneroko ohitura batzuk infekzio gutxiagorekin lotuta daude: aurretik atzera garbitzea, maskuria guztiz husteko, pixa egiteko gogoa dagoenean ez eustea, eta sexu-harremanen ondoren laster pixa egitea. Genitalen inguruan xaboi eta produktu usaindunak saihestea ere lagungarria izan daiteke. Batzuek cranberry edo antzeko produktuak probatzen dituzte, baina horien aldeko frogak mugatuak dira.",
+      "deep": "Infekzioa batzuetan maskuritik giltzurrunetara igo daiteke. Giltzurrunetako infekzioa larriagoa da, eta berehala artatu behar da; horregatik, sukarra, hotzikarak edo saihets-hezurren azpiko bizkarreko mina ez dira sekula alde batera utzi behar.\n\nZistitisak itxura desberdina izan dezake pertsona batzuengan. Haur txikietan sukar, suminkortasun edo jateko arazo gisa agertu daiteke. Adinekoetan edo gernu-hodia dutenetan, nahasmendu berri edo maskuriaren kontrolaren okerrera gisa ager daiteke. Batzuek behin eta berriz izaten dituzte infekzioak, eta osasun-profesional batek eragileak bilatzen lagun zaitzake, eta murrizteko moduez hitz egin.",
+      "when_to_see_doctor": "Jarri harremanetan familia-medikuarekin edo medikuarekin berehala (edo farmazialariarekin, zure inguruan zerbitzu hori badago), baldin eta:\n\n- zistitisa duzula uste baduzu eta haurdun zaude\n- gizona, haurra edo adinekoa bazara\n- diabetesa, immunitate-sistema ahulduta edo gernu-hodia baduzu\n- pixan odola ikusten baduzu\n- sabel azpian edo bizkarrean mina baduzu\n- sintomak azkar okertzen ari badira edo egun pare baten buruan hobetu ez badira\n- infekzioak behin eta berriz izaten badituzu, adibidez sei hilabetean bi\n\nZenbait lekutan, farmazialari batek haurdun ez dauden emakume helduen infekzio xume bat balora eta lagun dezake. Galdetu zer dagoen eskuragarri zure inguruan.",
+      "red_flags": "- Jaso berehalako laguntza medikoa, guardiako medikuarengana edo larrialdietara joanda, gernu-sintomekin batera **sukar handia, dardarak edo bizkarreko edo saihetseko mina** baduzu. Giltzurrunetako infekzio baten seinaleak izan daitezke.\n- Deitu **{{emergency}}** zenbakira edo joan larrialdietara zu edo zurekin dagoen norbait **nahasita, oso logaleturik edo hitz egiteko arazoekin** badago."
     },
     "economic-abuse": {
       "title": "Indarkeria ekonomikoa",
@@ -504,6 +616,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "fibroids": {
+      "title": "Fibromak",
+      "aliases": [
+        "fibromak",
+        "umetokiko fibromak",
+        "miomak",
+        "leiomioma",
+        "mioma"
+      ],
+      "glance": "Fibromak umetokian edo haren inguruan sortzen diren hazkunde onbera arruntak dira. Askok ez dute sintomarik; batzuek hileko ugari edo mingarriak dituzte.",
+      "overview": "Fibromak umetokian edo haren inguruan sortzen diren giharrez osatutako hazkundeak dira. Oso ohikoak dira, ia beti onberak izaten dira, eta batez ere menopausiara oraindik iritsi ez diren pertsonei eragiten diete. Bat edo gehiago egon daitezke, eta txikitik nahiko handira bitarteko tamainak izan ditzakete.\n\nAskok ez dute inoiz jakiten fibromak dituztenik. Sintomak eragiten dituztenean, ohikoenak hileko ugari edo mingarriak dira. Besteak hauek dira: sabel azpiko edo gerri azpiko mina, pelbisean betetasun- edo presio-sentsazioa, pixa maizago egin beharra, idorreria, puztasuna eta sexu-harremanetan mina.\n\nInork ez daki zehatz-mehatz zerk eragiten dituen fibromak. Litekeena da izatea senide hurbil batek baditu, gehiegizko pisua baduzu, hipertentsioa edo diabetesa baduzu, edo jatorri beltz edo asiarrekoa bazara. Ez dute beti tratamendurik behar.",
+      "deep": "Fibromek inguruko organoak sakatu ditzakete. Maskuria sakatzen badute, komunera maizago edo bat-batean joan beharra eragin dezakete. Hesteak sakatzen badituzte, idorreria edo ondoeza eragin dezakete. Fibroma oso handiek sabel azpia handiagoa dirudiena egin dezakete.\n\nHileko ugariak serio hartzea merezi du, denboran zehar odol asko galtzeak burdin-gabeziaren anemia ekar dezakeelako, eta horrek nekea eta arnasa-estua dakartza. Fibromak, batzuetan, beste arrazoiren batengatik ekografia egiten zaizunean aurkitzen dira.\n\nMedikuak zure sintomei buruz galdetuko dizu, eta sabela eta pelbisa miatu ditzake. Ekografia izaten da normalean hurrengo urratsa, eta erakusten du zenbat fibroma dauden, zenbat neurtzen duten eta non dauden.\n\nTratamendua zure sintomen, fibromen tamainaren eta kokapenaren, eta haurdun geratu nahi duzun edo ez kontuan hartuta aukeratzen da. Sintomarik ez baduzu, baliteke ezer behar ez izatea. Medikuak hauek azaldu ditzake: minaren aurkako botikak, odoljarioa arintzeko botikak edo metodo hormonalak, fibromei odol-hornidura mozten dien prozedura bat (txikitu daitezen), eta fibromak edo umetokia kentzeko kirurgia. Tratamendu batzuek ugalkortasunean eragina izan dezakete, beraz, lagungarria da haurrak izateko asmoak partekatzea.",
+      "when_to_see_doctor": "Merezi du familia-medikuarengana edo medikuarengana joatea:\n\n- hileko ugari edo mingarriak badituzu, edo fibromak izan daitezkeen beste sintomaren bat\n- sintomek zure eguneroko bizitzan, lanean edo harremanetan eragina badute\n- minaren aurkako botikek lagundu ez badute\n- maiz nekatuta edo arnasestuka sentitzen bazara; burdin-gabezia baten seinale izan daiteke\n- haurdun geratzeko zailtasunak badituzu, edo haurdun zaude eta fibromak dituzula badakizu",
+      "red_flags": "- Jaso **berehalako** laguntza medikoa: jarri harremanetan medikuarekin edo **guardiako zerbitzuarekin**, edo deitu **{{emergency}}** zenbakira / joan larrialdietara larria bada, baldin eta **odoljario hain handia baduzu non ordu batean konpresa bat edo gehiago blaitzen dituzun, hainbat orduz**, **pelbiseko mina bat-batekoa eta larria** bada, edo **ahuldurik, zorabiorik edo arnasestua** sentitzen baduzu."
+    },
     "first-period": {
       "title": "Lehen hilekoa (menarkia)",
       "aliases": [
@@ -517,6 +644,21 @@
       "overview": "Lehen hilekoa (batzuetan menarkia deitua) hilekoaren zikloa lehen aldiz hasten den unea da. Gehienak 12 urte inguruan hasten dira, baina 8 eta 17 urte bitartean edozein adin da normala. Askotan bularrak garatzen hasi eta bi urte ingurura etortzen da.\n\nNormalean aurretik seinale batzuk izaten dira: galtzarbeko eta pubiseko ilea haztea, eta aurreko hilabeteetan jario garbi edo zuri pixka bat. Seinale horiek datozela jakiteak lehen hilekoa hain bat-batekoa ez izaten lagun dezake.\n\nHasieran, hilekoak irregularrak izan ohi dira askotan: tarteak luzeak edo laburrak izan daitezke, eta zure gorputzak hainbat hilabete, baita urte pare bat ere, behar izan ditzake erritmo egonkorrago batean finkatzeko. Hori gertatzen denean, hilekoak 23 eta 35 egun bitartean behin etortzen dira gutxi gorabehera, eta 2 eta 7 egun artean irauten dute. Hasierako irregulartasuna normala da, eta ez da kezkatzeko modukoa.",
       "deep": null,
       "when_to_see_doctor": "- Joan familia-medikuarengana hilekoa **15 urterekin hasi ez bada**, edo **13 urterekin, pubertaroaren beste seinalerik ez badago** (bularren garapena edo gorputz-ilea, adibidez). Gauzak espero bezala garatzen ari direla egiaztatzeko besterik ez da: normalean dena ondo dago.",
+      "red_flags": null
+    },
+    "first-time-sex": {
+      "title": "Lehen aldiz sexua izatea",
+      "aliases": [
+        "lehen aldia",
+        "lehen sexu-harremana",
+        "sexua lehen aldiz",
+        "himena",
+        "sexurako prest"
+      ],
+      "glance": "Ez dago lehen aldiz sexua izateko une zuzenik edo modu zuzenik. Zure erabakia izan behar du, pertsona guztiek nahia, eta babestua.",
+      "overview": "Ez dago lehen aldiz sexua \"izan beharko zenukeen\" adin edo une finkorik. Arrazoi on bakarra zuk nahi izatea da, eta beste pertsonak ere nahi izatea. Urduri sentitzea normala da. Presioa sentitzen baduzu, zalantzan edo estresatuta, ondo dago astiroago joatea edo itxarotea. Jende askok itxaroten du, eta aukera guztiz osasungarria da.\n\nBaimena hasieratik eta bukaeraraino axola du. Esan nahi du guztiek askatasunez onartzen dutela, presiorik gabe. Behin baiezkoa esateak ez du esan nahi dena baiezkoa denik, eta edozein unetan iritzia alda dezakezu, gauzak hasi ondoren ere. Inork ez dio sexurik zor inori, lehenago gertatu dena gertatu dela edo harremana dena delakoa dela. Baimen-adina herrialdez herrialde aldatzen da, beraz merezi du bizi zaren lekuko legea ezagutzea.\n\nAldez aurretik jakitea merezi duten gauza batzuk daude. Lehen aldia pixka bat traketsa edo deserosoa senti daiteke, baina ez luke oso mingarria izan behar. Batzuek odol apur bat galtzen dute lehen aldian eta askok ez; biak normalak dira, eta baginaren sarreran dagoen azal-tolesdura meheak (himena) modu askotara luzatu daiteke, kirolarekin edo tanpoiekin barne. Ez da ezeren \"froga\". Min handia edo behin eta berriz errepikatzen den mina medikuarekin hitz egitea merezi du.\n\nHaurdun geratu zaitezke eta sexu bidez kutsatzen den infekzio bat (SBKI) harrapa dezakezu lehen aldian, beste edozein aldiz bezala. Preserbatiboek bietatik babesten laguntzen dute. Preserbatibo bat irristatzen bada edo sexua babesik gabe izan bada, larrialdiko antisorgailuak haurdunaldia saihesten lagun dezake nahiko laster erabiltzen bada, eta SBKI azterketa bat egitea ideia ona da.",
+      "deep": "Zure lehen aldiaren aurretik, galdera batzuk pentsatzeak lagun dezake. Nahi dut hau, edo bikotekidearen, lagunen edo sarean ikusten dudanaren presioagatik ari naiz egiten? Gai sentitzen naiz \"gelditu\" esateko? Babesaz hitz egin dugu? Antisorgailuak eta preserbatiboak doakoak eta konfidentzialak dira sexu-osasuneko zerbitzuetan leku askotan, gazteentzat ere.\n\nNahi ez zenuen zerbait gertatu bada, edo ziur ez bazaude, ez da zure errua. Laguntza dago prest sentitzen zarenean, eta ez duzu ezer berehala erabaki behar.",
+      "when_to_see_doctor": "- Joan medikuarengana edo sexu-osasuneko zentro batera sexua mingarria bada, edo mina denborarekin, erlaxazioarekin eta astiro joanez arintzen ez bada.\n- Eskatu aholkua babesik gabeko sexua izan baduzu edo preserbatiboak huts egin badu: larrialdiko antisorgailuak hobeto funtzionatzen du zenbat eta lehenago erabili, eta SBKI azterketa gomendatu daiteke.\n- Hitz egin konfiantzazko norbaitekin, zure medikuarekin edo tokiko laguntza-zerbitzu batekin presioa sentitu baduzu edo zure baimenik gabe zerbait gertatu bada.",
       "red_flags": null
     },
     "folic-acid": {
@@ -629,6 +771,22 @@
       "when_to_see_doctor": "- B motako estreptokokoa daramazula esaten badizute (orain edo aurreko haurdunaldi batean), **jakinarazi zure emaginari edo amatasun-taldeari**, erditzean antibiotikoak planifika ditzaten. Urrats sinplea da, eta benetako aldea egiten du.",
       "red_flags": null
     },
+    "healthy-relationships": {
+      "title": "Harreman osasuntsuak",
+      "aliases": [
+        "harreman osasuntsua",
+        "harreman osasungaitza",
+        "harremanetako seinale gorriak",
+        "jelosia",
+        "bikotekide kontrolatzailea",
+        "harreman toxikoa"
+      ],
+      "glance": "Harreman osasuntsu batean seguru, errespetatua eta zeu izateko aske sentitzen zara. Beldurra, kontrola eta isolamendua ohartarazpen-seinaleak dira.",
+      "overview": "Harreman osasuntsu bat, maitasunezkoa, sexuala edo adiskidetasunezkoa izan, komunikazio irekian, zintzotasunean, konfiantzan, berdintasunean eta errespetuan oinarritzen da. Elkarrekin igarotako denboraz eta bereizi igarotakoaz gozatu dezakezu. Erabaki handiak partekatzen dira, eta pertsona bakoitzak berdin esaten du. Desados egon zaitezke, eta eztabaidatu ere bai, beldurrik gabe eta mespretxatua izan gabe.\n\nHarremanek gorabeherak izatea ere normala da. Axola duena nola tratatzen zaituzten eta nola sentitzen zaren da: gehienetan seguru, baloratua eta ezetz esateko, zeure lagunak eta interesak izateko eta zeu izateko aske.\n\nPortaera batzuk ohartarazpen-seinaleak dira. Besteak beste: oso jelosia duen bikotekidea edo non zauden etengabe egiaztatzen duena, zure mezuak irakurtzen dituena edo zure telefonoa jarraitzen duena; zu mespretxatzen zaituena edo bere portaeragatik errua botatzen dizuna; lagun eta familiarengandik bereizten saiatzen dena; zure dirua, arropa edo aukerak kontrolatzen dituena; sexura presionatzen zaituena; edo mehatxatzen edo min egiten dizuna. Beste seinale bat zure bikotekidearekiko beldurra sentitzea da, edo haren erreakzioa saihesteko zure jokabidea aldatzea.\n\nEreduak poliki-poliki sor daitezke eta adeitasunarekin eta barkamenekin nahastuta egon, eta horrek barrutik ikustea zailtzen du. Abusu-mota batek ere ez du onargarria, zure generoa, sexualitatea edo adina edozein izanda ere, eta ez da inoiz zure errua.",
+      "deep": "Hau guztia ezagun egiten bazaizu, ez duzu ziur egon behar edo \"frogarik\" izan behar laguntza bila joan aurretik. Lagun batekin, konfiantzazko heldu batekin, mediku edo erizain batekin edo tokiko laguntza-zerbitzu batekin hitz egin dezakezu, zure erritmoan. Laguntza dago gai guztietako generoko eta sexualitateko pertsonentzat, eta beren portaeraz kezkatuta daudenentzat eta aldatu nahi dutenentzat.",
+      "when_to_see_doctor": "- Hitz egin zure medikuarekin edo erizainarekin konfidentzialki harreman batek zure osasunean, loan, aldartean edo segurtasunean eragina badu, edo min hartu baduzu. Zauriak tratatu eta laguntza espezializatuarekin konektatu zaitzakete.\n- Tokiko laguntza-zerbitzu batek edo laguntza-lineak gauzak pentsatzen lagun zaitzake, ezer erabakitzeko presiorik gabe.",
+      "red_flags": "- Zu edo beste norbait berehalako arriskuan bazaudete, jarri harremanetan {{emergency}} zenbakiarekin.\n- Zu hiltzeko edo min egiteko mehatxuak, itotzea edo estrangulatzea, jarraitua edo jazarria izatea, edo zure seme-alaben beldurra arrisku larriaren seinaleak dira. Eskatu laguntza presaz eta irakurri gehiago \"Non lortu laguntza\" atalean."
+    },
     "heartburn-in-pregnancy": {
       "title": "Bihotzerrea eta indigestioa haurdunaldian",
       "aliases": [
@@ -661,6 +819,36 @@
       "when_to_see_doctor": "Joan familia-medikuarengana:\n\n- hileko ugariek zure eguneroko bizitzari eragiten badiote\n- ordu askotan odol asko galtzen baduzu, edo hilekoek asko irauten badute\n- hileko min bizia ere baduzu, edo mina sexu-harremanetan, pixa egitean edo kaka egitean\n- hilekoen artean edo sexu-harremanen ondoren odoljarioa baduzu\n- askotan nekatuta edo arnasestuka sentitzen bazara (burdin gutxiren seinale izan daiteke)\n\nFamilia-medikuak kausa bila dezake eta zerk lagun dezakeen zurekin hitz egin.",
       "red_flags": "- Eskatu **premiazko** laguntza medikoa (jarri harremanetan mediku batekin edo **guardiako zerbitzu batekin**, edo, larria bada, deitu **{{emergency}}** zenbakira / joan ospitaleko larrialdi-zerbitzura) **hainbesteko odoljarioa baduzu non konpresa bat edo gehiago guztiz blaitzen baituzu orduro, segidan ordu gutxi batzuetan**, edo **konortea galtzeko sentsazioa, zorabioa edo arnasestua** baduzu. Odol gehiegi galtzearen seinale izan daitezke."
     },
+    "hpv": {
+      "title": "GPB (giza papilomabirusa)",
+      "aliases": [
+        "GPB",
+        "giza papilomabirusa",
+        "genital garpilluak",
+        "GPB txertoa",
+        "umetoki-lepoko minbiziaren prebentzioa"
+      ],
+      "glance": "GPB oso birus arrunta da, eta normalean berez desagertzen da. Mota batzuek garpilluak edo, gutxitan, umetoki-lepoko minbizia eragiten dute; txertoak eta azterketek babesten zaituzte.",
+      "overview": "Giza papilomabirusa (GPB) oso ohikoa den birus-talde bat da, 100 mota baino gehiagorekin. Genitalen inguruko azal-azaleko kontaktuaren bidez transmititzen da, baginako, uzkiko eta ahoko sexua eta sexu-jostailuak partekatzea barne. Ez da penetraziorik behar, eta sexualki aktiboak diren pertsona gehienek GPBrekin topo egingo dute noizbait. Normalean ez du sintomarik eragiten, beraz jendeak gutxitan daki daukala, eta kasu gehienetan gorputzak bi urte inguruan garbitzen du.\n\nMota batzuek genital garpilluak eragiten dituzte, genitalen edo uzkiaren inguruko bultzada edo hazkunde minik gabekoak. Beste \"arrisku handiko\" mota batzuek, urte askotan, zelula-aldaketak eragin ditzakete, aurkitzen ez badira minbizi bihur daitezkeenak. Umetoki-lepoko minbizi ia guztiak GPBk eragiten ditu, eta bulba, bagina, uzki, zakil, ahoko eta eztarriko minbizi batzuekin ere lotuta dago. Horregatik hartzen da infekzioa serio, minbizia ez ohikoa eta poliki garatzen den arren.\n\nBi babes sendo dituzu. GPB txertoak garpillu eta umetoki-lepoko minbizi gehienen atzean dauden motetatik babesten du, eta herrialde askotan nerabe gazteei eskaintzen zaie, zenbait talde zaharragoentzat eguneratze-txertaketekin. Eta umetoki-lepoko azterketak arrisku handiko GPB eta zelula-aldaketak bilatzen ditu, edozein arazo goiz tratatu ahal izan dadin. Txertatutako pertsonek ere azterketak behar dituzte, txertoak ez dituelako mota guztiak estaltzen.",
+      "deep": "GPBrentzako odol-probarik ez dago. Umetoki-lepoko azterketaren bidez aurkitzen da, umetoki-lepoa duten pertsonei 20ko hamarkadatik edo 20ko hamarkadaren erdialdetik aurrera eskaintzen zaiona, bizi zaren lekuaren arabera. Preserbatiboek GPB harrapatzeko aukera murrizten dute, baina azal guztia ez dute estaltzen, beraz ez dute guztiz babesten. Erretzen ez izateak ere laguntzen du, erretzeak immunitate-sistemaren birusa garbitzeko gaitasuna ahultzen baitu. GPB duzula esatea ez da desleialtasunaren seinale: birusak urteetan isilik egon daiteke gorputzean.",
+      "when_to_see_doctor": "- Onartu umetoki-lepoko azterketarako gonbidapenak, eta galdetu zure medikuari ez bazaude ziur noiz dagokizun.\n- Galdetu zure medikuari edo eskolako osasun-zerbitzuari GPB txertoari buruz, hartu ez baduzu eta ez bazaude ziur egokia zaren.\n- Joan sexu-osasuneko zentro batera edo medikuarengana genitalen edo uzkiaren inguruan bultzadak edo hazkundeak nabaritzen badituzu.\n- Joan medikuarengana hilekoen artean, sexuaren ondoren edo menopausiaren ondoren odoljarioa baduzu, edo ezohiko isuria.",
+      "red_flags": null
+    },
+    "iron-deficiency-anaemia": {
+      "title": "Burdin-gabeziaren anemia",
+      "aliases": [
+        "burdin-gabeziaren anemia",
+        "anemia",
+        "burdin gutxi",
+        "nekea",
+        "anemikoa"
+      ],
+      "glance": "Burdin-gabeziaren anemiak esan nahi du zure odolak ez duela burdin nahikorik oxigenoa ondo garraiatzeko. Hileko ugariak eta haurdunaldia ohiko arrazoiak dira.",
+      "overview": "Zure gorputzak burdina erabiltzen du hemoglobina egiteko, odol-globulu gorriek oxigenoa eramateko erabiltzen duten zatia. Burdin nahikorik ez baduzu, anemia (odol-globulu gorri gutxi) izan dezakezu. Anemia motarik ohikoena da.\n\nOhiko seinaleak hauek dira: nekea, energia faltza, arnasestua sentitzea, bihotz-taupada bizkorrak edo ikaratsuak, buruko mina, eta ohi baino zurbilago dagoen azala. Gutxiagotan, mihi mingarria, ilea erortzea, azazkal hauskorrak edo koilara-formakoak, edo elikagai ez diren gauzak jateko gogoa (adibidez izotza edo lurra) izan daitezke. Sintomak poliki-poliki agertu ohi dira, eta erraz egozten zaizkie bizitza lanpetuari.\n\nEmakumeen artean bi arrazoi ohikoenak hileko ugariak eta haurdunaldia dira, gorputzak burdin gehiago behar duenean. Digestio-aparatuko odoljarioak ere eragin dezake, adibidez min-botika batzuengatik edo urdaileko ultzerengatik; horregatik merezi du arrazoia aurkitzea, asmatzen ibili ordez.",
+      "deep": "Medikuak, normalean, zure hilekoei, elikadurari eta osasun-historiari buruz galdetuko dizu, eta odol-analisi bat antolatuko du, odol-zenbaketa osoa deritzona, odol-globulu gorriak aztertzen dituena. Arrazoia argi ez badago, ezkutuko odola bilatzeko gorotz-lagin bat aztertu dezake edo espezialista batengana bidali. Hileko ugariak badira atzean, haiek tratatzeak lagun dezake, beraz, aipatu zure hilekoak zenbat diren.\n\nTratatu gabe uzten bada, anemiak bihotza estutu dezake, eta haurdunaldian erditzearen inguruko arriskuak handitu ditzake; beraz, merezi du aztertzea.",
+      "when_to_see_doctor": "Eskatu hitzordu ez-presazkoa familia-medikuarekin edo medikuarekin maiz nekatuta, arnasestuka edo zurbil sentitzen bazara, bereziki hilekoak ugariak badira edo haurdun zaudenean edo haurdun geratzeko asmoa duzunean. Mesedez, ez hasi burdin-osagarriak zeure kabuz proba egin aurretik, medikuak benetan zerk eragiten dituen sintomak egiazta dezakeelako.",
+      "red_flags": "- Jaso berehalako laguntza medikoa, guardiako medikuarengana edo larrialdietara joanda, **bularreko mina, ahulduak edo arnasestu larria** badituzu. Deitu **{{emergency}}** zenbakira larria bada."
+    },
     "lh": {
       "title": "Hormona luteinizatzailea (LH)",
       "aliases": [
@@ -692,6 +880,20 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lochia": {
+      "title": "Erditu osteko odoljarioa (lokioak)",
+      "aliases": [
+        "lokioak",
+        "erditu osteko odoljarioa",
+        "erditzearen ondoko odoljarioa",
+        "isuria erditu ondoren"
+      ],
+      "glance": "Lokioak erditu ondorengo odoljarioa eta isuria dira. Poliki-poliki arintzen da hainbat astetan, baina odoljario handiak, sukarrak edo usain txarrak azterketa behar dute.",
+      "overview": "Erditzen duzunean, zure gorputzak umetokiaren geruza eta plazenta lotuta zegoen eremua garbitzen ditu. Hori baginatik odoljario eta isuri gisa ateratzen da, **lokioak** deritzona. Baginako erditzearen ondoren eta zesareoaren ondoren gertatzen da.\n\nHasieran, normalean ugaria eta gorri biziduna da, eta koagulu txiki batzuk bota ditzakezu. Hurrengo egun eta asteetan arinagoa bihurtu eta kolorez aldatu ohi da, arrosa edo marroitik krema-kolorekoa edo horixka den isuri batera pasatuz. Normalean sei-zortzi aste inguruan gelditzen da, nahiz eta apur bat luzeago iraun dezakeen. Askotan etorri eta joan egiten da, lerro zuzenean desagertu ordez.\n\nOdoljario gehiago nabaritu dezakezu aktiboago egon zarenean, edo bularra ematen duzunean, elikatzeak umetokia estutzen duelako. Estutze horrek hileko-minaren antzeko karranpak ere sentiarazi ditzake, batzuetan erditu osteko minak esaten zaienak. Konpresak erabili ohi dira epe honetan.",
+      "deep": null,
+      "when_to_see_doctor": "Jarri harremanetan zure emaginarekin, osasun-bisitariarekin edo familia-medikuarekin odoljarioa baduzu eta hauetakoren bat ere bai:\n\n- 38 C baino tenperatura handiagoa\n- usain ezohikoa edo desatsegina duten lokioak\n- okerrera doan sabeleko mina\n- odoljarioa ugaritzen bada edo ez bada arintzen\n- odol-koaguluak, bereziki handiak\n- baginaren eta ipurdiaren artean gero eta mina handiagoa\n\nInfekzio baten edo umetokia behar bezala ez sendatzearen seinaleak izan daitezke, eta normalean tratatu daitezke goiz hautemanez gero. Ia gelditua zegoen odoljarioa berriro ugari itzultzen bada, deitzea ere merezi du.",
+      "red_flags": "- Odoljarioa bat-batean oso ugaria bada, edo ahulduta, zorabiatuta sentitzen bazara edo bihotza bizkor taupadaka badaukazu: deitu {{emergency}} zenbakira edo joan larrialdietara berehala. Erditu osteko odoljario handia (erditu ondorengo odol-galera handia) izan daiteke, eta berehalako arreta behar du."
+    },
     "luteal-phase": {
       "title": "Fase luteoa",
       "aliases": [
@@ -705,6 +907,21 @@
       "deep": "Fase luteoaren iraupena zikloaren lehen erdiarena baino egonkorragoa izan ohi da, askotan bi aste ingurukoa, nahiz eta pertsona batetik bestera aldakortasun normala egon. Haren amaiera progesteronaren jaitsierari lotuta dagoenez, hilekoa etortzea, egiatan, hormona-mailak jaitsi direnaren seinale ikusgarria da. Fase luteoan zehar nola sentitzen zaren jarraitzeak lagun zaitzake zuretzat eredu ezaguna dena eta berria dena edo osasun-profesional batekin hitz egitea merezi duena bereizten.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mastitis": {
+      "title": "Mastitisa",
+      "aliases": [
+        "bularreko infekzioa",
+        "bular mingarri beroa",
+        "bularreko hantura",
+        "esne-hodi blokeatua",
+        "bularra emateko infekzioa"
+      ],
+      "glance": "Mastitisa bular hantura, bero eta mingarri bat da, gehienetan bularra ematen ari zarenean. Kasu askotan hartualdiekin eta atsedenarekin arintzen da, baina batzuek antibiotikoak behar dituzte.",
+      "overview": "Mastitisak bularraren hantura esan nahi du, eta batzuetan infekzioa. Ohikoena bularra ematen duten pertsonetan gertatzen da, askotan esnea bularraren zati batean pilatzen denean, adibidez esne-hodi blokeatu baten ondorioz edo bularra ondo hustutzen ez duen haur batengatik. Bularra ematen ari ez zarenean ere gerta daiteke.\n\nNormalean bular bati eragiten dio eta azkar hasi daiteke. Eremu bero, samur eta hantura bat nabaritu dezakezu, ziri-formako puntu gogor bat, erredura-mina, edo gorritasuna (azal ilunagoan ikustea zailagoa izan daiteke). Batzuek gripea dutela sentitzen dute: minak, hotzikarak, sukarra eta nekea.\n\nOhikoki iradokitzen diren gauza leunak hauek dira: bularra hustu dadin bularra ematen edo esnea ateratzen jarraitzea, haurraren posizioa eta lotura egiaztatzea, atseden hartzea, sujetadore erosoa janztea eta hartualdien artean konpresa hotza erabiltzea. Bularra ematea bat-batean uzteak okertu dezake. Masaje gogorra edo bularra indarrez sakatzea ez da lagungarria. Farmazialari edo osasun-profesional batek bularra ematen ari zaren bitartean zuri datorkizun min-arintzailea aholkatu dezake.",
+      "deep": "Mastitisa hobetzen ez bada, edo tratatzen ez bada, batzuetan bularreko abszesu bat ekar dezake, hustu beharko den pus-bilketa bat. Bularra ematea normalean tratamenduan zehar jarraitu daiteke. Antibiotikoak behar direnean, osasun-profesional batek bularra ematen ari zarenean egokiak direnak aukera ditzake.\n\nMastitisa behin eta berriz itzultzen bada, zure haurra bularrean kokatzeko edo lotzeko moduarekin lotuta egon daiteke. Emagin batek, osasun-bisitari batek edo bularra emateko espezialista batek hartualdi bat behatu eta lagun dezake.",
+      "when_to_see_doctor": "- Joan familia-medikuarengana edo medikuarengana zure sintomak ez badira hobetu zeure burua zaindu eta 12 eta 24 ordu igaro ondoren, edo edozein unetan okerrago sentitzen bazara.\n- Joan haiengana antibiotikoak hartzen hasi eta 48 ordu inguru geroztik sintomak hobetzen ez badira.\n- Joan haiengana mastitisaren sintomak badituzu eta bularra ematen ari ez bazara.\n- Eskatu laguntza zure emaginari, osasun-bisitariari edo bularra emateko espezialistari behin eta berriz itzultzen bada.",
+      "red_flags": "- Larri gaixo sentitzen bazara, jaso berehalako laguntza guardiako medikuarengana edo larrialdietara joanda. Oso ahul bazaude edo arnasa hartzeko zailtasunak badituzu, deitu {{emergency}} zenbakira."
     },
     "menopause": {
       "title": "Menopausia",
@@ -769,6 +986,23 @@
       "when_to_see_doctor": "- Jarri harremanetan familia-medikuarekin, emaginarekin edo haurdunaldiaren hasierako unitatearekin (edo guardiako mediku batekin) **haurdunaldian baginako odoljarioa edo odol-orbanak** badituzu, arinak badira eta minik ez edo gutxi baduzu ere, azter dezaten.\n- Galdetu zure inguruko **haurdunaldiaren hasierako unitateaz**: horretarako bertarako dago prestatuta.",
       "red_flags": "- Deitu **{{emergency}} zenbakira edo joan ospitaleko larrialdi-zerbitzura** haurdunaldian **sabeleko min bizia, sorbalda-puntako mina, odoljario handia, edo konortea galtzeko sentsazioa baduzu edo oso gaizki sentitzen bazara**. Arazo larri baten seinale izan daitezke, hala nola premiazko arreta behar duen haurdunaldi ektopikoarena."
     },
+    "missed-periods": {
+      "title": "Hileko atzeratua edo falta",
+      "aliases": [
+        "hilekoa falta",
+        "hileko atzeratua",
+        "hilekoa berandu",
+        "hilekorik ez",
+        "hilekorik gabe",
+        "amenorrea",
+        "hilekoa gelditu da"
+      ],
+      "glance": "Hileko atzeratu edo faltak kausa posible asko ditu, haurdunaldia eta estresa hormonetaraino. Askotan kaltegabea da, baina merezi du aztertzea behin eta berriz gertatzen bada.",
+      "overview": "Zikloak ez dabiltza erlojuak bezala. Hilekoa egun batzuk lehenago edo beranduago iritsi daiteke, eta hori normala da. Hileko falta espero zenuenean iristen ez dena da, eta arrazoi asko daude.\n\nOhikoena haurdunaldia da, beraz haurdunaldi-proba bat urrats zentzuzkoa da sexua izan baduzu. Beste arrazoi ohiko batzuk: estresa, pisu asko galtzea edo hartzea, oso intentsiboki ariketa egitea eta bularra ematea. Pilula, injekzioa edo espiral hormonala bezalako antisorgailu hormonalek ere hilekoak arinagoak, irregularrak edo erabat gelditzea eragin dezakete.\n\nPCOS (obulutegi polikistikoen sindromea) bezalako hormonekin lotutako gaixotasunek hilekoak urriak edo ez egotea eragin dezakete. Berrogeita bost urte inguru izatetik aurrera, hilekoak irregular bihur daitezke perimenopausian sartzen zaren heinean, menopausiaren aurreko urteetan.",
+      "deep": null,
+      "when_to_see_doctor": "Hitz egin familia-medikuarekin edo medikuarekin:\n\n- hiru hileko jarraian izan ez badituzu\n- 15 urte inguru arte lehen hilekoa izan ez baduzu\n- hilekoa falta bazaizu eta haurdunaldi-proba negatiboa bada\n- zure hilekoak irregular bihurtu badira eta ez badago argi zergatik\n- nekea, pisu-aldaketak, aurpegian ile gehiago hazteak edo azaleko aldaketak ere nabaritzen badituzu\n\nMedikuak kausa bat bila dezake eta zure aukerei buruz hitz egin. Hileko faltak ohikoak dira eta askotan azaltzeko errazak, beraz ez dago galdetzeko kezkatu beharrik.",
+      "red_flags": "- Haurdun egon zaitezkeela baduzu eta **alde bateko sabeleko min larria, sorbalda-muturreko mina edo odoljario handia** baduzu, jaso berehalako laguntza larrialdietan edo deitu **{{emergency}}** zenbakira. Umetokitik kanpoko haurdunaldi baten seinaleak izan daitezke."
+    },
     "morning-sickness": {
       "title": "Haurdunaldiko goragaleak",
       "aliases": [
@@ -785,6 +1019,21 @@
       "deep": null,
       "when_to_see_doctor": "Jarri harremanetan zure emaginarekin, familia-medikuarekin edo guardiako mediku batekin:\n\n- 24 orduz ezin baduzu janaririk edo edaririk barruan eutsi, dena gora botatzen baduzulako\n- gernu oso iluna baduzu, edo 8 ordu baino gehiagoan pixarik egin ez baduzu\n- oso ahul sentitzen bazara, edo zutitzean zorabioa edo konortea galtzeko sentsazioa baduzu\n- sabeleko mina edo sukarra baduzu, edo odola gora botatzen baduzu\n- pisua galtzen ari bazara",
       "red_flags": "- Likidoak barruan ezin eusteak (edan eta dena gora botatzeak), gernu oso ilunarekin edo gernurik gabe, deshidratatzen ari zarela esan dezake (haurdunaldiko goragale larriak): **jarri harremanetan zure emaginarekin, familia-medikuarekin edo guardiako mediku batekin egun berean**, baliteke tratamendua behar izatea okerrera egin ez dezan."
+    },
+    "ovarian-cysts": {
+      "title": "Obulutegiko kistoak",
+      "aliases": [
+        "obulutegiko kistea",
+        "obulutegiko kistoak",
+        "obulutegian kistea",
+        "kiste funtzionala",
+        "folikulu-kistea"
+      ],
+      "glance": "Obulutegiko kistoak obulutegian edo haren barruan dauden likidoz betetako zakuxkak dira. Gehienak kaltegabeak dira eta berez desagertzen dira, baina bat-bateko min larriak berehalako laguntza behar du.",
+      "overview": "Obulutegiko kistea obulutegian edo haren barruan sortzen den likidoz betetako zakuxka da. Oso ohikoak dira, eta kistea duten pertsona gehienek ez dakite daukatenik.\n\nMotarik ohikoena kiste funtzionala da. Hilekoaren zikloaren ohiko zati gisa sortzen dira, adibidez obulua duen zakuxka txikia espero bezala irekitzen ez denean. Normalean kaltegabeak eta iraupen laburrekoak izaten dira, eta askotan hilabete gutxian desagertzen dira. Ohikoak ez diren beste kiste batzuk beste arrazoi batzuengatik sortzen dira, hala nola endometriosiagatik. Oso gutxi batzuk minbiziak dira, eta hori litekeena da gehiago menopausiaren ondoren.\n\nKisteek sintomak eragiten dituztenean, hauek izan daitezke: sabel azpian alde batean min motela edo presioa, puztasuna edo azkar asetzea, sexu-harremanetan mina, pixa maizago egin beharra edo hilekoen aldaketak. Kisteak ez du normalean ugalkortasunean eragiten.",
+      "deep": "Kisteak askotan ustekabean aurkitzen dira, beste arrazoiren batengatik egindako ekografia batean. Medikuak bat susmatzen badu, ekografia da haren tamaina eta itxura aztertzeko ohiko modua.\n\nHurrengo urratsa kistearen, zure sintomen eta menopausia igaro duzun edo ez kontuan hartuta aukeratzen da. Sarritan, plana besterik gabe itxarotea eta hilabete batzuen buruan ekografia errepikatzea izaten da, kiste askok berez txikitzen direlako. Menopausiaren ondoren, medikuak ekografiak eta odol-analisiak iradoki ditzake denbora luzeago batean. Kirurgia behar izan daiteke kistea handia bada, sintomak eragiten baditu edo ezohiko itxura badu, eta kirurgialariek ugalkortasuna ahal den guztietan babesten saiatzen dira.\n\nBat-batean hasten den mina da zaintzeko gauza. Kiste bat lehertu egin daiteke, eta horrek bat-bateko min zorrotza eta batzuetan barruko odoljarioa eragiten du. Kiste bat ere astun samar egon daiteke obulutegia bihurritzeko; horrek odol-hornidura mozten dio eta min larria eragiten du, askotan goragalearekin edo oka egitearekin batera. Biek laguntza medikoa behar dute azkar.",
+      "when_to_see_doctor": "Merezi du familia-medikuarengana edo medikuarengana joatea:\n\n- pelbiseko edo sabel azpiko mina, puztasuna edo betetasun-sentsazioa iraunkorra baduzu\n- zure hilekoak zuretzat berria den moduan aldatzen badira\n- sexu-harremanetan edo komunera joatean mina berria bada\n- kistea duzula esan badizute eta sintomak okerrera egiten ari badira\n\nEskatu hitzordu presazkoa edo joan guardiako medikuarengana **bat-bateko pelbiseko min larria** baduzu, edo goragalearekin edo okaztearekin batera sabeleko mina.",
+      "red_flags": "- Jaso **berehalako** laguntza medikoa: deitu **{{emergency}}** zenbakira edo joan larrialdietara **bat-bateko sabeleko edo pelbiseko min larria**, **sukarrarekin edo okaztearekin batera mina** baduzu, edo **ahuldurik, zorabiorik, makaltasunik edo arnasa azkarra** sentitzen baduzu. Lehertu edo bihurritu den kiste baten seinaleak izan daitezke."
     },
     "ovulation": {
       "title": "Obulazioa",
@@ -850,6 +1099,23 @@
       "when_to_see_doctor": "Merezi du familia-medikuarengana joatea goiko irudiarekin bat datozen gauzak nabaritzen badituzu, batez ere egunez egun nola sentitzen zaren eragiten badute:\n\n- hileko irregularrak, oso bakanak edo eten direnak\n- aurpegian edo gorputzean ile gehiago haztea nabarmen, akne iraunkorra, edo buruko ilea meheagotzea\n- haurdun geratzeko zailtasuna denbora batez saiatu ondoren\n- kentzen zaila den pisu-irabazia, beste sintoma batzuekin batera\n\nFamilia-medikuak zer gertatzen den azter dezake, obulutegi polikistikoen sindromea edo beste zerbait den baieztatu eta zuri egokitzen zaizun plan bat zurekin hitz egin. Sindromea aldarte apalarekin eta antsietatearekin ere lotzen da: nola sentitzen zaren kostatzen ari bazaizu, esan hori ere familia-medikuari; irudiaren parte da, eta badago laguntza.",
       "red_flags": null
     },
+    "pelvic-floor": {
+      "title": "Pelbiseko zorua",
+      "aliases": [
+        "pelbiseko zoruko giharrak",
+        "pelbiseko zoruko ariketak",
+        "kegel ariketak",
+        "maskuriko ihesak",
+        "esfortzuzko pixa-galera",
+        "eztul egitean pixa galtzea",
+        "pelbiseko zoru ahula"
+      ],
+      "glance": "Pelbiseko zorua maskuria, hesteak eta umetokia eusten dituen giharren hamaka bat da. Ariketek indartu dezakete, eta ihesak ohikoak dira eta tratatu daitezke.",
+      "overview": "Zure **pelbiseko zorua** aurrealdeko pubis-hezurretik atzealdeko bizkarrezurraren oinarrira hamaka baten moduan hedatzen den giharren multzoa da. Maskuria, umetokia eta hesteak eusten ditu, eta noiz pixa egin, kaka egin eta gasak bota kontrolatzen laguntzen dizu. Sexuan ere zeresana du.\n\nEdozein giharrek bezala, pelbiseko zoruak ahuldu daiteke. Haurdunaldiak, baginako erditzeak, gehiegizko pisuak, epe luzeko eztulak, idorreriak eta esfortzuak, eta zahartzeak estutu dezakete. Seinale arrunta pixa apur bat galtzea da eztul egitean, doministiku egitean, barre egitean edo ariketa egitean, **esfortzuzko inkontinentzia** deritzona. Beste bat eutsi zaila den bat-bateko pixa egiteko premia indartsua da. Bat ere ez da besterik gabe jasan behar duzun zerbait.\n\nPelbiseko zoruko ariketak guztientzat gomendatzen dira zabalki, ez soilik erditu ondoren. Giharrak aurkitzeko, imajinatu gasak botatzea edo pixa-jarioa gelditzea saiatzen ari zarela, eta sentitu barruan estutze eta altxatze leun bat. Saiatu estutze labur eta azkarrak eta eutsialdi mantsoago eta luzeagoak, askatu guztiz bakoitzaren artean, jarraitu normal arnasa hartzen, eta areagotu apurka-apurka. Erregularki egitea, hilabete batzuetan, normalean behar da aldaketa nabaritu aurretik.",
+      "deep": "**Laguntzen duten beste gauza batzuk.** Eragin txikiagoko ariketa aukeratzeak, Pilates bezala, zerbait astuna jaso aurretik pelbiseko zorua estutzeak, idorreria goiz tratatzeak esfortzua egin ordez, likido-hartze egonkorra mantentzeak, eta kafeina eta alkohola murrizteak ihesak murriztu ditzake. Erretzea uzteak ere laguntzen du, etengabeko eztulak giharrak estutzen dituelako.\n\n**Pelbiseko osasuneko fisioterapeutak.** Giharrak lanean sentitzen ez badituzu, ariketak ondo egiten ari zaren ziur ez bazaude, edo hobetzen ez bazara, pelbiseko zoruan espezializatutako fisioterapeuta batek balora zaitzake eta programa bat zure neurrira egin. Zure familia-medikuak bidal zaitzake.\n\n**Erditu ondoren.** Pelbiseko zoruko eta sabelaldeko ariketa leunak errekuperazioaren hasieran has daitezke, eta erditu osteko kontrolean laguntza eska dezakezu. Erditu ondoren ihesak ohikoak dira, baina merezi du aztertzea jarraitzen badute.",
+      "when_to_see_doctor": "- Joan zure familia-medikuarengana pixa galtzen baduzu, mota edozein dela ere. Osasun-profesional batek kausa aurki dezake eta aukerak iradoki, fisioterapia barne.\n- Joan zure familia-medikuarengana hesteak kontrolatzeko zailtasunak, astuntasun-sentsazioa edo baginan bultzada bat badituzu, edo sexuan mina.\n- Eskatu laguntza ihesak hobetzen ez badira ariketa erregularren hilabete batzuen ondoren.\n- Pixan odola nabaritzen baduzu, pixa egitean erredura, edo maskuria hustu ezin baduzu, joan medikuarengana laster.",
+      "red_flags": "- Bat-batean pixa egin ezin baduzu, edo bizkarreko behealdeko edo sabeleko min larria sukarrarekin baduzu, jarri harremanetan guardiako medikuarekin edo joan larrialdietara."
+    },
     "perimenopause": {
       "title": "Perimenopausia",
       "aliases": [
@@ -896,6 +1162,38 @@
       "deep": null,
       "when_to_see_doctor": "- **Epe luzeko osasun-arazoren bat** baduzu edo **botikaren bat aldizka** hartzen baduzu, joan familia-medikuarengana saiatzen hasi aurretik: gaixotasun eta botika batzuek plangintza behar dute. **Ez utzi errezetatutako botikarik hartzeari** zure medikuarekin lehenik hitz egin gabe.\n- Familia-medikuak azido folikoari buruzko aholkua ere eman diezazuke (dosi handiagoa behar duzun ala ez barne), baita haurdunaldiaren aurretik pisu osasuntsu batera iristeari buruzkoa ere.",
       "red_flags": null
+    },
+    "pleasure-and-orgasm": {
+      "title": "Plazera eta orgasmoa",
+      "aliases": [
+        "orgasmoa",
+        "klitorisa",
+        "bulba",
+        "gailurra",
+        "ezin dut orgasmorik izan",
+        "sexu-plazera",
+        "anorgasmia",
+        "kitzikapena"
+      ],
+      "glance": "Plazera sexu-osasunaren zati normala da. Gorputzak desberdinak dira, orgasmoa ez da guztiontzat aldi guztietan gertatzen, eta hori ohikoa da.",
+      "overview": "Sexu-osasuna gaixotasuna edo haurdunaldia saihestea baino gehiago da. Munduko Osasun Erakundeak deskribatzen duenez, plazerezko eta segurtasunezko esperientziak izateko aukera barne hartzen du, presiorik, diskriminaziorik eta abusurik gabe. Plazera bizitzaren zati normal eta osasuntsua da, eta zenbat nahi duzun, eta zein moduetan, zure esku dago.\n\nAnatomia apur batek lagun dezake. **Bulba** genitalen kanpoko aldea da: kanpoko eta barruko ezpainak (ezpain handiak eta txikiak), klitorisa, eta uretraren (pixa ateratzen den lekua) eta baginaren irekidurak. **Bagina** umetoki-lepora daraman barruko pasabidea da. **Klitorisa** oso sentikorra da eta nerbio-bukaera askoz betea dago, eta bere helburua plazera da. Zati txiki bat bakarrik, bulbaren goialdean, azal-kapuxa babesle baten azpian dagoen bultzada txiki bat, ikusten da kanpoan; gainerakoa gorputzaren barruan dago eta 10 cm inguru luze izan daiteke. Bulbak forma, tamaina eta kolore askotakoak dira, eta guztiak normalak dira.\n\nOrgasmoa plazerraren gailurra da eta pilatutako tentsioaren askapena. Askok baginatik kanpoko ukituak, klitorisaren inguruan, laguntzen diela ikusten dute, eta ez dela beti penetrazioaren bidez bakarrik lortzen. Oso ohikoa da orgasmoak denbora hartzea, zein erlaxatuta edo seguru sentitzen zaren araberakoa izatea, edo batzuetan batere ez gertatzea. Estresak, nekeak, aldarte baxuak, botika batzuek eta errendimenduaz kezkatzeak oztopa dezakete.",
+      "deep": "Zuri zer gustatzen zaizun ikastea, bakarrik edo bikotekidearekin, zure gorputza ezagutzeko modu normal bat da. Bikotekideari zer gustatzen zaizun esatea, hitzez edo gidatuz, asmatuko duela itxaroten baino askoz lagungarriagoa da. Inork ez luke orgasmoa izateko presiorik sentitu behar, eta sexua ona izan daiteke hura gabe ere.",
+      "when_to_see_doctor": "- Joan familia-medikuarengana edo medikuarengana kitzikapenarekin edo orgasmoarekin zailtasunak molestatzen badizu, edo bat-batean aldatu bada. Kausa medikoak egiaztatu ditzake, botikak barne, eta sexu-zailtasunetan espezialista batekin hizketa-terapia iradoki dezake.\n- Eskatu aholkua bulba-eremuan mina, odoljarioa, mina edo erupzio bat edo ezohiko isuria baduzu.",
+      "red_flags": null
+    },
+    "pmdd": {
+      "title": "PMDD (hilekoaren aurreko nahaste disforikoa)",
+      "aliases": [
+        "pmdd",
+        "hilekoaren aurreko nahaste disforikoa",
+        "hileko aurreko sindrome larria",
+        "PMS larria"
+      ],
+      "glance": "PMDD hileko aurreko sindromearen (PMS) forma askoz biziagoa da, hilekoaren aurreko egunetan aldarte-sintoma indartsuekin. Benetakoa da, eta laguntza dago.",
+      "overview": "PMDD hilekoaren aurreko nahaste disforikoaren siglak dira. Hileko aurreko sindromearen (PMS) forma larria da. Sintomak PMSren antzekoak dira, baina askoz indartsuagoak, eta lanean, ikasketetan eta harremanetan eragin handia izan dezakete. Hilekoa duten pertsona gutxi batzuei eragiten die.\n\nAlde emozionala nabarmentzen da askotan: antsietate bizia, haserrea edo suminkortasuna, oso triste sentitzea, edo hemen ez egon nahi izateko pentsamenduak ere. Sintoma fisikoak ere izan daitezke, hala nola buruko mina, giltza- edo giharretako mina, loaren arazoak eta gehiegi jatea. Gakoa denbora da: sintomak hilekoaren aurreko egunetan areagotzen dira eta hilekoa iristean arintzen dira.\n\nKausa ez dago guztiz argi. Dirudienez, zikloaren ohiko aldaketa hormonalei zure gorputzak eta garunak zein sentikortasunez erantzuten dieten horrekin lotuta dago, eta batzuetan oinordetzan hartutako geneekin. Ez da ahulezia, eta ez da zuk asmatzen ari zaren zerbait.",
+      "deep": "Denborak hainbeste axola duenez, sintomen erregistroa da tresnarik erabilgarriena. Gutxienez bi zikloz egunero zure aldartea eta beste sintomak idazteak erakusten du zure zikloari jarraitzen dioten ala ez. Askok aplikazio bat edo egutegi bat ondo datorrela ikusten dute. Erregistro hori hitzorduara eraman dezakezu.\n\nMedikuak ziur egon nahi izango du sintomak ez direla beste gaixotasun bat, hala nola depresioa edo antsietatea, hilekoaren aurretik okertzen besterik ez dena. Hori da erregistro argi batek laguntzen duen beste arrazoietako bat.\n\nMedikuak hitz egin ditzakeen gauzen artean eguneroko neurriak daude: ariketa erregularra, otordu orekatuak, lo ona eta estresa arintzeko moduak. Horiek nahikoa ez badira, aukerak hauek izan daitezke: antisorgailu hormonal batzuk, hizketa-terapia (adibidez terapia kognitibo-konportamentala, TKT) edo antidepresiboak. Kasu luzeagoetan, medikuak espezialista batengana bidal zaitzake. Osagarriek eta terapia osagarriek froga mugatuak dituzte, beraz, galdetu medikuari edo farmazialariari edozein hasi aurretik, bereziki beste botikarik hartzen baduzu.",
+      "when_to_see_doctor": "Merezi du familia-medikuarengana edo medikuarengana joatea:\n\n- zure hileko aurreko sintomak, bereziki aldarte baxua, antsietatea edo haserrea, eguneroko bizitza oztopatzeko bezain indartsuak badira\n- eguneroko aldaketek lagundu ez badute\n- eredua ziklo bakoitzean itzultzen dela ikusten baduzu\n\nEraman zure sintomen erregistroa, baldin baduzu. Serio hartzea merezi duzu.",
+      "red_flags": "- PMDD sintomak badituzu eta **buruaz beste egiteko pentsamenduak badituzu, edo zeure burua seguru mantendu ezin duzula sentitzen baduzu**, jaso laguntza berehala: **deitu {{emergency}} zenbakira edo joan larrialdietara.** Ez gidatu zeu. Eskatu norbaiti eramateko, edo eskatu anbulantzia bat. Ahal baduzu, eraman zure botikak zurekin."
     },
     "postnatal-depression": {
       "title": "Erditze osteko depresioa",
@@ -978,6 +1276,22 @@
       "when_to_see_doctor": "- Deitu zure **emaginari edo amatasun-unitateari** edozein unetan, **37 aste baino gutxiago** badituzu eta zalantzan edo kezkatuta bazaude: egiaztatzea beti dago ondo.",
       "red_flags": "Jarri harremanetan **berehala zure emaginarekin edo amatasun-unitatearekin** (egunez edo gauez), **37. astea baino lehen** hauetakoren bat baduzu:\n\n- **uzkurdura edo estutze** erregularrak, edo hileko-minaren antzeko minak\n- baginatik **likido-zurrusta bat edo likidoa tantaka irtetea** (poltsa haustea)\n- zuretzat ohikoa ez den **bizkarreko mina**, edo pelbisean behera sakatzen duen presio-sentsazioa"
     },
+    "premature-ovarian-insufficiency": {
+      "title": "Obulutegiko gutxiegitasun goiztiarra",
+      "aliases": [
+        "OGG",
+        "obulutegiko gutxiegitasun goiztiarra",
+        "obulutegiko porrot goiztiarra",
+        "menopausia goiztiarra",
+        "goizegiko menopausia",
+        "obulutegiko lehen mailako gutxiegitasuna"
+      ],
+      "glance": "Obulutegiko gutxiegitasun goiztiarra (OGG) 40 urte bete aurretik obulutegiek ohikoa bezala funtzionatzeari uzten dietenean gertatzen da. Diagnostikoa lortzeak hezurrak eta bihotza babesten ditu.",
+      "overview": "Obulutegiko gutxiegitasun goiztiarra edo OGG 40 urte bete aurretik obulutegiek espero bezala funtzionatzeari uzten dietenean gertatzen da. Obulutegiek estrogeno gutxiago sortzen dute, eta obulazioa irregular bihurtzen da edo gelditzen da. Hilekoak irregularrak izan daitezke, edo desagertu. Menopausia goiztiar ere esaten zaio, nahiz eta OGGan obulutegiek batzuetan oraindik noizean behin funtziona dezaketen.\n\nSeinaleen artean daude: hileko saltatuak edo irregularrak, bero-kolpeak, gaueko izerdia, baginako lehortasuna, loaren arazoak, aldarte baxua edo antsietatea, sexu-gogo txikiagoa, eta oroimenean edo kontzentrazioan arazoak. Menopausian ikusten diren aldaketa berberak dira, baina espero baino askoz lehenago.\n\nBatzuetan kausa argi bat dago, hala nola minbiziaren tratamendua, obulutegietako kirurgia edo familia-aurrekariak. Gaixotasun autoimmune batzuk, gorputzaren defentsek obulutegiei eragiten dietenean, lotuta egon daitezke. Askotan ez da kausarik aurkitzen. Ez du zuk egindako ezerk eragiten.",
+      "deep": "Zergatik axola du diagnostikoak? Estrogenoak hezurrak sendo mantentzen laguntzen du eta bihotza laguntzen du. Urte askotan hura gabe egoteak hezur-galera (osteoporosia) eta bihotzeko gaixotasuna izateko aukerak handitzen ditu. Falta diren hormonak ordezkatzea, adibidez ordezko terapia hormonalarekin edo antisorgailu mota batzuekin, medikuak zurekin hitz egin dezakeen zerbait da, eta menopausia hain goiz iristen denean garrantzitsutzat jotzen da normalean, ez bada ez egiteko arrazoi medikorik. Aktibo mantentzeak eta kaltzioa duten elikagaiak jateak ere hezurrei laguntzen die.\n\nDiagnostikoa, normalean, zure hileko eta sintomei buruzko elkarrizketa batekin hasten da, eta gero odol-analisiekin, askotan errepikatuak. Haien artean daude FSH bezalako hormonak egiaztatzea, obulutegiak moteltzen ari direnean altua izan ohi dena. Medikuak beste kausa posibleak ere bila ditzake, tiroideoaren arazoak barne.\n\nUgalkortasuna zati handi bat da honetan. Haurdun geratzea zailagoa izan daiteke, eta askorentzat benetako atsekabearen iturri da. OGG duten pertsona gutxi batzuk oraindik haurdun geratzen dira, beraz, hitz egin medikuarekin antisorgailuei buruz haurdun geratu nahi ez baduzu. Haurrak izateko itxaropena baduzu, ugalkortasun-espezialista batek aukerak azaldu ditzake, besteak beste dohaintzako obuluak erabiltzea. Aholkularitzak eta laguntza-taldeek alde emozionala gainditzen lagun zaitzakete.",
+      "when_to_see_doctor": "Merezi du familia-medikuarengana edo medikuarengana joatea:\n\n- zure hilekoak irregularrak bihurtzen badira edo desagertzen badira eta 45 urte baino gutxiago badituzu (eta bereziki 40 baino gutxiago)\n- menopausiako sintomak badituzu, hala nola bero-kolpeak edo gaueko izerdia, adin gazterik\n- denbora batez haurdun geratzen saiatzen ari bazara eta hilekoak irregularrak badira edo ez badituzu\n- minbiziaren tratamendua edo obulutegietako kirurgia izan baduzu eta aldaketa hauek nabaritzen badituzu\n\nHaurdunaldi-proba bat urrats zentzuzkoa izan ohi da hilekoak gelditzen badira, eta medikuak beste probak antolatu ditzake.",
+      "red_flags": "- Jaso berehalako laguntza medikoa: deitu **{{emergency}}** zenbakira edo joan larrialdietara inoiz **zeure buruari kalte egiteko pentsamenduak badituzu edo zeure burua seguru mantendu ezin duzula sentitzen baduzu**. Diagnostiko honen karga emozionala benetakoa da, eta laguntza dago."
+    },
     "premenstrual-syndrome": {
       "title": "Hilaurreko sindromea",
       "aliases": [
@@ -1043,6 +1357,22 @@
       "when_to_see_doctor": "- Prest zaudenean, norbaitekin hitz egin dezakezu konfidentzialki: familia-medikua edo erizaina, indarkeriaren aurkako zentro bat edo laguntza-telefono bat (Italian, **1522**, doakoa eta edozein unetan). Ez duzu frogarik, planik edo erabakirik behar aurretik; entzuteko eta zure aukerak ulertzen laguntzeko daude.\n- Osasun-profesional batek zauriak ere senda ditzake eta, isilean, laguntza espezializatuarekin harremanetan jar zaitzake.",
       "red_flags": "- **Berehalako arriskuan** bazaude, jarri harremanetan larrialdi-zerbitzuekin orain: **112** Europar Batasunean (Italia barne), **999** Erresuma Batuan, **911** AEBetan eta Kanadan.\n- Italian, **1522** (indarkeriaren eta jazarpenaren aurkako doako telefono nazionala) eguneko 24 orduetan dago eskuragarri, anonimoki, telefonoz edo txat bidez, hainbat hizkuntzatan."
     },
+    "recovery-after-birth": {
+      "title": "Erditu osteko errekuperazioa",
+      "aliases": [
+        "erditu osteko errekuperazioa",
+        "erditu osteko sendatzea",
+        "erditu ondoren",
+        "sei asteko kontrola",
+        "erditu osteko kontrola",
+        "laugarren hiruhilekoa"
+      ],
+      "glance": "Zure gorputzak asteak behar ditu erditu ondoren sendatzeko. Odoljarioa, nekea eta aldarte-aldaketak ohikoak dira, eta sei eta zortzi aste inguruko kontrol bat zuretzat dago.",
+      "overview": "Erditzea gertakari fisiko handia da, eta sendatzeak denbora behar du. Lehen egun eta asteetan baginatik odoljarioa izan dezakezu, umetokia txikitzen den heinean karranpak, urradura, josturak edo zesarea izan baduzu mina, eta nekea asko. Zure sentimenduak ere alda daitezke. Hau guztia ohikoa da.\n\nZure arreta, normalean, emaginarengandik osasun-bisitariarengana pasatzen da bi aste inguruan. Bisita horien artean, ondo dago kezkagarria iruditzen zaizun edozerri buruz galdetzea, txikia izan arren. Familia-medikuari edo osasun-bisitariari arazo fisiko bati buruz galde diezaiokezu edozein unetan, ez soilik aurreikusitako kontrolean.\n\nZure sabeleko giharrak maiz apur bat bereizten dira haurdunaldian. Tartea, normalean, zortzi aste inguruan ixten da. Pelbiseko zoruko eta sabelaldeko ariketa leunak lagun dezakete; aldiz, abdominalak, plankak, pisu astunak jasotzea eta eragin handiko ariketak kontrola izan arte uztea hobe da. Pixa apur bat galtzea eztula egitean edo barre egitean ere ohikoa da, eta laguntzen duten gauzak daude.",
+      "deep": "**Sei asteko kontrola.** Erditu eta sei eta zortzi aste inguru geroztik, zuretzako kontrol bat eskaini beharko lizukete, zure haurraren kontrolaz bereizita (egun berean izan daitezke). Eskaini ez badizute ere eska dezakezu. Normalean hauek jorratzen ditu: nola sentitzen zaren buruan eta aldartean, odoljarioa edo isuria, hilekoak itzuli diren, josturak edo orbainak nola sendatzen ari diren, antisorgailuak, elikadura, eta batzuetan odol-presioa, haurdunaldian edo erditu ondoren arazoak izan badituzu. Maskuriko edo hesteetako arazoak, edo sexu-harremanetan mina, aipatzeko unea ere bada.\n\n**Egin zerrenda bat.** Lagungarria da aldez aurretik galderak idaztea. Ez dago ezer txikiegirik edo lotsagarriegirik aipatzeko, tristura, kezka edo pixa-galerak barne.\n\n**Ugalkortasuna.** Berriro haurdun geratu zaitezke erditu eta hiru aste inguru geroztik, bularra ematen ari bazara eta hilekoak itzuli ez badira ere. Haurdunaldia saihestu nahi baduzu, merezi du antisorgailuak goiz pentsatzea.",
+      "when_to_see_doctor": "- Zure familia-medikuak, emaginak edo osasun-bisitariak erditu ondorengo edozein kezka fisiko edo emozionalekin lagun zaitzake. Ez duzu zure kontrolera arte itxaron behar.\n- Esan sukarra baduzu, odoljarioa ugaritzen edo usain ezohikoa hartzen badu, sabeleko mina okertzen bada, edo baginaren eta ipurdiaren artean mina handitzen bada. Infekzio baten seinaleak izan daitezke.\n- Esan triste, antsiatsu edo aurrera ezin duzula sentitzen bazara, edo sentimenduak bi aste inguru geroztik altxatzen ez badira.\n- Sabeleko giharren arteko tartea zortzi aste inguru geroztik oraindik nabarmen sentitzen bada, galdetu zure familia-medikuari, fisioterapeuta batengana bidal zaitzakeelako.",
+      "red_flags": "- Bat-bateko odoljario oso handia, edo ahuldurik, zorabiorik edo bihotz-taupada bizkorra sentitzea: deitu {{emergency}} zenbakira edo joan larrialdietara.\n- Zeure buruari edo zure haurrari kalte egiteko pentsamenduak badituzu, jaso laguntza berehala: deitu {{emergency}} zenbakira edo joan larrialdietara."
+    },
     "respect-not-control": {
       "title": "Errespetua, ez kontrola",
       "aliases": [
@@ -1060,6 +1390,22 @@
       "when_to_see_doctor": null,
       "red_flags": "Portaera kontrolatzaile edo bortitzen alarma-seinaleak, serio hartzea merezi dutenak zeure baitan edo harreman batean:\n\n- **Zelatatzea edo isolatzea**: haren telefonoa begiratzea, haren kokapena jarraitzea, edo hura lagunengandik eta familiarengandik aldentzea.\n- **Haren erabakiak kontrolatzea**: dirua, zer janzten duen, nora joaten den, norekin egoten den.\n- **Maitasun gisa aurkeztutako jeloskortasuna**, etengabeko salaketak, edo uneoro non dagoen jakin beharra.\n- **Gutxiestea, errua botatzea edo beldurra ematea**, errudun sentiaraztea edo \"arrautza-azal gainean ibiltzen\" dela sentiaraztea.\n- **Presioa edo mehatxuak** sexuari, harremana hausteari edo norberari min egiteari buruz, amore eman dezan.\n- **Edozein indar fisiko, larderia edo beldur.** Hori badago, tratu txarra da: jo goiko laguntzara. Ez dago inoiz aitzakiarik, eta ez da inoiz haren errua."
     },
+    "safer-sex": {
+      "title": "Sexu seguruagoa",
+      "aliases": [
+        "sexu segurua",
+        "babesa",
+        "dental dam",
+        "barruko preserbatiboa",
+        "SBKIak saihestea",
+        "sexu-babesa"
+      ],
+      "glance": "Sexu seguruagoak esan nahi du infekzioa eta nahi gabeko haurdunaldia izateko aukera murriztea: preserbatibo bezalako hesiak, azterketa erregularrak eta hitz egite zintzoa.",
+      "overview": "\"Sexu seguruagoa\" esaten zaio sexu bidez kutsatzen den infekzio bat (SBKI) harrapatzeko edo transmititzeko aukera, eta nahi gabeko haurdunaldia, murrizten duten urratsei. Urrats bakar batek ez du dena babesten, beraz normalean hainbaten nahastea da.\n\nPreserbatiboak dira tresna nagusia. Genitalen arteko kontaktu orotik lehen jartzen dira, eta baginako, uzkiko eta ahoko sexurako erabili behar dira. Erabili berri bat aldi bakoitzean, begiratu iraungitze-data, eta erabili bakarra aldi berean. Barruko preserbatiboek (baginan sartzen direnek) ere balio dute. Hesi mehe bat, dental dam deritzona, ahoko sexurako erabil daiteke. Latexezko preserbatiboekin, aukeratu urean oinarritutako edo silikonazko lubrifikatzailea, olioan oinarritutako produktuek latexa kaltetu dezaketelako. Preserbatibo bat pitzatzen bada edo irristatzen bada, eskatu aholkua azkar farmazialari edo sexu-osasuneko zentro bati: larrialdiko antisorgailua eta SBKI proba bat behar izan daitezke.\n\nBeste antisorgailu batzuek, hala nola pilulak, inplanteak edo injekzioak, haurdunaldia saihesten laguntzen dute, baina ez dute SBKIetatik babesten. Preserbatiboek ez dute genitalen inguruko azal guztia estaltzen, beraz infekzio batzuen arriskua murrizten dute, GPB bezalakoena, kendu gabe. GPBren eta B hepatitisaren aurkako txertoek babes gehiago ematen dute.\n\nAzterketak ere sexu seguruagoaren zati dira. SBKI askok ez dute sintomarik, beraz bikotekide berri baten ondoren, edo preserbatibo bat huts egin badu, egiaztatzea zuretzat eta zure bikotekideentzat zaintza-keinua da. Zentroak konfidentzialak dira eta normalean doakoak.",
+      "deep": "Lagungarria da babesaz sexua baino lehen hitz egitea, ez une beroan. \"Preserbatiboak erabiltzea nahiko nuke\" edo \"biok azterketa egin beharko genuke?\" esan dezakezu, baieztapen xume eta zaintzaile gisa. Zu errespetatzen zaituen edonork serio hartuko du. Mozkortuta edo drogatuta egoteak zeure burua babestea zailagoa egin dezake, eta inork ez luke babesa saltatzeko presiorik egin behar.",
+      "when_to_see_doctor": "- Joan sexu-osasuneko zentro batera edo medikuarengana babesik gabe sexua izan baduzu, preserbatibo batek huts egin badu, edo bikotekide batek SBKI bat duela esaten badizu.\n- Azter zaitzatela ezohiko isuria, zauriak, bultzadak, azkura, pixa egitean erredura edo mina nabaritzen badituzu, nahiz eta infekzio askok ez duten horietakorik eragiten.\n- Antisorgailuak edo preserbatiboak nahi badituzu, zentro batek edo medikuak aukerei buruz hitz egin dezake.",
+      "red_flags": null
+    },
     "safety-plan": {
       "title": "Segurtasun-plan bat egitea",
       "aliases": [
@@ -1075,6 +1421,21 @@
       "deep": null,
       "when_to_see_doctor": "- Jarri harremanetan indarkeriaren aurkako zentro batekin edo laguntza-telefono batekin (Italian, **1522**) zure egoerara egokitzen den plan bat egiteko: egunero egiten dute hau, konfidentzialki, eta urrats praktiko, juridiko eta emozionaletan lagun zaitzakete.\n- Gertatzen ari denaren erregistroren bat gordetzen ari bazara, gorde leku pribatu eta seguru batean.",
       "red_flags": "- **Berehalako arriskuan** bazaude, jarri harremanetan larrialdi-zerbitzuekin orain: **112** Europar Batasunean (Italia barne), **999** Erresuma Batuan, **911** AEBetan eta Kanadan.\n- Italian, **1522** telefonoak (doakoa, eguneko 24 orduetan, anonimoa, eleaniztuna) lagun zaitzake telefonoz edo txat bidez, baita premiazko segurtasun-plangintzan ere."
+    },
+    "sex-after-birth": {
+      "title": "Sexua erditu ondoren",
+      "aliases": [
+        "sexua haurra izan ondoren",
+        "intimitatea erditu ondoren",
+        "erditu osteko sexua",
+        "sexu mingarria erditu ondoren",
+        "desira baxua haurra izan ondoren"
+      ],
+      "glance": "Ez dago berriro hasteko une finkorik. Joan prest sentitzen zarenean, joan astiro, eta jakin mina, lehortasuna eta desira baxua ohikoak direla eta normalean arintzen direla.",
+      "overview": "Ez dago arauik haur baten ondoren noiz berriro sexua izan. Batzuk aste gutxian sentitzen dira prest, beste batzuek hilabete hartzen dituzte, eta biak normalak dira. Mina izan dezakezu edo oso nekatuta egon, eta denbora batez gogorik ez izan. Ez dago presarik. Beste modu batzuetako hurbiltasunak eta maitasunak ere esanahi handia izan dezake bitartean.\n\nErditu ondorengo aldaketa hormonalek, bereziki bularra ematen duzunean, bagina ohi baino lehorragoa egin dezakete. Urean oinarritutako lubrifikatzaile batek gauzak erosoago egin ditzake. Penetrazioak mina egiten badu, ondo dago gelditzea eta bikotekideari esatea. Beste intimitate mota batzuk aztertu ditzakezu hobeto sentitu arte, eta astiro joateak, agian zeure hatzekin hasita, zer den erosoa aurkitzen lagun dezake.\n\nZure desira ere alda daiteke. Nekeak, gorputz aldakorrak, beste haurdunaldi baten ingurukoak edo zeure burua minik egiteko kezkak guztiak izan dezakete zerikusia. Bikotekidearekin irekiki hitz egiteak, bien sentimenduei buruz, isiltasunak baino gehiago lagundu ohi du.",
+      "deep": "**Mina.** Pixka bat min izatea ohikoa da, bereziki urradura, josturak edo zesarea-orbaina baduzu. Arintzen ez den mina, edo baginaren eta ipurdiaren arteko mina, osasun-profesional bati aipatzea merezi du. Pelbiseko zoruko ariketek eta, behar denean, pelbiseko osasunean espezializatutako fisioterapeuta batek lagun dezakete.\n\n**Antisorgailuak.** Berriro haurdun geratu zaitezke erditu eta hiru aste inguru geroztik, bularra ematen ari bazara eta hilekoak itzuli ez badira ere. Oraindik beste haurdunaldirik nahi ez baduzu, antisorgailua behar da sexua duzun aldi bakoitzean. Zure osasun-profesionalak aukerei buruz hitz egin dezake zurekin.\n\n**Baimena.** Prest egotea zure erabakia da, eta bikotekide maitagarri batek \"oraindik ez\" errespetatuko du.",
+      "when_to_see_doctor": "- Esan zure familia-medikuari, emaginari edo osasun-bisitariari sexua mingarria izaten jarraitzen badu, mina denborarekin hobetzen ez bada, edo baginaren eta ipurdiaren artean mina baduzu.\n- Aipatu lehortasuna, sexuaren ondoren odoljarioa, pixa-galerak, edo zure gorputzak nola sentitzen den kezkak. Ohikoak dira eta osasun-profesionalek askotan entzun dituzte.\n- Sei eta zortzi aste inguruko erditu osteko kontrola une ona da horietakoren bat planteatzeko.\n- Aldarte baxuak edo antsietateak zure harremanean edo bizitzan eragiten badu, esan. Laguntza dago.",
+      "red_flags": null
     },
     "sex-during-your-period": {
       "title": "Sexu-harremanak hilekoan",
@@ -1108,6 +1469,22 @@
       "when_to_see_doctor": "- Hitz egin zure **emaginarekin edo medikuarekin** sexua zuretzat segurua den ziur ez bazaude, edo sexuari edo zure harremanari buruzko kezkek zama egiten badizute.\n- Haurdunaldian **edozein odoljario** baduzu, eskatu aztertzeko berriro sexu-harremanak izan aurretik: jarri harremanetan zure emaginarekin, medikuarekin edo amatasun-unitatearekin.\n- Joan **sexu-osasuneko klinika** batera zuk edo zure bikotekideak STIren bat izan badezakezue.",
       "red_flags": "- Jarri harremanetan berehala zure **amatasun-unitatearekin** **poltsa hautsi zaizula** uste baduzu, eta ez izan sexu-harremanik aztertu zaituzten arte.\n- Deitu **{{emergency}} zenbakira edo joan ospitaleko larrialdi-zerbitzura** **odoljario handia** baduzu, batez ere **sabeleko min biziarekin** edo konortea galtzeko sentsazioarekin."
     },
+    "sexual-desire": {
+      "title": "Sexu-desira (libidoa)",
+      "aliases": [
+        "libidoa",
+        "sexu-gogoa",
+        "sexu-gogo baxua",
+        "libidoaren galera",
+        "desira baxua",
+        "desira desberdina"
+      ],
+      "glance": "Sexu-desira (libidoa) bizitzan zehar naturalki igo eta jaisten da. Aldaketak ohikoak dira, eta molestatzen badizu laguntza badago.",
+      "overview": "Sexu-desira, libido edo sexu-gogo ere esaten zaiona, sexuarekiko eta sexu-pentsamenduekiko sentitzen duzun interesa da. Garunak gidatzen du, eta bakoitzarentzat desberdina da. Ez dago kopuru \"normalik\". Astez aste eta urteetan zehar ere alda daiteke, eta aldi lasaiago bat oso ohikoa da.\n\nGauza askok igo edo jaitsi dezakete desira. Estresa, nekea, aldarte baxua, antsietatea eta harremanaren kezkak arrazoi ohikoak dira. Aldaketa hormonalek ere zeresana dute, adibidez haurdunaldiaren eta jaioberri bat zaintzearen inguruan, edo menopausian, hormona-mailak jaisteak desira jaitsi eta lehortasuna eragin dezakeenean. Botika batzuek, antidepresibo jakin batzuk eta odol-presioaren tratamendu batzuk barne, eta antisorgailu hormonal batzuek eragin dezakete. Baita alkohol-erabilera handiak eta epe luzeko osasun-egoerek ere. Hormonak hileko zikloan zehar mugitzen dira, beraz batzuek euren desira zikloarekin igo eta jaisten dela nabaritzen dute, beste batzuek ezer ez.\n\nOso ohikoa da, halaber, bi bikotekidek sexua une desberdinetan edo kopuru desberdinetan nahi izatea. Hori ez da zuetako inorekin zerbait gaizki dagoenaren seinale. Irekiki hitz egiteak, errurik gabe, bakoitzak zer nahi duen eta zer sentitzen den ondo, normalean itxurak egitea edo gaia saihestea baino gehiago laguntzen du. Hurbiltasuna ez du zertan sexua izan, eta ez duzu inoiz nahi ez duzun sexua onartu behar.",
+      "deep": null,
+      "when_to_see_doctor": "- Joan familia-medikuarengana edo medikuarengana desiraren aldaketak molestatzen badizu, edo minarekin, lehortasunarekin edo aldarte baxuarekin batera etorri bada.\n- Aipatu botika batek edo zure antisorgailuak zerikusia izan dezakeela uste baduzu. Ez utzi botika bat zeure kabuz; medikuak aukerei buruz hitz egin dezake.\n- Eskatu aholkua desira ohiko mailara itzuli ez bada haur bat izan eta denbora luzera.\n- Medikuak kausa posibleak azter ditzake eta sexu-zailtasunetan trebatutako norbaitekin hizketa-terapia iradoki dezake (batzuetan terapia psikosexuala esaten zaio). Espezialisten zerbitzuen itxaron-zerrendak luzeak izan daitezke, beraz merezi du goiz galdetzea.",
+      "red_flags": null
+    },
     "sexual-violence": {
       "title": "Sexu-indarkeria eta adostasuna",
       "aliases": [
@@ -1124,6 +1501,25 @@
       "deep": null,
       "when_to_see_doctor": "- **Osasun-zerbitzu batera, ospitale batera edo sexu-erasoetarako zerbitzu espezializatu batera** jo dezakezu; zaindu egingo zaituzte, zauriak sendatu, eta, nahi baduzu, salaketa jartzen eta frogak gordetzen lagunduko dizute.\n- Osasun-urrats batzuek **denbora-muga** dute (larrialdiko antisorgailuak edo infekzioen prebentzioak, adibidez); beraz, **laster** laguntza eskatzeak lagun dezake. Baina laguntza jasotzeko ez dago denbora-mugarik, eta salaketa jartzea edo ez beti da zure aukera.",
       "red_flags": "- **Berehalako arriskuan** bazaude, jarri harremanetan larrialdi-zerbitzuekin orain: **112** Europar Batasunean (Italia barne), **999** Erresuma Batuan, **911** AEBetan eta Kanadan.\n- Eraso berri baten ondoren, **ospitale batek edo zerbitzu espezializatu batek premiaz lagun zaitzake**. Italian, **1522** telefonoak (doakoa, 24/7, anonimoa, eleaniztuna; telefonoz edo txat bidez) arreta egokira bidera zaitzake."
+    },
+    "sexually-transmitted-infections": {
+      "title": "Sexu bidez kutsatzen diren infekzioak (SBKI)",
+      "aliases": [
+        "SBKIak",
+        "SBGak",
+        "sexu bidez kutsatzen diren gaixotasunak",
+        "klamidia",
+        "gonorrea",
+        "herpesa",
+        "sifilisa",
+        "trikomoniasia",
+        "SBKI proba"
+      ],
+      "glance": "SBKIak sexu bidez transmititzen diren infekzio arruntak dira. Askok ez dute sintomarik eragiten, beraz azterketa da jakiteko modu bakarra, eta gehienak tratatu daitezke.",
+      "overview": "Sexu bidez kutsatzen diren infekzioak (SBKI) sexu-kontaktuaren bidez pertsonatik pertsonara pasatzen diren infekzioak dira, baginako, uzkiko eta ahoko sexua barne, eta batzuetan azal-azaleko kontaktu estua. Ohikoenen artean daude klamidia, gonorrea, trikomoniasia, herpes genitala, genital garpilluak, sifilisa, GPB eta GIB. Bat izateak ez du ezer esaten zure balioaz edo izaeraz. Oso ohikoak dira eta sexua duen edonork izan dezake bat.\n\nJakin beharreko gakoa da SBKI askok ez dutela sintomarik batere eragiten, edo kandidiasia edo gernu-infekzio bat bezalako beste zerbaitekin erraz nahasten diren sintoma arinak baino ez. SBKI bat izan eta transmititu dezakezu konturatu gabe. Beraz, ziur egoteko modu bakarra azterketa egitea da. Agertzen direnean, sintomek ezohiko isuria, zauriak edo bultzadak, azkura, pixa egitean edo sexuan mina, edo pelbiseko mina izan ditzakete.\n\nSBKI askok sendabidea dute, askotan antibiotikoekin, eta beste batzuk botikekin ondo kudeatu daitezke. Tratatu gabe utziz gero, batzuek, klamidiak eta gonorreak adibidez, epe luzeko arazoak ekar ditzakete, haurdun geratzeko zailtasuna barne, beraz lehenago hobe.",
+      "deep": "Azterketa normalean xumea da: gernu-lagin bat, frotis bat edo odol-proba bat, eta batzuetan laborategira bidaltzen den etxeko kit bat. Sintomarik ez baduzu, proba, oro har, fidagarriena da kasuko sexuaren ondoren aste batzuetara, beraz zentro batek noiz egin aholkatuko dizu. Sexu-osasuneko zentro bat joateko ohiko lekua da. Askotan ez duzu zure familia-medikuaren bidalketarik behar, eta sexu jakin bateko osasun-profesionala eska dezakezu. Bisitak konfidentzialak dira, eta zentroak ez dio zure familia-medikuari esaten zure baimenik gabe. Azterketa eta tratamendua, oro har, doakoak dira sexu-osasuneko zentro publikoak dauden lekuetan, eta preserbatiboak ere askotan doakoak dira bertan. Zentroek, gainera, aurreko bikotekideei zure izena eman gabe jakinarazten lagun dezakete.\n\nPreserbatiboek eta, ahoko sexurako, dental dam-ek SBKI gehienen arriskua murrizten dute. GPBren eta B hepatitisaren aurkako txertoak badaude. Pilula bezalako antisorgailuek ez dute SBKIetatik babesten.",
+      "when_to_see_doctor": "- Egin azterketa bikotekide berri baten ondoren, preserbatiborik gabeko sexuaren ondoren, preserbatibo batek huts egin badu, edo bikotekide batek SBKI bat duela esaten badizu.\n- Joan sexu-osasuneko zentro batera edo medikuarengana ezohiko isuria, zauriak, bultzadak, azkura, pixa egitean erredura, sexuan mina edo sexuaren ondoren odoljarioa nabaritzen badituzu.\n- Ez itxaron sintomak agertu arte. Kontrol erregularrak zeure burua zaintzearen zati normal eta zentzuzkoa dira.",
+      "red_flags": "- Pelbiseko edo sabel azpiko min larriak, bereziki sukarrarekin edo oso gaixo sentitzearekin, berehalako arreta medikoa behar du.\n- Haurdun egon zaitezkeela uste baduzu eta alde bateko mina edo odoljarioa badituzu, jaso berehalako arreta.\n- Larrialdi batean, jarri harremanetan {{emergency}} zenbakiarekin."
     },
     "signs-of-labour": {
       "title": "Erditzearen seinaleak",
@@ -1157,6 +1553,23 @@
       "deep": null,
       "when_to_see_doctor": "- Testa positiboa bada, jarri harremanetan **emagin batekin edo familia-medikuarekin** zure haurdunaldiaren jarraipena goiz hasteko.\n- Hilekoa atzeratuta badago eta testak negatiboak badira baina sintomek jarraitzen badute, merezi du familia-medikuarengana joatea zer beste gauza gerta daitekeen aztertzeko.",
       "red_flags": null
+    },
+    "sleep-with-a-newborn": {
+      "title": "Lo egitea jaioberri batekin",
+      "aliases": [
+        "jaioberriaren loa",
+        "nekea erditu ondoren",
+        "guraso berri nekatua",
+        "lo hautsia",
+        "gaueko hartualdiak",
+        "lo segurua",
+        "haurren bat-bateko heriotza"
+      ],
+      "glance": "Gau hautsiak jaioberri batekin bizitzaren ohiko zati dira, eta arintzen dira. Atseden hartu ahal duzunean, banatu karga, eta eskatu laguntza zailtasunak badituzu.",
+      "overview": "Jaioberriek lo egiten dute tarte laburretan egun osoan zehar, eta zure loa ere zatitzen da. Oso nekatuta sentitzea oso ohikoa da, eta ez da gaizki ari zarenaren seinale. Behin-behinekoa ere bada: haurrek tarte luzeagoak lo egiten dituzte hazten diren heinean.\n\nZenbait gauzak asteak errazago egin ditzakete. Hartu atseden zure haurrak hartzen duenean, eta kontuan hartu alarma jartzea gehiegi lo egingo duzulakoan bazaude. Bikotekidea edo beste laguntzaile bat baduzu, banatu gaueko txanda: haiek oihalak aldatu, haurra lasaitu edo ateratako esnearekin biberoia eman dezakete, bularra ematea ondo doanean, zuk lo-tarte luzeago bat izan dezazun. Lagunek eta familiak haurra eduki dezakete zu siesta egiten duzun bitartean. Kanpoan ibilaldi labur batek, dendetara joateak ere, uste baino gehiago arin dezake nekea.\n\nLo-arazoak seinale ere izan daitezke. Zure haurra lo dagoenean ere lo egin ezin baduzu, edo triste, etsita sentitzen bazara, edo ohi duzun gauzez gozatzeari utzi baduzu, erditu osteko depresioaren seinale izan daiteke, ohikoa eta tratatzeko modukoa dena.",
+      "deep": "**Zure haurrarentzako lo seguruaren oroigarri labur bat.** Nekeak lo seguruaren ohiturak garrantzitsuagoak egiten ditu, ez gutxiago. Osasun-zerbitzuek hau aholkatzen dute:\n\n- Jarri zure haurra bizkarraz gora lo egiteko, oinak sehaskaren edo Moisesen saskiaren amaierarantz.\n- Erabili koltxoi sendo eta lau bat, burkoak, edredoiak, babesak, manta solteak, panpinak, kapsulak edo habiak gabe.\n- Eduki zure haurraren sehaska edo saskia zure gelan lo egite guztietan, gutxienez lehen sei hilabeteetan.\n- Ez zaitez inoiz lokartu zure haurrarekin sofa edo besaulki batean.\n- Mantendu gela erosoki hotz, eta erabili ohe-arropa arina edo haurrentzako lo-zakua.\n- Mantendu kea zure haurrarengandik urrun.\n- Ohea partekatzea arriskutsuagoa da zure haurra goiz edo txiki jaio bada, edo zuk edo zure bikotekideak erretzen baduzue, alkohola hartu baduzue, edo lo-nahia eragiten duten drogak edo botikak hartu badituzue.\n\nGauez bularra ematen duzun bitartean lokartu zaitezkeela uste baduzu, aurreikusi zure haurrarentzako leku seguru bat, eta galdetu emagin edo osasun-bisitari bati horri buruz.",
+      "when_to_see_doctor": "- Hitz egin zure familia-medikuarekin edo osasun-bisitariarekin etengabe nekatuta sentitzen bazara, aurrera egiteko zailtasunak badituzu, edo aukera duzunean ere lo egin ezin baduzu.\n- Esan triste, etsita sentitzen bazara, edo gauzekiko interesa galdu baduzu.\n- Negar egiten duten edo ezinean dauden haurrentzako guraso- eta familia-laguntzarako lerroak daude. Osasun-bisitari batek zure inguruko batzuk iradoki ditzake.",
+      "red_flags": "- Zeure buruari edo zure haurrari kalte egiteko pentsamenduak badituzu, jaso laguntza berehala: deitu {{emergency}} zenbakira edo joan larrialdietara.\n- Zure haurrak arnasa hartzeari uzten badio, esnatuko ez bada, edo arnasa hartzeko zailtasunak badauzka, deitu {{emergency}} zenbakira berehala."
     },
     "smoking-in-pregnancy": {
       "title": "Tabakoa haurdunaldian",
@@ -1270,6 +1683,22 @@
       "when_to_see_doctor": "- Animatu (presiorik gabe) laguntza-telefono batekin edo indarkeriaren aurkako zentro batekin harremanetan jartzera; bioi orientatu zaitzakete hurrengo urratsetan. Deia egiten edo zenbakia aurkitzen laguntzea eskain diezaiokezu.\n- Zaurituta badago, familia-medikuak edo ospitale batek lagun dezake, eta laguntza-zerbitzuekin harremanetan jarri.",
       "red_flags": "- **Berehalako arriskuan** badago, deitu larrialdi-zerbitzuei: **112** Europar Batasunean (Italia barne), **999** Erresuma Batuan, **911** AEBetan eta Kanadan.\n- Italian, **1522** telefonoak (doakoa, 24/7, anonimoa, eleaniztuna; telefonoz edo txat bidez) norbaiti nola lagundu ere aholka zaitzake."
     },
+    "talking-about-sex-and-needs": {
+      "title": "Sexuaz, beharrez eta mugez hitz egitea",
+      "aliases": [
+        "komunikazioa",
+        "mugak",
+        "ezetz esatea",
+        "baimena",
+        "eskatu nahi duzuna",
+        "sexu-komunikazioa"
+      ],
+      "glance": "Zer nahi duzun eta zer ez esan dezakezu. Baimena askatasunez emandako baiezko bat da, edozein unetan alda daitekeena, eta ez diozu inori sexurik zor.",
+      "overview": "Intimitate onak elkarrizketa zintzoan oinarritzen da. Horrek barne hartzen du zerk gozatzen duzun esatea, zer probatu nahiko zenukeen, zeren inguruan zalantzan zauden, eta zer den ezetz sendo bat. Komunikazioak bi pertsonei erosoago sentiarazten die, eta sexua atseginagoa eta seguruagoa egiteko modu fidagarrienetako bat da. Horretaz lotsatuta sentitzea normala da; praktikarekin errazagoa da.\n\nBaimenak esan nahi du gertatzen ari denarekin askatasunez ados egotea, presiorik gabe. Lo egotea, mozkortuta edo drogatuta egotea ez da baimena, ezta isilik egotea edo lehenago baiezkoa esan izana ere. Harreman batean egotea, edo ezkonduta egotea, ez du esan nahi baimena emanda dagoenik. Baimena etengabea ere bada: edozein unetan atzera daiteke, gauzen erdian ere, eta gauza bati baiezkoa esateak ez du esan nahi dena baiezkoa denik. \"Ezetz\" argi bat, edo \"ez nago ziur\" zalantzati bat, erantzun osoa da.\n\nZure mugak zureak dira. Ez duzu arrazoirik behar, eta ez duzu azaldu behar. Zu errespetatzen zaituen bikotekide batek entzun eta geldituko du. Norbaitek aurpegi txarra jartzen badu, errua botatzen badizu, mehatxatzen bazaitu, edo ezetz baten ondoren sakatzen jarraitzen badu, hori presioa da, ez baimena.",
+      "deep": "Elkarrizketa hasteko moduak:\n\n- **Aukeratu une lasai bat** logelatik urrun, inor presaka edo haserre ez dagoenean.\n- **Erabili \"ni\" esaldiak:** \"Gustatzen zait ... egiten duzunean\", \"Ez nago prest ... egiteko\", \"Seguruago sentituko nintzateke preserbatibo bat erabiliko bagenu.\"\n- **Galdetu sexuan zehar** \"Ondo al dago hau?\" bezalako galdera xumeekin, eta jarri arreta gorputz-hizkuntzan ere.\n- **Esan gelditu nahi duzunean.** Hitzak nahikoak dira; ez duzu inoiz justifikatu behar.\n- **Entzun zure bikotekidearen erantzunak** zeure burua defendatu gabe. Haren mugek zureek bezainbesteko errespetua merezi dute.\n\nZure beharrak eta zure bikotekidearenak desberdinak izan daitezke, eta ondo dago. Helburua ez da dena adostea, biok ondo sentitzen zaretena aurkitzea baizik.",
+      "when_to_see_doctor": "- Sexua mingarria bada, edo desira, kitzikapena edo orgasmoari buruzko kezkak badituzu, medikuak edo sexu-osasuneko zentro batek lagun dezake, epaitu gabe.\n- Zure baimenik gabe zerbait gertatu bada, ez duzu errurik. Zure medikuarekin, sexu-osasuneko zerbitzu batekin edo tokiko laguntza-zerbitzu batekin hitz egin dezakezu prest sentitzen zarenean, eta ez dago epemugarik.\n- Orain segurtasunik gabe sentitzen bazara, jarri harremanetan {{emergency}} zenbakiarekin.",
+      "red_flags": null
+    },
     "the-coil": {
       "title": "DIUa (kobrezkoa eta hormonala)",
       "aliases": [
@@ -1302,6 +1731,38 @@
       "deep": "Egun hauetan benetan laguntzen duena:\n\n- **Arindu haren zama.** Hartu zeure gain etxeko lanak, sukaldaritza edo egin beharrekoen zerrenda mentala, inork eskatu gabe.\n- **Erosotasuna, ez zuzenketa.** Eskaini beroa, atsedena, ur beroko poltsa bat, bere janari gogokoena, eta utzi sentitzen duena sentitzen.\n- **Lehenik entzun.** Haserre badago, \"oso gogorra dirudi\" beti da hobea \"lasai zaitez\" baino.\n- **Ez eraman konturik.** Egun gogorrago bat ez da gero zuri ordaindu behar dizun zor bat.\n- **Galdetu zer behar duen**: batzuek gertutasuna nahi dute, beste batzuek espazioa. Biak daude ondo; errespetatu haren erantzuna.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "thrush": {
+      "title": "Kandidiasia (baginako legamia-infekzioa)",
+      "aliases": [
+        "kandidiasia",
+        "baginako kandidiasia",
+        "legamia-infekzioa",
+        "candida",
+        "azkura-isuria"
+      ],
+      "glance": "Kandidiasia legamia-infekzio arrunta da, azkura eta isuri zuri lodia eragiten duena. Ez da sexu bidez kutsatzen den infekzioa eta normalean erraz tratatzen da.",
+      "overview": "Kandidiasia Candida izeneko legamia batek eragiten du, zure gorputzean normalean arazorik gabe bizi dena. Batzuetan ohi baino gehiago hazten da, bereziki leku bero eta hezeetan, eta orduan sintomak nabaritzen dituzu. Oso ohikoa da, eta ez dago lotsatzeko ezer.\n\nBaginan eta bulban, kandidiasiak azkura eta narritadura ekartzen ditu normalean, eta isuri zuri lodia, askotan gazta-krema bezala deskribatzen dena eta normalean usainik ez duena. Sexuak edo pixa egiteak erredura edo mina eragin dezake. Batzuek ez dute sintomarik batere.\n\nKandidiasia ohikoago bihur dezaketen gauzen artean daude: antibiotikoak, haurdunaldia, ondo kontrolatuta ez dagoen diabetesa, immunitate-sistema ahulduta eta azal narritatua. Kandidiasia ez da sexu bidez kutsatzen den infekziotzat hartzen, nahiz eta sexuak batzuetan piztu edo transmititu dezakeen.",
+      "deep": "Kandidiasia beste gaixotasun batzuen antzekoa sentitu daiteke, beraz, erraz asma daiteke gaizki. Bakteria-baginosiak (BV) isuri mehe eta grisaxka eta arrain-usaina eragin ohi du, eta askotan azkura gutxi, kandidiasiak aldiz azkura eta isuri lodia eta usainik gabea izan ohi duen bitartean. Sexu bidez kutsatzen diren infekzio batzuek ere isuria eta ondoeza eragin dezakete. Gainjartzen direnez, osasun-profesional batek frotis bat har dezake zer gertatzen ari den egiaztatzeko.\n\nKandidiasia errepikakorra dela esaten da urtean lau aldiz baino gehiagotan itzultzen denean. Hala gertatzen bada, merezi du medikuarengana joatea, eragileak, hala nola hilekoa edo sexua, bilatu eta tratamendu-kura luzeago bat azaltzeko.",
+      "when_to_see_doctor": "Joan familia-medikuarengana edo medikuarengana:\n\n- sintoma hauek lehen aldiz badituzu\n- 16 urte baino gutxiago edo 60 baino gehiago badituzu\n- haurdun zaude edo bularra ematen ari zara\n- diabetesa edo immunitate-sistema ahulduta baduzu\n- tratamenduak ez badu funtzionatu, edo kandidiasia behin eta berriz itzultzen bada\n- ez bazaude ziur kandidiasia den, adibidez isuriak usain sendoa badu\n\nLehen kandidiasia diagnostikatu badizute eta sintomak ezagutzen badituzu, farmazialari batek aukerak azal diezazkizuke. Maiz tratamendua behar duzula iruditzen bazaizu, kontsultatu farmazialari edo medikuarekin, zeure kabuz errepikatu ordez. Sexu-osasuneko zentro bat ere leku ona da joateko.",
+      "red_flags": null
+    },
+    "thyroid-and-periods": {
+      "title": "Tiroideoa eta hilekoak",
+      "aliases": [
+        "tiroideoa",
+        "tiroideo geldoa",
+        "tiroideo azkarregia",
+        "hipotiroidismoa",
+        "hipertiroidismoa",
+        "tiroideoa eta hilekoak",
+        "tiroideoa eta ugalkortasuna"
+      ],
+      "glance": "Tiroideoa, lepoan dagoen guruin txiki bat, zure zikloa gidatzen laguntzen du. Tiroideo-hormona gutxiegi edo gehiegi izateak hilekoak eta ugalkortasuna alda ditzake.",
+      "overview": "Zure tiroideoa lepoaren aurrealdean dagoen tximeleta-formako guruin txiki bat da. Gorputzak energia zein erritmotan erabiltzen duen finkatzen duten hormonak sortzen ditu, eta hilekoaren zikloa kontrolatzen ere laguntzen dute. Tiroideoa motelegi (hipoaktiboa) edo azkarregi (hiperaktiboa) funtzionatzen duenean, hilekoak alda daitezke.\n\nTiroideo hipoaktiboarekin, hilekoak ugariak edo irregularrak izateko aukera handiagoa dago. Tiroideo hiperaktiboarekin, arinagoak edo urriagoak bihur daitezke. Bi kasuetan hilekoak denbora batez gelditu daitezke batzuetan. Tiroideoaren arazoek obulazioan ere eragin dezakete, eta horrek haurdun geratzea zailagoa egin dezake.\n\nGaixotasun hauek ohikoak dira, odol-analisi xume batekin aurkitzen dira, eta kudeatu daitezke. Zure zikloaren aldaketak lehen pistetako bat izan daitezke, eta horregatik da erabilgarria haiek nabaritzea.",
+      "deep": "Tiroideo hipoaktibo baten seinaleak poliki-poliki areagotzen dira: oso nekatuta sentitzea, hotza sentitzea, pisua hartzea, idorreria, aldarte baxua, azal eta ile lehorra, ilea argaltzea, kontzentratzeko zailtasuna eta ahots sarkorra.\n\nTiroideo hiperaktibo baten seinaleak hauek dira: urduri, antsiatsu edo suminkor sentitzea, lo egiteko zailtasuna, beroa sentitzea, izerdia, eskuak dardaraka, bihotz-taupada bizkorra edo irregularra, eta nahi gabe pisua galtzea.\n\nSintoma horietako askok beste kausa batzuk dituzte, beraz, ezin dute bakarrik esan zer gertatzen ari den. Medikuak zure sintomei buruz galdetu eta tiroideoa odol-analisi batekin egiaztatu dezake. Tiroideoko gaixotasunen bat aurkitzen bada, medikuak tratamendu-aukerei buruz hitz egin dezake zurekin. Haurdun bazaude edo haurdun geratzeko asmoa baduzu, bereziki merezi du esatea, tiroideo-mailak garrantzitsuak direlako haurdunaldian eta zehatzago aztertu behar izan daitezkeelako.\n\nTiroideoko gaixotasun batzuk autoimmuneak dira, hau da, gorputzaren defentsek guruina nahi gabe erasotzen dute. Pertsona batzuetan obulutegiei antzeko moduan eragin diezaieke, eta horregatik begiratzen dute medikuek irudi osoa.",
+      "when_to_see_doctor": "Merezi du familia-medikuarengana edo medikuarengana joatea:\n\n- zure hilekoak nabarmen ugariagoak, arinagoak, irregularrak bihurtu badira edo gelditu badira, eta zergatik ez dakizu\n- haurdun geratzea kostatzen ari bazaizu\n- tiroideoaren moduko hainbat sintoma batera badituzu, hala nola ezohiko nekea, hotza edo beroa sentitzea, pisu-aldaketak, aldarte baxua edo antsietatea, edo bihotz-taupada bizkorra\n- lepoaren aurrealdean hantura nabaritzen baduzu\n- tiroideoko gaixotasun ezagun bat baduzu eta haurdun zaude edo haurdun geratzeko asmoa duzu",
+      "red_flags": "- Jaso **berehalako** laguntza medikoa: deitu **{{emergency}}** zenbakira edo joan larrialdietara **bihotz-taupada oso bizkorra edo irregularra, bularreko mina edo arnasa hartzeko zailtasunarekin** batera, edo tiroideoko gaixotasuna duzula **oso gaixo, nahasita edo logaleturik** sentitzen bazara."
     },
     "twin-pregnancy": {
       "title": "Biki-haurdunaldia eta haurdunaldi anizkoitza",
@@ -1367,6 +1828,37 @@
       "deep": null,
       "when_to_see_doctor": "Joan familia-medikuarengana edo sexu-osasuneko klinika batera hau nabaritzen baduzu:\n\n- zure jarioan aldaketa bat: kolorea, usaina edo testura, edo ohi baino askoz gehiago\n- azkura, minberatasuna edo narritadura baginaren edo bulbaren inguruan\n- odoljarioa hilekoen artean edo sexu-harremanen ondoren\n- mina pixa egitean, edo sabelaren eta izterren arteko beheko aldean mina (pelbiseko mina)\n\nOhikoak dira eta askotan erraz tratatzen dira: jarioaren aldaketa batek, besterik gabe, baginako kandidiasia bezalako infekzio arin bat adieraz dezake. Medikuak aztertzea da jakiteko modua, asmatzen saiatu beharrean.",
       "red_flags": null
+    },
+    "vaginismus": {
+      "title": "Baginismoa",
+      "aliases": [
+        "baginismoa",
+        "baginako espasmoa",
+        "penetrazio mingarria",
+        "tanpoirik ezin erabili",
+        "pelbiseko zoruaren tentsioa"
+      ],
+      "glance": "Baginismoa baginaren inguruko giharrak berez estutzen direnean gertatzen da, zerbait sartzen ari denean. Ez dago zure buruan, eta tratatu daiteke.",
+      "overview": "Baginismoak esan nahi du baginaren inguruko giharrak nahi gabe estutzen direla zerbait sartzear dagoenean. \"Nahi gabe\" esaten da ez duzulako nahita egiten eta ezin duzulako borondatez gelditu. Berezko babes-erreflexu bat da.\n\nPenetrazioa duen sexua mingarria edo ezinezkoa bihur dezake. Tanpoia erabiltzean, umetoki-lepoko azterketa edo bestelako azterketetan ere gerta daiteke, edo penetrazioa itxaroten duzunean soilik ere bai. Mina askotan erredura edo zizta gisa deskribatzen da. Gehienetan nerabezaroaren amaieratik hogeita hamar urte arte nabaritzen da, baina baginadun edonori eragin diezaioke.\n\nAskotan kausa ez dago argi. Sexuarekiko edo minarekiko beldur edo antsietatearekin lotuta egon daiteke, aurreko esperientzia mingarri edo kezkagarri batekin, mediku-azterketa edo erditze zail batekin, sexu-erasoarekin edo abusuarekin, edo kandidiasia bezalako gaixotasun mingarri batekin. Ez da zurekin zerbait gaizki dagoenaren seinale, eta ez du esan nahi desira sentitu ezin duzunik edo beste hurbiltasun mota batzuez gozatu ezin duzunik.",
+      "deep": "Albiste ona da baginismoa tratatu daitekeela. Tratamenduak penetrazioarekiko beldurra arintzean eta erosotasuna pausoz pauso eraikitzean jartzen du arreta, zure erritmoan. Medikuak edo terapeutak hitz egin ditzakeen gauzen artean daude:\n\n- terapia psikosexuala, sexuari eta intimitateari buruzko hizketa-terapia mota bat\n- erlaxazio-teknikak, hala nola arnasketa mantsoa, mindfulness-a eta norberaren ukitu leuna\n- pelbiseko zoruko giharrak erlaxatzeari buruz ikastea eta praktikatzea\n- baginako entrenatzaileak, sartzera ohitzeko erabil ditzakezun gradu desberdineko objektu leunen multzo bat, zure denboran\n- bikotekidearekin hurbiltasuna eta erlaxazioa berreraikitzeko ariketak, baldin baduzu eta sartu nahi baduzu\n\nFamilia-medikuak, normalean, zure sintomei buruz galdetuz hasiko da eta beste kausaren bat, hala nola infekzio bat, egiaztatu dezake. Zuk daukazu kontrola: medikua emakumea izatea eska dezakezu, konfiantzazko norbait ekar dezakezu, edo edozein unetan gelditzeko eska dezakezu. Askori espezialista batengana bidaltzen zaie, sexu-terapeuta batengana adibidez.\n\nBaginismoa trauma batekin lotuta badago, nahi adina edo nahi bezain gutxi esan dezakezu. Laguntza hor dago nahi duzunean.",
+      "when_to_see_doctor": "Merezi du familia-medikuarengana joatea edo sexu-osasuneko zentro batera joatea:\n\n- estutze edo minagatik tanpoiak erabili, sexua izan edo azterketa bat egin ezin baduzu\n- penetrazioa mingarria bada edo beldurra ematen badizu\n- zure harremanean, konfiantzan edo aldartean eragina badu\n\nEz duzu itxaron behar \"nahikoa larria\" izan arte. Osasun-profesionalek maiz ikusten dute hau eta laguntzeko daude, ez epaitzeko.",
+      "red_flags": "- Jaso laguntza medikoa laster, mina larria bada edo **sukarrarekin, ezohiko isuriarekin edo odoljarioarekin** batera badator, tratatu behar den beste kausa bat adierazi dezakeelako."
+    },
+    "vulvodynia": {
+      "title": "Bulbodinia",
+      "aliases": [
+        "bulbodinia",
+        "bulbako mina",
+        "bulba mina",
+        "bestibulodinia",
+        "bulba erretzea",
+        "bulbako min kronikoa"
+      ],
+      "glance": "Bulbodinia bulban dagoen min iraunkorra da, kausa argirik gabea. Benetakoa da, pentsatzen dena baino ohikoagoa da, eta lagun dezaketen gauzak badaude.",
+      "overview": "Bulba emakumearen genital kanpoko zatia da, baginaren irekiduraren inguruan. Bulbodiniak esan nahi du han gutxienez 3 hilabetez irauten duen mina dagoela, normalean ikusteko ezer nabarmenik gabe, eta infekzio bat bezalako kausa argirik gabe.\n\nMinak erredura, zizta, mina, taupada edo larru-bizi izan daiteke. Etengabea izan daiteke, edo etorri eta joan. Bulba osoari edo puntu bati eragin diezaioke, eta batzuetan hankartera barnera edo ipurmasailaren inguruko aldera zabaltzen da. Batzuentzat eremua ukitzen denean bakarrik agertzen da, adibidez tanpoiarekin, sexuan, arropa estuekin edo denbora luzez eserita egoterakoan.\n\nMedikuek oraindik ez dakite zehazki zerk eragiten duen. Faktore lagungarriak izan daitezke: nerbio narritatuak edo gehiegi sentikorrak, aurreko infekzioak, aldaketa hormonalak eta pelbiseko zoruko giharrak estuak edo ahulak. Loan, kontzentrazioan, aldartean eta harremanetan eragin dezake, eta sinesten zaituztela oso garrantzitsua da.",
+      "deep": "Ez dago konponbide bakarra, eta askok hainbat ikuspegi nahasten dituzte. Medikuak zure sintomei buruz galdetuko dizu eta antzeko mina eragin lezaketen infekzioak edo azaleko gaixotasunak egiaztatu ditzake. Artatzeak askotan espezialista mota bat baino gehiago dakar.\n\nMedikuak hitz egin ditzakeen gauzen artean daude: nerbio-mina baretzen duten edo eremua ganoratzen duten botikak, pelbiseko zoruko fisioterapia, ondoeza arintzeko tanpoi-formako baginako entrenatzaileak, eta TKT edo terapia psikosexuala bezalako terapia psikologikoak, minarekin bizitzearen estresarekin laguntzen dutenak. Kirurgia gutxitan erabiltzen da, eta beste aukerek lagundu ez badute bakarrik.\n\nEguneroko ohitura batzuk narritadura saihesten lagun dezakete: barruko arropa leuna eta arnasgarria aukeratzea, xaboi eta produktu usaindunak saihestea, baginaren barrua garbitzea (dutxa baginalak) saihestea, bainu oso beroak ez hartzea, eta denbora luzez esertzen bazara atsedenaldiak egitea. Mina zerk hobetzen edo okertzen duen apuntatzeak medikuari lagun diezaioke.",
+      "when_to_see_doctor": "Merezi du familia-medikuarengana edo medikuarengana joatea:\n\n- bulbako mina, erredura edo mina badaukazu eta ez bada joaten edo behin eta berriz itzultzen bada\n- tanpoiak erabiltzea, sexua, bizikletan ibiltzea edo esertzea deserosoa egiten badizu\n- zure loan, aldartean edo harremanetan eragina badu\n\nMedikua emakumea izatea eska dezakezu, edo norbait zurekin egotea. Lehen hitzordua entzun zaituztela sentituta uzten ez bazaitu, ondo dago beste iritzi bat edo espezialista batera bidaltzea eskatzea.",
+      "red_flags": "- Joan medikuarengana laster bulbako mina **sukarrarekin, zauri berriekin, ampuluekin, bultzada batekin, ezohiko odoljarioarekin** edo isuriarekin batera badator, edo eremua bat-batean gorri eta hanturik badago, beste tratamendu bat behar duen zerbait adierazi dezaketelako."
     }
   },
   "categories": {

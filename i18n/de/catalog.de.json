@@ -54,6 +54,21 @@
       "when_to_see_doctor": "- Wenden Sie sich an eine **Hebamme oder Ihren Hausarzt, sobald Sie erfahren, dass Sie schwanger sind**, damit Ihre Betreuung frühzeitig beginnen kann –\n  idealerweise rechtzeitig zum ersten Termin, der möglichst vor der 10. bis 12. Woche stattfinden sollte.\n- Versuchen Sie, **alle** Ihre Schwangerschaftstermine wahrzunehmen, auch wenn Sie sich vollkommen wohl fühlen – einige Untersuchungen\n  dienen dazu, versteckte Probleme frühzeitig zu erkennen.",
       "red_flags": null
     },
+    "baby-blues": {
+      "title": "Der Baby-Blues",
+      "aliases": [
+        "Baby-Blues",
+        "Wochenbettblues",
+        "Stimmungstief nach der Geburt",
+        "Heulen nach der Geburt",
+        "Stimmungsschwankungen nach der Geburt"
+      ],
+      "glance": "Der Baby-Blues ist sehr verbreitet: einige Tage Weinerlichkeit, Ängstlichkeit oder Niedergeschlagenheit nach der Geburt. Er vergeht meist innerhalb von etwa zwei Wochen.",
+      "overview": "Viele frischgebackene Eltern fühlen sich in den ersten Tagen nach der Geburt niedergeschlagen, weinerlich, ängstlich oder gereizt. Das wird oft als **Baby-Blues** bezeichnet. Er ist sehr verbreitet, und er ist keine Krankheit und kein Zeichen dafür, dass du es nicht schaffst.\n\nDer Blues tritt meist in der ersten Woche auf, zum Teil wegen großer Hormonveränderungen, sehr wenig Schlaf und der schieren Wucht dessen, was passiert ist. Du weinst vielleicht ohne Grund, fühlst dich im einen Moment überfordert und im nächsten glücklich oder machst dir Sorgen um dein Baby. Meist lässt das von selbst nach, innerhalb von etwa zwei Wochen.\n\nWas hilft, ist vor allem Sanftes: ruhen, wenn du kannst, praktische Hilfe annehmen, essen und trinken und jemandem sagen, wie es dir wirklich geht. Mit deiner Partnerin oder deinem Partner, einer Freundin oder deiner Hebamme zu sprechen, macht es oft leichter.",
+      "deep": "**So unterscheidet er sich von einer postnatalen Depression.** Der Baby-Blues ist mild, beginnt in den ersten Tagen und klingt innerhalb von etwa zwei Wochen von selbst ab. Eine postnatale Depression ist tiefer und hält länger an. Sie kann schon in der Schwangerschaft, kurz nach der Geburt oder jederzeit im ersten Lebensjahr beginnen. Sie kann eine gedrückte Stimmung bringen, die sich nicht hebt, Verlust des Interesses an Dingen, die dir sonst Freude machen, Hoffnungslosigkeit oder Schuldgefühle, Schlafprobleme, selbst wenn dein Baby schläft, ständige Angst oder Schwierigkeiten, eine Bindung zu deinem Baby aufzubauen. Anders als beim Blues braucht sie meist Unterstützung und oft eine Behandlung, und sie bessert sich mit Hilfe gut.\n\nWenn du nicht unterscheiden kannst, was du gerade erlebst, ist das in Ordnung. Du musst das nicht allein herausfinden. Deine Hebamme, deine Gesundheitsberaterin oder deine Hausarztpraxis kann es mit dir besprechen.",
+      "when_to_see_doctor": "- Sprich mit deiner Hausarztpraxis, deiner Hebamme oder deiner Gesundheitsberaterin, wenn die Gefühle länger als etwa zwei Wochen anhalten, sich verschlimmern oder erst nach den ersten Wochen beginnen.\n- Melde dich, wenn es dir schwerfällt, mit dem Alltag klarzukommen, für dich oder dein Baby zu sorgen oder dich an irgendetwas zu freuen.\n- Auch Partnerinnen und Partner können sich nach einer Geburt niedergeschlagen fühlen und können auf die gleiche Weise um Hilfe bitten.",
+      "red_flags": "- Selten kann in den ersten Tagen oder Wochen nach der Geburt plötzlich eine ernste Erkrankung beginnen, die **Wochenbettpsychose** heißt: Du siehst oder hörst Dinge, die nicht da sind, hast Überzeugungen, die kaum wahr sein können, fühlst dich sehr euphorisch oder überaktiv oder bist stark verwirrt. Das ist ein medizinischer Notfall: Ruf sofort {{emergency}} an oder geh in die Notaufnahme. Eine Partnerin, ein Partner oder ein Angehöriger bemerkt es oft zuerst.\n- Wenn du Gedanken hast, dir oder deinem Baby etwas anzutun, oder das Gefühl hast, andere wären ohne dich besser dran, hol dir sofort Hilfe: Ruf {{emergency}} an oder geh in die Notaufnahme. Diese Gedanken können Teil einer Erkrankung sein, und sofortige Hilfe steht dir zur Verfügung."
+    },
     "babys-movements": {
       "title": "Die Bewegungen Ihres Babys",
       "aliases": [
@@ -84,6 +99,21 @@
       "when_to_see_doctor": "Wenden Sie sich umgehend an Ihren **Hausarzt oder Ihre Hebamme**, wenn Ihre Rückenschmerzen:\n\n- **stark** sind oder im **zweiten oder dritten Trimester** auftreten (dies kann manchmal ein Anzeichen für\n  frühe Wehen sein)\n- mit **Fieber, vaginalen Blutungen oder Schmerzen beim Wasserlassen** einhergehen\n- **in der/den Seite(n) unterhalb der Rippen** auftreten",
       "red_flags": "- Rufen Sie **{{emergency}} an oder begeben Sie sich in die Notaufnahme**, wenn Sie **das Gefühl in den Beinen, im Gesäß oder im Genitalbereich verlieren** oder die\n  Kontrolle über Blase oder Darm verlieren. Dies kommt zwar selten vor, erfordert jedoch eine Notfallversorgung."
     },
+    "bacterial-vaginosis": {
+      "title": "Bakterielle Vaginose (BV)",
+      "aliases": [
+        "bakterielle Vaginose",
+        "BV",
+        "fischiger Geruch",
+        "fischiger Ausfluss",
+        "Scheidengeruch"
+      ],
+      "glance": "BV ist eine häufige Veränderung der Bakterien in der Scheide, die einen fischig riechenden Ausfluss verursachen kann. Sie ist keine Geschlechtskrankheit, und sie lässt sich behandeln.",
+      "overview": "Bei der bakteriellen Vaginose, kurz BV, verschiebt sich das natürliche Gleichgewicht der Bakterien in der Scheide. Warum das beginnt, ist noch nicht ganz verstanden. Sie ist sehr verbreitet, und sie bedeutet nicht, dass du unhygienisch bist.\n\nDas wichtigste Anzeichen ist eine Veränderung des Ausflusses: Er kann dünner und grauweiß werden und stark fischig riechen, was nach dem Sex oft deutlicher ist. Juckreiz und Brennen gehören meist nicht zu BV. Viele Betroffene haben gar keine Beschwerden.\n\nBV gilt nicht als sexuell übertragbare Infektion, und auch Menschen, die noch nie Sex hatten, können sie bekommen. Sex kann sie dennoch auslösen, und sie kann zwischen Partnerinnen und Partnern mit Vagina weitergegeben werden. Eine neue Partnerschaft, eine Spirale (Intrauterinpessar) oder parfümierte Produkte in oder um die Scheide können das Risiko erhöhen.",
+      "deep": "BV kann es leichter machen, sich eine sexuell übertragbare Infektion einzufangen, weil die natürlichen Abwehrkräfte der Scheide geschwächt sind. Außerdem kommt sie oft wieder, häufig innerhalb weniger Monate. Wenn sie immer wiederkehrt, kann eine Fachperson dir helfen, Muster zu erkennen, etwa einen Zusammenhang mit Sex oder deiner Periode, und Möglichkeiten zur Behandlung mit dir besprechen.\n\nIn der Schwangerschaft birgt BV eine kleine zusätzliche Gefahr für Komplikationen wie eine Frühgeburt oder eine Fehlgeburt. Die meisten Schwangerschaften mit BV sind nicht betroffen, aber es lohnt sich, sich untersuchen und behandeln zu lassen.",
+      "when_to_see_doctor": "Geh zu deiner Hausarztpraxis oder zu einer Beratungsstelle für sexuelle Gesundheit, wenn du glaubst, BV zu haben. Es ist kein Notfall, aber eine Behandlung lohnt sich. Eine Fachperson stellt meist ein paar Fragen, untersucht dich und nimmt manchmal einen Abstrich, um BV zu bestätigen und ähnlich aussehende Infektionen auszuschließen. Die Behandlung besteht meist aus einer Antibiotikakur, die dir die Fachperson genau erklärt.\n\nBitte lass dich besonders untersuchen, wenn:\n\n- du schwanger bist und sich dein Ausfluss verändert hat\n- die Beschwerden immer wieder kommen\n- du außerdem Schmerzen im Unterbauch, Schmerzen beim Sex oder Blutungen zwischen den Perioden hast",
+      "red_flags": null
+    },
     "basal-body-temperature": {
       "title": "Basaltemperatur",
       "aliases": [
@@ -113,6 +143,22 @@
       "when_to_see_doctor": "- **Wenden Sie sich immer an Ihre Geburtsklinik** (oder, wenn Sie weniger als 20 Wochen schwanger sind oder deren\n  Nummer nicht haben, an eine Frühschwangerschaftsambulanz oder an den **ärztlichen Bereitschaftsdienst**), wenn Sie während der Schwangerschaft **irgendwelche** vaginale Blutungen haben,\n  selbst wenn es sich nur um leichte Schmierblutungen handelt – damit die Ursache abgeklärt werden kann.",
       "red_flags": "- Rufen Sie **{{emergency}} an oder begeben Sie sich in die Notaufnahme**, wenn Sie **starke Blutungen** haben – zum Beispiel, wenn eine Binde kurz nach dem\n  Anlegen bereits durchnässt ist –, insbesondere bei **starken Bauchschmerzen, Schmerzen in der Schulterspitze oder Übelkeit, Ohnmachtsgefühl,\n  Schwindel oder Bewusstlosigkeit.** Dies erfordert eine Notfallversorgung."
     },
+    "body-image": {
+      "title": "Körperbild",
+      "aliases": [
+        "Körperbild",
+        "Körperakzeptanz",
+        "Körperdysmorphie",
+        "Vergleichen",
+        "soziale Medien und Körper",
+        "Selbstwert"
+      ],
+      "glance": "Das Körperbild beschreibt, wie du deinen Körper siehst und wie du dich in ihm fühlst. Zweifel sind häufig, und freundliche Gewohnheiten und Unterstützung können helfen.",
+      "overview": "Das Körperbild ist die Art, wie du deinen Körper siehst, was du über ihn denkst und fühlst und was du aufgrund dieser Gedanken tust. Ein gesundes Körperbild bedeutet nicht, jeden Teil jederzeit zu lieben. Es bedeutet, deinen Körper anzunehmen, auch wenn er nicht genau so ist, wie du ihn dir wünschen würdest, und zu wissen, dass du weit mehr bist als dein Aussehen.\n\nFast alle sind zeitweise mit irgendeinem Teil ihres Körpers unzufrieden. Die Pubertät ist ein häufiger Moment dafür, weil sich der Körper schnell und natürlich verändert, und die Gefühle können später wiederkommen, wenn sich der Körper mit dem Alter und durch Lebensereignisse weiter verändert. Körper sind dazu da, sich zu verändern.\n\nSoziale Medien und Werbung können es schwerer machen. Ein ständiger Strom perfektionierter, bearbeiteter oder sorgfältig inszenierter Bilder lädt zu ständigem Vergleichen ein, und diese Bilder zeigen oft keine echten Körper. Es kann helfen, das Gesehene zu hinterfragen, Konten stumm zu schalten oder zu entfolgen, die dich schlechter fühlen lassen, und zu bemerken, was dein Körper für dich leistet, statt nur, wie er aussieht. Echte Körper unterscheiden sich stark, auch in Teilen, die wir selten sehen, etwa der Vulva, deren Form bei jedem Menschen anders ist.",
+      "deep": "Einige kleine Gewohnheiten, die vielen Menschen helfen:\n\n- Verbringe Zeit mit Menschen, die dich gut über dich selbst fühlen lassen.\n- Sprich mit dir selbst so, wie du mit einer Freundin oder einem Freund sprechen würdest.\n- Wähle bequeme Kleidung und Aktivitäten, die dir Freude machen, statt solche, die deine Figur verändern sollen.\n- Mach Pausen von sozialen Medien oder kuratiere deine Feeds.\n- Teile, wie du dich fühlst, mit jemandem, dem du vertraust.",
+      "when_to_see_doctor": "- Sprich mit deiner Hausarztpraxis, wenn Sorgen um deinen Körper schwer zu ertragen sind, dich niedergeschlagen oder ängstlich machen oder alltägliche Dinge wie Anziehen, Essen oder Zeit mit anderen erschweren.\n- Hol dir Hilfe, wenn du bemerkst, dass sich deine Ess- oder Sportgewohnheiten wegen deines Aussehens verändern, etwa wenn du Mahlzeiten auslässt, Kalorien zählst, bestimmte Lebensmittel meidest oder viel Sport ohne Pausen machst. Das können frühe Anzeichen einer Essstörung sein, die behandelbar ist, und Unterstützung ist früh leichter zu finden.\n- Wenn du einen Körperteil nicht aus dem Kopf bekommst oder Spiegel oder soziale Situationen meidest, sag es einer Ärztin oder einem Arzt. Das kann eine behandelbare Erkrankung sein.",
+      "red_flags": "- Wenn du Gedanken hast, dir selbst zu schaden oder dein Leben zu beenden, kontaktiere sofort {{emergency}} oder eine Vertrauensperson. Du bist nicht allein, und es gibt Hilfe."
+    },
     "breast-awareness": {
       "title": "Brustgesundheit",
       "aliases": [
@@ -128,6 +174,22 @@
       "when_to_see_doctor": "Suchen Sie einen Hausarzt auf, wenn Sie eine Veränderung bemerken, die für Sie ungewöhnlich ist, wie zum Beispiel:\n\n- einen Knoten oder eine Schwellung in Ihrer Brust, im Brustbereich oder in der Achselhöhle\n- eine Veränderung der Haut, wie z. B. Dellen (die wie eine Orangenschale aussehen können) oder Rötungen\n- eine Veränderung der Größe oder Form einer oder beider Brüste\n- Ausfluss aus der Brustwarze (wenn Sie nicht schwanger sind oder stillen), der Blut enthalten kann\n- eine Veränderung des Aussehens Ihrer Brustwarze, z. B. wenn sie sich nach innen wölbt\n- Schmerzen in der Brust oder Achselhöhle, die nicht verschwinden\n\nDie meisten Veränderungen an der Brust sind kein Krebs und erweisen sich als harmlos – dennoch lohnt es sich immer, eine\nVeränderung umgehend untersuchen zu lassen, denn falls tatsächlich etwas behandelt werden muss, ist eine frühzeitige Erkennung von Vorteil.",
       "red_flags": null
     },
+    "breast-pain": {
+      "title": "Brustschmerzen",
+      "aliases": [
+        "Brustschmerzen",
+        "schmerzende Brüste",
+        "empfindliche Brüste",
+        "Brustspannen",
+        "Mastodynie",
+        "zyklische Brustschmerzen"
+      ],
+      "glance": "Brustschmerzen sind häufig und hängen meist mit dem Zyklus zusammen. Für sich allein sind sie kaum ein Zeichen für Krebs.",
+      "overview": "Schmerzende, schwere oder empfindliche Brüste sind sehr verbreitet. Meist sind die Schmerzen zyklisch, das heißt, sie folgen dem Menstruationszyklus. Sie können bis zu zwei Wochen vor der Periode beginnen, zunehmen und dann nachlassen, sobald die Periode einsetzt. Sie fühlen sich meist dumpf, schwer oder ziehend an, betreffen oft beide Brüste und können bis in die Achselhöhle ausstrahlen.\n\nSchmerzen, die keinem Muster folgen, nennt man nicht-zyklisch. Sie können aus der Brust selbst stammen, etwa durch eine Infektion wie eine Brustentzündung, oder aus benachbarten Bereichen, denn ein verspannter Nacken-, Schulter- oder Rückenmuskel kann sich bis in die Brust bemerkbar machen. Auch manche Medikamente, darunter einige Verhütungspillen und Antidepressiva, eine Schwangerschaft und die hormonellen Veränderungen rund um die Wechseljahre können sie auslösen.\n\nBrustschmerzen allein sind kaum ein Symptom für Krebs. Dennoch ist es ein guter Moment, dein gewohntes Aussehen und Gefühl zu kennen, damit du andere Veränderungen bemerkst.",
+      "deep": "Einfache Dinge können helfen: ein gut sitzender, stützender BH tagsüber und ein weicher BH nachts sowie rezeptfreie Schmerzmittel oder ein schmerzlinderndes Gel, wie eine Apothekerin oder ein Apotheker empfehlen kann. Es gibt nur wenige Belege dafür, dass Nahrungsergänzungsmittel wie Vitamin E oder Nachtkerzenöl einen Unterschied machen.\n\nWenn du schwanger sein könntest, können empfindliche Brüste ein frühes Zeichen sein. Ein Schwangerschaftstest kann sich deshalb lohnen, bevor du eine Ärztin oder einen Arzt aufsuchst.",
+      "when_to_see_doctor": "Vereinbare einen Termin bei deiner Hausarztpraxis, wenn:\n\n- die Schmerzen nicht besser werden oder Schmerzmittel nicht helfen\n- sie den Schlaf, die Arbeit oder den Alltag stören\n- in deiner Familie Brustkrebs vorgekommen ist und du das besprechen möchtest\n- du glaubst, schwanger zu sein",
+      "red_flags": "Hol dir zeitnah Rat von einer Ärztin, einem Arzt oder einer Notdienstpraxis, wenn du Brustschmerzen zusammen mit folgenden Anzeichen hast:\n\n- erhöhte Temperatur oder Hitzegefühl, Kälte und Schüttelfrost\n- eine Brust, die rot, heiß oder geschwollen ist\n- ein harter Knoten, der sich nicht verschieben lässt\n- Ausfluss aus der Brustwarze, der mit Blut durchzogen sein kann\n- eine Veränderung der Form deiner Brust, eingezogene Haut, ein Ausschlag an der Brustwarze oder eine nach innen gezogene Brustwarze"
+    },
     "breastfeeding": {
       "title": "Stillen",
       "aliases": [
@@ -142,6 +204,22 @@
       "deep": null,
       "when_to_see_doctor": "- Bitten Sie Ihre **Hebamme oder Ihr Gesundheitsberaterin** frühzeitig um Hilfe, wenn das Stillen schmerzhaft oder schwierig ist oder\n  Sie befürchten, dass Ihr Baby nicht genug bekommt – Unterstützung kann einen großen Unterschied machen.\n- Wie Sie Ihr Baby füttern, ist eine persönliche Entscheidung, und Unterstützung erhalten Sie unabhängig davon, wofür Sie sich entscheiden; wichtig\n  ist, dass es Ihnen und Ihrem Baby gut geht.",
       "red_flags": null
+    },
+    "breastfeeding-challenges": {
+      "title": "Probleme beim Stillen",
+      "aliases": [
+        "Stillprobleme",
+        "wunde Brustwarzen",
+        "Anlegen",
+        "Milchstau",
+        "zu wenig Milch",
+        "Stillhilfe"
+      ],
+      "glance": "Stillen ist eine Fertigkeit, die du und dein Baby gemeinsam lernt. Wunde Brustwarzen, pralle Brüste und Sorgen wegen der Milchmenge sind verbreitet, und es gibt Hilfe.",
+      "overview": "Stillen ist natürlich, aber am Anfang nicht immer leicht. Wenn es schwerfällt, heißt das nicht, dass du etwas falsch machst. Die meisten Probleme in den ersten Tagen lassen sich verbessern, oft mit kleinen Veränderungen und etwas praktischer Hilfe vor Ort.\n\n**Wunde oder rissige Brustwarzen** entstehen meist durch die Lage deines Babys oder die Art, wie es an der Brust angelegt ist. Schmerzen auszuhalten, kann es verschlimmern, deshalb lohnt es sich, früh um Hilfe zu bitten. Anhaltende Schmerzen oder Juckreiz sowie Veränderungen am Aussehen der Brustwarze sollten untersucht werden.\n\n**Brustspannung** bedeutet, dass deine Brüste sehr voll, hart und druckempfindlich werden. Das ist in den ersten Tagen häufig, wenn die Milch einschießt, oder wenn die Stillabstände größer werden. Es klingt meist ab, sobald sich die Milchmenge an den Bedarf deines Babys angepasst hat. Häufiges Anlegen und ein wenig Handabpumpen, nur so viel, dass der Druck nachlässt, werden oft empfohlen.\n\n**Sorgen wegen der Milchmenge** sind sehr verbreitet. Wenn du stillst, sooft dein Baby möchte, beide Brüste anbietest und viel Haut-zu-Haut-Kontakt hast, unterstützt das die Milchbildung deines Körpers. Wenn du dir Sorgen machst, dass dein Baby nicht genug bekommt, sprich mit jemandem, der eine Stillmahlzeit beobachten kann. Zeichen, dass alles gut läuft, sind hörbares Schlucken, ein meist zufriedenes Baby nach dem Stillen, stetige Gewichtszunahme und reichlich nasse Windeln sowie Stuhl in den Windeln, wenn die ersten Tage vorbei sind.",
+      "deep": "**Anlegen.** Eine schmerzhafte Stillmahlzeit oder ein Baby, das danach noch hungrig wirkt, kann bedeuten, dass das Anlegen (wie dein Baby die Brust nimmt) angepasst werden muss. Eine geschulte Person kann dir Positionen und Haltungen zeigen, die für euch beide funktionieren.\n\n**Zungenbändchen.** Manchmal ist das Hautbändchen unter der Zunge des Babys zu kurz und schränkt seine Bewegung ein, was das Stillen erschwert. Eine Fachperson kann das prüfen und bei Bedarf erklären, was getan werden kann.\n\n**Weitere Dinge, auf die du achten solltest.** Ein verstopfter Milchgang kann eine druckempfindliche Verhärtung verursachen, und ein Pilz wie Soor kann Schmerzen an Brustwarze oder Brust auslösen. Beides sollte untersucht werden. Wenn sich ein verstopfter Gang nicht bessert, kann daraus eine Brustentzündung entstehen.\n\n**Wo du Hilfe findest.** Wende dich zuerst an deine Hebamme oder Gesundheitsberaterin. In vielen Regionen gibt es Stillberaterinnen, Still-Peers und telefonische Hilfsangebote. Auch deine Hausarztpraxis kann helfen. Den Wunsch, Fütterungsarten zu kombinieren oder abzustillen, darfst du ebenfalls als Grund für Unterstützung nennen. Die Entscheidung über das Füttern liegt bei dir; wichtig ist, dass es dir und deinem Baby gut geht.",
+      "when_to_see_doctor": "- Wende dich an deine Hebamme, deine Gesundheitsberaterin oder deine Hausarztpraxis, wenn Brust- oder Brustwarzenschmerzen nicht vergehen.\n- Hol dir Rat bei Juckreiz oder Veränderungen am Aussehen deiner Brustwarze oder Brust.\n- Hol dir Rat, wenn du glaubst, dass dein Baby nicht genug Milch bekommt, zum Beispiel wenn weniger nasse Windeln oder Stuhlwindeln als erwartet vorhanden sind oder die Gewichtszunahme schlecht ist.\n- Wenn eine Brust heiß, geschwollen und schmerzhaft ist und grippeähnliche Beschwerden auftreten, kontaktiere deine Hausarztpraxis, besonders wenn es sich nicht innerhalb von 12 bis 24 Stunden bessert.\n- Stillschwierigkeiten können emotional sehr belastend sein. Sag deiner Hebamme, deiner Gesundheitsberaterin oder deiner Hausarztpraxis Bescheid, wenn du dich niedergeschlagen oder überfordert fühlst.",
+      "red_flags": "- Wenn dein Baby sehr krank wirkt oder sich schwer wecken lässt, kontaktiere eine Notdienstpraxis oder geh in die Notaufnahme. Wenn dein Baby Atemprobleme hat, ruf {{emergency}} an."
     },
     "brown-discharge": {
       "title": "Brauner Ausfluss",
@@ -317,6 +395,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "contraception-after-birth": {
+      "title": "Verhütung nach der Geburt",
+      "aliases": [
+        "Verhütung nach der Geburt",
+        "Verhütung nach dem Baby",
+        "Verhütung beim Stillen",
+        "Empfängnisverhütung nach der Geburt",
+        "Stillen als Verhütung",
+        "LAM"
+      ],
+      "glance": "Du kannst etwa drei Wochen nach der Geburt wieder schwanger werden, auch wenn du stillst. Viele Methoden sind geeignet, und eine Fachperson kann dir bei der Wahl helfen.",
+      "overview": "Die Fruchtbarkeit kehrt oft früher zurück, als die meisten erwarten. Du kannst schon etwa ab drei Wochen nach der Geburt schwanger werden, selbst wenn du stillst und deine Periode noch nicht wieder da ist, weil du schon vor deiner ersten Periode wieder einen Eisprung haben kannst. Wenn du noch keine weitere Schwangerschaft möchtest, brauchst du ab dann eine Verhütung.\n\nDu musst nicht bis zu deiner Nachsorgeuntersuchung warten, um damit anzufangen. Deine Hebamme spricht nach der Geburt meist über die Möglichkeiten, und du kannst auch jederzeit mit deiner Hausarztpraxis, deiner Gesundheitsberaterin oder einer Beratungsstelle für sexuelle Gesundheit sprechen. Gesundheitsdienste empfehlen im Allgemeinen, mindestens ein Jahr bis zur nächsten Schwangerschaft zu warten, da kurze Abstände einige gesundheitliche Risiken erhöhen können.\n\nWelche Methoden zu dir passen, hängt vom Zeitpunkt, davon ab, ob du stillst, von deiner Krankengeschichte und von deinen eigenen Vorlieben. Alles Folgende dient dazu, es mit einer Fachperson zu besprechen. Es ist keine persönliche Beratung.",
+      "deep": "**Was wann üblicherweise verfügbar ist.** Gesundheitsdienste beschreiben diese Zeitpunkte:\n\n- **Direkt nach der Geburt, auch beim Stillen:** das Implantat, die Spritze, die reine Gestagenpille (Minipille) und Kondome.\n- **Eine Spirale (IUD oder IUS):** kann innerhalb von 48 Stunden nach der Geburt eingesetzt werden. Ist das nicht möglich, wird sie meist ab etwa vier Wochen eingesetzt.\n- **Methoden mit Östrogen (Kombinationspille, Vaginalring, Pflaster):** Diese werden meist ab etwa drei Wochen erwogen, wenn du nicht stillst und eine Fachperson dein Risiko für Blutgerinnsel geprüft hat. Wenn du stillst, lautet der übliche Rat, mindestens sechs Wochen zu warten und vorher darüber zu sprechen.\n- **Diaphragma oder Portiokappe:** meist ab etwa sechs Wochen. Wenn du es schon früher verwendet hast, muss es eventuell neu an die Größe angepasst werden.\n\n**Stillen als Verhütung (LAM).** Die Laktationsamenorrhoe-Methode nutzt das Stillen, um den Eisprung hinauszuzögern. Sie wirkt nur, wenn dein Baby jünger als sechs Monate ist, deine Periode noch nicht zurückgekehrt ist (auch leichtes Schmieren zählt) und du sehr häufig und regelmäßig stillst, sodass das Baby nichts außer Muttermilch bekommt. Sie ist nicht mehr zuverlässig, wenn die Stillmahlzeiten seltener werden, nachts nicht mehr gestillt wird, ein Schnuller, Milchnahrung oder feste Nahrung dazukommt oder du Milch abpumpst, statt zu stillen. Wenn sich davon etwas ändert, ist es Zeit, auf eine andere Methode umzusteigen.\n\n**Wenn etwas schiefgeht.** Wenn du ungeschützten Sex hattest, gibt es die Notfallverhütung. Eine Apothekerin, ein Apotheker oder eine Fachperson kann dir sagen, was nach der Geburt und während des Stillens für dich passt.",
+      "when_to_see_doctor": "- Sprich frühzeitig mit deiner Hebamme, deiner Hausarztpraxis, deiner Gesundheitsberaterin oder einer Beratungsstelle für sexuelle Gesundheit über Verhütung, bevor du wieder Sex hast, wenn du eine Schwangerschaft vermeiden möchtest.\n- Thematisiere sie bei deiner Nachsorgeuntersuchung, die in der Regel auch die Verhütung umfasst.\n- Sprich mit einer Fachperson, wenn du in deiner Vorgeschichte Blutgerinnsel, Bluthochdruck oder andere Erkrankungen hast, bevor du Methoden mit Östrogen verwendest.",
+      "red_flags": null
+    },
     "contraception-and-weight": {
       "title": "Verhütung und Gewicht",
       "aliases": [
@@ -361,6 +455,22 @@
       "deep": null,
       "when_to_see_doctor": "- Suchen Sie einen Hausarzt auf, wenn Ihre Periode unregelmäßig wird, ausbleibt oder sich auf eine Weise verändert, die für Sie ungewöhnlich ist –\n  anhaltende Veränderungen können manchmal auf eine Ursache hindeuten, die abgeklärt werden sollte.\n- Es lohnt sich auch, darüber zu sprechen, wenn Probleme mit der Periode Ihr tägliches Leben beeinträchtigen, damit Sie\n  Unterstützung erhalten, anstatt sie einfach nur hinzunehmen.",
       "red_flags": null
+    },
+    "cystitis": {
+      "title": "Blasenentzündung (Zystitis)",
+      "aliases": [
+        "Blasenentzündung",
+        "Zystitis",
+        "Harnwegsinfekt",
+        "HWI",
+        "Blaseninfekt",
+        "Brennen beim Wasserlassen"
+      ],
+      "glance": "Eine Zystitis ist eine häufige Blaseninfektion, bei der das Wasserlassen schmerzt. Sie ist oft gut zu behandeln, aber manche Situationen brauchen rasch ärztliche Hilfe.",
+      "overview": "Eine Zystitis ist eine Entzündung der Blase, meist durch eine bakterielle Infektion verursacht. Man spricht auch von einem Harnwegsinfekt, kurz HWI. Sie ist sehr verbreitet, und sie ist kein Zeichen dafür, dass du nachlässig oder unsauber warst.\n\nTypische Anzeichen sind Schmerzen oder Brennen beim Wasserlassen und ein häufiger oder plötzlicher Harndrang, manchmal auch nachts. Dein Urin kann trüb oder dunkler aussehen oder streng riechen, und es kann Blut darin sein. Manchmal hast du zusätzlich ein ziehendes Gefühl im unteren Bauch.\n\nLeichte Fälle können sich innerhalb weniger Tage bessern. Wenn du genug trinkst, bleibt dein Urin hell, was dabei helfen kann. Einige alltägliche Gewohnheiten hängen mit weniger Infektionen zusammen: von vorne nach hinten wischen, die Blase vollständig entleeren, den Harndrang nicht unterdrücken und nach dem Sex bald Wasser lassen. Es kann auch helfen, parfümierte Seifen und Produkte im Genitalbereich zu meiden. Manche Menschen probieren Cranberry-Präparate oder ähnliche Produkte, doch die Belege dafür sind begrenzt.",
+      "deep": "Die Infektion kann manchmal von der Blase bis zu den Nieren aufsteigen. Eine Nierenbeckenentzündung ist ernster und braucht rasch ärztliche Hilfe. Deshalb sollten Fieber, Schüttelfrost oder Schmerzen im Rücken knapp unter den Rippen nie abgetan werden.\n\nBei manchen Menschen kann die Zystitis anders aussehen. Bei kleinen Kindern kann sie sich als Fieber, Reizbarkeit oder schlechtes Trinken zeigen. Bei älteren Menschen oder Menschen mit einem Blasenkatheter kann sie als neue Verwirrtheit oder verschlechterte Blasenkontrolle auftreten. Manche Menschen bekommen immer wieder Infektionen, und eine Ärztin oder ein Arzt kann nach Auslösern suchen und mit dir besprechen, wie du sie verringern kannst.",
+      "when_to_see_doctor": "Wende dich rasch an deine Hausarztpraxis oder an eine Apotheke, sofern dieser Service für dich verfügbar ist, wenn:\n\n- du glaubst, eine Zystitis zu haben, und schwanger bist\n- du ein Mann, ein Kind oder eine ältere Person bist\n- du Diabetes, ein geschwächtes Immunsystem oder einen Blasenkatheter hast\n- du Blut im Urin siehst\n- du Schmerzen im unteren Bauch oder im Rücken hast\n- sich deine Beschwerden schnell verschlimmern oder nach ein paar Tagen nicht gebessert haben\n- du immer wieder Infektionen bekommst, zum Beispiel zwei innerhalb von sechs Monaten\n\nIn manchen Ländern kann eine Apothekerin oder ein Apotheker eine einfache Infektion bei erwachsenen, nicht schwangeren Frauen beurteilen und behandeln helfen. Frag nach, was bei dir vor Ort verfügbar ist.",
+      "red_flags": "- Hol dir dringend ärztliche Hilfe, von einer Notdienstpraxis oder aus der Notaufnahme, wenn du **hohes Fieber, Schüttelfrost oder Schmerzen im Rücken oder an der Seite** zusammen mit Harnwegsbeschwerden hast. Das können Anzeichen einer Nierenbeckenentzündung sein.\n- Ruf **{{emergency}}** an oder geh in die Notaufnahme, wenn du oder jemand bei dir **verwirrt, sehr schläfrig ist oder Schwierigkeiten beim Sprechen hat**."
     },
     "economic-abuse": {
       "title": "Ökonomische Gewalt",
@@ -473,6 +583,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "fibroids": {
+      "title": "Myome",
+      "aliases": [
+        "Myome",
+        "Uterusmyome",
+        "Gebärmuttermyome",
+        "Myom",
+        "Leiomyom",
+        "Gebärmutterknoten"
+      ],
+      "glance": "Myome sind häufige, gutartige Knoten in oder an der Gebärmutter. Viele Menschen haben keine Beschwerden, manche haben starke oder schmerzhafte Blutungen.",
+      "overview": "Myome sind Knoten aus Muskelgewebe, die in oder an der Gebärmutter entstehen. Sie sind sehr verbreitet, fast immer gutartig und betreffen vor allem Menschen, die noch nicht in den Wechseljahren sind. Es kann eines oder mehrere geben, und sie reichen von winzig bis ziemlich groß.\n\nViele Menschen wissen nie, dass sie Myome haben. Wenn sie Beschwerden verursachen, sind starke oder schmerzhafte Perioden am häufigsten. Weitere Anzeichen sind Schmerzen im Unterbauch oder unteren Rücken, ein Völlegefühl oder Druck im Becken, häufiger Harndrang, Verstopfung, Blähungen und Schmerzen beim Sex.\n\nNiemand weiß genau, was Myome verursacht. Das Risiko ist höher, wenn eine nahe Verwandte oder ein naher Verwandter sie hat, bei Übergewicht, bei Bluthochdruck oder Diabetes oder wenn du einen schwarzen oder asiatischen Hintergrund hast. Sie brauchen nicht immer eine Behandlung.",
+      "deep": "Myome können auf benachbarte Organe drücken. Druck auf die Blase kann dazu führen, dass du häufiger oder plötzlich auf die Toilette musst. Druck auf den Darm kann Verstopfung oder Unwohlsein verursachen. Sehr große Myome können den Unterbauch sichtbar vergrößern.\n\nStarke Blutungen solltest du ernst nehmen, denn wenn über längere Zeit viel Blut verloren geht, kann eine Eisenmangelanämie entstehen, mit Müdigkeit und Atemnot. Myome werden manchmal auch zufällig bei einer Ultraschalluntersuchung aus einem anderen Grund entdeckt.\n\nEine Ärztin oder ein Arzt wird nach deinen Beschwerden fragen und möglicherweise Bauch und Becken untersuchen. Der nächste Schritt ist meist eine Ultraschalluntersuchung. Sie zeigt, wie viele Myome es gibt, wie groß sie sind und wo sie liegen.\n\nDie Behandlung hängt von deinen Beschwerden, von Größe und Lage der Myome sowie davon ab, ob du dir eine Schwangerschaft wünschst. Ohne Beschwerden brauchst du vielleicht keine. Mögliche Optionen, die eine Ärztin oder ein Arzt mit dir besprechen kann, sind Schmerzmittel, Medikamente oder hormonelle Methoden, die die Blutung verringern, ein Eingriff, der die Blutversorgung der Myome unterbricht, damit sie schrumpfen, und eine Operation, um die Myome oder die Gebärmutter zu entfernen. Manche Behandlungen können die Fruchtbarkeit beeinflussen, deshalb hilft es, deine Pläne für Kinder zu teilen.",
+      "when_to_see_doctor": "Es lohnt sich, deine Hausarztpraxis aufzusuchen, wenn:\n\n- du starke oder schmerzhafte Perioden hast oder andere Beschwerden, die von Myomen stammen könnten\n- die Beschwerden deinen Alltag, deine Arbeit oder deine Beziehungen beeinträchtigen\n- Schmerzmittel nicht helfen\n- du oft müde oder atemlos bist, was auf einen Eisenmangel hindeuten kann\n- du Schwierigkeiten hast, schwanger zu werden, oder du schwanger bist und weißt, dass du Myome hast",
+      "red_flags": "- Hol dir **dringend** ärztliche Hilfe: Kontaktiere eine Ärztin oder einen Arzt oder einen **Notdienst**, oder ruf **{{emergency}}** an bzw. geh in die Notaufnahme, wenn es schwer ist. Das gilt, wenn du **über mehrere Stunden hinweg jede Stunde eine Binde oder mehr durchnässt**, wenn du **plötzliche, starke Beckenschmerzen** hast oder dich **benommen, schwindlig oder kurzatmig** fühlst."
+    },
     "first-period": {
       "title": "Menstruationsbeginn (erste Periode)",
       "aliases": [
@@ -485,6 +611,22 @@
       "overview": "Die erste Periode – manchmal auch Menarche genannt – ist der Zeitpunkt, an dem der Menstruationszyklus zum ersten\nMal einsetzt. Bei den meisten Mädchen beginnt sie im Alter von etwa 12 Jahren, aber ein Alter zwischen etwa 8 und 17 Jahren ist normal. Oft tritt sie\netwa zwei Jahre nach Beginn der Brustentwicklung ein.\n\nIn der Regel gibt es im Vorfeld Anzeichen: wachsende Achsel- und Schambehaarung sowie ein leichter klarer oder\nweißer Ausfluss in den Monaten zuvor. Wenn du weißt, dass diese Anzeichen kommen, fühlt sich die erste Periode weniger\nplötzlich an.\n\nZu Beginn ist der Zyklus oft unregelmäßig – die Abstände können lang oder kurz sein, und es kann mehrere Monate,\nsogar ein paar Jahre dauern, bis sich dein Körper auf einen regelmäßigeren Rhythmus einstellt. Sobald dies der Fall ist,\ntritt die Periode in der Regel etwa alle 23 bis 35 Tage ein und dauert etwa 2 bis 7 Tage. Anfängliche\nUnregelmäßigkeiten sind normal und kein Grund zur Sorge.",
       "deep": null,
       "when_to_see_doctor": "- Suchen Sie einen Hausarzt auf, wenn die Periode **mit 15 Jahren noch nicht eingesetzt hat** oder mit **13 Jahren, wenn keine anderen Anzeichen der\n  Pubertät** (wie Brustwachstum oder Körperbehaarung) zu erkennen sind. Dies dient lediglich dazu, zu überprüfen, ob sich alles wie\n  erwartet entwickelt – in der Regel ist alles in Ordnung.",
+      "red_flags": null
+    },
+    "first-time-sex": {
+      "title": "Dein erstes Mal",
+      "aliases": [
+        "erstes Mal",
+        "Entjungferung",
+        "Jungfräulichkeit",
+        "erster Sex",
+        "Jungfernhäutchen",
+        "bereit für Sex"
+      ],
+      "glance": "Es gibt keinen richtigen Zeitpunkt und keine richtige Art für das erste Mal Sex. Es sollte deine Entscheidung sein, von allen Beteiligten gewollt und geschützt.",
+      "overview": "Es gibt kein festes Alter und keinen Moment, in dem du „sollst“ zum ersten Mal Sex haben. Der einzige gute Grund ist, dass du es willst und die andere Person es ebenfalls will. Nervosität ist normal. Wenn du dich gedrängt, unsicher oder gestresst fühlst, ist es in Ordnung, langsamer zu machen oder zu warten. Viele warten, und das ist eine völlig gesunde Entscheidung.\n\nEinvernehmlichkeit ist von Anfang an und bis zum Ende wichtig. Sie bedeutet, dass alle frei und ohne Druck zustimmen. Einmal Ja zu sagen heißt nicht Ja zu allem, und du kannst deine Meinung jederzeit ändern, auch wenn schon etwas begonnen hat. Niemand schuldet jemandem Sex, egal was vorher war oder wie die Beziehung aussieht. Das Schutzalter ist von Land zu Land unterschiedlich, deshalb lohnt es sich, das Gesetz dort zu kennen, wo du lebst.\n\nEinige Dinge solltest du vorher wissen. Das erste Mal kann sich etwas ungewohnt oder unangenehm anfühlen, es sollte aber nicht sehr schmerzhaft sein. Manche bluten beim ersten Mal ein wenig, viele nicht; beides ist normal, und die dünne Hautfalte am Scheideneingang (das Jungfernhäutchen) kann sich auf viele Arten dehnen, auch durch Sport oder Tampons. Sie ist kein „Beweis“ für irgendetwas. Starke oder anhaltende Schmerzen solltest du mit einer Ärztin oder einem Arzt besprechen.\n\nBeim ersten Mal kannst du schwanger werden und dich mit einer sexuell übertragbaren Infektion (STI) anstecken, genauso wie bei jedem anderen Mal. Kondome schützen vor beidem. Wenn ein Kondom verrutscht oder ungeschützter Sex stattgefunden hat, kann eine Notfallverhütung eine Schwangerschaft verhindern, wenn sie rechtzeitig genommen wird, und ein Test auf STI ist eine gute Idee.",
+      "deep": "Bevor du das erste Mal hast, kann es helfen, über ein paar Fragen nachzudenken. Möchte ich das wirklich, oder tue ich es, weil ich unter Druck von einer Partnerin, einem Partner, Freundinnen oder Freunden stehe oder weil ich es online so sehe? Kann ich Stopp sagen? Haben wir über Schutz gesprochen? Verhütungsmittel und Kondome sind in vielen Ländern bei Beratungsstellen für sexuelle Gesundheit kostenlos und vertraulich erhältlich, auch für junge Menschen.\n\nWenn etwas passiert ist, das du nicht wolltest, oder wenn du dir nicht sicher bist, ist das nicht deine Schuld. Unterstützung gibt es, wann immer du bereit bist, und du musst nichts sofort entscheiden.",
+      "when_to_see_doctor": "- Geh zu deiner Ärztin oder deinem Arzt oder zu einer Beratungsstelle für sexuelle Gesundheit, wenn Sex schmerzt oder der Schmerz nicht mit der Zeit, Entspannung und langsamem Vorgehen nachlässt.\n- Hol dir Rat, wenn du ungeschützten Sex hattest oder ein Kondom versagt hat: Notfallverhütung wirkt umso besser, je früher sie genommen wird, und ein Test auf STI kann empfohlen werden.\n- Sprich mit einer Person, der du vertraust, mit deiner Ärztin oder deinem Arzt oder mit einem örtlichen Unterstützungsangebot, wenn du dich gedrängt gefühlt hast oder etwas ohne dein Einverständnis passiert ist.",
       "red_flags": null
     },
     "folic-acid": {
@@ -588,6 +730,22 @@
       "when_to_see_doctor": "- Wenn Ihnen mitgeteilt wird, dass Sie Streptokokken der Gruppe B in sich tragen – sei es jetzt oder in einer früheren Schwangerschaft –, **informieren Sie Ihre Hebamme oder\n  Ihr Geburtshilfeteam**, damit die Verabreichung von Antibiotika während der Wehen geplant werden kann. Das ist eine einfache Maßnahme, die einen\n  großen Unterschied macht.",
       "red_flags": null
     },
+    "healthy-relationships": {
+      "title": "Gesunde Beziehungen",
+      "aliases": [
+        "gesunde Beziehung",
+        "ungesunde Beziehung",
+        "Warnsignale in Beziehungen",
+        "Eifersucht",
+        "kontrollierende Partnerin oder kontrollierender Partner",
+        "toxische Beziehung"
+      ],
+      "glance": "In einer gesunden Beziehung fühlst du dich sicher, respektiert und frei, du selbst zu sein. Angst, Kontrolle und Isolation sind Warnzeichen.",
+      "overview": "Eine gesunde Beziehung, ob romantisch, sexuell oder freundschaftlich, beruht auf offener Kommunikation, Ehrlichkeit, Vertrauen, Gleichberechtigung und Respekt. Du kannst mit deiner Partnerin oder deinem Partner Zeit genießen und auch getrennt Zeit verbringen. Große Entscheidungen werden gemeinsam getroffen, und jede Person hat die gleiche Stimme. Ihr könnt verschiedener Meinung sein und auch streiten, ohne Angst zu haben und ohne herabgesetzt zu werden.\n\nEs ist auch normal, dass Beziehungen Höhen und Tiefen haben. Entscheidend ist, wie du behandelt wirst und wie du dich fühlst: meist sicher, wertgeschätzt und frei, Nein zu sagen, eigene Freundschaften und Interessen zu haben und du selbst zu sein.\n\nBestimmte Verhaltensweisen sind Warnzeichen. Dazu gehört eine Partnerin oder ein Partner, die oder der sehr eifersüchtig ist oder ständig kontrolliert, wo du bist, deine Nachrichten liest oder dein Handy überprüft; die oder der dich herabsetzt oder dir die Schuld für das eigene Verhalten gibt; die oder der versucht, dich von Freundinnen, Freunden und Familie abzuschneiden; die oder der dein Geld, deine Kleidung oder deine Entscheidungen kontrolliert; die oder der dich zu Sex drängt; oder die oder der dir droht oder dich verletzt. Ein weiteres Zeichen ist, Angst vor deiner Partnerin oder deinem Partner zu haben oder dein Verhalten zu ändern, um ihre oder seine Reaktion zu vermeiden.\n\nSolche Muster können sich langsam aufbauen und mit Freundlichkeit und Entschuldigungen vermischt sein, was sie von innen schwer erkennbar macht. Keine Form von Missbrauch ist akzeptabel, unabhängig von Geschlecht, sexueller Orientierung oder Alter, und niemals ist es deine Schuld.",
+      "deep": "Wenn du einiges davon wiedererkennst, musst du dir nicht sicher sein oder einen „Beweis“ haben, bevor du dich meldest. Du kannst in deinem eigenen Tempo mit einer Freundin, einer vertrauten erwachsenen Person, einer Ärztin, einem Arzt oder einer Pflegekraft oder einem örtlichen Unterstützungsangebot sprechen. Unterstützung gibt es für Menschen jeden Geschlechts und jeder sexuellen Orientierung, auch für Menschen, die sich über ihr eigenes Verhalten Sorgen machen und es ändern möchten.",
+      "when_to_see_doctor": "- Sprich vertraulich mit deiner Ärztin oder deinem Arzt oder einer Pflegekraft, wenn eine Beziehung deine Gesundheit, deinen Schlaf, deine Stimmung oder deine Sicherheit beeinträchtigt oder wenn du verletzt wurdest. Sie können Verletzungen behandeln und dich mit spezialisierter Unterstützung verbinden.\n- Ein örtliches Unterstützungsangebot oder eine Hotline kann dir helfen, Dinge zu durchdenken, ohne jeden Druck, etwas entscheiden zu müssen.",
+      "red_flags": "- Wenn du oder jemand anderes in unmittelbarer Gefahr ist, kontaktiere {{emergency}}.\n- Drohungen, dich zu verletzen oder zu töten, Würgen oder Ersticken, verfolgt oder gestalkt zu werden oder Angst um deine Kinder sind Zeichen für eine ernste Gefahr. Hol dir dringend Hilfe und lies mehr unter „Wo man Hilfe bekommt“."
+    },
     "heartburn-in-pregnancy": {
       "title": "Sodbrennen und Verdauungsstörungen in der Schwangerschaft",
       "aliases": [
@@ -618,6 +776,37 @@
       "when_to_see_doctor": "Suchen Sie einen Hausarzt auf, wenn:\n\n- starke Regelblutungen Ihren Alltag beeinträchtigen\n- Sie über viele Stunden hinweg stark bluten oder Ihre Regelblutungen sehr lange andauern\n- Sie zusätzlich unter starken Regelschmerzen oder Schmerzen beim Geschlechtsverkehr, beim Wasserlassen oder beim Stuhlgang leiden\n- Sie zwischen den Regelblutungen oder nach dem Geschlechtsverkehr Blutungen haben\n- Sie sich oft müde oder kurzatmig fühlen (dies kann ein Anzeichen für Eisenmangel sein)\n\nEin Hausarzt kann nach einer Ursache suchen und mit Ihnen besprechen, was helfen könnte.",
       "red_flags": "- Holen Sie sich **dringend** medizinische Hilfe – wenden Sie sich an eine Ärztin oder einen Arzt oder an den **ärztlichen Bereitschaftsdienst**, oder rufen Sie in schweren Fällen **{{emergency}}** an bzw. begeben Sie sich in die Notaufnahme –, falls Sie\n  **so stark bluten, dass Sie mehrere Stunden hintereinander stündlich eine Binde oder mehr durchnässen**, oder wenn Sie\n  sich **einer Ohnmacht nahe, schwindelig oder kurzatmig** fühlen. Dies können Anzeichen für einen starken Blutverlust sein."
     },
+    "hpv": {
+      "title": "HPV (humane Papillomviren)",
+      "aliases": [
+        "HPV",
+        "humane Papillomviren",
+        "Feigwarzen",
+        "HPV-Impfung",
+        "Gebärmutterhalskrebs-Vorsorge"
+      ],
+      "glance": "HPV ist ein sehr verbreitetes Virus, das meist von selbst verschwindet. Einige Typen verursachen Warzen oder, selten, Gebärmutterhalskrebs; Impfung und Vorsorge schützen dich.",
+      "overview": "Humane Papillomviren (HPV) sind eine sehr verbreitete Gruppe von Viren mit über 100 Typen. Sie werden durch Haut-zu-Haut-Kontakt im Genitalbereich übertragen, einschließlich vaginalem, analem und oralem Sex sowie dem gemeinsamen Gebrauch von Sexspielzeug. Ein Eindringen ist nicht nötig, und die meisten sexuell aktiven Menschen kommen irgendwann mit HPV in Kontakt. Meist verursacht es keine Beschwerden, deshalb wissen die Betroffenen selten davon, und in den meisten Fällen wird das Virus innerhalb von etwa zwei Jahren vom Körper beseitigt.\n\nEinige Typen verursachen Feigwarzen, das sind schmerzlose Knoten oder Wucherungen rund um die Genitalien oder den After. Andere „Hochrisiko“-Typen können über viele Jahre Zellveränderungen auslösen, die sich zu Krebs entwickeln können, wenn sie nicht erkannt werden. Fast alle Gebärmutterhalskrebsfälle werden durch HPV verursacht, und das Virus steht auch im Zusammenhang mit einigen Krebsarten an Vulva, Scheide, After, Penis, Mund und Rachen. Deshalb wird die Infektion ernst genommen, auch wenn Krebs selten ist und sich langsam entwickelt.\n\nDu hast zwei starke Schutzmöglichkeiten. Die HPV-Impfung schützt vor den Typen, die hinter den meisten Feigwarzen und Gebärmutterhalskrebsfällen stehen, und wird in vielen Ländern jungen Teenagern angeboten, mit Nachholimpfungen für einige ältere Gruppen. Und die Gebärmutterhalsvorsorge prüft auf Hochrisiko-HPV und Zellveränderungen, damit ein Problem früh behandelt werden kann. Geimpfte Menschen brauchen trotzdem Vorsorge, weil die Impfung nicht jeden Typ abdeckt.",
+      "deep": "Für HPV gibt es keinen Bluttest. Es wird durch die Gebärmutterhalsvorsorge festgestellt, die je nach Wohnort Menschen mit Gebärmutterhals ab etwa 20 Jahren oder Mitte 20 angeboten wird. Kondome senken das Risiko einer Ansteckung mit HPV, decken aber nicht die ganze Haut ab und bieten deshalb keinen vollständigen Schutz. Nichtrauchen hilft ebenfalls, denn Rauchen schwächt die Fähigkeit des Immunsystems, das Virus zu beseitigen. Ein HPV-Befund ist kein Zeichen von Untreue: Das Virus kann jahrelang still im Körper bleiben.",
+      "when_to_see_doctor": "- Nimm Einladungen zur Gebärmutterhalsvorsorge wahr und frag deine Ärztin oder deinen Arzt, wenn du dir nicht sicher bist, ob du fällig bist.\n- Frag deine Ärztin oder deinen Arzt oder den schulärztlichen Dienst nach der HPV-Impfung, wenn du sie noch nicht hast und unsicher bist, ob du dafür infrage kommst.\n- Geh zu einer Beratungsstelle für sexuelle Gesundheit oder zu deiner Ärztin oder deinem Arzt, wenn du Knoten oder Wucherungen rund um die Genitalien oder den After bemerkst.\n- Such eine Ärztin oder einen Arzt auf wegen Blutungen zwischen den Perioden, nach dem Sex oder nach den Wechseljahren oder wegen ungewöhnlichem Ausfluss.",
+      "red_flags": null
+    },
+    "iron-deficiency-anaemia": {
+      "title": "Eisenmangelanämie",
+      "aliases": [
+        "Eisenmangelanämie",
+        "Eisenmangel",
+        "Blutarmut",
+        "Anämie",
+        "wenig Eisen",
+        "Müdigkeit"
+      ],
+      "glance": "Eine Eisenmangelanämie bedeutet, dass dein Blut zu wenig Eisen hat, um Sauerstoff gut zu transportieren. Starke Perioden und Schwangerschaft sind häufige Ursachen.",
+      "overview": "Dein Körper braucht Eisen, um Hämoglobin zu bilden, den Teil deiner roten Blutkörperchen, der Sauerstoff im Körper transportiert. Wenn du nicht genug Eisen hast, kann eine Anämie entstehen, also eine zu geringe Zahl roter Blutkörperchen. Sie ist die häufigste Form der Anämie.\n\nDie häufigsten Anzeichen sind Müdigkeit, wenig Energie, Atemnot, Herzklopfen oder ein flatterndes Herz, Kopfschmerzen und eine blassere Haut als sonst. Seltener können eine schmerzende Zunge, Haarausfall, brüchige oder löffelförmig gewölbte Nägel oder das Verlangen auftreten, Nicht-Lebensmittel wie Eis oder Erde zu essen. Die Beschwerden kommen oft schleichend, deshalb werden sie leicht auf einen vollen Alltag geschoben.\n\nZwei der häufigsten Ursachen bei Frauen sind starke Perioden und Schwangerschaft, wenn der Körper mehr Eisen braucht. Blutungen im Verdauungstrakt können ebenfalls dazu führen, zum Beispiel durch bestimmte Schmerzmittel oder Magengeschwüre. Deshalb lohnt es sich, die Ursache zu finden, statt zu raten.",
+      "deep": "Deine Ärztin oder dein Arzt fragt in der Regel nach deinen Perioden, deiner Ernährung und deiner Krankengeschichte und veranlasst einen Bluttest, das sogenannte Blutbild, das die roten Blutkörperchen prüft. Wenn die Ursache unklar bleibt, kann auf verstecktes Blut im Stuhl getestet oder eine Überweisung an eine Fachperson erfolgen. Wenn starke Perioden dahinterstecken, kann deren Behandlung helfen. Erwähne deshalb, wie stark deine Blutungen sind.\n\nUnbehandelt kann eine Anämie das Herz belasten, und in der Schwangerschaft kann sie Risiken rund um die Geburt erhöhen. Deshalb lohnt es sich, sie untersuchen zu lassen.",
+      "when_to_see_doctor": "Vereinbare einen nicht dringenden Termin bei deiner Hausarztpraxis, wenn du oft müde, atemlos oder blass bist, besonders wenn deine Perioden stark sind oder du schwanger bist oder eine Schwangerschaft planst. Bitte nimm keine Eisenpräparate auf eigene Faust, bevor du untersucht wurdest, denn eine Ärztin oder ein Arzt kann klären, was wirklich hinter deinen Beschwerden steckt.",
+      "red_flags": "- Hol dir dringend ärztliche Hilfe, von einer Notdienstpraxis oder aus der Notaufnahme, wenn du **Brustschmerzen, Ohnmacht oder starke Atemnot** hast. Ruf **{{emergency}}** an, wenn es schwer ist."
+    },
     "lh": {
       "title": "Luteinisierendes Hormon (LH)",
       "aliases": [
@@ -645,6 +834,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lochia": {
+      "title": "Blutungen nach der Geburt (Lochien)",
+      "aliases": [
+        "Lochien",
+        "Wochenfluss",
+        "Blutung nach der Geburt",
+        "Wochenbettblutung",
+        "Ausfluss nach der Geburt"
+      ],
+      "glance": "Lochien sind die Blutung und der Ausfluss nach der Geburt. Sie werden über mehrere Wochen langsam schwächer, aber starke Blutungen, Fieber oder ein übler Geruch sollten abgeklärt werden.",
+      "overview": "Nach der Geburt stößt dein Körper die Schleimhaut der Gebärmutter und die Stelle ab, an der die Plazenta angewachsen war. Das kommt als Blutung und Ausfluss aus der Scheide heraus; er heißt **Lochien** (sprich „LO-chi-en“). Das passiert nach einer vaginalen Geburt und nach einem Kaiserschnitt.\n\nAm Anfang ist er meist stark und hellrot, und du kannst kleine Klümpchen ausscheiden. In den folgenden Tagen und Wochen wird er meist schwächer und verfärbt sich über Rosa oder Braun zu einem cremigen oder gelblichen Ausfluss. Er hört meist nach etwa sechs bis acht Wochen auf, kann aber auch etwas länger dauern. Oft kommt und geht er, statt gleichmäßig abzunehmen.\n\nDu bemerkst vielleicht mehr Blutung, wenn du aktiver warst oder wenn du stillst, weil das Stillen die Gebärmutter zusammenziehen lässt. Dieses Zusammenziehen kann sich auch wie Periodenkrämpfe anfühlen, die manchmal Nachwehen genannt werden. In dieser Zeit werden in der Regel Binden verwendet.",
+      "deep": null,
+      "when_to_see_doctor": "Wende dich an deine Hebamme, deine Gesundheitsberaterin oder deine Hausarztpraxis, wenn du eine Blutung hast und eines der folgenden Anzeichen:\n\n- eine Temperatur über 38 °C\n- Lochien mit ungewöhnlichem oder unangenehmem Geruch\n- Bauchschmerzen, die schlimmer werden\n- eine Blutung, die stärker wird oder nicht nachlässt\n- Blutgerinnsel, besonders große\n- zunehmende Schmerzen zwischen Scheide und After\n\nDas können Anzeichen einer Infektion sein oder dafür, dass die Gebärmutter nicht so heilt, wie sie sollte. Sie sind meist gut behandelbar, wenn sie früh erkannt werden. Wenn eine Blutung, die fast aufgehört hatte, wieder stark einsetzt, lohnt sich ebenfalls ein Anruf.",
+      "red_flags": "- Bei einer Blutung, die plötzlich sehr stark wird, oder wenn du dich schwindlig oder benommen fühlst oder dein Herz rast: Ruf sofort {{emergency}} an oder geh direkt in die Notaufnahme. Das könnte eine postpartale Blutung (starke Blutung nach der Geburt) sein und braucht dringende Behandlung."
+    },
     "luteal-phase": {
       "title": "Lutealphase",
       "aliases": [
@@ -656,6 +860,22 @@
       "deep": "Die Lutealphase ist in der Regel von etwas gleichbleibenderer Dauer als die erste Hälfte des Zyklus und\ndauert oft etwa zwei Wochen, wobei es normale individuelle Unterschiede von Person zu\nPerson gibt. Da ihr Ende mit dem Absinken des Progesteronspiegels zusammenhängt, ist das Einsetzen der Periode das\nsichtbare Zeichen dafür, dass die Hormonspiegel gesunken sind. Wenn Sie Ihr Befinden während der Lutealphase beobachten, können\nSie besser unterscheiden, was für Sie ein vertrautes Muster ist und was neu ist oder ein Gespräch mit\neinem Arzt rechtfertigt.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mastitis": {
+      "title": "Brustentzündung (Mastitis)",
+      "aliases": [
+        "Brustentzündung",
+        "Mastitis",
+        "Brust-Infektion",
+        "heiße schmerzhafte Brust",
+        "Milchgangverstopfung",
+        "stillbedingte Infektion"
+      ],
+      "glance": "Eine Brustentzündung ist eine geschwollene, heiße, schmerzhafte Brust, meist während des Stillens. Viele Fälle bessern sich durch Stillen und Ruhe, manche brauchen aber ein Antibiotikum.",
+      "overview": "Mastitis bedeutet eine Entzündung der Brust, manchmal auch eine Infektion. Sie tritt am häufigsten bei stillenden Menschen auf, oft wenn sich Milch in einem Teil der Brust staut, zum Beispiel durch einen verstopften Milchgang oder ein Baby, das die Brust nicht gut leert. Sie kann auch auftreten, wenn du nicht stillst.\n\nSie betrifft meist eine Brust und kann schnell kommen. Du bemerkst vielleicht eine heiße, druckempfindliche, geschwollene Stelle, einen keilförmigen harten Bereich, brennende Schmerzen oder Rötung (die bei dunklerer Haut schwerer zu erkennen sein kann). Manche fühlen sich grippeartig, mit Gliederschmerzen, Schüttelfrost, Fieber und Müdigkeit.\n\nSanfte Maßnahmen, die üblicherweise empfohlen werden, sind: weiter stillen oder abpumpen, damit die Brust sich leert, die Lage und das Anlegen deines Babys prüfen, sich ausruhen, einen bequemen BH tragen und zwischen den Mahlzeiten einen kühlen Umschlag auflegen. Plötzliches Abstillen kann es verschlimmern. Starkes Massieren oder festes Drücken auf die Brust hilft nicht. Eine Apothekerin, ein Apotheker oder eine Fachperson kann dich bei Schmerzmitteln beraten, die während des Stillens passen.",
+      "deep": "Wenn sich eine Brustentzündung nicht bessert oder nicht behandelt wird, kann sie manchmal zu einem Brustabszess führen, einer Eiteransammlung, die möglicherweise entleert werden muss. Stillen kann während der Behandlung meist fortgesetzt werden. Wenn Antibiotika nötig sind, kann eine Fachperson solche auswählen, die während des Stillens geeignet sind.\n\nWenn die Brustentzündung immer wiederkommt, kann das mit der Lage oder dem Anlegen deines Babys an der Brust zusammenhängen. Eine Hebamme, Gesundheitsberaterin oder Stillberaterin kann eine Mahlzeit beobachten und helfen.",
+      "when_to_see_doctor": "- Such deine Hausarztpraxis auf, wenn sich deine Beschwerden nach 12 bis 24 Stunden Selbstfürsorge nicht gebessert haben oder du dich zu irgendeinem Zeitpunkt schlechter fühlst.\n- Such deine Hausarztpraxis auf, wenn die Beschwerden etwa 48 Stunden nach Beginn der Antibiotika nicht nachlassen.\n- Such deine Hausarztpraxis auf, wenn du Symptome einer Brustentzündung hast und nicht stillst.\n- Bitte deine Hebamme, deine Gesundheitsberaterin oder eine Stillberaterin um Hilfe, wenn es immer wiederkommt.",
+      "red_flags": "- Wenn du dich ernsthaft krank fühlst, hol dir dringend Hilfe von einer Notdienstpraxis oder aus der Notaufnahme. Wenn du sehr benommen wirst oder Atemprobleme hast, ruf {{emergency}} an."
     },
     "menopause": {
       "title": "Wechseljahre",
@@ -711,6 +931,22 @@
       "when_to_see_doctor": "- Wenden Sie sich an Ihren Hausarzt, Ihre Hebamme oder eine Frühschwangerschaftsambulanz (oder an den ärztlichen Bereitschaftsdienst), wenn Sie **vaginale Blutungen\n  oder Schmierblutungen während der Schwangerschaft** haben, auch wenn diese nur schwach sind und kaum oder gar keine Schmerzen verursachen – damit dies\n  abgeklärt werden kann.\n- Erkundigen Sie sich nach der nächstgelegenen **Frühschwangerschaftsambulanz**, die genau für solche Fälle eingerichtet ist.",
       "red_flags": "- Rufen Sie **{{emergency}} an oder begeben Sie sich in die Notaufnahme**, wenn Sie während der Schwangerschaft **starke Bauchschmerzen, Schmerzen in der Schulterspitze,\n  starke Blutungen haben oder sich einer Ohnmacht nahe oder sehr unwohl fühlen**. Dies können Anzeichen für ein ernstes\n  Problem sein, wie beispielsweise eine Eileiterschwangerschaft, die dringend behandelt werden muss."
     },
+    "missed-periods": {
+      "title": "Ausbleibende oder verspätete Periode",
+      "aliases": [
+        "ausbleibende Periode",
+        "verspätete Periode",
+        "keine Periode",
+        "Periode bleibt aus",
+        "Amenorrhoe",
+        "Periode hat aufgehört"
+      ],
+      "glance": "Eine verspätete oder ausbleibende Periode hat viele mögliche Ursachen, von Schwangerschaft und Stress bis zu Hormonen. Oft ist sie harmlos, aber es lohnt sich, sie abklären zu lassen, wenn es immer wieder passiert.",
+      "overview": "Zyklen laufen nicht wie ein Uhrwerk ab. Eine Periode kann ein paar Tage früher oder später kommen, und das ist normal. Eine ausbleibende Periode ist eine, die nicht kommt, wenn du sie erwartest, und dafür gibt es viele Gründe.\n\nDer häufigste ist eine Schwangerschaft, deshalb ist ein Schwangerschaftstest ein sinnvoller erster Schritt, wenn du Sex hattest. Weitere häufige Gründe sind Stress, starkes Ab- oder Zunehmen, sehr intensiver Sport und Stillen. Hormonelle Verhütung wie die Pille, die Spritze oder eine hormonelle Spirale kann die Periode ebenfalls schwächer, unregelmäßig machen oder ganz ausbleiben lassen.\n\nHormonbedingte Erkrankungen wie PCOS (polyzystisches Ovarsyndrom) können dazu führen, dass Perioden selten oder gar nicht kommen. Ab Mitte vierzig kann die Periode unregelmäßig werden, wenn du in die Perimenopause eintrittst, die Jahre vor den Wechseljahren.",
+      "deep": null,
+      "when_to_see_doctor": "Sprich mit deiner Hausarztpraxis, wenn:\n\n- du drei Perioden hintereinander ausgelassen hast\n- du bis zum Alter von 15 Jahren deine erste Periode noch nicht hattest\n- eine Periode ausgeblieben ist und der Schwangerschaftstest negativ ist\n- deine Perioden unregelmäßig geworden sind und unklar ist, warum\n- du außerdem Müdigkeit, Gewichtsveränderungen, verstärkten Haarwuchs im Gesicht oder Veränderungen deiner Haut bemerkst\n\nEine Ärztin oder ein Arzt kann nach einer Ursache suchen und mit dir deine Möglichkeiten besprechen. Ausbleibende Perioden sind häufig und oft leicht zu erklären, daher brauchst du dich nicht zu scheuen, nachzufragen.",
+      "red_flags": "- Wenn du schwanger sein könntest und **starke einseitige Bauchschmerzen, Schulterspitzenschmerzen oder starke Blutungen** hast, hol dir dringend Hilfe in der Notaufnahme oder ruf **{{emergency}}** an. Das können Anzeichen einer Schwangerschaft außerhalb der Gebärmutter sein."
+    },
     "morning-sickness": {
       "title": "Schwangerschaftsübelkeit",
       "aliases": [
@@ -726,6 +962,21 @@
       "deep": null,
       "when_to_see_doctor": "Wenden Sie sich an Ihre Hebamme, Ihren Hausarzt oder den ärztlichen Bereitschaftsdienst, wenn Sie:\n\n- seit 24 Stunden keine Nahrung oder Getränke bei sich behalten können\n- sehr dunklen Urin haben oder seit mehr als 8 Stunden nicht mehr Wasser lassen\n- sich sehr schwach, schwindelig oder ohnmächtig fühlen, wenn Sie aufstehen\n- Bauchschmerzen oder hohes Fieber haben oder Blut erbrechen\n- an Gewicht verlieren",
       "red_flags": "- Wenn Sie keine Flüssigkeit bei sich behalten können und Ihr Urin sehr dunkel ist oder gar nicht vorhanden ist, kann dies ein Anzeichen für eine Dehydrierung sein\n  (schwere Schwangerschaftsübelkeit) – **wenden Sie sich noch am selben Tag an Ihre Hebamme, Ihren Hausarzt oder den ärztlichen Bereitschaftsdienst**, da Sie möglicherweise\n  eine Behandlung benötigen, um eine Verschlimmerung zu verhindern."
+    },
+    "ovarian-cysts": {
+      "title": "Ovarialzysten",
+      "aliases": [
+        "Ovarialzyste",
+        "Ovarialzysten",
+        "Zyste am Eierstock",
+        "funktionelle Zyste",
+        "Follikelzyste"
+      ],
+      "glance": "Ovarialzysten sind mit Flüssigkeit gefüllte Säckchen auf oder in einem Eierstock. Die meisten sind harmlos und verschwinden von selbst, aber plötzliche starke Schmerzen brauchen rasche Hilfe.",
+      "overview": "Eine Ovarialzyste ist ein mit Flüssigkeit gefülltes Säckchen, das sich auf oder in einem Eierstock bildet. Sie sind sehr verbreitet, und die meisten Betroffenen wissen gar nicht, dass sie eine haben.\n\nAm häufigsten sind funktionelle Zysten. Sie entstehen als normaler Teil des Menstruationszyklus, zum Beispiel wenn das kleine Bläschen (der Follikel), das eine Eizelle enthält, sich nicht wie erwartet öffnet. Sie sind meist harmlos und nur kurz vorhanden und verschwinden oft innerhalb weniger Monate. Seltenere Zysten entstehen aus anderen Gründen, etwa durch Endometriose. Nur eine sehr kleine Zahl ist bösartig, und das ist nach den Wechseljahren wahrscheinlicher.\n\nWenn Zysten Beschwerden verursachen, können das ein dumpfer Schmerz oder Druck im unteren Bauch auf einer Seite, Blähungen oder schnelles Völlegefühl, Schmerzen beim Sex, häufigerer Harndrang oder Veränderungen deiner Periode sein. Eine Zyste beeinträchtigt in der Regel nicht die Fruchtbarkeit.",
+      "deep": "Zysten werden oft zufällig entdeckt, bei einer Untersuchung aus einem anderen Grund. Vermutet eine Ärztin oder ein Arzt eine Zyste, ist eine Ultraschalluntersuchung der übliche Weg, um Größe und Aussehen zu beurteilen.\n\nWie es weitergeht, hängt von der Zyste, deinen Beschwerden und davon ab, ob du schon in den Wechseljahren bist. Oft ist der Plan einfach, abzuwarten und die Untersuchung nach ein paar Monaten zu wiederholen, denn viele Zysten bilden sich von selbst zurück. Nach den Wechseljahren kann eine Ärztin oder ein Arzt Untersuchungen und Bluttests über einen längeren Zeitraum vorschlagen. Eine Operation kann nötig werden, wenn eine Zyste groß ist, Beschwerden verursacht oder ungewöhnlich aussieht; dabei versuchen Chirurginnen und Chirurgen, die Fruchtbarkeit möglichst zu schützen.\n\nAuf plötzlich auftretende Schmerzen solltest du achten. Eine Zyste kann platzen (reißen), was plötzliche stechende Schmerzen und manchmal innere Blutungen verursacht. Eine Zyste kann auch so schwer werden, dass sie den Eierstock verdreht; dadurch wird die Blutversorgung abgeschnitten, und es entstehen starke Schmerzen, oft mit Übelkeit oder Erbrechen. Beides braucht rasche ärztliche Hilfe.",
+      "when_to_see_doctor": "Es lohnt sich, deine Hausarztpraxis aufzusuchen, wenn:\n\n- du anhaltende Schmerzen im Becken oder unteren Bauch, Blähungen oder ein Völlegefühl hast\n- sich deine Periode auf eine für dich neue Art verändert\n- Schmerzen beim Sex oder beim Toilettengang neu sind\n- dir eine Zyste bestätigt wurde und sich deine Beschwerden verschlimmern\n\nVereinbare einen dringenden Termin oder wende dich an eine Notdienstpraxis, wenn du **plötzliche, starke Beckenschmerzen** hast oder Bauchschmerzen mit Übelkeit oder Erbrechen.",
+      "red_flags": "- Hol dir **dringend** ärztliche Hilfe: Ruf **{{emergency}}** an oder geh in die Notaufnahme, wenn du **plötzliche, starke Schmerzen im Bauch oder Becken** hast, **Schmerzen mit Fieber oder Erbrechen** oder dich **benommen, schwindlig oder schwach fühlst oder schnell atmest**. Das können Anzeichen einer geplatzten oder verdrehten Zyste sein."
     },
     "ovulation": {
       "title": "Eisprung",
@@ -788,6 +1039,22 @@
       "when_to_see_doctor": "Es lohnt sich, einen Hausarzt aufzusuchen, wenn Sie Anzeichen bemerken, die auf das oben beschriebene Bild hindeuten, insbesondere wenn diese\nIhr tägliches Befinden beeinträchtigen:\n\n- unregelmäßige, sehr seltene oder ausgebliebene Regelblutungen\n- deutlich stärkerer Haarwuchs im Gesicht oder am Körper, anhaltende Akne oder schütter werdendes Kopfhaar\n- Schwierigkeiten, schwanger zu werden, obwohl Sie es schon eine Weile versuchen\n- Gewichtszunahme, die sich nur schwer wieder abnehmen lässt, zusammen mit anderen Symptomen\n\nEin Hausarzt kann untersuchen, was vor sich geht, bestätigen, ob es sich um eine „PCOS“ oder eine andere Erkrankung handelt, und einen\nauf Sie zugeschnittenen Behandlungsplan mit Ihnen besprechen. „PCOS“ geht zudem mit niedergeschlagener Stimmung und Angstzuständen einher – wenn Sie mit Ihrem\nBefinden zu kämpfen haben, sprechen Sie auch mit Ihrem Hausarzt darüber; das ist Teil des Gesamtbildes, und es gibt Unterstützung.",
       "red_flags": null
     },
+    "pelvic-floor": {
+      "title": "Der Beckenboden",
+      "aliases": [
+        "Beckenboden",
+        "Beckenbodenmuskeln",
+        "Beckenbodentraining",
+        "Urinverlust",
+        "Belastungsinkontinenz",
+        "Urinverlust beim Husten"
+      ],
+      "glance": "Der Beckenboden ist ein Muskelgeflecht, das Blase, Darm und Gebärmutter stützt. Übungen können ihn stärken, und Urinverlust ist häufig und behandelbar.",
+      "overview": "Dein **Beckenboden** ist eine Gruppe von Muskeln, die sich wie eine Hängematte vom Schambein vorne bis zum Steißbein hinten spannt. Er stützt Blase, Gebärmutter und Darm und hilft dir zu kontrollieren, wann du Wasser lässt, Stuhlgang hast und Winde abgehst. Er spielt auch beim Sex eine Rolle.\n\nWie alle Muskeln kann sich auch der Beckenboden schwächen. Schwangerschaft, eine vaginale Geburt, zusätzliches Gewicht, lang anhaltender Husten, Verstopfung und starkes Pressen sowie das Älterwerden können ihn belasten. Ein häufiges Zeichen ist, beim Husten, Niesen, Lachen oder Sport ein wenig Urin zu verlieren; das nennt man **Belastungsinkontinenz**. Ein anderes ist ein plötzlicher, starker Harndrang, der schwer zu halten ist. Keines davon musst du einfach hinnehmen.\n\nBeckenbodenübungen werden breit für alle empfohlen, nicht nur nach der Geburt. Um die Muskeln zu finden, stell dir vor, du versuchst, das Abgehen von Winden oder den Urinfluss zu stoppen, und spüre ein sanftes Zusammenziehen und Anheben im Inneren. Probiere kurze, schnelle Anspannungen und langsamere, längere Halteübungen, entspanne dich nach jeder vollständig, atme normal weiter und steigere dich langsam. Regelmäßiges Üben über einige Monate ist meist nötig, bevor du eine Veränderung bemerkst.",
+      "deep": "**Weitere Dinge, die helfen.** Eine gelenkschonende Bewegung wie Pilates zu wählen, den Beckenboden anzuspannen, bevor du etwas Schweres hebst, Verstopfung früh zu behandeln statt zu pressen, ausreichend zu trinken sowie Kaffee und Alkohol zu reduzieren, kann alles dazu beitragen, den Urinverlust zu verringern. Auch Nichtrauchen hilft, denn anhaltender Husten belastet die Muskeln.\n\n**Physiotherapeutinnen und Physiotherapeuten für Beckengesundheit.** Wenn du die Muskeln nicht arbeiten spürst, dir nicht sicher bist, ob du die Übungen richtig machst, oder keine Besserung eintritt, kann dich eine Physiotherapeutin oder ein Physiotherapeut, die oder der auf den Beckenboden spezialisiert ist, untersuchen und ein Programm anpassen. Deine Hausarztpraxis kann dich überweisen.\n\n**Nach der Geburt.** Sanfte Übungen für den Beckenboden und die tiefe Bauchmuskulatur können früh in der Erholungsphase beginnen, und du kannst bei deiner Nachsorgeuntersuchung um Hilfe bitten. Urinverlust nach der Geburt ist häufig, aber es lohnt sich, ihn untersuchen zu lassen, wenn er anhält.",
+      "when_to_see_doctor": "- Sprich mit deiner Hausarztpraxis, wenn du Urin verlierst, egal in welcher Form. Eine Fachperson kann die Ursache finden und Möglichkeiten vorschlagen, einschließlich Physiotherapie.\n- Sprich mit deiner Hausarztpraxis, wenn du Schwierigkeiten hast, deinen Darm zu kontrollieren, wenn du ein Schweregefühl oder eine Vorwölbung in der Scheide spürst oder wenn du Schmerzen beim Sex hast.\n- Bitte um Hilfe, wenn die Beschwerden sich nach einigen Monaten regelmäßigen Übens nicht bessern.\n- Wenn du Blut im Urin bemerkst, Brennen beim Wasserlassen hast oder deine Blase nicht entleeren kannst, geh zeitnah zu einer Ärztin oder einem Arzt.",
+      "red_flags": "- Wenn du plötzlich kein Wasser mehr lassen kannst oder starke Schmerzen im unteren Rücken oder Bauch mit Fieber hast, kontaktiere eine Notdienstpraxis oder geh in die Notaufnahme."
+    },
     "perimenopause": {
       "title": "Perimenopause",
       "aliases": [
@@ -833,6 +1100,37 @@
       "deep": null,
       "when_to_see_doctor": "- Wenn Sie an einer **chronischen Erkrankung** leiden oder **regelmäßig Medikamente** einnehmen, suchen Sie Ihren Hausarzt auf, bevor Sie\n  versuchen, schwanger zu werden – bei manchen Erkrankungen und Medikamenten ist eine entsprechende Planung erforderlich. **Setzen Sie verschriebene\n  Medikamente nicht ab**, ohne vorher mit Ihrem Arzt gesprochen zu haben.\n- Ein Hausarzt kann Sie auch bezüglich Folsäure beraten (einschließlich der Frage, ob Sie eine höhere Dosis benötigen) und dabei helfen, vor der Schwangerschaft ein\n  gesundes Gewicht zu erreichen.",
       "red_flags": null
+    },
+    "pleasure-and-orgasm": {
+      "title": "Lust und Orgasmus",
+      "aliases": [
+        "Orgasmus",
+        "Klitoris",
+        "Höhepunkt",
+        "kein Orgasmus",
+        "Anorgasmie",
+        "sexuelle Lust"
+      ],
+      "glance": "Lust ist ein normaler Teil der sexuellen Gesundheit. Körper sind verschieden, und ein Orgasmus gelingt nicht jedes Mal und nicht jedem, was häufig vorkommt.",
+      "overview": "Sexuelle Gesundheit bedeutet mehr als die Vermeidung von Krankheit oder Schwangerschaft. Die Weltgesundheitsorganisation beschreibt dazu auch die Möglichkeit, lustvolle und sichere Erfahrungen zu machen, frei von Druck, Diskriminierung und Missbrauch. Lust ist ein normaler, gesunder Teil des Lebens, und wie viel du davon möchtest und auf welche Weise, bestimmst du selbst.\n\nEin wenig Anatomie hilft. Die **Vulva** ist der äußere Teil der Genitalien: die äußeren und inneren Schamlippen (Labien), die Klitoris sowie die Öffnungen der Harnröhre (aus der der Urin austritt) und der Scheide. Die **Scheide** ist der innere Kanal, der zum Gebärmutterhals führt. Die **Klitoris** ist sehr empfindlich und voller Nervenenden, und ihr Zweck ist Lust. Nur ein kleiner Teil, eine kleine Erhebung nahe dem oberen Ende der Vulva unter einer schützenden Hautfalte, ist von außen sichtbar; der Rest liegt im Körper und kann etwa 10 cm lang sein. Vulven gibt es in vielen Formen, Größen und Farben, und all das ist normal.\n\nEin Orgasmus ist ein Höhepunkt der Lust und die Entladung aufgestauter Spannung. Viele Menschen empfinden Berührungen außerhalb der Scheide, rund um die Klitoris, als am hilfreichsten, und er wird nicht immer allein durch Eindringen erreicht. Es ist sehr häufig, dass ein Orgasmus Zeit braucht, davon abhängt, wie entspannt oder sicher du dich fühlst, oder manchmal gar nicht eintritt. Stress, Müdigkeit, gedrückte Stimmung, manche Medikamente und die Sorge, „funktionieren“ zu müssen, können alle im Weg stehen.",
+      "deep": "Herauszufinden, was sich für dich gut anfühlt, allein oder mit einer Partnerin oder einem Partner, ist ein normaler Weg, deinen Körper kennenzulernen. Einer Partnerin oder einem Partner zu sagen, was du magst, mit Worten oder indem du sie anleitest, hilft weit mehr, als darauf zu hoffen, dass sie es erraten. Niemand sollte unter Druck stehen, einen Orgasmus zu haben, und Sex kann auch ohne einen gut sein.",
+      "when_to_see_doctor": "- Geh zu deiner Hausarztpraxis, wenn dich Schwierigkeiten mit Erregung oder Orgasmus stören oder sich plötzlich verändert haben. Deine Ärztin oder dein Arzt kann medizinische Ursachen prüfen, auch Medikamente, und eventuell ein Gespräch mit einer Fachperson für sexuelle Schwierigkeiten vorschlagen.\n- Hol dir Rat bei Schmerzen, Blutungen, Wundsein, einem Ausschlag oder ungewöhnlichem Ausfluss im Vulvabereich.",
+      "red_flags": null
+    },
+    "pmdd": {
+      "title": "PMDS (prämenstruelle dysphorische Störung)",
+      "aliases": [
+        "PMDS",
+        "PMDD",
+        "prämenstruelle dysphorische Störung",
+        "schweres PMS",
+        "schweres prämenstruelles Syndrom"
+      ],
+      "glance": "PMDS ist eine deutlich intensivere Form des PMS mit starken Stimmungsbeschwerden in den Tagen vor der Periode. Sie ist real, und es gibt Hilfe.",
+      "overview": "PMDS steht für prämenstruelle dysphorische Störung. Sie ist eine schwere Form des prämenstruellen Syndroms (PMS). Die Beschwerden ähneln denen des PMS, sind aber deutlich stärker und können Arbeit, Studium und Beziehungen ernsthaft beeinträchtigen. Sie betrifft nur einen kleinen Teil der Menschen, die Perioden haben.\n\nDie emotionale Seite fällt oft besonders auf: intensive Angst, Wut oder Reizbarkeit, sich sehr niedergeschlagen fühlen oder sogar Gedanken, nicht mehr da sein zu wollen. Auch körperliche Beschwerden wie Kopfschmerzen, Gelenk- oder Muskelschmerzen, Schlafprobleme und übermäßiger Appetit können hinzukommen. Der entscheidende Hinweis ist der Zeitpunkt: Die Beschwerden nehmen in den Tagen vor der Periode zu und lassen nach, sobald sie einsetzt.\n\nDie Ursache ist nicht vollständig geklärt. Sie scheint damit zusammenzuhängen, wie empfindlich dein Körper und dein Gehirn auf die normalen Hormonschwankungen des Zyklus reagieren, und manchmal auch mit Genen, die vererbt werden. Es ist keine Schwäche, und du bildest sie dir nicht ein.",
+      "deep": "Weil der Zeitpunkt so wichtig ist, ist ein Symptomtagebuch das nützlichste Hilfsmittel. Wenn du dein Befinden und andere Beschwerden mindestens zwei Zyklen lang täglich notierst, zeigt sich, ob sie dem Zyklus folgen. Viele finden eine Tracking-App oder einen Kalender praktisch. Du kannst dieses Protokoll zu deinem Termin mitbringen.\n\nEine Ärztin oder ein Arzt wird außerdem sicherstellen wollen, dass es sich nicht um eine andere Erkrankung handelt, etwa eine Depression oder Angststörung, die vor der Periode nur schlimmer wird. Auch deshalb hilft ein klares Protokoll.\n\nThemen, die eine Ärztin oder ein Arzt ansprechen kann, sind alltägliche Maßnahmen wie regelmäßige Bewegung, ausgewogene Mahlzeiten, guter Schlaf und Wege, Stress abzubauen. Reichen diese nicht aus, kommen unter anderem eine hormonelle Verhütung, eine Gesprächstherapie wie die kognitive Verhaltenstherapie (KVT) oder Antidepressiva in Frage. Bei länger anhaltenden Beschwerden kann dich eine Ärztin oder ein Arzt an eine Fachperson überweisen. Nahrungsergänzungsmittel und komplementäre Verfahren sind nur schwach belegt; kläre vor dem Beginn mit einer Ärztin, einem Arzt oder einer Apotheke, besonders wenn du andere Medikamente nimmst.",
+      "when_to_see_doctor": "Es lohnt sich, deine Hausarztpraxis aufzusuchen, wenn:\n\n- deine prämenstruellen Beschwerden, besonders gedrückte Stimmung, Angst oder Wut, so stark sind, dass sie deinen Alltag stören\n- alltägliche Veränderungen nicht geholfen haben\n- du bemerkst, dass sich das Muster in jedem Zyklus wiederholt\n\nBring dein Symptomprotokoll mit, falls du eines hast. Du verdienst es, ernst genommen zu werden.",
+      "red_flags": "- Wenn du PMDS-Beschwerden hast und **Suizidgedanken hast oder das Gefühl hast, dich nicht schützen zu können**, hol dir sofort Hilfe: **Ruf {{emergency}} an oder geh in die Notaufnahme.** Fahr nicht selbst los. Bitte jemanden, dich zu bringen, oder fordere einen Krankenwagen an. Wenn möglich, nimm deine Medikamente mit."
     },
     "postnatal-depression": {
       "title": "Postnatale Depression",
@@ -910,6 +1208,22 @@
       "when_to_see_doctor": "- Rufen Sie Ihre **Hebamme oder Entbindungsstation** jederzeit an, wenn Sie **weniger als 37 Wochen** schwanger sind und unsicher sind oder\n  sich Sorgen machen – es ist immer in Ordnung, nachzufragen.",
       "red_flags": "Wenden Sie sich **sofort an Ihre Hebamme oder Ihre Entbindungsstation** – egal ob tagsüber oder nachts –, wenn Sie **vor der 37. Woche**\neines der folgenden Symptome bemerken:\n\n- regelmäßige **Wehen oder Kontraktionen** oder menstruationsähnliche Schmerzen\n- ein **plötzlicher Flüssigkeitsausfluss oder ein leichtes Tröpfeln** aus der Scheide (Fruchtblasenbruch)\n- **Rückenschmerzen**, die für Sie ungewöhnlich sind, oder ein Druckgefühl im Unterbauch"
     },
+    "premature-ovarian-insufficiency": {
+      "title": "Vorzeitige Ovarialinsuffizienz",
+      "aliases": [
+        "POI",
+        "vorzeitige Ovarialinsuffizienz",
+        "vorzeitige Menopause",
+        "frühe Menopause",
+        "vorzeitige Wechseljahre",
+        "primäre Ovarialinsuffizienz"
+      ],
+      "glance": "Eine vorzeitige Ovarialinsuffizienz (POI) bedeutet, dass die Eierstöcke vor dem 40. Lebensjahr nicht mehr normal arbeiten. Eine Diagnose hilft, deine Knochen und dein Herz zu schützen.",
+      "overview": "Bei der vorzeitigen Ovarialinsuffizienz, kurz POI, arbeiten die Eierstöcke vor dem 40. Lebensjahr nicht mehr wie erwartet. Sie bilden weniger Östrogen, und der Eisprung wird unregelmäßig oder bleibt aus. Die Periode kann unregelmäßig werden oder ganz ausbleiben. Man spricht auch von einer vorzeitigen Menopause, wobei die Eierstöcke bei POI manchmal noch ab und zu arbeiten können.\n\nAnzeichen können ausbleibende oder unregelmäßige Perioden, Hitzewallungen, nächtliches Schwitzen, vaginale Trockenheit, Schlafprobleme, gedrückte Stimmung oder Angst, eine geringere Lust auf Sex sowie Probleme mit Gedächtnis oder Konzentration sein. Das sind dieselben Veränderungen wie in den Wechseljahren, nur viel früher als erwartet.\n\nManchmal gibt es eine klare Ursache, etwa eine Krebsbehandlung, eine Operation an den Eierstöcken oder eine familiäre Veranlagung. Manche Autoimmunerkrankungen, bei denen die Abwehrkräfte des Körpers die Eierstöcke angreifen, können damit zusammenhängen. Oft wird keine Ursache gefunden. Sie wurde nicht durch etwas verursacht, was du getan hast.",
+      "deep": "Warum ist die Diagnose wichtig? Östrogen hilft, die Knochen stabil zu halten, und unterstützt das Herz. Wenn es über viele Jahre fehlt, steigt das Risiko für Knochenschwund (Osteoporose) und Herzerkrankungen. Den fehlenden Hormonersatz, etwa mit einer Hormonersatztherapie oder bestimmten Verhütungsmitteln, kann eine Ärztin oder ein Arzt mit dir besprechen. Das wird meist als wichtig angesehen, wenn die Wechseljahre so früh kommen, sofern nicht medizinische Gründe dagegen sprechen. Regelmäßige Bewegung und kalziumreiche Lebensmittel helfen den Knochen ebenfalls.\n\nDie Diagnose beginnt meist mit einem Gespräch über deine Perioden und Beschwerden, dann folgen Bluttests, die oft wiederholt werden. Dabei werden Hormone wie FSH geprüft, das meist erhöht ist, wenn die Eierstöcke nachlassen. Eine Ärztin oder ein Arzt kann auch nach anderen möglichen Ursachen suchen, etwa Schilddrüsenproblemen.\n\nDie Fruchtbarkeit ist ein großer Teil davon. Eine Schwangerschaft kann schwieriger sein, und für viele ist das ein echter Verlust. Eine kleine Zahl der Menschen mit POI wird dennoch schwanger. Sprich deshalb mit einer Ärztin oder einem Arzt über Verhütung, wenn du nicht schwanger werden möchtest. Wenn du dir Kinder wünschst, kann eine Fertilitätsspezialistin oder ein Fertilitätsspezialist die Möglichkeiten besprechen, zu denen auch Eizellspenden gehören können. Beratung und Selbsthilfegruppen können dir auf emotionaler Ebene helfen.",
+      "when_to_see_doctor": "Es lohnt sich, deine Hausarztpraxis aufzusuchen, wenn:\n\n- deine Perioden unregelmäßig werden oder ausbleiben und du unter 45 bist (besonders unter 40)\n- du in jungen Jahren Beschwerden wie Hitzewallungen oder nächtliches Schwitzen hast, die an die Wechseljahre erinnern\n- du seit einiger Zeit versuchst, schwanger zu werden, und deine Perioden unregelmäßig sind oder ausbleiben\n- du eine Krebsbehandlung oder eine Operation an den Eierstöcken hattest und diese Veränderungen bemerkst\n\nEin Schwangerschaftstest ist oft ein sinnvoller erster Schritt, wenn die Perioden ausbleiben, und eine Ärztin oder ein Arzt kann die weiteren Untersuchungen veranlassen.",
+      "red_flags": "- Hol dir dringend ärztliche Hilfe: Ruf **{{emergency}}** an oder geh in die Notaufnahme, wenn du jemals **Gedanken hast, dir selbst zu schaden, oder das Gefühl hast, dich nicht schützen zu können**. Die emotionale Last dieser Diagnose ist real, und es gibt Unterstützung."
+    },
     "premenstrual-syndrome": {
       "title": "PMS (prämenstruelles Syndrom)",
       "aliases": [
@@ -969,6 +1283,22 @@
       "when_to_see_doctor": "- Du kannst mit jemandem vertraulich sprechen, wann immer du dazu bereit bist – mit einem Hausarzt oder einer Krankenschwester, einer Anlaufstelle gegen Gewalt oder einer Hotline (in Italien: **1522**, kostenlos und rund um die Uhr erreichbar). Du brauchst dafür weder Nachweise noch einen Plan oder eine vorläufige Entscheidung; die Ansprechpartner sind da, um dir zuzuhören und dir zu helfen, deine Möglichkeiten zu verstehen.\n- Eine medizinische Fachkraft kann außerdem eventuelle Verletzungen behandeln und Sie diskret an spezialisierte Hilfsangebote weitervermitteln.",
       "red_flags": "- Wenn Sie sich in **unmittelbarer Gefahr** befinden, wenden Sie sich sofort an den Notdienst: **112** in der EU (einschließlich Italien), **999** im Vereinigten Königreich, **911** in den USA und Kanada.\n- In Italien ist die Nummer **1522** – die kostenlose nationale Hotline gegen Gewalt und Stalking – rund um die Uhr anonym per Telefon oder Chat in mehreren Sprachen erreichbar."
     },
+    "recovery-after-birth": {
+      "title": "Erholung nach der Geburt",
+      "aliases": [
+        "Erholung nach der Geburt",
+        "Rückbildung",
+        "nach der Geburt",
+        "6-Wochen-Check",
+        "Nachsorgeuntersuchung",
+        "viertes Trimester"
+      ],
+      "glance": "Dein Körper braucht Wochen, um sich nach der Geburt zu erholen. Blutungen, Müdigkeit und Stimmungsschwankungen sind verbreitet, und der Check nach sechs bis acht Wochen ist für dich da.",
+      "overview": "Eine Geburt ist ein großes körperliches Ereignis, und die Heilung braucht Zeit. In den ersten Tagen und Wochen kann es zu Blutungen aus der Scheide kommen, zu Krämpfen, während sich die Gebärmutter zurückbildet, zu Wundschmerzen, wenn du einen Dammriss, Nähte oder einen Kaiserschnitt hattest, und zu viel Müdigkeit. Auch deine Gefühle können schwanken. All das ist häufig.\n\nDeine Betreuung wechselt meist nach etwa zwei Wochen von deiner Hebamme zu einer Gesundheitsberaterin. Zwischen diesen Terminen darfst du jederzeit nachfragen, wenn dir etwas Sorgen macht, egal wie klein. Mit körperlichen Problemen kannst du dich jederzeit an deine Hausarztpraxis oder an deine Gesundheitsberaterin wenden, nicht nur bei einem geplanten Termin.\n\nDie Bauchmuskeln haben sich in der Schwangerschaft oft ein wenig auseinandergeschoben. Die Lücke schließt sich meist bis etwa zur achten Woche. Sanfte Übungen für den Beckenboden und die tiefe Bauchmuskulatur können helfen, während Sit-ups, Planks, schweres Heben und hochintensive Übungen besser warten, bis du deine Kontrolluntersuchung hattest. Ein wenig Urinverlust beim Husten oder Lachen ist ebenfalls häufig, und es gibt Dinge, die helfen.",
+      "deep": "**Der Sechs-Wochen-Check.** Etwa sechs bis acht Wochen nach der Geburt solltest du eine Untersuchung für dich bekommen, getrennt von der U-Untersuchung deines Babys (beide können am selben Tag stattfinden). Du kannst sie auch verlangen, wenn sie dir nicht angeboten wurde. Sie umfasst meist, wie es dir seelisch und in deiner Stimmung geht, Blutungen oder Ausfluss, ob deine Periode zurückgekehrt ist, wie Nähte oder Narben verheilen, Verhütung, das Stillen und manchmal den Blutdruck, wenn es in der Schwangerschaft oder nach der Geburt Probleme gab. Es ist außerdem der richtige Moment, Probleme mit Blase oder Darm oder Schmerzen beim Sex anzusprechen.\n\n**Mach dir eine Liste.** Es hilft, deine Fragen vorher aufzuschreiben. Nichts ist zu klein oder zu peinlich, um es anzusprechen, auch Traurigkeit, Sorgen oder Urinverlust nicht.\n\n**Fruchtbarkeit.** Du kannst etwa ab drei Wochen nach der Geburt wieder schwanger werden, auch wenn du stillst und deine Periode noch nicht zurückgekehrt ist. Wenn du eine Schwangerschaft vermeiden möchtest, lohnt es sich, früh über Verhütung nachzudenken.",
+      "when_to_see_doctor": "- Deine Hausarztpraxis, deine Hebamme oder deine Gesundheitsberaterin können dir bei jeder körperlichen oder emotionalen Sorge nach der Geburt helfen. Du musst nicht bis zu deinem Termin warten.\n- Sag Bescheid, wenn du Fieber hast, die Blutung stärker wird oder unangenehm riecht, die Bauchschmerzen schlimmer werden oder die Schmerzen zwischen Scheide und After zunehmen. Das können Anzeichen einer Infektion sein.\n- Sag Bescheid, wenn du dich niedergeschlagen, ängstlich oder überfordert fühlst oder wenn sich die Gefühle nach etwa zwei Wochen nicht heben.\n- Wenn die Lücke in deinen Bauchmuskeln bei etwa der achten Woche noch deutlich spürbar ist, frag deine Hausarztpraxis, die dich an eine Physiotherapeutin oder einen Physiotherapeuten überweisen kann.",
+      "red_flags": "- Bei plötzlicher, sehr starker Blutung oder wenn du dich benommen, schwindlig fühlst oder dein Herz rast: Ruf {{emergency}} an oder geh in die Notaufnahme.\n- Wenn du Gedanken hast, dir oder deinem Baby etwas anzutun, hol dir sofort Hilfe: Ruf {{emergency}} an oder geh in die Notaufnahme."
+    },
     "respect-not-control": {
       "title": "Respekt, nicht Kontrolle",
       "aliases": [
@@ -985,6 +1315,22 @@
       "when_to_see_doctor": null,
       "red_flags": "Warnsignale für kontrollierendes oder missbräuchliches Verhalten – die es wert sind, in sich selbst oder in einer Beziehung ernst genommen zu werden:\n\n- **Überwachen oder isolieren**: ihr Telefon überprüfen, ihren Standort verfolgen oder sie von Freunden und Familie abschneiden.\n- **Kontrolle über Entscheidungen**: Geld, was sie trägt, wohin sie geht, wen sie sieht.\n- **Als Liebe dargestellte Eifersucht**, ständige Vorwürfe oder das Bedürfnis, immer wissen zu müssen, wo sie ist.\n- **Herabwürdigungen, Vorwürfe oder Angst machen**, Schuldgefühle oder „auf Eierschalen laufen“.\n- **Druck oder Drohungen** bezüglich Sex, Trennung oder Selbstverletzung, um sie zum Nachgeben zu zwingen.\n- **Körperliche Gewalt, Einschüchterung oder Angst.** Wenn dies vorliegt, handelt es sich um Missbrauch – wenden Sie sich an die Hilfe\n  oben. Es gibt nie eine Entschuldigung und es ist nie ihre Schuld."
     },
+    "safer-sex": {
+      "title": "Safer Sex",
+      "aliases": [
+        "Safer Sex",
+        "Schutz",
+        "Lecktuch",
+        "Innenkondom",
+        "STI vorbeugen",
+        "sexueller Schutz"
+      ],
+      "glance": "Safer Sex bedeutet, das Risiko einer Infektion und einer ungeplanten Schwangerschaft zu senken: Barrieren wie Kondome, regelmäßige Tests und ehrliche Gespräche.",
+      "overview": "„Safer Sex“ bedeutet die Schritte, die das Risiko senken, sich mit einer sexuell übertragbaren Infektion (STI) anzustecken oder eine weiterzugeben, und das Risiko einer ungeplanten Schwangerschaft. Kein einzelner Schritt schützt vor allem, deshalb ist es meist eine Kombination aus einigen.\n\nKondome sind das wichtigste Mittel. Sie werden vor jedem Genitalkontakt angelegt und sollten bei vaginalem, analem und oralem Sex verwendet werden. Verwende jedes Mal ein neues, prüfe das Haltbarkeitsdatum und nutze jeweils nur eines. Innenkondome (die in der Scheide getragen werden) wirken ebenfalls. Eine dünne Barriere namens Lecktuch kann beim Oralsex verwendet werden. Bei Latexkondomen wähle ein wasserbasiertes oder Silikon-Gleitmittel, weil ölhaltige Produkte Latex beschädigen können. Wenn ein Kondom reißt oder abrutscht, hol dir schnell Rat bei einer Apothekerin, einem Apotheker oder einer Beratungsstelle für sexuelle Gesundheit: Eventuell werden Notfallverhütung und ein STI-Test nötig.\n\nAndere Verhütungsmittel wie die Pille, das Implantat oder die Spritze helfen gegen Schwangerschaft, schützen aber nicht vor STI. Kondome decken nicht die ganze Haut um die Genitalien ab und senken deshalb das Risiko mancher Infektionen, etwa HPV, beseitigen es aber nicht. Impfungen gegen HPV und Hepatitis B bieten zusätzlichen Schutz.\n\nTesten gehört ebenfalls zu Safer Sex. Viele STI verursachen keine Beschwerden, deshalb ist ein Test nach einer neuen Partnerschaft oder wenn ein Kondom versagt hat, eine fürsorgliche Entscheidung für dich und deine Partnerinnen und Partner. Beratungsstellen sind vertraulich und meist kostenlos.",
+      "deep": "Es hilft, vor dem Sex über Schutz zu sprechen, nicht in der Hitze des Augenblicks. Du kannst ganz schlicht und fürsorglich sagen: „Ich möchte, dass wir Kondome benutzen“ oder „Sollen wir uns beide testen lassen?“ Wer dich respektiert, nimmt das ernst. Betrunken oder unter Drogen zu sein kann es schwerer machen, dich zu schützen, und niemand sollte dich dazu drängen, auf Schutz zu verzichten.",
+      "when_to_see_doctor": "- Geh in eine Beratungsstelle für sexuelle Gesundheit oder zu deiner Ärztin oder deinem Arzt, wenn du ungeschützten Sex hattest, ein Kondom versagt hat oder eine Partnerin oder ein Partner dir sagt, dass sie oder er eine STI hat.\n- Lass dich untersuchen, wenn du ungewöhnlichen Ausfluss, Wunden, Knoten, Juckreiz, Brennen beim Wasserlassen oder Schmerzen bemerkst, auch wenn viele Infektionen keine dieser Beschwerden verursachen.\n- Wenn du Verhütung oder Kondome möchtest, können eine Beratungsstelle oder deine Ärztin oder dein Arzt die Möglichkeiten mit dir besprechen.",
+      "red_flags": null
+    },
     "safety-plan": {
       "title": "Erstellung eines Sicherheitsplans",
       "aliases": [
@@ -999,6 +1345,21 @@
       "deep": null,
       "when_to_see_doctor": "- Wende dich an ein Anti-Gewalt-Zentrum oder eine Hotline (in Italien: **1522**), um einen Plan zu erstellen, der zu deiner Situation passt – dort wird täglich vertraulich beraten und dir bei praktischen, rechtlichen und emotionalen Schritten geholfen.\n- Wenn du Aufzeichnungen darüber führst, was gerade passiert, bewahre diese an einem privaten und sicheren Ort auf.",
       "red_flags": "- Wenn Sie sich in **unmittelbarer Gefahr** befinden, wenden Sie sich sofort an den Notdienst: **112** in der EU (einschließlich Italien), **999** im Vereinigten Königreich, **911** in den USA und Kanada.\n- In Italien bietet die Nummer **1522** – kostenlos, rund um die Uhr, anonym, mehrsprachig – Hilfe per Telefon oder Chat, auch bei dringenden Sicherheitsfragen."
+    },
+    "sex-after-birth": {
+      "title": "Sex nach der Geburt",
+      "aliases": [
+        "Sex nach dem Baby",
+        "Intimität nach der Geburt",
+        "Sex nach der Geburt",
+        "schmerzhafter Sex nach der Geburt",
+        "wenig Lust nach dem Baby"
+      ],
+      "glance": "Es gibt keinen festen Zeitpunkt, um wieder anzufangen. Fang an, wenn du dich bereit fühlst, und geh es sanft an. Wundsein, Trockenheit und wenig Lust sind häufig und lassen meist nach.",
+      "overview": "Es gibt keine Regeln, wann man nach einem Baby wieder Sex haben sollte. Manche fühlen sich innerhalb weniger Wochen bereit, andere brauchen Monate, und beides ist normal. Du kannst wund oder sehr müde sein und eine Weile keine Lust haben. Es gibt keinen Grund zur Eile. Nähe und Zärtlichkeit auf andere Weise können in der Zwischenzeit genauso bedeutsam sein.\n\nHormonelle Veränderungen nach der Geburt, besonders während des Stillens, können die Scheide trockener machen als sonst. Ein wasserbasiertes Gleitmittel kann es angenehmer machen. Wenn das Eindringen schmerzt, ist es in Ordnung aufzuhören und es deiner Partnerin oder deinem Partner zu sagen. Du kannst andere Formen der Intimität erkunden, bis es sich besser anfühlt, und langsam vorzugehen, vielleicht erst mit den eigenen Fingern, kann dir helfen herauszufinden, was angenehm ist.\n\nAuch dein Verlangen kann sich verändern. Müdigkeit, ein sich verändernder Körper, Sorgen wegen einer weiteren Schwangerschaft oder die Angst, dir wehzutun, können alle eine Rolle spielen. Offen mit deiner Partnerin oder deinem Partner darüber zu sprechen, wie es euch beiden geht, hilft oft mehr als Schweigen.",
+      "deep": "**Schmerzen.** Ein gewisses Wundsein ist häufig, besonders wenn du einen Dammriss, Nähte oder eine Kaiserschnittnarbe hattest. Schmerzen, die nicht nachlassen, oder Schmerzen zwischen Scheide und After sollten bei einer Fachperson angesprochen werden. Beckenbodenübungen und bei Bedarf eine Physiotherapeutin oder ein Physiotherapeut, der auf Beckengesundheit spezialisiert ist, können helfen.\n\n**Verhütung.** Du kannst etwa ab drei Wochen nach der Geburt wieder schwanger werden, auch wenn du stillst und deine Periode noch nicht zurückgekehrt ist. Wenn du noch keine weitere Schwangerschaft möchtest, ist bei jedem Sex Verhütung nötig. Deine Fachperson kann die Möglichkeiten mit dir besprechen.\n\n**Einverständnis.** Ob du bereit bist, entscheidest du, und eine liebevolle Partnerin oder ein liebevoller Partner wird ein „Noch nicht“ respektieren.",
+      "when_to_see_doctor": "- Sag deiner Hausarztpraxis, deiner Hebamme oder deiner Gesundheitsberaterin Bescheid, wenn Sex weiter schmerzt, wenn der Schmerz mit der Zeit nicht besser wird oder wenn du Schmerzen zwischen Scheide und After hast.\n- Sprich Trockenheit, Blutungen nach dem Sex, Urinverlust oder Sorgen über das Körpergefühl an. Das ist häufig, und Fachpersonen haben das schon sehr oft gehört.\n- Der Nachsorge-Check nach etwa sechs bis acht Wochen ist ein guter Moment, all das anzusprechen.\n- Wenn niedergedrückte Stimmung oder Angst deine Beziehung oder dein Leben beeinträchtigen, sag das. Unterstützung ist verfügbar.",
+      "red_flags": null
     },
     "sex-during-your-period": {
       "title": "Sex während der Periode",
@@ -1035,6 +1396,22 @@
       "when_to_see_doctor": "- Sprechen Sie mit Ihrer **Hebamme oder Ihrem Arzt**, wenn Sie unsicher sind, ob Sex für Sie unbedenklich ist, oder wenn Sorgen rund um Sex oder Ihre Beziehung Sie belasten.\n- Wenn Sie in der Schwangerschaft **irgendwelche Blutungen** haben, lassen Sie das abklären, bevor Sie wieder Sex haben – wenden Sie sich an Ihre Hebamme, Ihren Arzt oder Ihre Entbindungsstation.\n- Gehen Sie zu einer **Sexualberatungsstelle**, wenn Sie oder Ihr Partner bzw. Ihre Partnerin eine STI haben könnten.",
       "red_flags": "- Wenden Sie sich sofort an Ihre **Entbindungsstation**, wenn Sie glauben, dass Ihre **Fruchtblase geplatzt ist**, und haben Sie keinen Sex, bis Sie untersucht worden sind.\n- Rufen Sie **{{emergency}} an oder gehen Sie in die Notaufnahme**, wenn Sie **starke Blutungen** haben, besonders zusammen mit **starken Bauchschmerzen** oder einem Ohnmachtsgefühl."
     },
+    "sexual-desire": {
+      "title": "Sexuelle Lust (Libido)",
+      "aliases": [
+        "Libido",
+        "Sexualtrieb",
+        "wenig Lust",
+        "Lustverlust",
+        "geringe Lust",
+        "unterschiedliches Verlangen"
+      ],
+      "glance": "Die sexuelle Lust (Libido) steigt und fällt im Leben ganz natürlich. Veränderungen sind häufig, und wenn sie dich stören, gibt es Hilfe.",
+      "overview": "Sexuelle Lust, auch Libido oder Sexualtrieb genannt, ist das Interesse, das du an Sex und sexuellen Gedanken empfindest. Sie wird vom Gehirn gesteuert und ist bei jedem Menschen anders. Es gibt keine „normale“ Menge. Sie kann sich auch von Woche zu Woche und über die Jahre verändern, und eine ruhigere Phase ist sehr häufig.\n\nVieles kann das Verlangen steigern oder senken. Stress, Müdigkeit, gedrückte Stimmung, Angst und Sorgen in der Beziehung sind häufige Gründe. Auch hormonelle Veränderungen spielen eine Rolle, zum Beispiel in der Schwangerschaft, bei der Versorgung eines Neugeborenen oder in den Wechseljahren, wenn sinkende Hormonspiegel die Lust senken und Trockenheit verursachen können. Manche Medikamente, darunter bestimmte Antidepressiva und einige Blutdruckmittel, sowie manche hormonelle Verhütung können sie beeinflussen. Auch starker Alkoholkonsum und langfristige Erkrankungen können das tun. Hormone verändern sich außerdem im Menstruationszyklus, deshalb bemerken manche, dass ihr Verlangen mit dem Zyklus steigt und fällt, während andere gar nichts davon merken.\n\nEs ist außerdem sehr häufig, dass zwei Partnerinnen oder Partner zu unterschiedlichen Zeiten oder unterschiedlich oft Sex wollen. Das ist kein Zeichen dafür, dass mit einem von euch etwas nicht stimmt. Offen und ohne Schuldzuweisung darüber zu sprechen, was jede und jeder will und was sich gut anfühlt, hilft meist mehr, als so zu tun, als sei alles in Ordnung, oder das Thema zu meiden. Nähe muss nicht Sex bedeuten, und du musst nie einem Sex zustimmen, den du nicht willst.",
+      "deep": null,
+      "when_to_see_doctor": "- Geh zu deiner Hausarztpraxis, wenn dich eine Veränderung der Lust stört oder wenn sie mit Schmerzen, Trockenheit oder gedrückter Stimmung einhergeht.\n- Sprich es an, wenn du glaubst, dass ein Medikament oder deine Verhütung eine Rolle spielt. Setz ein Medikament nicht eigenmächtig ab; deine Ärztin oder dein Arzt kann die Möglichkeiten mit dir besprechen.\n- Hol dir Rat, wenn das Verlangen eine ganze Weile nach einer Geburt nicht auf dein gewohntes Niveau zurückgekehrt ist.\n- Eine Ärztin oder ein Arzt kann mögliche Ursachen ansehen und eventuell ein Gespräch mit einer Fachperson vorschlagen, die auf sexuelle Schwierigkeiten spezialisiert ist (manchmal Sexualtherapie genannt). Die Wartezeiten bei spezialisierten Diensten können lang sein, deshalb lohnt es sich, früh zu fragen.",
+      "red_flags": null
+    },
     "sexual-violence": {
       "title": "Sexuelle Gewalt & Einwilligung",
       "aliases": [
@@ -1050,6 +1427,22 @@
       "deep": null,
       "when_to_see_doctor": "- Du kannst dich an einen **Gesundheitsdienst, ein Krankenhaus oder eine spezialisierte Anlaufstelle für Opfer sexueller Gewalt** wenden, wo man sich um dich kümmert, eventuelle Verletzungen behandelt und dir – wenn du dies wünschst – bei der Anzeigeerstattung und der Sicherung von Beweismitteln hilft.\n- Einige Gesundheitsmaßnahmen sind **zeitkritisch** – zum Beispiel die Notfallverhütung oder die Vorbeugung von Infektionen –, daher kann es hilfreich sein, **schnell** Hilfe in Anspruch zu nehmen. Es gibt jedoch keine Frist für die Inanspruchnahme von Unterstützung, und es ist immer deine Entscheidung, ob du den Vorfall meldest.",
       "red_flags": "- Wenn Sie sich in **unmittelbarer Gefahr** befinden, rufen Sie sofort den Notdienst an: **112** in der EU (einschließlich Italien), **999** im Vereinigten Königreich, **911** in den USA und Kanada.\n- Nach einem kürzlich erfolgten Übergriff kann ein **Krankenhaus oder eine spezialisierte Einrichtung dringend helfen**. In Italien kann die Nummer **1522** (kostenlos, rund um die Uhr, anonym, mehrsprachig – per Telefon oder Chat) Ihnen den Weg zur richtigen Hilfe weisen."
+    },
+    "sexually-transmitted-infections": {
+      "title": "Sexuell übertragbare Infektionen (STI)",
+      "aliases": [
+        "STI",
+        "Geschlechtskrankheiten",
+        "Chlamydien",
+        "Gonorrhoe",
+        "Herpes",
+        "Syphilis"
+      ],
+      "glance": "STI sind häufige Infektionen, die durch Sex übertragen werden. Viele verursachen keine Beschwerden, deshalb ist ein Test der einzige sichere Weg, es zu wissen, und die meisten sind behandelbar.",
+      "overview": "Sexuell übertragbare Infektionen (STI) sind Infektionen, die durch sexuellen Kontakt von Mensch zu Mensch weitergegeben werden, einschließlich vaginalem, analem und oralem Sex und manchmal engem Haut-zu-Haut-Kontakt. Häufige sind Chlamydien, Gonorrhoe, Trichomoniasis, Genitalherpes, Feigwarzen, Syphilis, HPV und HIV. Eine Infektion sagt nichts über deinen Wert oder deinen Charakter aus. Sie sind sehr verbreitet, und jede Person, die Sex hat, kann sich anstecken.\n\nDas Wichtigste vorab: Viele STI verursachen überhaupt keine Beschwerden oder nur leichte, die leicht mit etwas anderem verwechselt werden, etwa mit Scheidenpilz oder einer Blasenentzündung. Du kannst eine STI haben und sie weitergeben, ohne es zu merken. Die einzige Möglichkeit, sicher zu sein, ist deshalb ein Test. Wenn Beschwerden auftreten, können sie ungewöhnlichen Ausfluss, Wunden oder Knoten, Juckreiz, Schmerzen beim Wasserlassen oder beim Sex oder Unterbauchschmerzen umfassen.\n\nViele STI lassen sich heilen, oft mit Antibiotika, und andere lassen sich mit Medikamenten gut in den Griff bekommen. Unbehandelt können manche, etwa Chlamydien und Gonorrhoe, zu langfristigen Problemen führen, einschließlich Schwierigkeiten, schwanger zu werden. Früher ist deshalb besser.",
+      "deep": "Ein Test ist meist unkompliziert: eine Urinprobe, ein Abstrich oder ein Bluttest, manchmal auch ein Heimtest, der an ein Labor geschickt wird. Wenn du keine Beschwerden hast, ist ein Test meist einige Wochen nach dem jeweiligen Sex am zuverlässigsten, deshalb berät die Beratungsstelle dich zum richtigen Zeitpunkt. Die übliche Anlaufstelle ist eine Beratungsstelle für sexuelle Gesundheit. Oft brauchst du keine Überweisung von deiner Hausarztpraxis, und du kannst nach einer Ärztin oder einem Arzt eines bestimmten Geschlechts fragen. Besuche sind vertraulich, und die Beratungsstelle informiert deine Hausarztpraxis nicht ohne deine Erlaubnis. Test und Behandlung sind dort, wo öffentliche Beratungsstellen für sexuelle Gesundheit bestehen, meist kostenlos, und auch Kondome gibt es dort oft gratis. Die Beratungsstellen können außerdem helfen, frühere Partnerinnen und Partner zu informieren, ohne dich zu nennen.\n\nKondome und bei Oralsex Lecktücher senken das Risiko der meisten STI. Gegen HPV und Hepatitis B gibt es Impfungen. Verhütungsmittel wie die Pille schützen nicht vor STI.",
+      "when_to_see_doctor": "- Lass dich testen nach einer neuen Partnerschaft, nach Sex ohne Kondom, wenn ein Kondom versagt hat oder wenn dir eine Partnerin oder ein Partner sagt, dass sie oder er eine STI hat.\n- Geh in eine Beratungsstelle für sexuelle Gesundheit oder zu deiner Ärztin oder deinem Arzt, wenn du ungewöhnlichen Ausfluss, Wunden, Knoten, Juckreiz, Brennen beim Wasserlassen, Schmerzen beim Sex oder Blutungen nach dem Sex bemerkst.\n- Warte nicht auf Beschwerden. Regelmäßige Checks sind ein normaler, vernünftiger Teil der Selbstfürsorge.",
+      "red_flags": "- Starke Schmerzen im Becken oder im unteren Bauch, besonders mit Fieber oder wenn du dich sehr unwohl fühlst, brauchen dringend ärztliche Hilfe.\n- Wenn du schwanger sein könntest und einseitige Schmerzen oder Blutungen hast, such sofort dringend Hilfe.\n- Im Notfall ruf {{emergency}} an."
     },
     "signs-of-labour": {
       "title": "Anzeichen einer Geburt",
@@ -1082,6 +1475,22 @@
       "deep": null,
       "when_to_see_doctor": "- Wenn ein Test positiv ausfällt, wenden Sie sich an eine **Hebamme oder einen Hausarzt**, um frühzeitig mit der Schwangerschaftsvorsorge zu beginnen.\n- Wenn Ihre Periode ausbleibt und die Tests negativ sind, die Symptome aber anhalten, lohnt es sich, einen\n  Hausarzt aufzusuchen, um abzuklären, was sonst noch dahinterstecken könnte.",
       "red_flags": null
+    },
+    "sleep-with-a-newborn": {
+      "title": "Schlafen mit einem Neugeborenen",
+      "aliases": [
+        "Schlaf mit Baby",
+        "Müdigkeit nach der Geburt",
+        "unterbrochener Schlaf",
+        "nächtliche Stillmahlzeiten",
+        "sicherer Schlaf",
+        "plötzlicher Kindstod"
+      ],
+      "glance": "Unterbrochene Nächte gehören zum Leben mit einem Neugeborenen dazu, und sie werden besser. Ruh dich aus, wenn du kannst, teile dir die Aufgaben und bitte um Hilfe, wenn es dir schwerfällt.",
+      "overview": "Neugeborene schlafen rund um die Uhr in kurzen Abschnitten, deshalb wird auch dein Schlaf zerstückelt. Erschöpfung ist sehr verbreitet, und sie ist kein Zeichen dafür, dass du etwas falsch machst. Außerdem ist sie vorübergehend: Babys schlafen in längeren Abschnitten, je älter sie werden.\n\nEin paar Dinge können die Wochen leichter machen. Ruh dich aus, wenn dein Baby schläft, und stell dir einen Wecker, wenn du Sorge hast, zu lange zu schlafen. Wenn du eine Partnerin, einen Partner oder eine andere Hilfe hast, teilt euch die Nachtschichten: Die andere Person kann Windeln wechseln, das Baby beruhigen oder, sobald das Stillen gut klappt, eine Flasche mit abgepumpter Milch geben, damit du einen längeren Schlafblock bekommst. Freunde und Familie können das Baby halten, während du dich hinlegst. Ein kurzer Spaziergang draußen, auch nur zum Laden, kann die Müdigkeit mehr vertreiben, als du vielleicht erwartest.\n\nSchlafprobleme können auch ein Signal sein. Wenn du nicht schlafen kannst, selbst wenn dein Baby schläft, oder dich niedergeschlagen oder hoffnungslos fühlst oder das Interesse an Dingen verloren hast, die dir sonst Freude machen, kann das ein Zeichen einer postnatalen Depression sein. Sie ist häufig und behandelbar.",
+      "deep": "**Eine kurze Erinnerung zum sicheren Schlafen für dein Baby.** Müdigkeit macht die Gewohnheiten für sicheres Schlafen wichtiger, nicht weniger wichtig. Gesundheitsdienste raten:\n\n- Leg dein Baby zum Schlafen auf den Rücken, mit den Füßen zum Fußende des Babybetts oder Stubenwagens.\n- Verwende eine feste, flache Matratze, ohne Kissen, Decken, Bettschutz, lose Decken, Kuscheltiere, Nestchen oder Schlafkokons.\n- Stell das Babybett oder den Stubenwagen bei jedem Schlaf in dein Zimmer, mindestens in den ersten sechs Monaten.\n- Schlaf niemals mit deinem Baby auf einem Sofa oder Sessel ein.\n- Halte den Raum angenehm kühl und verwende leichte Bettwäsche oder einen Babyschlafsack.\n- Halte Rauch von deinem Baby fern.\n- Ein gemeinsames Bett ist riskanter, wenn dein Baby zu früh oder klein geboren wurde oder wenn du oder deine Partnerin oder dein Partner raucht, Alkohol getrunken hat oder Drogen oder Medikamente genommen hat, die müde machen.\n\nWenn du glaubst, nachts beim Stillen einnicken zu können, plane vorher einen sicheren Platz für dein Baby und sprich mit deiner Hebamme oder Gesundheitsberaterin darüber.",
+      "when_to_see_doctor": "- Sprich mit deiner Hausarztpraxis oder deiner Gesundheitsberaterin, wenn du ständig müde bist, Schwierigkeiten hast, mit dem Alltag klarzukommen, oder selbst dann nicht schlafen kannst, wenn du die Gelegenheit dazu hast.\n- Sag Bescheid, wenn du dich niedergeschlagen oder hoffnungslos fühlst oder das Interesse an Dingen verloren hast.\n- Es gibt Elternberatungs-Hotlines für schreiende oder unruhige Babys. Deine Gesundheitsberaterin kann dir zeigen, welche Angebote es in deiner Nähe gibt.",
+      "red_flags": "- Wenn du Gedanken hast, dir oder deinem Baby etwas anzutun, hol dir sofort Hilfe: Ruf {{emergency}} an oder geh in die Notaufnahme.\n- Wenn dein Baby aufhört zu atmen, sich nicht wecken lässt oder Atemprobleme hat, ruf sofort {{emergency}} an."
     },
     "smoking-in-pregnancy": {
       "title": "Rauchen in der Schwangerschaft",
@@ -1190,6 +1599,22 @@
       "when_to_see_doctor": "- Ermutigen Sie sie (ohne Druck auszuüben), sich an eine Hotline oder eine Anlaufstelle gegen Gewalt zu wenden, die Ihnen beiden weiterhelfen kann, wie es nun weitergehen soll. Sie können anbieten, ihr beim Telefonieren zu helfen oder die Nummer zu suchen.\n- Bei Verletzungen können ein Hausarzt oder ein Krankenhaus helfen – und die Betroffenen an Hilfsdienste weitervermitteln.",
       "red_flags": "- Wenn sich die betroffene Person in **unmittelbarer Gefahr** befindet, rufen Sie den Notruf an: **112** in der EU (einschließlich Italien), **999** im Vereinigten Königreich, **911** in den USA und Kanada.\n- In Italien bietet die Nummer **1522** (kostenlos, rund um die Uhr, anonym, mehrsprachig – per Telefon oder Chat) ebenfalls Beratung dazu, wie man jemandem helfen kann."
     },
+    "talking-about-sex-and-needs": {
+      "title": "Über Sex, Bedürfnisse und Grenzen sprechen",
+      "aliases": [
+        "Kommunikation",
+        "Grenzen",
+        "Nein sagen",
+        "Einvernehmlichkeit",
+        "sagen, was du willst",
+        "sexuelle Kommunikation"
+      ],
+      "glance": "Du kannst sagen, was du willst und was nicht. Einvernehmlichkeit ist ein freies Ja, das sich jederzeit ändern kann, und du schuldest niemandem Sex.",
+      "overview": "Gute Intimität beruht auf ehrlichen Gesprächen. Dazu gehört, zu sagen, was du genießt, was du ausprobieren möchtest, wobei du unsicher bist und was ein klares Nein ist. Kommunikation hilft beiden, sich wohlzufühlen, und sie ist eine der verlässlichsten Möglichkeiten, Sex angenehmer und sicherer zu machen. Es ist normal, sich dabei unbeholfen zu fühlen; mit der Übung wird es leichter.\n\nEinvernehmlichkeit bedeutet, frei und ohne Druck dem zuzustimmen, was geschieht. Schlafen, betrunken oder unter Drogen zu sein ist keine Einwilligung, ebenso wenig Schweigen oder ein früheres Ja. Eine Beziehung oder eine Ehe bedeutet nicht, dass Einvernehmlichkeit gegeben ist. Einvernehmlichkeit gilt außerdem fortlaufend: Sie kann jederzeit zurückgenommen werden, auch mitten im Geschehen, und ein Ja zu einer Sache ist kein Ja zu allem. Ein klares „Nein“ oder ein zögerliches „Ich bin mir nicht sicher“ ist eine vollständige Antwort.\n\nDeine Grenzen gehören dir. Du brauchst keinen Grund und musst nichts erklären. Eine Partnerin oder ein Partner, die oder der dich respektiert, hört zu und hält an. Wenn jemand nach einem Nein schmollt, Schuldgefühle erzeugt, droht oder weiter drängt, ist das Druck und keine Einvernehmlichkeit.",
+      "deep": "So kannst du das Gespräch beginnen:\n\n- **Wähle einen ruhigen Moment** abseits des Schlafzimmers, wenn niemand gehetzt oder aufgebracht ist.\n- **Verwende Ich-Sätze:** „Ich mag es, wenn …“, „Ich bin noch nicht bereit für …“, „Ich würde mich sicherer fühlen, wenn wir ein Kondom benutzen.“\n- **Frag während des Sex nach** mit einfachen Fragen wie „Ist das okay?“ und achte auch auf die Körpersprache.\n- **Sag Stopp, wann immer du möchtest.** Worte reichen; du musst sie nie begründen.\n- **Hör dir die Antworten deiner Partnerin oder deines Partners an**, ohne dich zu verteidigen. Ihre oder seine Grenzen verdienen den gleichen Respekt wie deine.\n\nDeine Bedürfnisse und die deiner Partnerin oder deines Partners können sich unterscheiden, und das ist in Ordnung. Ziel ist nicht, sich in allem einig zu sein, sondern Dinge zu finden, bei denen ihr euch beide gut fühlt.",
+      "when_to_see_doctor": "- Wenn Sex schmerzt oder du dir Sorgen um Lust, Erregung oder Orgasmus machst, können eine Ärztin oder ein Arzt oder eine Beratungsstelle für sexuelle Gesundheit helfen, ohne dich zu verurteilen.\n- Wenn etwas ohne dein Einverständnis passiert ist, trifft dich keine Schuld. Du kannst mit deiner Ärztin oder deinem Arzt, einer Beratungsstelle für sexuelle Gesundheit oder einem örtlichen Unterstützungsangebot sprechen, wenn du dich bereit fühlst, und es gibt keine Frist.\n- Wenn du dich jetzt unsicher fühlst, ruf {{emergency}} an.",
+      "red_flags": null
+    },
     "the-coil": {
       "title": "Die Spirale (Kupfer- und Hormonspirale)",
       "aliases": [
@@ -1222,6 +1647,38 @@
       "deep": "Was in diesen Tagen wirklich hilft:\n\n- **Nehmen Sie ihr Last ab.** Übernehmen Sie Hausarbeit, Kochen oder die gedankliche To-do-Liste, ohne darum gebeten zu werden.\n- **Trost statt Korrektur.** Bieten Sie Wärme, Ruhe, eine Wärmflasche, ihr Lieblingsessen an – und lassen Sie sie fühlen, was sie fühlt.\n- **Zuerst zuhören.** Wenn sie aufgewühlt ist, ist „Das klingt wirklich schwer“ immer besser als „Beruhig dich“.\n- **Führen Sie keine Strichliste.** Ein schwierigerer Tag ist keine Schuld, die sie Ihnen später begleichen muss.\n- **Fragen Sie, was sie braucht** – manche wünschen sich Nähe, andere Freiraum. Beides ist in Ordnung; respektieren Sie ihre Antwort.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "thrush": {
+      "title": "Scheidenpilz (vaginale Pilzinfektion)",
+      "aliases": [
+        "Scheidenpilz",
+        "Pilzinfektion",
+        "Soor",
+        "Hefepilz",
+        "Candida",
+        "juckender Ausfluss"
+      ],
+      "glance": "Scheidenpilz ist eine häufige Hefepilzinfektion, die Juckreiz und einen dicken weißen Ausfluss verursacht. Sie ist keine Geschlechtskrankheit und meist leicht zu behandeln.",
+      "overview": "Scheidenpilz wird durch einen Hefepilz namens Candida verursacht, der normalerweise ohne Probleme auf deinem Körper lebt. Manchmal vermehrt er sich stärker als üblich, besonders an warmen, feuchten Stellen, und dann bemerkst du Beschwerden. Das ist sehr verbreitet und nichts, wofür du dich schämen musst.\n\nIn der Scheide und an der Vulva bringt Scheidenpilz typischerweise Juckreiz und Reizung sowie einen dicken, weißen Ausfluss, der oft mit Hüttenkäse verglichen wird und meist nicht riecht. Sex oder Wasserlassen können brennen oder wund wirken. Manche haben gar keine Beschwerden.\n\nBegünstigende Faktoren sind unter anderem Antibiotika, Schwangerschaft, schlecht eingestellter Diabetes, ein geschwächtes Immunsystem und gereizte Haut. Scheidenpilz gilt nicht als sexuell übertragbare Infektion, auch wenn Sex ihn manchmal auslösen oder weitergeben kann.",
+      "deep": "Scheidenpilz kann sich ähnlich anfühlen wie andere Beschwerden, deshalb liegt man leicht falsch. Eine bakterielle Vaginose (BV) verursacht meist einen dünnen, grauen Ausfluss mit fischigem Geruch und oft wenig Juckreiz, während Scheidenpilz eher juckt und einen dicken, geruchlosen Ausfluss hat. Auch manche sexuell übertragbaren Infektionen können Ausfluss und Beschwerden verursachen. Da sich die Symptome überschneiden, kann eine Ärztin oder ein Arzt einen Abstrich machen, um zu klären, was los ist.\n\nVon einem wiederkehrenden Scheidenpilz spricht man, wenn er mehr als viermal im Jahr auftritt. Dann lohnt sich ein Arztbesuch, bei dem nach Auslösern wie deiner Periode oder Sex gesucht und eine längere Behandlung besprochen werden kann.",
+      "when_to_see_doctor": "Geh zu deiner Hausarztpraxis, wenn:\n\n- es das erste Mal ist, dass du diese Beschwerden hast\n- du unter 16 oder über 60 bist\n- du schwanger bist oder stillst\n- du Diabetes oder ein geschwächtes Immunsystem hast\n- die Behandlung nicht geholfen hat oder der Scheidenpilz immer wiederkommt\n- du dir nicht sicher bist, ob es Scheidenpilz ist, etwa weil der Ausfluss stark riecht\n\nWenn bei dir früher schon einmal Scheidenpilz diagnostiziert wurde und du die Beschwerden wiedererkennst, kann dich eine Apothekerin oder ein Apotheker bei den Möglichkeiten beraten. Wenn du den Eindruck hast, oft behandelt werden zu müssen, sprich lieber mit einer Apothekerin, einem Apotheker oder einer Ärztin bzw. einem Arzt, statt es immer wieder selbst zu versuchen. Eine Beratungsstelle für sexuelle Gesundheit ist ebenfalls eine gute Anlaufstelle.",
+      "red_flags": null
+    },
+    "thyroid-and-periods": {
+      "title": "Schilddrüse und Periode",
+      "aliases": [
+        "Schilddrüse",
+        "Schilddrüsenunterfunktion",
+        "Schilddrüsenüberfunktion",
+        "Hypothyreose",
+        "Hyperthyreose",
+        "Schilddrüse und Fruchtbarkeit"
+      ],
+      "glance": "Die Schilddrüse, eine kleine Drüse am Hals, beeinflusst mit, wie dein Zyklus verläuft. Zu wenig oder zu viel Schilddrüsenhormon kann deine Perioden und deine Fruchtbarkeit verändern.",
+      "overview": "Deine Schilddrüse ist eine kleine, schmetterlingsförmige Drüse vorne am Hals. Sie bildet Hormone, die bestimmen, wie schnell dein Körper Energie verbraucht, und sie helfen auch, den Menstruationszyklus zu steuern. Wenn die Schilddrüse zu langsam (Unterfunktion) oder zu schnell (Überfunktion) arbeitet, können sich deine Perioden verändern.\n\nBei einer Unterfunktion sind die Perioden eher stark oder unregelmäßig. Bei einer Überfunktion können sie leichter oder seltener werden. In beiden Fällen können die Perioden manchmal eine Zeit lang ganz ausbleiben. Schilddrüsenprobleme können außerdem den Eisprung stören, was es schwerer machen kann, schwanger zu werden.\n\nDiese Erkrankungen sind verbreitet, lassen sich mit einem einfachen Bluttest feststellen und gut behandeln. Veränderungen deines Zyklus können eines der ersten Anzeichen sein, deshalb ist es hilfreich, sie im Blick zu behalten.",
+      "deep": "Anzeichen einer Unterfunktion entwickeln sich meist langsam: starke Müdigkeit, Frieren, Gewichtszunahme, Verstopfung, gedrückte Stimmung, trockene Haut und Haare, Haarausdünnung, Konzentrationsprobleme und eine heisere Stimme.\n\nAnzeichen einer Überfunktion sind unter anderem Nervosität, Angst oder Reizbarkeit, Schlafprobleme, Hitzegefühl, Schwitzen, zittrige Hände, ein schneller oder unregelmäßiger Herzschlag und Gewichtsverlust, ohne dass du abnehmen wolltest.\n\nViele dieser Beschwerden können auch andere Ursachen haben, deshalb lassen sie sich allein nicht eindeutig deuten. Eine Ärztin oder ein Arzt kann nach deinen Beschwerden fragen und die Schilddrüse mit einem Bluttest prüfen. Wird eine Schilddrüsenerkrankung festgestellt, können die Behandlungsmöglichkeiten mit dir besprochen werden. Wenn du schwanger bist oder eine Schwangerschaft planst, solltest du das besonders erwähnen, denn die Schilddrüsenwerte sind für die Schwangerschaft wichtig und müssen eventuell genauer kontrolliert werden.\n\nManche Schilddrüsenerkrankungen sind Autoimmunerkrankungen, das heißt, die Abwehrkräfte des Körpers richten sich irrtümlich gegen die Drüse. Bei manchen Menschen können auch die Eierstöcke ähnlich betroffen sein, deshalb betrachten Ärztinnen und Ärzte immer das gesamte Bild.",
+      "when_to_see_doctor": "Es lohnt sich, deine Hausarztpraxis aufzusuchen, wenn:\n\n- deine Perioden spürbar stärker oder schwächer, unregelmäßig geworden sind oder ausbleiben und du den Grund nicht kennst\n- es dir schwerfällt, schwanger zu werden\n- du mehrere Schilddrüsen-Beschwerden zusammen hast, etwa ungewöhnliche Müdigkeit, Frieren oder Hitzegefühl, Gewichtsveränderungen, gedrückte Stimmung oder Angst oder ein rasendes Herz\n- du eine Schwellung vorne am Hals bemerkst\n- du eine bekannte Schilddrüsenerkrankung hast und schwanger bist oder es werden möchtest",
+      "red_flags": "- Hol dir **dringend** ärztliche Hilfe: Ruf **{{emergency}}** an oder geh in die Notaufnahme, wenn du einen **sehr schnellen oder unregelmäßigen Herzschlag mit Brustschmerzen oder Atembeschwerden** hast oder dich bei einer Schilddrüsenerkrankung **extrem schlecht, verwirrt oder benommen** fühlst."
     },
     "twin-pregnancy": {
       "title": "Zwillings- und Mehrlingsschwangerschaft",
@@ -1282,6 +1739,38 @@
       "deep": null,
       "when_to_see_doctor": "Suchen Sie einen Hausarzt oder eine Sexualklinik auf, wenn Sie Folgendes bemerken:\n\n- eine Veränderung Ihres Ausflusses – hinsichtlich Farbe, Geruch oder Konsistenz – oder eine deutlich stärkere Menge als gewöhnlich\n- Juckreiz, Schmerzen oder Reizungen im Bereich der Scheide oder der Vulva\n- Blutungen zwischen den Perioden oder nach dem Geschlechtsverkehr\n- Schmerzen beim Wasserlassen oder Schmerzen im unteren Bereich zwischen Bauch und Oberschenkeln (Beckenschmerzen)\n\nDies sind häufige Beschwerden, die oft leicht zu behandeln sind – eine Veränderung des Ausflusses kann einfach auf eine leichte Infektion\nwie eine Scheidenpilzinfektion hindeuten. Eine Untersuchung ist der beste Weg, um Gewissheit zu erlangen, anstatt zu raten.",
       "red_flags": null
+    },
+    "vaginismus": {
+      "title": "Vaginismus",
+      "aliases": [
+        "Vaginismus",
+        "Scheidenkrampf",
+        "schmerzhafter Geschlechtsverkehr",
+        "Tampon nicht einführbar",
+        "Beckenbodenverspannung",
+        "Verkrampfung der Scheide"
+      ],
+      "glance": "Vaginismus bedeutet, dass sich die Muskeln um die Scheide beim Einführen von etwas von selbst zusammenziehen. Du bildest dir das nicht ein, und es lässt sich behandeln.",
+      "overview": "Vaginismus heißt, dass sich die Muskeln um die Scheide unwillkürlich zusammenziehen, wenn etwas eingeführt werden soll. „Unwillkürlich“ bedeutet, dass du es nicht absichtlich tust und es nicht einfach durch Willen abstellen kannst. Es ist ein automatischer Schutzreflex.\n\nEr kann Geschlechtsverkehr schmerzhaft machen oder unmöglich erscheinen lassen. Er kann auch beim Einführen eines Tampons, bei der Untersuchung am Gebärmutterhals oder anderen Untersuchungen auftreten oder schon dann, wenn du nur mit einer Penetration rechnest. Der Schmerz wird oft als brennend oder stechend beschrieben. Am häufigsten fällt er zwischen Ende der Teenagerzeit und Anfang der Dreißiger auf, er kann aber jede Person mit Vagina betreffen.\n\nOft ist die Ursache unklar. Er kann mit Angst oder Sorge vor Sex oder Schmerzen zusammenhängen, mit einer schmerzhaften oder belastenden früheren Erfahrung, einer schwierigen medizinischen Untersuchung oder Geburt, sexueller Gewalt oder Missbrauch oder einer schmerzhaften Erkrankung wie Scheidenpilz. Es ist kein Zeichen dafür, dass mit dir etwas nicht stimmt, und es heißt nicht, dass du kein Verlangen spüren oder andere Formen von Nähe nicht genießen kannst.",
+      "deep": "Die gute Nachricht ist: Vaginismus ist behandelbar. Die Behandlung konzentriert sich darauf, die Angst vor dem Eindringen zu lindern und Schritt für Schritt, in deinem eigenen Tempo, Sicherheit aufzubauen. Dinge, die eine Ärztin, ein Arzt oder eine Therapeutin bzw. ein Therapeut ansprechen kann, sind unter anderem:\n\n- Sexualtherapie, eine Form der Gesprächstherapie über Sexualität und Intimität\n- Entspannungstechniken wie langsames Atmen, Achtsamkeit und sanfte Selbstberührung\n- das Lernen und Üben der Entspannung der Beckenbodenmuskeln\n- Vaginaltrainer, eine Reihe abgestufter, glatter Objekte, mit denen du dich in deinem eigenen Tempo an das Einführen gewöhnen kannst\n- Übungen, um Nähe und Entspannung mit einer Partnerin oder einem Partner wieder aufzubauen, falls du eine Partnerin oder einen Partner hast und sie einbeziehen möchtest\n\nEine Hausärztin oder ein Hausarzt beginnt meist damit, nach deinen Beschwerden zu fragen, und kann eine andere Ursache wie eine Infektion ausschließen. Du hast die Kontrolle: Du kannst um eine Ärztin bitten, jemanden mitbringen, dem du vertraust, oder jederzeit anhalten. Viele werden an eine Fachperson überwiesen, etwa an eine Sexualtherapeutin oder einen Sexualtherapeuten.\n\nWenn der Vaginismus mit etwas Belastendem zusammenhängt, kannst du so viel oder so wenig sagen, wie du möchtest. Unterstützung ist da, wann immer du sie willst.",
+      "when_to_see_doctor": "Es lohnt sich, deine Hausarztpraxis aufzusuchen oder eine Beratungsstelle für sexuelle Gesundheit zu besuchen, wenn:\n\n- du wegen Verkrampfung oder Schmerzen keinen Tampon benutzen, keinen Sex haben oder dich nicht untersuchen lassen kannst\n- das Eindringen schmerzt oder du davor Angst hast\n- es deine Beziehung, dein Selbstvertrauen oder deine Stimmung beeinträchtigt\n\nDu musst nicht warten, bis es „schlimm genug“ ist. Fachpersonen sehen das häufig, und sie sind da, um zu helfen, nicht um zu urteilen.",
+      "red_flags": "- Suche bald ärztliche Hilfe, wenn die Schmerzen stark sind oder mit **Fieber, ungewöhnlichem Ausfluss oder Blutungen** einhergehen, denn das kann auf eine andere Ursache hindeuten, die behandelt werden muss."
+    },
+    "vulvodynia": {
+      "title": "Vulvodynie",
+      "aliases": [
+        "Vulvodynie",
+        "Vulvaschmerzen",
+        "Schmerzen an der Vulva",
+        "Vestibulodynie",
+        "brennende Vulva",
+        "chronische Vulvaschmerzen"
+      ],
+      "glance": "Vulvodynie sind anhaltende Schmerzen an der Vulva ohne klar erkennbare Ursache. Sie sind real, kommen häufiger vor, als viele denken, und es gibt Dinge, die helfen können.",
+      "overview": "Die Vulva ist der äußere Teil der weiblichen Genitalien rund um den Scheideneingang. Von Vulvodynie spricht man, wenn dort Schmerzen mindestens 3 Monate lang bestehen, meist ohne sichtbaren Befund und ohne eine klare Ursache wie eine Infektion.\n\nDie Schmerzen können sich brennend, stechend, wund, pochend oder roh anfühlen. Sie können ständig da sein oder kommen und gehen. Sie können die gesamte Vulva oder eine bestimmte Stelle betreffen und manchmal bis zur Innenseite der Oberschenkel oder in den Bereich um den After ausstrahlen. Bei manchen treten sie nur auf, wenn die Stelle berührt wird, etwa beim Tampon, beim Sex, bei enger Kleidung oder beim langen Sitzen.\n\nÄrztinnen und Ärzte wissen noch nicht genau, was sie verursacht. Mögliche Faktoren sind gereizte oder überempfindliche Nerven, frühere Infektionen, Hormonveränderungen und angespannte oder schwache Beckenbodenmuskeln. Vulvodynie kann Schlaf, Konzentration, Stimmung und Beziehungen beeinträchtigen, und ernst genommen zu werden, ist dabei sehr wichtig.",
+      "deep": "Es gibt keine einzelne Lösung, und viele Menschen kombinieren verschiedene Ansätze. Eine Ärztin oder ein Arzt wird nach deinen Beschwerden fragen und kann Infektionen oder Hauterkrankungen prüfen, die ähnliche Schmerzen verursachen könnten. Die Betreuung umfasst oft mehr als eine Fachrichtung.\n\nDinge, die eine Ärztin oder ein Arzt ansprechen kann, sind Medikamente, die Nervenschmerzen lindern oder die Stelle betäuben, Beckenbodenphysiotherapie, vaginale Trainer in Tamponform, um das Unbehagen zu verringern, sowie psychologische Behandlungen wie KVT oder Sexualtherapie, die bei der Belastung durch dauerhafte Schmerzen helfen. Eine Operation wird selten eingesetzt, nur wenn andere Möglichkeiten nicht geholfen haben.\n\nEinige Alltagsgewohnheiten können helfen, Reizungen zu vermeiden: weiche, atmungsaktive Unterwäsche wählen, parfümierte Seifen und Produkte meiden, auf Scheidenspülungen (das Auswaschen des Scheideninneren) verzichten, sehr heiße Bäder auslassen und Pausen machen, wenn du lange sitzt. Wenn du notierst, was die Schmerzen besser oder schlimmer macht, kann das deiner Ärztin oder deinem Arzt helfen.",
+      "when_to_see_doctor": "Es lohnt sich, deine Hausarztpraxis aufzusuchen, wenn:\n\n- du Schmerzen, Brennen oder Wundsein an der Vulva hast, die nicht verschwinden oder immer wiederkommen\n- sie Tampons, Sex, Radfahren oder Sitzen unangenehm machen\n- sie deinen Schlaf, deine Stimmung oder deine Beziehungen beeinträchtigen\n\nDu kannst um eine Ärztin bitten oder darum, dass dich jemand begleitet. Wenn du beim ersten Termin nicht das Gefühl hast, gehört zu werden, ist es in Ordnung, um eine zweite Meinung oder eine Überweisung an eine Fachperson zu bitten.",
+      "red_flags": "- Suche zeitnah eine Ärztin oder einen Arzt auf, wenn Schmerzen an der Vulva mit **Fieber, neuen Wunden, Bläschen, einem Knoten, ungewöhnlichen Blutungen** oder Ausfluss einhergehen oder wenn die Stelle plötzlich rot und geschwollen aussieht, denn das kann auf etwas hindeuten, das anders behandelt werden muss."
     }
   },
   "categories": {

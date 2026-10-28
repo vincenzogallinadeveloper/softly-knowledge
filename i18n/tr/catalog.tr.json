@@ -55,6 +55,21 @@
       "when_to_see_doctor": "- **Hamile olduğunuzu öğrenir öğrenmez bir ebe veya aile hekimine başvurun**, böylece bakımınız erken bir aşamada başlayabilir —\n  ideal olarak, yaklaşık 10 ila 12. haftadan önce yapılacak ilk muayeneye yetişecek şekilde.\n- Kendinizi tamamen iyi hissetseniz bile **tüm** doğum öncesi muayenelerinize gitmeye çalışın — bazı kontroller,\n  belirtisiz sorunları erken teşhis etmek amacıyla yapılmaktadır.",
       "red_flags": null
     },
+    "baby-blues": {
+      "title": "Doğum sonrası hüzün (baby blues)",
+      "aliases": [
+        "doğum sonrası hüzün",
+        "baby blues",
+        "doğumdan sonra ağlamak",
+        "doğum sonrası ağlama",
+        "doğum sonrası ruh hali dalgalanmaları"
+      ],
+      "glance": "Doğum sonrası hüzün çok yaygındır: doğumdan sonra birkaç gün ağlamaklı, endişeli ya da moralsiz hissetmek. Genellikle yaklaşık iki hafta içinde kendiliğinden geçer.",
+      "overview": "Birçok yeni anne, doğumdan sonraki ilk günlerde moralsiz, ağlamaklı, endişeli ya da sinirli hisseder. Buna çoğu zaman **doğum sonrası hüzün** denir. Çok yaygındır; bir hastalık değildir ve baş edemediğinin işareti de değildir.\n\nHüzün genellikle ilk hafta ortaya çıkar; kısmen büyük hormon değişiklikleri, çok az uyku ve yaşanan olayın büyüklüğü yüzünden. Nedenini bilmeden ağlayabilirsin, bir an bunalmış, bir an mutlu hissedebilirsin ya da bebeğin için endişelenebilirsin. Genellikle bu, yaklaşık iki hafta içinde kendiliğinden hafifler.\n\nİyi gelen şeyler çoğunlukla naziktir: mümkün olduğunca dinlenmek, pratik yardımı kabul etmek, yemek ve su içmek ve gerçekte nasıl hissettiğini birine anlatmak. Partnerinle, bir arkadaşınla ya da ebenle konuşmak çoğu zaman rahatlatır.",
+      "deep": "**Doğum sonrası depresyondan farkı.** Doğum sonrası hüzün hafiftir, ilk günlerde başlar ve yaklaşık iki hafta içinde kendiliğinden solar. Doğum sonrası depresyon daha derindir ve daha uzun sürer. Hamilelik sırasında, doğumdan kısa süre sonra ya da ilk yılın herhangi bir zamanında başlayabilir. Kendini geçmeyen bir çökkünlük, normalde keyif aldığın şeylerden zevk almama, umutsuzluk ya da suçluluk hissetme, bebek uyurken bile uyku sorunu, sürekli kaygı ya da bebeğinle bağ kurmakta zorluk gibi belirtilere yol açabilir. Hüzünden farklı olarak genellikle destek ve çoğu zaman tedavi gerektirir; yardımla iyi düzelir.\n\nHangisini yaşadığını ayırt edemiyorsan sorun değil. Bunu tek başına çözmek zorunda değilsin. Ebenin, sağlık ziyaretçin ya da aile hekimin bunu seninle konuşabilir.",
+      "when_to_see_doctor": "- Duygular iki haftadan fazla sürerse, kötüleşirse ya da ilk haftalardan sonra başlarsa aile hekiminle, ebenle ya da sağlık ziyaretçinle konuş.\n- Başa çıkmakta, kendine ya da bebeğine bakmakta ya da hiçbir şeyden keyif almakta zorlanıyorsan destek iste.\n- Partnerler de doğumdan sonra çökkün hissedebilir ve aynı şekilde yardım isteyebilir.",
+      "red_flags": "- Nadiren, doğumdan sonraki ilk günlerde ya da haftalarda **doğum sonrası psikoz** adı verilen ciddi bir hastalık aniden başlayabilir: orada olmayan şeyleri görme ya da duyma, gerçek olması pek olası olmayan inançlar, çok coşkulu ya da aşırı hareketli hissetme ya da çok kafa karışıklığı. Bu tıbbi bir acil durumdur: hemen {{emergency}} numarasını ara ya da acil servise git. Bunu önce bir partner ya da yakın bir akraba fark edebilir.\n- Kendine ya da bebeğine zarar verme düşüncelerin varsa ya da başkalarının sen olmadan daha iyi olacağını hissediyorsan, hemen yardım al: {{emergency}} numarasını ara ya da acil servise git. Bu düşünceler bir hastalığın parçası olabilir ve acil yardım mevcuttur."
+    },
     "babys-movements": {
       "title": "Bebeğinizin hareketleri",
       "aliases": [
@@ -86,6 +101,21 @@
       "when_to_see_doctor": "Sırt ağrınız aşağıdaki durumlarda derhal **aile hekiminize veya ebeye** başvurun:\n\n- **şiddetliyse** veya **ikinci ya da üçüncü trimesterde** ortaya çıkıyorsa (bazen erken\n  doğumun bir belirtisi olabilir)\n- **ateş, vajinal kanama veya idrar yaparken ağrı** ile birlikteyse\n- **yanlarınızda veya kaburgalarınızın altında** hissediliyorsa",
       "red_flags": "- **Bacaklarınızda, kalçalarınızda veya cinsel organlarınızda his kaybı** yaşarsanız ya da\n  idrar veya bağırsak kontrolünüzü kaybederseniz **{{emergency}} numarasını arayın veya acil servise gidin**. Bu durum nadir görülür, ancak acil tıbbi müdahale gerektirir."
     },
+    "bacterial-vaginosis": {
+      "title": "Bakteriyel vajinoz (BV)",
+      "aliases": [
+        "bakteriyel vajinoz",
+        "BV",
+        "balık kokusu",
+        "balık kokulu akıntı",
+        "vajinal koku"
+      ],
+      "glance": "BV, vajinadaki bakterilerin doğal dengesinde görülen yaygın bir değişikliktir ve balık kokulu akıntıya yol açabilir. Cinsel yolla bulaşan bir enfeksiyon değildir ve tedavi edilebilir.",
+      "overview": "Bakteriyel vajinoz, yani BV, vajinadaki doğal bakteri dengesi bozulduğunda ortaya çıkar. Uzmanlar bunun neden başladığını tam olarak bilmiyor. Çok yaygındır ve hijyensiz olduğun anlamına gelmez.\n\nEn önemli belirti akıntıdaki değişikliktir: akıntı daha sulu, gri-beyaz olabilir ve güçlü bir balık kokusu taşıyabilir; bu koku cinsel ilişkiden sonra daha belirgin hale gelebilir. Kaşıntı ve yanma genellikle BV'nin parçası değildir. Birçok kişinin hiç belirtisi olmaz.\n\nBV, cinsel yolla bulaşan bir enfeksiyon olarak sınıflandırılmaz ve hiç cinsel ilişkisi olmayan kişiler de bu duruma yakalanabilir. Cinsel ilişki yine de tetikleyebilir ve vajinası olan partnerler arasında geçebilir. Yeni bir partner, rahim içi araç (spiral) kullanmak ya da vajinanın içinde veya çevresinde kokulu ürünler kullanmak bu riski artırabilir.",
+      "deep": "BV, vajinanın normal savunma mekanizmaları zayıfladığı için cinsel yolla bulaşan bir enfeksiyona yakalanmayı kolaylaştırabilir. Ayrıca sık tekrarlama eğilimindedir; genellikle birkaç ay içinde geri döner. Tekrarlıyorsa bir sağlık uzmanı cinsel ilişki ya da adet dönemiyle bağlantı gibi kalıpları bulmana yardımcı olabilir ve tedavi yollarını birlikte konuşabilir.\n\nHamilelikte BV, erken doğum ya da düşük gibi komplikasyonlar için küçük bir ek risk taşır. BV olan hamileliklerin çoğu etkilenmez, ancak kontrol ettirip tedavi olmak değerlidir.",
+      "when_to_see_doctor": "BV olabileceğini düşünüyorsan aile hekimine ya da bir cinsel sağlık kliniğine başvur. Acil bir durum değildir, ama tedavi olmak değerlidir. Sağlık uzmanı genellikle birkaç soru sorar, muayene eder ve BV'yi doğrulamak ve benzer görünen enfeksiyonları elemek için bir sürüntü örneği alabilir. Tedavi genellikle antibiyotik kürü olur; uzman bunu sana açıklayacaktır.\n\nÖzellikle şu durumlarda mutlaka kontrol ettir:\n\n- hamileysen ve akıntın değiştiyse\n- belirtiler sürekli geri geliyorsa\n- alt karnında ağrın, cinsel ilişki sırasında ağrın ya da adet dışı kanamaların varsa",
+      "red_flags": null
+    },
     "basal-body-temperature": {
       "title": "Bazal vücut ısısı",
       "aliases": [
@@ -115,6 +145,22 @@
       "when_to_see_doctor": "- Hamilelik sırasında **herhangi bir** vajinal kanama olursa, hafif lekelenme bile olsa, **mutlaka doğum ünitenizle iletişime geçin** (20 haftadan az hamileyseniz ya da numaraları sizde yoksa bir erken gebelik birimiyle veya bir **nöbetçi doktorla**) — böylece nedeni kontrol edilebilir.",
       "red_flags": "- **Ağır kanama** varsa — örneğin, pedi taktıktan kısa bir süre sonra pedin tamamen ıslanması gibi — özellikle de **şiddetli karın ağrısı, omuz ucunda ağrı ya da mide bulantısı, bayılma hissi,\n  baş dönmesi veya bilinç kaybı** varsa, **{{emergency}} numarasını arayın veya acil servise gidin.** Bu durum acil tıbbi müdahale gerektirir."
     },
+    "body-image": {
+      "title": "Beden imajı",
+      "aliases": [
+        "beden imajı",
+        "beden güveni",
+        "beden dismorfisi",
+        "kendini kıyaslamak",
+        "sosyal medya ve beden",
+        "yeme kaygıları"
+      ],
+      "glance": "Beden imajı, bedenini nasıl gördüğün ve bunun hakkında ne hissettiğindir. Kuşkular yaygındır; nazik alışkanlıklar ve destek yardımcı olabilir.",
+      "overview": "Beden imajı, bedenini nasıl gördüğün, onun hakkında ne düşündüğün ve hissettiğin ve bu düşüncelerin sonucunda ne yaptığındır. Sağlıklı bir beden imajı, bedenindeki her parçayı her zaman sevmek anlamına gelmez. Her şeyin tam olarak seçeceğin gibi olmadığında bile bedenini kabul etmek ve görünüşünden çok daha fazla olduğunu bilmek demektir.\n\nNeredeyse herkes bazen bedeninin bir kısmından memnuniyetsizlik duyar. Ergenlik bunun için yaygın bir dönemdir, çünkü beden hızla ve doğal olarak değişir; bu duygular, yaş ve yaşam olaylarıyla bedenin değişmeye devam ettikçe daha sonra da geri gelebilir. Bedenler değişmek için vardır.\n\nSosyal medya ve reklamcılık bunu zorlaştırabilir. Cilalanmış, düzenlenmiş ya da özenle poz verilmiş görüntülerin sürekli akışı, sürekli kıyaslamaya davet eder ve bu görüntüler çoğu zaman gerçek bedenleri göstermez. Gördüklerini sorgulamak, seni daha kötü hissettiren hesapları sessize almak ya da takibi bırakmak ve bedenin sana ne sağladığını, sadece nasıl göründüğünü değil, fark etmek yardımcı olabilir. Gerçek bedenler, nadiren gördüğümüz kısımlar da dahil olmak üzere, büyük ölçüde farklılık gösterir; örneğin herkesin şeklinin farklı olduğu vulva gibi.",
+      "deep": "Birçok kişinin yararlı bulduğu küçük alışkanlıklar:\n\n- Kendini iyi hissettiren insanlarla vakit geçir.\n- Kendinle, bir arkadaşınla konuşur gibi konuş.\n- Vücut şeklini değiştirmeye yönelik olanlar yerine rahat giysiler ve sevdiğin etkinlikleri seç.\n- Sosyal medyadan ara ver ya da akışını düzenle.\n- Hislerini güvendiğin biriyle paylaş.",
+      "when_to_see_doctor": "- Bedenin hakkındaki kaygılar başa çıkılması zor olduğunda, seni çökkün ya da kaygılı hissettirdiğinde ya da giyinmek, yemek yemek ya da başkalarıyla vakit geçirmek gibi günlük işlerini engellediğinde aile hekimine ya da doktora danış.\n- Nasıl göründüğün yüzünden yeme ya da egzersiz alışkanlıklarının değiştiğini fark edersen yardım al: öğün atlamak, kalori saymak, belli yiyeceklerden kaçınmak ya da dinlenmeden çok egzersiz yapmak gibi. Bunlar, tedavi edilebilir bir yeme sorununun erken belirtileri olabilir ve erken destek bulmak daha kolaydır.\n- Bedeninin bir kısmını düşünmeyi bırakamıyorsan ya da aynalardan veya sosyal ortamlardan kaçınıyorsan bir doktora söyle. Bu tedavi edilebilir bir durum olabilir.",
+      "red_flags": "- Kendine zarar verme ya da hayatına son verme düşüncelerin varsa, hemen {{emergency}} numarasını ara ya da güvendiğin bir kişiye ulaş. Yalnız değilsin ve yardım mevcuttur."
+    },
     "breast-awareness": {
       "title": "Meme sağlığı bilinci",
       "aliases": [
@@ -130,6 +176,22 @@
       "when_to_see_doctor": "Aşağıdakiler gibi, sizin için normal olmayan herhangi bir değişiklik fark ederseniz bir aile hekimine başvurun:\n\n- göğsünüzde, göğüs bölgenizde veya koltuk altınızda bir yumru veya şişlik\n- ciltte çukurlaşma (portakal kabuğu gibi görünebilir) veya kızarıklık gibi bir değişiklik\n- bir veya her iki göğsünüzün boyutunda veya şeklinde bir değişiklik\n- meme ucundan akıntı (hamile değilseniz veya emzirmiyorsanız), bu akıntıda kan bulunabilir\n- meme ucunuzun görünümünde bir değişiklik, örneğin içe doğru dönmesi\n- geçmeyen göğüs veya koltuk altı ağrısı\n\nGöğüslerdeki değişikliklerin çoğu kanser değildir ve zararsız çıkar — ancak bir\ndeğişikliği derhal kontrol ettirmek her zaman önemlidir; çünkü dikkat edilmesi gereken bir durum varsa, erken teşhis yardımcı olur.",
       "red_flags": null
     },
+    "breast-pain": {
+      "title": "Meme ağrısı",
+      "aliases": [
+        "meme ağrısı",
+        "hassas meme",
+        "ağrılı memeler",
+        "meme hassasiyeti",
+        "mastalji",
+        "döngüsel meme ağrısı"
+      ],
+      "glance": "Meme ağrısı yaygındır ve genellikle adet döngünle bağlantılıdır. Tek başına kanser belirtisi olma ihtimali düşüktür.",
+      "overview": "Ağrılı, dolgun ya da hassas memeler çok yaygındır. Çoğunlukla ağrı döngüsel olur, yani adet döngünü takip eder. Adetten yaklaşık iki hafta önce başlayabilir, artar, sonra adet başlayınca azalır. Genellikle künt, ağır ya da sızlayan bir his verir, her iki memeyi etkileme eğilimindedir ve koltuk altına yayılabilir.\n\nBir düzene uymayan ağrıya döngüsel olmayan denir. Ağrı memenin kendisinden kaynaklanabilir; örneğin mastit gibi bir enfeksiyondan, ya da yakındaki bölgelerden, çünkü boyun, omuz ya da sırt kaslarındaki bir gerginlik memede hissedilebilir. Bazı ilaçlar (bunların arasında bazı doğum kontrol hapları ve antidepresanlar), hamilelik ve menopoz çevresindeki hormon değişiklikleri de buna yol açabilir.\n\nTek başına meme ağrısı kanserin bir belirtisi olma olasılığı düşüktür. Yine de normal görünümünü ve hissini bilmek, diğer değişiklikleri fark edebilmen için iyi bir zamandır.",
+      "deep": "Basit şeyler yardımcı olabilir: gündüz iyi oturan, destekleyici bir sütyen; geceleri ise yumuşak bir sütyen. Bir de eczacının önerebileceği, reçetesiz alınabilen ağrı kesiciler ya da ağrı kesici bir jel. E vitamini ya da akşam primrozu yağı gibi takviyelerin fark yarattığına dair çok az kanıt vardır.\n\nHamile olabilirsen, ağrılı memeler erken bir işaret olabilir; bu yüzden bir doktora görmeden önce gebelik testi yapmak değerli olabilir.",
+      "when_to_see_doctor": "Şu durumlarda aile hekimine ya da doktora randevu al:\n\n- ağrı geçmiyorsa ya da ağrı kesiciler yardımcı olmuyorsa\n- uykunu, işini ya da günlük hayatını engelliyorsa\n- ailende meme kanseri öyküsü varsa ve bunu konuşmak istiyorsan\n- hamile olabileceğini düşünüyorsan",
+      "red_flags": "Meme ağrın şunlarla birlikteyse bir doktordan ya da mesai dışı hizmetten hızlı tavsiye al:\n\n- yüksek ateş ya da sıcak, soğuk ve titreme hissi\n- kızarık, sıcak ya da şişmiş bir meme\n- yerinden oynamayan sert bir şişlik\n- kanla çizgili olabilen meme ucu akıntısı\n- memenin şeklinde değişiklik, çukurlaşmış deri, meme ucunda döküntü ya da meme ucunun içe dönmesi"
+    },
     "breastfeeding": {
       "title": "Emzirme",
       "aliases": [
@@ -144,6 +206,22 @@
       "deep": null,
       "when_to_see_doctor": "- Emzirme ağrılı veya zor geliyorsa ya da\n  bebeğinizin yeterince beslenmediğinden endişe duyuyorsanız, **ebenize veya sağlık görevlisine** erkenden yardım isteyin — alacağınız destek gerçekten büyük bir fark yaratabilir.\n- Bebeğinizi nasıl besleyeceğiniz kişisel bir karardır ve ne seçerseniz seçin destek her zaman yanınızdadır;\n  önemli olan, sizin ve bebeğinizin iyi olmasıdır.",
       "red_flags": null
+    },
+    "breastfeeding-challenges": {
+      "title": "Emzirme güçlükleri",
+      "aliases": [
+        "emzirme sorunları",
+        "çatlak meme ucu",
+        "süt azlığı",
+        "meme dolgunluğu",
+        "emzirme yardımı",
+        "emzirirken tutunma"
+      ],
+      "glance": "Emzirmek, sen ve bebeğinin birlikte öğrendiği bir beceridir. Ağrılı meme uçları, dolgun memeler ve süt endişesi yaygındır; yardım mevcuttur.",
+      "overview": "Emzirmek doğal bir şeydir, ama başlangıçta her zaman kolay değildir. Zorlanman bir şeyi yanlış yaptığın anlamına gelmez. Erken dönemdeki sorunların çoğu, genellikle küçük değişikliklerle ve biraz uygulamalı yardımla iyileştirilebilir.\n\n**Ağrılı ya da çatlamış meme uçları** çoğunlukla bebeğin memeye yerleşme ya da tutunma biçiminden kaynaklanır. Acıya katlanmak sorunu kötüleştirebilir; bu yüzden yardım istemek için erken davranmaya değer. Devam eden ağrı, kaşıntı ya da meme ucunun görünümündeki değişiklikler kontrol edilmelidir.\n\n**Meme dolgunluğu**, süt gelmeye başladığında ilk günlerde ya da emzirmeler aralıklı olduğunda sık görülen; memelerin çok dolu, sert ve hassas hale gelmesidir. Sık emzirme ve basıncı hafifletecek kadar, yalnızca gerektiği kadar elle sağmak genellikle önerilir. Süt üretimi bebeğin ihtiyacıyla dengelendiğinde genellikle geçer.\n\n**Süt miktarı endişeleri** çok yaygındır. Bebek ne zaman isterse emzirmek, iki memeyi de sunmak ve bol cilt temasına yer vermek, vücudunun süt üretmesine yardımcı olur. Bebeğinin yeterince almadığından endişeleniyorsan, bir emzirmeyi izleyebilecek birine danış. Her şeyin yolunda gittiğinin işaretleri arasında duyulabilen yutkunmalar, çoğu emzirmeden sonra sakin bir bebek, düzenli kilo alımı ve ilk birkaç günün ardından bol ıslak ve kirli bez yer alır.",
+      "deep": "**Tutunma.** Ağrılı bir emzirme ya da emzirmenin ardından hâlâ aç görünen bir bebek, tutunmanın (bebeğin memeyi nasıl aldığı) ayarlanması gerektiğini gösterebilir. Eğitimli biri sana ve bebeğe uygun pozisyonları ve tutuşları gösterebilir.\n\n**Dil bağı.** Bazen bebeğin dilinin altındaki deri şeridi kısadır ve hareketi kısıtlayarak emzirmeyi zorlaştırır. Bir sağlık çalışanı bunu kontrol edebilir ve gerekirse neler yapılabileceğini açıklayabilir.\n\n**Bilmen gereken diğer şeyler.** Tıkanmış bir süt kanalı hassas bir şişlik yapabilir; kandida gibi bir mantar enfeksiyonu ise meme ucunda ya da memede ağrıya yol açabilir. İkisi de kontrol ettirmeye değer. Tıkanmış kanal iyileşmezse mastite dönüşebilir.\n\n**Yardım nerede bulunur.** Ebe ya da sağlık ziyaretçinle başla. Birçok yerde emzirme uzmanları, akran destekçileri ve telefon hatları bulunur. Aile hekimin de yardımcı olabilir. Emzirme yöntemlerini birleştirmek ya da bırakmak istemek de destek istemek için geçerli bir nedendir. Besleme seçimleri senindir; önemli olan senin ve bebeğinin iyi olmasıdır.",
+      "when_to_see_doctor": "- Meme ya da meme ucu ağrın geçmiyorsa ebeye, sağlık ziyaretçine ya da aile hekimine görün.\n- Kaşıntı ya da meme ucunun veya memenin görünümündeki değişiklikler için tavsiye al.\n- Bebeğinin yeterince süt almadığını düşünüyorsan tavsiye al; örneğin beklenenden daha az ıslak ya da kirli bez ya da zayıf kilo alımı gibi.\n- Bir meme sıcak, şişmiş ve ağrılı olup grip benzeri belirtilerle birlikteyse, özellikle 12 ila 24 saat içinde düzelmiyorsan aile hekimine ulaş.\n- Emzirme güçlükleri duygusal olarak çok zor olabilir. Kendini çökkün ya da bunalmış hissediyorsan ebeye, sağlık ziyaretçine ya da aile hekimine söyle.",
+      "red_flags": "- Bebeğin çok hasta görünüyorsa ya da uyandırmak zorsa, mesai dışı bir hekime başvur ya da acil servise git. Bebeğin nefes almakta zorlanıyorsa {{emergency}} numarasını ara."
     },
     "brown-discharge": {
       "title": "Kahverengi akıntı",
@@ -319,6 +397,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "contraception-after-birth": {
+      "title": "Doğum sonrası doğum kontrolü",
+      "aliases": [
+        "doğum sonrası doğum kontrolü",
+        "doğum sonrası kontrasepsiyon",
+        "emzirirken doğum kontrolü",
+        "doğumdan sonra korunma",
+        "LAM",
+        "laktasyonel amenore"
+      ],
+      "glance": "Doğumdan yaklaşık üç hafta sonra, emzirirken bile yeniden hamile kalabilirsin. Birçok yöntem uygundur ve bir sağlık uzmanı seçmene yardımcı olabilir.",
+      "overview": "Doğurganlık çoğu kişinin beklediğinden daha erken geri dönebilir. Doğum yaptıktan yaklaşık üç hafta sonra hamile kalabilirsin; emziriyor olsan ve adetlerin henüz gelmemiş olsa bile, çünkü ilk adetinden önce yumurtlarsın. Henüz başka bir hamilelik istemiyorsan, o zamandan itibaren doğum kontrolüne ihtiyacın olacak.\n\nDoğum sonrası kontrolü beklemek zorunda değilsin. Ebe genellikle doğumdan sonra seçenekleri konuşur; ama istediğin zaman aile hekiminle, sağlık ziyaretçinle ya da bir cinsel sağlık kliniğiyle de konuşabilirsin. Sağlık hizmetleri genellikle bir sonraki hamilelikten önce en az bir yıl beklenmesini önerir; çünkü kısa aralar bazı sağlık risklerini artırabilir.\n\nSana hangi yöntemlerin uyacağı; zamanlamaya, emzirip emzirmediğine, sağlık geçmişine ve kendi tercihlerine bağlıdır. Aşağıdakilerin hepsi bir sağlık uzmanıyla konuşman içindir. Kişisel bir tavsiye değildir.",
+      "deep": "**Genellikle hangi yöntemin ne zaman sunulduğu.** Sağlık hizmetleri bu zamanlamaları şöyle açıklar:\n\n- **Doğumdan hemen sonra, emzirirken de dahil:** implant, enjeksiyon, yalnızca progestojen içeren hap ve prezervatif.\n- **Rahim içi araç (RİA ya da IUS):** doğumdan sonraki 48 saat içinde takılabilir. Bu mümkün olmazsa genellikle yaklaşık dört haftadan itibaren takılır.\n- **Östrojen içeren yöntemler (birleşik hap, vajinal halka, yama):** emzirmiyorsan ve bir sağlık uzmanı kan pıhtılaşması riskini kontrol ettiyse, genellikle yaklaşık üç haftadan itibaren değerlendirilir. Emziriyorsan, genel tavsiye en az altı haftaya kadar beklemek ve önce bunu konuşmaktır.\n- **Diyafram ya da servikal kep:** genellikle yaklaşık altı haftadan itibaren. Daha önce kullandıysan beden ölçüsü için yeniden uyum gerekebilir.\n\n**Emzirmenin doğum kontrolü olarak kullanımı (LAM).** Laktasyonel amenore yöntemi, yumurtlamayı geciktirmek için emzirmeye dayanır. Yalnızca bebeğin altı aydan küçükse, adetlerin geri dönmediyse (hafif lekelenme bile sayılır) ve çok sık, düzenli bir aralıkta emziriyorsan, bebeğin anne sütünden başka hiçbir şey almıyorsa çalışır. Emzirmeler seyrekleşirse, gece emzirmeleri durursa, emzik, mama ya da katı gıdalar devreye girerse ya da bebeği emzirmek yerine sütünü sağıyorsan güvenilirliğini yitirir. Bunlardan biri değiştiğinde başka bir yönteme geçme zamanı gelmiştir.\n\n**Bir şey ters giderse.** Korunmadan cinsel ilişkiye girdiysen acil doğum kontrolü mevcuttur. Bir eczacı ya da sağlık uzmanı, doğumdan sonra ve emzirirken sana neyin uygun olduğunu söyleyebilir.",
+      "when_to_see_doctor": "- Hamile kalmak istemiyorsan, cinsel ilişkiye yeniden başlamadan önce doğum kontrolü için ebeye, aile hekimine, sağlık ziyaretçine ya da bir cinsel sağlık kliniğine erkenden danış.\n- Doğum sonrası kontrolünde bunu gündeme getir; bu kontrol genellikle doğum kontrolünü de içerir.\n- Östrojen içeren yöntemleri kullanmadan önce, kan pıhtısı, yüksek tansiyon ya da başka bir rahatsızlık geçmişin varsa bir sağlık uzmanıyla konuş.",
+      "red_flags": null
+    },
     "contraception-and-weight": {
       "title": "Doğum kontrolü ve kilo",
       "aliases": [
@@ -363,6 +457,22 @@
       "deep": null,
       "when_to_see_doctor": "- Adetleriniz düzensizleşirse, kesilirse veya sizin için alışılmadık bir şekilde değişirse bir aile hekimine danışın —\n  sürekli devam eden değişiklikler bazen araştırılması gereken bir duruma işaret edebilir.\n- Adet sorunlarınız günlük yaşamınızı etkiliyorsa da bir hekimle görüşmeniz faydalı olabilir; böylece\n  bu sorunlara sadece katlanmak yerine destek alabilirsiniz.",
       "red_flags": null
+    },
+    "cystitis": {
+      "title": "Sistit (idrar yolu iltihabı)",
+      "aliases": [
+        "sistit",
+        "idrar yolu enfeksiyonu",
+        "idrar yolu iltihabı",
+        "UTI",
+        "idrar yaparken yanma",
+        "idrar enfeksiyonu"
+      ],
+      "glance": "Sistit, idrar yaparken acıya yol açan yaygın bir mesane enfeksiyonudur. Çoğu zaman kolay tedavi edilir, ama bazı durumlarda hemen doktora görünmek gerekir.",
+      "overview": "Sistit, mesanenin iltihaplanmasıdır ve çoğunlukla bakteriyel bir enfeksiyon nedeniyle olur. Buna idrar yolu enfeksiyonu ya da UTI da denir. Çok yaygındır ve dikkatsiz ya da hijyensiz olduğunun işareti değildir.\n\nTipik belirtiler, idrar yaparken acı ya da yanma, normalden daha sık ya da daha aniden tuvalete gitme ihtiyacıdır; bazen bu gece de olur. İdrarın bulanık, daha koyu görünebilir ya da güçlü kokabilir ve içinde kan olabilir. Karnının alt kısmında da bir sızı hissedebilirsin.\n\nHafif vakalar birkaç gün içinde geçebilir; bu sırada idrarının açık renkli kalması için yeterince sıvı içmek yardımcı olur. Enfeksiyonun daha az görülmesiyle bağlantılı bazı günlük alışkanlıklar vardır: önden arkaya doğru silinmek, mesaneyi tamamen boşaltmak, tuvalete ihtiyaç duyunca tutmamak ve cinsel ilişkiden kısa süre sonra işemek. Cinsel organların çevresinde kokulu sabun ve ürünlerden kaçınmak da yardımcı olabilir. Bazı insanlar kızılcık ya da benzeri ürünleri deniyor, ancak bunların etkisine dair kanıtlar sınırlı.",
+      "deep": "Enfeksiyon bazen mesaneden böbreklere yayılabilir. Böbrek enfeksiyonu daha ciddidir ve hızlı tıbbi bakım gerektirir; bu yüzden ateş, titreme ya da kaburganın hemen altında sırt ağrısı asla hafife alınmamalıdır.\n\nSistit bazı insanlarda farklı görünebilir. Küçük çocuklarda ateş, huzursuzluk ya da beslenme sorunu olarak ortaya çıkabilir. Yaşlılarda ya da idrar sondası olanlarda ise yeni başlayan kafa karışıklığı ya da mesane kontrolünde kötüleşme görülebilir. Bazı insanlar enfeksiyonu tekrar tekrar yaşar; bir sağlık uzmanı tetikleyicileri araştırabilir ve bunları azaltmanın yollarını birlikte konuşabilir.",
+      "when_to_see_doctor": "Şu durumlarda aile hekimine ya da doktora hemen başvur; yaşadığın yerde mevcutsa eczacıya da danışabilirsin:\n\n- sistit olduğunu düşünüyorsun ve hamilesin\n- erkeksin, bir çocuksun ya da yaşlısın\n- diyabetin, zayıflamış bir bağışıklık sistemin ya da idrar sondan varsa\n- idrarında kan görüyorsan\n- karnının alt kısmında ya da sırtında ağrın varsa\n- belirtilerin hızla kötüleşiyor ya da birkaç gün sonra düzelmedi\n- enfeksiyonlar tekrar tekrar geliyor, örneğin altı ay içinde iki kez\n\nBazı yerlerde eczacı, hamile olmayan yetişkin kadınlardaki basit enfeksiyonları değerlendirip yardımcı olabilir. Yaşadığın yerde neyin mevcut olduğunu sor.",
+      "red_flags": "- Yüksek ateş, titreme ya da kaburganın altında veya yan tarafında ağrı gibi idrar belirtilerine eşlik eden durumlar varsa **acil tıbbi yardım** al; mesai saatleri dışındaki bir hekime ya da acil servise git. Bunlar böbrek enfeksiyonunun işareti olabilir.\n- Sen ya da yanındaki biri **kafası karışmış, çok uyuşuk ya da konuşmakta zorlanıyorsa**, **{{emergency}}** numarasını ara ya da acil servise git."
     },
     "economic-abuse": {
       "title": "Ekonomik istismar",
@@ -476,6 +586,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "fibroids": {
+      "title": "Miyomlar",
+      "aliases": [
+        "miyom",
+        "rahim miyomu",
+        "uterin miyom",
+        "leiomiyom",
+        "myom"
+      ],
+      "glance": "Miyomlar, rahimde ya da rahmin çevresinde oluşan, yaygın ve kanser olmayan büyümelerdir. Çoğu kişide hiç belirti olmaz; bazılarında ise ağır ya da ağrılı adet görülür.",
+      "overview": "Miyomlar, rahim (uterus) içinde ya da çevresinde oluşan kastan yapılmış büyümelerdir. Çok yaygındırlar, neredeyse her zaman kanser değildirler ve çoğunlukla menopoza henüz girmemiş kadınları etkilerler. Tek bir tane olabileceği gibi birkaç tane de olabilir; boyutları minik olabileceği gibi oldukça büyük de olabilir.\n\nBirçok kişi miyomu olduğunu hiç bilmez. Belirti verdiklerinde en sık görülenler ağır ya da ağrılı adetlerdir. Bunların yanı sıra karnın alt kısmında ya da belde ağrı, pelviste dolgunluk ya da baskı hissi, daha sık idrara çıkma ihtiyacı, kabızlık, şişkinlik ve cinsel ilişki sırasında ağrı da görülebilir.\n\nMiyomlara tam olarak neyin yol açtığı bilinmiyor. Yakın bir akrabanda miyom varsa, kilolu isen, yüksek tansiyonun ya da diyabetin varsa ya da siyahi veya Asya kökenliysen görülme olasılığı artar. Her zaman tedavi gerektirmezler.",
+      "deep": "Miyomlar yakındaki organlara baskı yapabilir. Mesaneye basınç, daha sık ya da aniden tuvalete gitme ihtiyacına yol açabilir. Bağırsağa basınç kabızlığa ya da rahatsızlığa neden olabilir. Çok büyük miyomlar karnın alt kısmını daha büyük gösterebilir.\n\nAğır adetler ciddiye alınmaya değerdir; zamanla çok kan kaybetmek, yorgunluk ve nefes darlığına yol açan demir eksikliği anemisine dönüşebilir. Miyomlar bazen başka bir nedenle yapılan bir taramada da fark edilir.\n\nDoktor belirtilerini sorar ve karnını ile pelvisini muayene edebilir. Genellikle bir sonraki adım ultrasondur; bu, kaç miyom olduğunu, boyutlarını ve yerlerini gösterir.\n\nTedavi; belirtilerine, miyomların boyutuna ve yerine ve hamile kalmayı isteyip istemediğine bağlıdır. Hiç belirtin yoksa tedaviye ihtiyacın olmayabilir. Doktorun görüşebileceği seçenekler arasında kanamayı azaltmak için ağrı kesiciler, ilaçlar ya da hormonal yöntemler, miyomları küçültmek için kan akışını kesen bir işlem ve miyomları ya da rahmi almak için cerrahi yer alır. Bazı tedaviler doğurganlığı etkileyebilir, bu yüzden çocuk sahibi olma planlarını paylaşmak yardımcı olur.",
+      "when_to_see_doctor": "Şu durumlarda aile hekimine ya da doktora görünmek iyi olur:\n\n- miyom olabilecek ağır ya da ağrılı adetlerin ya da başka belirtilerin varsa\n- belirtiler günlük yaşamını, işini ya da ilişkilerini etkiliyorsa\n- ağrı kesiciler yardımcı olmuyorsa\n- sık sık yorgun hissediyor ya da nefes darlığı yaşıyorsan; bu demir eksikliğinin bir işareti olabilir\n- hamile kalmakta zorlanıyorsan ya da hamileysen ve miyomların olduğunu biliyorsan",
+      "red_flags": "- Ciddi durumda **acil** tıbbi yardım al: bir hekime ya da mesai dışı hizmete başvur veya **{{emergency}}** numarasını ara ya da acil servise git. Bu durum; **birkaç saat boyunca her saat bir ped ya da daha fazlasını sırılsıklam edecek kadar kanaman varsa**, **ani ve şiddetli pelvik ağrın varsa** ya da **başın dönüyor, bayılacak gibi hissediyorsan veya nefes almakta zorlanıyorsan** geçerlidir."
+    },
     "first-period": {
       "title": "İlk adet",
       "aliases": [
@@ -488,6 +613,22 @@
       "overview": "İlk adetiniz — bazen menarke olarak da adlandırılır — adet döngüsünün ilk kez\nbaşladığı andır. Çoğu kişi 12 yaş civarında adet görmeye başlar, ancak 8 ile 17 yaş arası herhangi bir yaşta başlaması normaldir. Genellikle\ngöğüslerinizin gelişmeye başlamasından yaklaşık iki yıl sonra görülür.\n\nGenellikle öncesinde bazı belirtiler görülür: koltuk altı ve kasık kıllarının uzaması ve öncesindeki aylarda az miktarda berrak veya\nbeyaz akıntı. Bunların geleceğini bilmek, ilk adet döneminin o kadar da\nani gelmesini engelleyebilir.\n\nBaşlangıçta adet dönemleri genellikle düzensizdir — aralıklar uzun veya kısa olabilir ve vücudunuzun\ndaha istikrarlı bir ritme oturması birkaç ay, hatta birkaç yıl sürebilir. Bu ritim oturduğunda,\nadet dönemleri genellikle her 23 ila 35 günde bir gelir ve yaklaşık 2 ila 7 gün sürer. İlk\ndönemlerdeki düzensizlik normaldir ve endişelenecek bir durum değildir.",
       "deep": null,
       "when_to_see_doctor": "- Adetler **15 yaşına kadar başlamamışsa** veya **13 yaşına kadar ergenliğin başka belirtileri\n  görülmüyorsa** (göğüs gelişimi veya vücut kılları gibi), bir aile hekimine danışın. Bu, her şeyin beklendiği gibi\n  gelişip gelişmediğini kontrol etmek içindir — genellikle her şey yolundadır.",
+      "red_flags": null
+    },
+    "first-time-sex": {
+      "title": "İlk cinsel ilişkin",
+      "aliases": [
+        "ilk seks",
+        "ilk cinsel ilişki",
+        "bekaret",
+        "bekaret kaybı",
+        "kızlık zarı",
+        "seks için hazır olmak"
+      ],
+      "glance": "İlk cinsel ilişki için doğru bir zaman ya da doğru bir yol yoktur. Senin seçimin olmalı, iki taraf da istemeli ve korunmalısın.",
+      "overview": "“Yapmalısın” denilen bir yaş ya da an yoktur. Tek iyi neden, bunu istemen ve diğer kişinin de istemesidir. Gergin hissetmek normaldir. Baskı hissediyorsan, kendini belirsiz ya da stresli hissediyorsan yavaşlamak ya da beklemek sorun değildir. Birçok kişi bekler ve bu tamamen sağlıklı bir seçimdir.\n\nRıza, baştan sona önemlidir. Herkesin baskı olmadan özgürce kabul ettiği anlamına gelir. Bir kez evet demek her şeye evet demek değildir ve her an, işler başladıktan sonra bile fikrini değiştirebilirsin. Önceden ne yaşanmış olursa olsun ya da ilişki ne olursa olsun, kimse kimseye cinsel ilişki borçlu değildir. Rıza yaşı ülkeden ülkeye değiştiği için yaşadığın yerdeki yasayı bilmek değerlidir.\n\nÖnceden bilmekte fayda olan birkaç şey var. İlk seferde biraz garip ya da rahatsız hissedebilirsin, ama çok acıtmamalı. Bazı insanlar ilk seferde biraz kanar, birçok kişi kanamaz; ikisi de normaldir. Vajina girişindeki ince deri kıvrımı (kızlık zarı), spor ya da tampon kullanımı dahil birçok nedenle esneyebilir. Bu hiçbir şeyin “kanıtı” değildir. Güçlü olan ya da devam eden ağrı için bir doktorla konuşmaya değer.\n\nİlk seferde de diğer zamanlarda olduğu gibi hamile kalabilir ve cinsel yolla bulaşan bir enfeksiyon (CYBE) kapabilirsin. Prezervatif ikisine karşı da koruma sağlar. Prezervatif kayarsa ya da korunmadan cinsel ilişki olursa, yeterince erken kullanıldığında acil doğum kontrolü gebeliği önlemeye yardımcı olabilir ve bir CYBE taraması iyi bir fikirdir.",
+      "deep": "İlk seferden önce birkaç soru üzerinde düşünmek yardımcı olabilir. Bunu gerçekten istiyor muyum, yoksa bir partnerin, arkadaşlarımın ya da internette gördüklerimin baskısı mı? Dur demeyi becerebileceğimi hissediyor muyum? Korunma hakkında konuştuk mu? Birçok yerde, genç insanlar dahil, cinsel sağlık hizmetlerinden doğum kontrolü ve prezervatif ücretsiz ve gizli olarak alınabilir.\n\nİstemediğin ya da emin olmadığın bir şey yaşandıysa, bu senin suçun değildir. Hazır hissettiğinde destek her zaman mevcuttur ve hemen bir karar vermek zorunda değilsin.",
+      "when_to_see_doctor": "- Cinsel ilişki ağrılıysa ya da ağrı zamanla, rahatlayarak ve yavaşlayarak geçmiyorsa doktora ya da bir cinsel sağlık kliniğine görün.\n- Korunmasız cinsel ilişki yaşadıysan ya da prezervatif yırtıldıysa tavsiye al: acil doğum kontrolü ne kadar erken kullanılırsa o kadar etkilidir ve bir CYBE taraması önerilebilir.\n- Baskı hissettiysen ya da rızan dışında bir şey olduysa, güvendiğin biriyle, doktorunla ya da yerel bir destek hizmetiyle konuş.",
       "red_flags": null
     },
     "folic-acid": {
@@ -589,6 +730,22 @@
       "when_to_see_doctor": "- Şu anda ya da geçmişteki bir hamileliğinizde B grubu streptokok taşıdığınız söylendiyse — **ebenize veya\n  doğum ekibinize bunu bildirin**, böylece doğum sırasında antibiyotik tedavisi planlanabilir. Bu,\n  gerçekten büyük bir fark yaratan basit bir adımdır.",
       "red_flags": null
     },
+    "healthy-relationships": {
+      "title": "Sağlıklı ilişkiler",
+      "aliases": [
+        "sağlıklı ilişki",
+        "sağlıksız ilişki",
+        "ilişkide uyarı işaretleri",
+        "kıskançlık",
+        "kontrolcü partner",
+        "zehirli ilişki"
+      ],
+      "glance": "Sağlıklı bir ilişkide güvende, saygı görmüş ve kendin olabilmekte özgür hissedersin. Korku, kontrol ve yalıtılmışlık uyarı işaretleridir.",
+      "overview": "Sağlıklı bir ilişki, romantik, cinsel ya da arkadaşlık olsun, açık iletişim, dürüstlük, güven, eşitlik ve saygı üzerine kuruludur. Birlikte vakit geçirmekten de ayrı zamandan da keyif alabilirsin. Büyük kararlar birlikte alınır ve herkesin eşit söz hakkı vardır. Korkmadan, hatta tartışarak bile farklı görüşte olabilirsin; küçümsenmeden.\n\nİlişkilerin inişleri ve çıkışları olması da normaldir. Asıl önemli olan sana nasıl davranıldığı ve nasıl hissettiğindir: çoğunlukla güvende, değerli hissetmek ve hayır diyebilmek, kendi arkadaşlarına ve ilgi alanlarına sahip olabilmek ve kendin olabilmek.\n\nBazı davranışlar uyarı işaretleridir. Bunların arasında çok kıskanç olan ya da sürekli nerede olduğunu kontrol eden, mesajlarını okuyan ya da telefonunu takip eden; seni küçümseyen ya da kendi davranışlarından seni sorumlu tutan; seni arkadaşlarından ve ailenden koparmaya çalışan; paranı, kıyafetlerini ya da seçimlerini kontrol eden; seni cinsel ilişkiye zorlayan ya da seni tehdit eden veya inciten bir partner bulunur. Bir diğer işaret, partnerinden korkmak ya da onun tepkisinden kaçınmak için davranışlarını değiştirmektir.\n\nBu tür kalıplar yavaş yavaş oluşabilir ve nezaket ile özürlerle karışabilir; bu da içeriden bakınca görmeyi zorlaştırır. Cinsiyetin, cinselliğin ya da yaşın ne olursa olsun, hiçbir istismar biçimi kabul edilemez ve bu asla senin suçun değildir.",
+      "deep": "Bunların bir kısmını tanıyorsan, yardıma ulaşmadan önce emin olmana ya da “kanıtın” olmasına gerek yok. Bir arkadaşınla, güvendiğin bir yetişkinle, bir doktor ya da hemşireyle ya da yerel bir destek hizmetiyle, kendi temponda konuşabilirsin. Her cinsiyetten ve cinsellikten insan için, ayrıca kendi davranışlarından endişe duyan ve değişmek isteyen insanlar için destek mevcuttur.",
+      "when_to_see_doctor": "- İlişki sağlığını, uykunu, ruh halini ya da güvenliğini etkiliyorsa ya da incinmişsen, doktoruna ya da hemşireye gizlilik içinde konuş. Yaralanmaları tedavi edebilir ve seni uzman desteğiyle bağlayabilirler.\n- Yerel bir destek hizmeti ya da yardım hattı, hiçbir karar vermek zorunda kalmadan düşüncelerini toparlamana yardımcı olabilir.",
+      "red_flags": "- Sen ya da başka biri hemen tehlikedeyse, {{emergency}} numarasını ara.\n- Seni öldürmek ya da yaralamakla tehdit etmek, boğazı sıkmak ya da boğmak, takip edilmek ya da izlenmek veya çocukların için korku duymak ciddi risk belirtileridir. Acilen yardım iste ve “Nereden yardım alabilirsiniz?” bölümünde daha fazlasını oku."
+    },
     "heartburn-in-pregnancy": {
       "title": "Hamilelikte mide ekşimesi ve hazımsızlık",
       "aliases": [
@@ -620,6 +777,37 @@
       "when_to_see_doctor": "Aşağıdaki durumlarda bir aile hekimine başvurun:\n\n- Ağır adet kanamaları günlük hayatınızı etkiliyor ise\n- Saatlerce şiddetli kanama yaşıyorsanız veya adet döneminiz uzun sürüyorsa\n- Ayrıca şiddetli adet ağrısı ya da cinsel ilişki, idrar yapma veya dışkılama sırasında ağrı hissediyorsanız\n- Adet dönemleri arasında veya cinsel ilişki sonrasında kanama yaşıyorsanız\n- Sık sık yorgunluk veya nefes darlığı hissediyorsanız (bu, demir eksikliğinin bir belirtisi olabilir)\n\nBir aile hekimi, sorunun nedenini araştırıp size yardımcı olabilecek çözümleri sizinle görüşebilir.",
       "red_flags": "- **Acil** tıbbi yardım alın — bir hekime veya **nöbetçi doktora** başvurun ya da durum ciddiyse **{{emergency}}** numarasını arayın / acil servise gidin — eğer\n  **kanamanız o kadar şiddetliyse ki birkaç saat boyunca her saatte bir ped veya daha fazlasını ıslatıyorsanız** ya da\n  **bayılma hissi, baş dönmesi veya nefes darlığı** hissediyorsanız. Bunlar aşırı kan kaybının belirtileri olabilir."
     },
+    "hpv": {
+      "title": "HPV (insan papilloma virüsü)",
+      "aliases": [
+        "HPV",
+        "insan papilloma virüsü",
+        "genital siğil",
+        "HPV aşısı",
+        "rahim ağzı kanseri önleme"
+      ],
+      "glance": "HPV çok yaygın bir virüstür ve genellikle kendiliğinden atılır. Bazı türleri siğillere ya da nadiren rahim ağzı kanserine yol açar; aşı ve tarama seni korur.",
+      "overview": "İnsan papilloma virüsü (HPV), 100'den fazla tipi olan çok yaygın bir virüs grubudur. Genital bölgede cilt temasıyla yayılır; vajinal, anal ve oral seks ile cinsel oyuncakların paylaşılması buna dahildir. Penetrasyon gerekmez ve cinsel olarak aktif olan çoğu kişi bir noktada HPV ile karşılaşır. Genellikle hiçbir belirti vermez, bu yüzden kişiler nadiren taşıdığını bilir; ve çoğu durumda vücut yaklaşık iki yıl içinde onu temizler.\n\nBazı tipler genital siğillere neden olur; bunlar genital bölgede ya da anüsün çevresinde ağrısız şişlik ya da çıkıntılardır. Diğer “yüksek riskli” tipler, uzun yıllar içinde, fark edilmezse kansere dönüşebilecek hücre değişikliklerine yol açabilir. Rahim ağzı kanserlerinin neredeyse tamamı HPV'den kaynaklanır; ayrıca vulva, vajina, anüs, penis, ağız ve boğaz kanserlerinin bazılarıyla da bağlantılıdır. Kanser nadir olsa ve yavaş gelişse de enfeksiyon bu yüzden ciddiye alınır.\n\nİki güçlü korunma yolun var. HPV aşısı, genital siğillerin ve rahim ağzı kanserlerinin çoğunun arkasındaki tiplere karşı korur; birçok ülkede genç ergenlere sunulur, bazı daha büyük gruplar için de yakalama aşıları vardır. Rahim ağzı taraması ise yüksek riskli HPV'yi ve hücre değişikliklerini kontrol eder; böylece herhangi bir sorun erken tedavi edilebilir. Aşı her tipi kapsamadığı için aşılanmış kişilerin de tarama yaptırması gerekir.",
+      "deep": "HPV için bir kan testi yoktur. Virüs, rahim ağzı taraması ile bulunur; bu tarama, yaşadığın yere göre 20'li yaşların başından ya da 20'li yaşların ortalarından itibaren rahim ağzı bulunan kişilere sunulur. Prezervatif HPV kapma olasılığını düşürür ama tüm deriyi kapatmadığı için tam koruma sağlamaz. Sigara içmemek de yardımcı olur, çünkü sigara bağışıklık sisteminin virüsü temizleme becerisini zayıflatır. HPV olduğunun söylenmesi sadakatsizliğin bir işareti değildir: virüs vücutta yıllarca sessiz kalabilir.",
+      "when_to_see_doctor": "- Rahim ağzı taraması davetlerini kabul et ve sıra sende olup olmadığından emin değilsen doktoruna sor.\n- HPV aşısını yaptırmadıysan ve uygun olup olmadığından emin değilsen doktoruna ya da okul sağlık hizmetine sor.\n- Genital bölgede ya da anüsün çevresinde şişlik ya da çıkıntı fark edersen bir cinsel sağlık kliniğine ya da doktoruna görün.\n- Adetler arasında, cinsel ilişkiden sonra ya da menopozdan sonra kanama ya da olağandışı akıntı için bir doktora görün.",
+      "red_flags": null
+    },
+    "iron-deficiency-anaemia": {
+      "title": "Demir eksikliği anemisi",
+      "aliases": [
+        "demir eksikliği anemisi",
+        "kansızlık",
+        "anemi",
+        "demir eksikliği",
+        "düşük demir",
+        "yorgunluk"
+      ],
+      "glance": "Demir eksikliği anemisi, kanının oksijeni iyi taşıyacak kadar demire sahip olmaması anlamına gelir. Ağır adetler ve hamilelik yaygın nedenlerdir.",
+      "overview": "Vücudun demiri, kırmızı kan hücrelerinin oksijeni taşıyan kısmı olan hemoglobini yapmak için kullanır. Yeterli demirin yoksa anemi (kırmızı kan hücresi sayısının düşük olması) gelişebilir. En yaygın anemi türüdür.\n\nEn sık belirtileri yorgunluk, enerji düşüklüğü, nefes darlığı, çarpıntı ya da kalbin hızlı veya düzensiz atması, baş ağrısı ve normalden daha solgun görünen bir cilttir. Daha seyrek olarak dilde yanma, saç dökülmesi, kırılgan ya da kaşık şeklinde tırnaklar ve buz ya da toprak gibi yenmeyen şeyleri yeme isteği görülebilir. Belirtiler genellikle yavaş yavaş ortaya çıkar, bu yüzden yoğun bir hayatın yorgunluğu sanılabilir.\n\nKadınlarda en yaygın iki neden ağır adetler ve hamiliktir; hamilelikte vücut daha fazla demire ihtiyaç duyar. Sindirim sisteminde bir yerden kanama da buna yol açabilir; örneğin bazı ağrı kesicilerden ya da mide ülserlerinden. Bu yüzden tahmin yürütmek yerine nedenini bulmak önemlidir.",
+      "deep": "Doktorun genellikle adetlerini, beslenmeni ve sağlık geçmişini sorar; kırmızı kan hücrelerini ölçen tam kan sayımı adı verilen bir kan testi ister. Neden net değilse dışkıda gizli kan araması yapabilir ya da seni bir uzmana yönlendirebilir. Ağır adetler sorunun kaynağıysa bunları tedavi etmek yardımcı olur; bu yüzden adetlerinin ne kadar ağır olduğunu söylemeyi unutma.\n\nTedavi edilmeyen anemi kalbi zorlayabilir ve hamilelikte doğum çevresindeki riskleri artırabilir; bu yüzden kontrol ettirmek değerlidir.",
+      "when_to_see_doctor": "Sık sık yorgun, nefessiz ya da solgun hissediyorsan aile hekimine ya da doktora acil olmayan bir randevu al; özellikle adetlerin ağırsa, hamileysen ya da hamile kalmayı planlıyorsan. Test yaptırmadan kendi başına demir takviyesine başlama; doktor belirtilerinin gerçekte neyden kaynaklandığını kontrol edebilir.",
+      "red_flags": "- Ciddi durumda mesai dışı bir hekime ya da acil servise giderek **acil** tıbbi yardım al: **göğüs ağrısı, bayılma ya da ciddi nefes darlığı** varsa **{{emergency}}** numarasını ara."
+    },
     "lh": {
       "title": "Luteinize edici hormon (LH)",
       "aliases": [
@@ -647,6 +835,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lochia": {
+      "title": "Doğumdan sonraki kanama (lohusa akıntısı)",
+      "aliases": [
+        "lohusa akıntısı",
+        "lochia",
+        "doğumdan sonra kanama",
+        "doğum sonrası akıntı",
+        "lohusalık kanaması",
+        "doğum sonrası lohusa akıntısı"
+      ],
+      "glance": "Lohusa akıntısı, doğumdan sonraki kanama ve akıntıdır. Birkaç hafta içinde yavaş yavaş hafifler; ama yoğun kanama, ateş ya da kötü koku kontrol edilmelidir.",
+      "overview": "Doğum yaptıktan sonra vücudun rahmin iç tabakasını ve plasentanın tutunduğu bölgeyi temizler. Bu, vajinadan kanama ve akıntı şeklinde çıkar; buna **lohusa akıntısı** (lochia) denir (“LOH-kee-uh” diye telaffuz edilir). Normal doğumdan da sezaryenden de sonra olur.\n\nİlk başta genellikle yoğun ve parlak kırmızıdır; küçük pıhtılar da çıkabilir. Sonraki günler ve haftalarda giderek hafifler ve renk değiştirir; pembe ya da kahverengiye, sonra kremsi ya da sarımsı bir akıntıya dönüşür. Genellikle yaklaşık altı ila sekiz hafta içinde durur, ama biraz daha uzayabilir. Düz bir çizgide azalmaktan çok, gelip gidebilir.\n\nDaha aktif olduğunda ya da emzirdiğinde kanamanın arttığını fark edebilirsin; çünkü emzirme rahmi kasar. Bu kasılma, adet krampına benzer hissettirebilir; buna doğum sonrası kramplar denir. Bu dönemde genellikle ped kullanılır.",
+      "deep": null,
+      "when_to_see_doctor": "Kanaman varsa ve aşağıdakilerden herhangi biri de varsa ebeye, sağlık ziyaretçine ya da aile hekimine başvur:\n\n- 38°C üzerinde ateş\n- Olağandışı ya da kötü kokulu lohusa akıntısı\n- Giderek artan karın ağrısı\n- Daha ağırlaşan ya da hafiflemeyen kanama\n- Pıhtılar, özellikle büyük pıhtılar\n- Vajinan ile makat arasında giderek artan ağrı\n\nBunlar bir enfeksiyonun ya da rahmin olması gerektiği gibi iyileşmediğinin işareti olabilir; erken fark edildiğinde genellikle tedavi edilebilirler. Kanama neredeyse durmuşken yeniden yoğunlaşırsa, bir kez aramak da değerlidir.",
+      "red_flags": "- Kanama birden çok yoğunlaşırsa ya da başın dönüyor, bayılacak gibi hissediyorsan veya kalbin hızla çarpıyorsa {{emergency}} numarasını ara ya da hemen acil servise git. Bu, doğum sonrası kanama (doğumdan sonra ağır kanama) olabilir ve acil bakım gerektirir."
+    },
     "luteal-phase": {
       "title": "Luteal dönem",
       "aliases": [
@@ -658,6 +862,22 @@
       "deep": "Luteal faz, döngünün ilk yarısına kıyasla süresi açısından biraz daha sabit olma eğilimindedir ve genellikle\nyaklaşık iki hafta civarında sürer; ancak kişiden kişiye\nnormal farklılıklar söz konusudur. Sonu progesteron seviyesindeki düşüşle bağlantılı olduğu için, adet kanamasının başlaması aslında\nhormon seviyelerinin düştüğünün görünür bir işaretidir. Luteal faz boyunca nasıl hissettiğinizi takip etmek,\nsizin için tanıdık bir durum olanla, yeni olanı veya bir hekimle görüşmeye değer olanı\nayırt etmenize yardımcı olabilir.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mastitis": {
+      "title": "Meme iltihabı (mastit)",
+      "aliases": [
+        "mastit",
+        "meme iltihabı",
+        "meme enfeksiyonu",
+        "ağrılı sıcak meme",
+        "tıkanmış süt kanalı",
+        "emzirme enfeksiyonu"
+      ],
+      "glance": "Mastit, özellikle emzirirken görülen, şişmiş, sıcak ve ağrılı bir memedir. Birçok vaka emzirme ve dinlenmeyle geçer; bazıları ise antibiyotik gerektirir.",
+      "overview": "Mastit, memenin iltihaplanması ve bazen enfeksiyon demektir. En çok emziren kişilerde görülür; çoğunlukla memenin bir bölümünde süt birikmesi nedeniyle, örneğin tıkanmış bir süt kanalı ya da memeyi iyi boşaltamayan bir bebek yüzünden. Emzirmediğinde de olabilir.\n\nGenellikle bir memeyi etkiler ve hızla başlayabilir. Sıcak, hassas, şişmiş bir bölge, sert kama şeklinde bir yer, yanma benzeri bir ağrı ya da kızarıklık fark edebilirsin (koyu tenli kişilerde kızarıklığı görmek daha zor olabilir). Bazı kişiler ağrılar, üşümeler, ateş ve yorgunlukla birlikte grip gibi hisseder.\n\nGenellikle önerilen nazik yöntemler arasında memenin boşalması için emzirmeye ya da sağmaya devam etmek, bebeğin pozisyonunu ve tutunmasını kontrol etmek, dinlenmek, rahat bir sütyen giymek ve emzirmeler arasında soğuk kompres kullanmak yer alır. Emzirmeyi aniden bırakmak durumu kötüleştirebilir. Memeyi sert ovalamak ya da bastırmak yardımcı olmaz. Bir eczacı ya da sağlık uzmanı, emzirirken sana uygun ağrı kesici konusunda tavsiye verebilir.",
+      "deep": "Mastit iyileşmezse ya da tedavi edilmezse, bazen meme apsesine (boşaltılması gerekebilecek bir irin birikintisi) dönüşebilir. Tedavi sırasında emzirmeye çoğu zaman devam edilebilir. Antibiyotik gerektiğinde, bir sağlık uzmanı emzirirken uygun olanları seçebilir.\n\nMastit tekrar tekrar geliyorsa, bebeğin memedeki pozisyonu ya da tutunmasıyla bağlantılı olabilir. Bir ebe, sağlık ziyaretçi ya da emzirme uzmanı bir emzirmeyi izleyerek yardımcı olabilir.",
+      "when_to_see_doctor": "- Kendine baktıktan 12 ila 24 saat sonra belirtilerin düzelmediyse ya da herhangi bir noktada kendini daha kötü hissediyorsan aile hekimine ya da doktora görün.\n- Antibiyotik kullanmaya başladıktan yaklaşık 48 saat sonra düzelmeyen belirtilerin varsa onlara görün.\n- Mastit belirtilerin varsa ve emzirmiyorsan onlara görün.\n- Tekrar tekrar geliyorsa ebeden, sağlık ziyaretçinden ya da emzirme uzmanından yardım iste.",
+      "red_flags": "- Kendini ciddi biçimde hasta hissediyorsan, mesai dışı bir hekimden ya da acil servisten **acil yardım** al. Çok halsiz hissediyorsan ya da nefes almakta zorlanıyorsan {{emergency}} numarasını ara."
     },
     "menopause": {
       "title": "Menopoz",
@@ -714,6 +934,22 @@
       "when_to_see_doctor": "- Hamilelik sırasında **vajinal kanama\n  veya lekelenme** yaşarsanız, hafif olsa ve ağrı çok az olsa ya da hiç olmasa bile aile hekiminize, ebenize veya erken dönem gebelik birimine (ya da bir nöbetçi doktora) başvurun — böylece durumunuz\n  kontrol edilebilir.\n- Tam da bu durumlar için kurulmuş olan en yakın **erken gebelik birimi** hakkında bilgi alın.",
       "red_flags": "- Hamilelik sırasında **şiddetli karın ağrısı, omuz ucunda ağrı,\n  ağır kanama yaşarsanız ya da bayılma hissi veya kendinizi çok kötü hissederseniz** **{{emergency}} numarasını arayın veya acil servise gidin**. Bunlar, acil müdahale gerektiren\n  dış gebelik gibi ciddi bir sorunun belirtileri olabilir."
     },
+    "missed-periods": {
+      "title": "Gecikmiş ya da atlayan adetler",
+      "aliases": [
+        "adet gecikmesi",
+        "atlayan adet",
+        "adet gecikti",
+        "adet görmüyorum",
+        "adet olmaması",
+        "amenore"
+      ],
+      "glance": "Gecikmiş ya da atlanmış bir adetin hamilelikten strese, hormonlara kadar birçok olası nedeni vardır. Çoğu zaman zararsızdır, ama tekrar ediyorsa kontrol ettirmeye değer.",
+      "overview": "Adet döngüsü saat gibi işlemez. Adet, beklediğinden birkaç gün önce ya da sonra gelebilir; bu normaldir. Atlanmış adet, beklediğin zamanda gelmeyen adettir ve bunun pek çok nedeni vardır.\n\nEn yaygın neden hamileliktir; bu yüzden cinsel ilişkin olduysa bir gebelik testi mantıklı bir ilk adımdır. Diğer yaygın nedenler arasında stres, çok kilo verme ya da alma, çok yoğun egzersiz ve emzirme yer alır. Hap, enjeksiyon ya da hormonlu rahim içi araç gibi hormonal doğum kontrol yöntemleri de adetleri hafifletebilir, düzensizleştirebilir ya da tamamen durdurabilir.\n\nPCOS (polikistik over sendromu) gibi hormonla ilgili durumlar adetleri seyrek ya da hiç olmayan hale getirebilir. Kırkların ortasından itibaren, menopoza giden yıllar olan perimenopoza girerken adetler düzensizleşebilir.",
+      "deep": null,
+      "when_to_see_doctor": "Şu durumlarda aile hekiminle ya da doktorla konuş:\n\n- Arka arkaya üç adet atladıysan\n- Yaklaşık 15 yaşında olup hâlâ ilk adetini görmediysen\n- Bir adet atladıysan ve gebelik testin negatifse\n- Adetlerin düzensizleşti ve nedeni belli değilse\n- Yorgunluk, kilo değişiklikleri, yüzde fazla tüy çıkması ya da cildinde değişiklikler de fark ediyorsan\n\nBir doktor bir neden arayabilir ve seçeneklerini seninle konuşabilir. Atlanan adetler yaygındır ve çoğu zaman kolayca açıklanabilir; bu yüzden sormaktan endişelenmene gerek yok.",
+      "red_flags": "- Hamile olabilirsen ve **şiddetli tek taraflı karın ağrısı, omuz ucunda ağrı ya da ağır kanama** yaşıyorsan, acil servisten acil yardım al ya da **{{emergency}}** numarasını ara. Bunlar rahim dışı gebeliğin işareti olabilir."
+    },
     "morning-sickness": {
       "title": "Hamilelikte sabah bulantısı",
       "aliases": [
@@ -729,6 +965,21 @@
       "deep": null,
       "when_to_see_doctor": "Aşağıdaki durumlarda ebenize, aile hekiminize veya bir nöbetçi doktora başvurun:\n\n- 24 saat boyunca hiçbir yiyecek veya içeceği midenizde tutamıyorsanız\n- idrarınız çok koyu renkteyse veya 8 saatten fazla süredir idrara çıkmıyorsanız\n- ayağa kalktığınızda kendinizi çok halsiz hissediyorsanız, başınız dönüyorsa veya bayılacak gibi oluyorsanız\n- karın ağrınız, yüksek ateşiniz varsa veya kan kusuyorsanız\n- kilo kaybediyorsanız",
       "red_flags": "- Sıvıları midenizde tutamama durumu, idrarın çok koyu olması veya hiç idrar çıkmaması, dehidratasyon yaşadığınız anlamına gelebilir\n  (şiddetli gebelik bulantısı) — **aynı gün ebenizle, aile hekiminizle veya bir nöbetçi doktorla iletişime geçin**, çünkü durumun\n  kötüleşmesini önlemek için tedaviye ihtiyacınız olabilir."
+    },
+    "ovarian-cysts": {
+      "title": "Yumurtalık kistleri",
+      "aliases": [
+        "yumurtalık kisti",
+        "yumurtalıkta kist",
+        "over kisti",
+        "fonksiyonel kist",
+        "folikül kisti"
+      ],
+      "glance": "Yumurtalık kistleri, yumurtalığın üzerinde ya da içinde oluşan sıvı dolu keselerdir. Çoğu zararsızdır ve kendiliğinden geçer, ama ani şiddetli ağrı acil yardım gerektirir.",
+      "overview": "Yumurtalık kisti, yumurtalığın üzerinde ya da içinde oluşan sıvı dolu bir kesedir. Çok yaygındır ve kisti olan çoğu kişi bunu hiç bilmez.\n\nEn yaygın tür fonksiyonel kisttir. Bunlar adet döngüsünün normal bir parçası olarak oluşur; örneğin yumurtayı taşıyan küçük kese beklendiği gibi açılmadığında. Genellikle zararsızdırlar, kısa ömürlüdürler ve çoğu birkaç ay içinde kendiliğinden kaybolur. Daha seyrek kistler başka nedenlerle, örneğin endometriozis yüzünden oluşur. Çok az sayıda kist kanserlidir ve bu durum menopozdan sonra daha olasıdır.\n\nKistler belirti verdiğinde bu; karnın alt kısmında bir tarafta donuk bir ağrı ya da baskı hissi, şişkinlik ya da çabuk doyma, cinsel ilişki sırasında ağrı, daha sık idrara çıkma ihtiyacı veya adet düzeninde değişiklikler şeklinde olabilir. Kist genellikle doğurganlığı etkilemez.",
+      "deep": "Kistler çoğu zaman başka bir nedenle yapılan bir taramada tesadüfen bulunur. Doktor birinden şüphelenirse, boyutunu ve görünümünü incelemek için genellikle ultrason taraması yapılır.\n\nSonrasında ne olacağı kistin türüne, belirtilerine ve menopozdan geçip geçmediğine bağlıdır. Çoğu zaman plan basitçe beklemek ve birkaç ay sonra taramayı tekrarlamaktır, çünkü birçok kist kendiliğinden küçülür. Menopozdan sonra doktor daha uzun bir süre boyunca tarama ve kan testleri önerebilir. Kist büyükse, belirti veriyorsa ya da olağandışı görünüyorsa ameliyat gerekebilir; cerrahlar mümkün olduğunca doğurganlığı korumaya çalışır.\n\nDikkat edilmesi gereken şey ani başlayan ağrıdır. Kist patlayabilir (rüptür); bu ani, keskin bir ağrıya ve bazen içeride kanamaya yol açar. Kist ayrıca yumurtalığı burkacak kadar ağır olabilir; bu da kan akışını keser ve çoğu zaman bulantı ya da kusmayla birlikte şiddetli ağrıya neden olur. Her iki durum da hızlı tıbbi bakım gerektirir.",
+      "when_to_see_doctor": "Şu durumlarda aile hekimine ya da doktora görünmek iyi olur:\n\n- pelvik ya da karnın alt kısmında süregelen bir ağrın, şişkinliğin ya da dolgunluk hissin varsa\n- adet düzenin senin için yeni bir şekilde değişiyorsa\n- cinsel ilişki sırasında ya da tuvalete giderken ağrı yeni başladıysa\n- kistin olduğu söylendiyse ve belirtilerin kötüleşiyorsa\n\n**Çok şiddetli ani pelvik ağrın** varsa ya da karnında bulantı veya kusmaya eşlik eden bir ağrı varsa acil bir randevu iste ya da mesai dışı bir doktora başvur.",
+      "red_flags": "- **Acil** tıbbi yardım al — **{{emergency}}** numarasını ara ya da acil servise git — eğer **ani ve şiddetli karın ya da pelvik ağrın**, **ateş ya da kusmayla birlikte ağrın** varsa veya **başın dönüyor, halsizleşiyor ya da hızlı nefes alıyorsan**. Bunlar patlamış ya da burulmuş bir kistin işareti olabilir."
     },
     "ovulation": {
       "title": "Yumurtlama",
@@ -789,6 +1040,22 @@
       "when_to_see_doctor": "Yukarıdaki tabloya uyan belirtiler fark ederseniz, özellikle de bunlar\ngünlük yaşamınızı etkiliyorsa bir aile hekimine başvurmanızda fayda vardır:\n\n- düzensiz, çok seyrek veya kesilmiş adet dönemleri\n- yüz veya vücutta gözle görülür derecede fazla tüy büyümesi, inatçı akne veya kafa derisinde saç seyrelmesi\n- bir süre denedikten sonra hamile kalmakta zorluk çekme\n- diğer belirtilerle birlikte, vermesi zor kilo alımı\n\nBir aile hekimi durumunuzu inceleyebilir, bunun PCOS mu yoksa başka bir şey mi olduğunu teyit edebilir ve size uygun bir\ntedavi planı üzerinde görüşebilir. PCOS ayrıca moral bozukluğu ve kaygı ile de bağlantılıdır — kendinizi nasıl hissettiğiniz konusunda\nzorluk yaşıyorsanız, bunu da aile hekiminize söyleyin; bu durumun bir parçasıdır ve destek alabilirsiniz.",
       "red_flags": null
     },
+    "pelvic-floor": {
+      "title": "Pelvik taban",
+      "aliases": [
+        "pelvik taban kasları",
+        "pelvik taban egzersizleri",
+        "kegel egzersizi",
+        "idrar kaçırma",
+        "stres inkontinansı",
+        "öksürünce idrar kaçırmak"
+      ],
+      "glance": "Pelvik taban, mesanen, bağırsakların ve rahmin için destek sağlayan bir kas kuşağıdır. Egzersizler onu güçlendirebilir; idrar kaçırma yaygındır ve tedavi edilebilir.",
+      "overview": "**Pelvik tabanın**, önde kasık kemiğinden arkada omurganın dibine kadar bir hamak gibi uzanan bir kas grubudur. Mesaneni, rahmini ve bağırsaklarını destekler ve ne zaman idrar yapacağını, kaka yapacağını ve gaz çıkaracağını kontrol etmene yardımcı olur. Cinsellikte de rol oynar.\n\nTüm kaslar gibi pelvik taban da zayıflayabilir. Hamilelik, vajinal doğum, fazla kilo, uzun süren öksürük, kabızlık ve ıkınma ile yaşlanma, hepsi buna yük bindirebilir. Yaygın bir işaret, öksürdüğünde, hapşırdığında, güldüğünde ya da egzersiz yaparken biraz idrar kaçırmaktır; buna **stres inkontinansı** denir. Bir diğeri ise tutması zor, ani ve güçlü idrar yapma isteğidir. Bunların hiçbiri sadece katlanman gereken bir şey değildir.\n\nPelvik taban egzersizleri, sadece doğumdan sonra değil, herkes için yaygın olarak önerilir. Kasları bulmak için gaz çıkarmayı ya da idrarın akışını durdurmaya çalışıyormuş gibi düşün; içeride nazik bir sıkışma ve yukarı çekilme hisset. Kısa, hızlı sıkışmalarla daha yavaş, uzun tutuşlar arasında değişen bir çalışma yap; her biri arasında tamamen gevşe, normal nefes almaya devam et ve yavaş yavaş artır. Bir değişiklik fark etmeden önce, genellikle birkaç ay boyunca düzenli yapmak gerekir.",
+      "deep": "**Yardımcı olan diğer şeyler.** Pilates gibi daha az darbe içeren egzersizleri seçmek, ağır bir şey kaldırmadan önce pelvik tabanı sıkmak, kabızlığı ıkınmadan erken tedavi etmek, düzenli sıvı alımını sürdürmek ve kafein ile alkolü azaltmak, kaçakları azaltabilir. Sigara içmemek de yardımcı olur, çünkü sürekli öksürük kasları zorlar.\n\n**Pelvik sağlık fizyoterapistleri.** Kasların çalıştığını hissedemiyorsan, egzersizleri doğru yapıp yapmadığından emin değilsen ya da düzelmiyorsan, pelvik taban konusunda uzmanlaşmış bir fizyoterapist seni değerlendirebilir ve bir program hazırlayabilir. Aile hekimin seni yönlendirebilir.\n\n**Doğumdan sonra.** Nazik pelvik taban ve derin karın egzersizleri iyileşmenin başında başlayabilir ve doğum sonrası kontrolünde yardım isteyebilirsin. Doğumdan sonra idrar kaçırmak yaygındır, ama devam ederse kontrol ettirmeye değer.",
+      "when_to_see_doctor": "- Hangi türde olursa olsun idrar kaçırıyorsan aile hekimine görün. Bir klinisyen nedeni bulabilir ve fizyoterapi dahil seçenekler önerebilir.\n- Bağırsaklarını kontrol etmekte zorlanıyorsan, vajinanda ağırlık ya da çıkıntı hissi varsa ya da cinsel ilişkide ağrın varsa aile hekimine görün.\n- Düzenli egzersizlerden birkaç ay sonra kaçaklar düzelmiyorsa yardım iste.\n- İdrarında kan, idrar yaparken yanma fark edersen ya da mesaneni boşaltamıyorsan, hemen bir doktora görün.",
+      "red_flags": "- Birden idrar yapamıyorsan ya da ateşle birlikte şiddetli bel veya karın ağrın varsa, mesai dışı bir doktora başvur ya da acil servise git."
+    },
     "perimenopause": {
       "title": "Perimenopoz",
       "aliases": [
@@ -833,6 +1100,36 @@
       "deep": null,
       "when_to_see_doctor": "- Eğer **uzun süreli bir sağlık sorununuz** varsa veya **düzenli olarak ilaç kullanıyorsanız**, hamile kalmaya\n  çalışmaya başlamadan önce aile hekiminize danışın — bazı sağlık sorunları ve ilaçlar için önceden planlama yapılması gerekir. **Önce doktorunuzla konuşmadan\n  reçeteli hiçbir ilacı kesmeyin**.\n- Aile hekiminiz ayrıca folik asit konusunda (daha yüksek bir doza ihtiyacınız olup olmadığı dahil) ve hamilelikten önce\n  sağlıklı bir kiloya ulaşmanız konusunda da tavsiyelerde bulunabilir.",
       "red_flags": null
+    },
+    "pleasure-and-orgasm": {
+      "title": "Haz ve orgazm",
+      "aliases": [
+        "orgazm",
+        "klitoris",
+        "vulva",
+        "orgazm olamıyorum",
+        "cinsel haz",
+        "anorgazmi"
+      ],
+      "glance": "Haz, cinsel sağlığın normal bir parçasıdır. Bedenler farklıdır; orgazm herkese her seferinde olmaz ve bu yaygındır.",
+      "overview": "Cinsel sağlık, hastalıktan ya da hamilelikten korunmaktan fazlasıdır. Dünya Sağlık Örgütü bunu; baskı, ayrımcılık ve istismardan uzak, haz verici ve güvenli deneyimler yaşama imkânını da kapsayan bir şey olarak tanımlar. Haz, hayatın normal ve sağlıklı bir parçasıdır; ne kadar istediğin ve hangi yollarla istediğin tamamen senin seçimindir.\n\nBiraz anatomi yardımcı olur. **Vulva**, genital organların dış kısmıdır: dış ve iç dudaklar (labia), klitoris ile idrar yolunun (idrarın çıktığı yer) ve vajinanın açıklıkları. **Vajina**, rahim ağzına uzanan iç kanaldır. **Klitoris** çok hassastır, sinir uçlarıyla doludur ve işlevi hazdır. Vulvanın üst kısmında, koruyucu bir deri kıvrımının altındaki küçük bir çıkıntı dışarıdan görünür; geri kalanı vücudun içinde yer alır ve yaklaşık 10 cm uzunluğunda olabilir. Vulvalar pek çok şekil, boyut ve renkte olabilir; bunların hepsi normaldir.\n\nOrgazm, haz zirvesi ve birikmiş gerginliğin boşalmasıdır. Birçok kişi için en çok yardımcı olan şey, vajinanın dışındaki, klitorisin çevresindeki dokunuşlardır ve bu her zaman yalnızca penetrasyonla ulaşılmaz. Orgazmın zaman alması, ne kadar rahat ya da güvende hissettiğine bağlı olması ya da bazen hiç gerçekleşmemesi çok yaygındır. Stres, yorgunluk, çökkün ruh hali, bazı ilaçlar ve performans kaygısı bunların hepsine engel olabilir.",
+      "deep": "Kendi başına ya da bir partnerle, sana neyin iyi geldiğini öğrenmek, bedenini tanımanın normal bir yoludur. Bir partnerine neyi sevdiğini söylemek, kelimelerle ya da onlara yol göstererek, tahmin etmelerini ummaktan çok daha yardımcıdır. Kimse orgazm olmak için baskı hissetmemeli ve cinsel ilişki orgazm olmadan da güzel olabilir.",
+      "when_to_see_doctor": "- Cinsel uyarılma ya da orgazmla ilgili zorluk seni rahatsız ediyorsa ya da birdenbire değiştiyse aile hekimine ya da doktora görün. İlaçlar dahil tıbbi nedenleri kontrol edebilirler ve cinsel zorluklar konusunda uzman bir terapistle konuşmayı önerebilirler.\n- Vulva bölgesinde ağrı, kanama, hassasiyet, döküntü ya da olağandışı akıntı için tavsiye al.",
+      "red_flags": null
+    },
+    "pmdd": {
+      "title": "PMDD (premenstrüel disforik bozukluk)",
+      "aliases": [
+        "PMDD",
+        "premenstrüel disforik bozukluk",
+        "ağır PMS",
+        "ağır premenstrüel sendrom"
+      ],
+      "glance": "PMDD, PMS'in çok daha yoğun bir biçimidir; adetten önceki günlerde güçlü ruh hali belirtileriyle kendini gösterir. Bu gerçek bir durumdur ve yardım almak mümkündür.",
+      "overview": "PMDD, premenstrüel disforik bozukluk anlamına gelir. PMS'in (premenstrüel sendrom) ağır bir biçimidir. Belirtileri PMS'e benzer, ama çok daha güçlüdür ve iş, okul ve ilişkileri ciddi biçimde etkileyebilir. Adet gören az sayıda kişiyi etkiler.\n\nDuygusal yan genellikle öne çıkar: yoğun kaygı, öfke ya da sinirlilik, çok çökkün hissetme ya da hatta var olmak istememe düşünceleri. Baş ağrısı, eklem ya da kas ağrıları, uyku sorunları ve aşırı yeme gibi fiziksel belirtiler de görülebilir. Ana ipucu zamanlamadır: belirtiler adetten önceki günlerde artar ve adet başladığında azalır.\n\nNedeni tam olarak açık değildir. Vücudunun ve beyninin döngüdeki normal hormon değişikliklerine ne kadar hassas tepki verdiğiyle ilgili görünüyor; bazen de miras alınan genlerle. Bu bir zayıflık değildir ve uydurduğun bir şey de değildir.",
+      "deep": "Zamanlama çok önemli olduğundan, belirti kaydı en yararlı araçtır. En az iki döngü boyunca her gün ruh halini ve diğer belirtilerini yazmak, belirtilerin döngüne uyup uymadığını gösterir. Birçok kişi bir takip uygulamasının ya da takvimin işe yaradığını görür. Bu kaydı randevuna getirebilirsin.\n\nDoktor ayrıca belirtilerin, adetten önce daha kötüleşen depresyon ya da anksiyete gibi başka bir durum olmadığından emin olmak isteyecektir. Bu da net bir kaydın yardımcı olmasının bir nedenidir.\n\nDoktorun görüşebileceği konular arasında düzenli egzersiz, dengeli beslenme, iyi uyku ve stresi azaltma yolları gibi günlük önlemler yer alır. Bunlar yeterli olmazsa seçenekler arasında bazı hormonal doğum kontrol yöntemleri, bilişsel davranışçı terapi (BDT) gibi konuşma terapisi ya da antidepresan ilaçlar bulunabilir. Uzun süren vakalarda doktor seni bir uzmana yönlendirebilir. Takviyeler ve tamamlayıcı tedaviler için sınırlı kanıt vardır; özellikle başka ilaç kullanıyorsan, herhangi birine başlamadan önce doktoruna ya da eczacına danış.",
+      "when_to_see_doctor": "Şu durumlarda aile hekimine ya da doktora görünmek iyi olur:\n\n- adetten önceki belirtilerin, özellikle çökkün ruh hali, kaygı ya da öfke, günlük yaşamını bozacak kadar güçlüyse\n- günlük değişiklikler yardımcı olmadıysa\n- her döngüde bu örüntünün geri döndüğünü fark ediyorsan\n\nVarsa belirti kaydını yanında getir. Ciddiye alınmayı hak ediyorsun.",
+      "red_flags": "- PMDD belirtileri yaşıyorsan ve **intihar düşünceleri varsa ya da kendini güvende tutamayacağını hissediyorsan**, hemen yardım al: **{{emergency}}** numarasını ara ya da acil servise git. Kendin araç kullanma. Seni götürmesi için birini çağır ya da ambulans iste. Mümkünse ilaçlarını da yanında götür."
     },
     "postnatal-depression": {
       "title": "Doğum sonrası depresyon",
@@ -911,6 +1208,22 @@
       "when_to_see_doctor": "- **37 haftadan az** hamileyseniz ve emin olamıyorsanız ya da\n  endişeleniyorsanız, istediğiniz zaman **ebenizi veya doğum servisinizi** arayın — kontrol etmek her zaman iyidir.",
       "red_flags": "**37. haftadan önce** aşağıdakilerden herhangi birini yaşarsanız, — gündüz veya gece fark etmeksizin — **hemen ebe veya doğum servisinize** başvurun:\n\n- düzenli **kasılmalar veya sıkılaşmalar** ya da adet ağrısı benzeri ağrılar\n- vajinadan **ani bir sıvı akışı veya damlama** (su gelmesi)\n- sizin için alışılmadık bir **sırt ağrısı** veya alt karın bölgesinde baskı hissi"
     },
+    "premature-ovarian-insufficiency": {
+      "title": "Erken yumurtalık yetmezliği",
+      "aliases": [
+        "POI",
+        "erken yumurtalık yetmezliği",
+        "erken menopoz",
+        "erken yaşta menopoz",
+        "premature menopoz",
+        "birincil yumurtalık yetmezliği"
+      ],
+      "glance": "Erken yumurtalık yetmezliği (POI), yumurtalıkların 40 yaşından önce normal çalışmayı bırakması demektir. Tanı almak kemiklerini ve kalbini korumana yardımcı olur.",
+      "overview": "Erken yumurtalık yetmezliği, yani POI, yumurtalıkların 40 yaşından önce beklendiği gibi çalışmayı bırakmasıdır. Yumurtalıklar daha az östrojen üretir; yumurtlama düzensizleşir ya da durur. Adetler düzensizleşebilir ya da tamamen durabilir. Buna erken menopoz da denir, ancak POI'de yumurtalıklar bazen ara sıra yine çalışabilir.\n\nBelirtiler arasında atlayan ya da düzensiz adetler, sıcak basmaları, gece terlemeleri, vajinal kuruluk, uyku sorunları, çökkün ruh hali ya da kaygı, cinsel isteğin azalması ve hafıza ya da konsantrasyonda zorluk yer alabilir. Bunlar menopozda görülen değişikliklerin aynısıdır; yalnızca çok daha erken bir yaşta ortaya çıkarlar.\n\nBazen açık bir neden vardır: kanser tedavisi, yumurtalıklar üzerinde yapılan bir ameliyat ya da aile öyküsü gibi. Bağışıklık sisteminin yumurtalıklara zarar verdiği bazı otoimmün hastalıklarla da bağlantı olabilir. Çoğu zaman bir neden bulunamaz. Bu, yaptığın hiçbir şeyden kaynaklanmaz.",
+      "deep": "Tanı neden önemli? Östrojen kemikleri güçlü tutmaya ve kalbi desteklemeye yardımcı olur. Uzun yıllar bu hormon olmadan geçmek kemik kaybı (osteoporoz) ve kalp hastalığı riskini artırır. Eksik hormonların yerini almak, örneğin hormon replasman tedavisi ya da bazı doğum kontrol yöntemleriyle, doktorunun seninle konuşabileceği bir konudur; menopoz bu kadar erken geldiğinde, tıbbi bir engel yoksa genellikle önemli kabul edilir. Aktif kalmak ve kalsiyumlu gıdalar yemek de kemikler için yardımcı olur.\n\nTanı genellikle adetlerin ve belirtilerin konuşulmasıyla başlar, ardından çoğu zaman tekrarlanan kan testleri yapılır. Bunlar, yumurtalıklar yavaşladığında genellikle yükselen FSH gibi hormonların kontrolünü içerir. Doktor tiroid sorunları dahil diğer olası nedenleri de araştırabilir.\n\nDoğurganlık bunun büyük bir parçasıdır. Hamile kalmak zorlaşabilir ve birçok kişi için bu gerçek bir yas kaynağıdır. POI'si olan az sayıda kişi yine de hamile kalabilir; bu yüzden hamile kalmak istemiyorsan doğum kontrolü hakkında bir doktorla konuş. Çocuk sahibi olmayı umuyorsan bir doğurganlık uzmanı, donör yumurta kullanmak dahil seçenekleri konuşabilir. Danışmanlık ve destek grupları duygusal yönüyle baş etmene yardımcı olabilir.",
+      "when_to_see_doctor": "Şu durumlarda aile hekimine ya da doktora görünmek iyi olur:\n\n- adetlerin düzensizleşir ya da durursa ve 45 yaşın altındaysan (özellikle 40'ın altındaysan)\n- genç yaşta sıcak basması ya da gece terlemesi gibi menopoz benzeri belirtiler yaşıyorsan\n- bir süredir hamile kalmaya çalışıyorsan ve adetlerin düzensiz ya da hiç yoksa\n- kanser tedavisi ya da yumurtalık ameliyatı geçirdin ve bu değişiklikleri fark ediyorsan\n\nAdetler durursa, gebelik testi genellikle mantıklı ilk adımdır; doktor diğer testleri de düzenleyebilir.",
+      "red_flags": "- **Acil** tıbbi yardım al — **{{emergency}}** numarasını ara ya da acil servise git — eğer ne zaman olursa olsun **kendine zarar verme düşünceleri** yaşarsan ya da **kendini güvende tutamayacağını hissedersen**. Bu teşhisin duygusal yükü gerçektir ve destek mevcuttur."
+    },
     "premenstrual-syndrome": {
       "title": "PMS (adet öncesi sendromu)",
       "aliases": [
@@ -969,6 +1282,22 @@
       "when_to_see_doctor": "- Hazır olduğunuzda, bir aile hekimiyle, hemşireyle, şiddetle mücadele merkeziyle veya bir yardım hattıyla (İtalya'da **1522**, ücretsiz ve her zaman ulaşılabilir) gizlilik içinde konuşabilirsiniz. Önceden bir kanıt, plan veya karar gerekmez; bu kurumlar sizi dinlemek ve seçeneklerinizi anlamanıza yardımcı olmak için oradadır.\n- Bir sağlık uzmanı ayrıca yaralanmalarınızı tedavi edebilir ve sizi sessizce uzman destek hizmetleriyle irtibata geçirebilir.",
       "red_flags": "- Eğer **acil bir tehlike** altındaysanız, derhal acil yardım hizmetlerini arayın: AB'de (İtalya dahil) **112**, Birleşik Krallık'ta **999**, ABD ve Kanada'da **911**.\n- İtalya'da, **1522** numaralı ücretsiz ulusal şiddet ve taciz yardım hattı, günün 24 saati, isimsiz olarak, telefon veya sohbet yoluyla ve çeşitli dillerde hizmet vermektedir."
     },
+    "recovery-after-birth": {
+      "title": "Doğum sonrası iyileşme",
+      "aliases": [
+        "doğum sonrası iyileşme",
+        "lohusalık dönemi",
+        "doğum sonrası kontrol",
+        "altı haftalık kontrol",
+        "doğum sonrası muayene",
+        "dördüncü trimester"
+      ],
+      "glance": "Vücudunun doğumdan sonra iyileşmesi haftalar alır. Kanama, yorgunluk ve ruh hali dalgalanmaları yaygındır; altı ila sekiz haftadaki kontrol de senin için oradadır.",
+      "overview": "Doğum büyük bir fiziksel olaydır ve iyileşmek zaman alır. İlk günlerde ve haftalarda vajinadan kanama, rahmin küçülürken oluşan kramplar, bir yırtık, dikiş ya da sezaryen varsa hassasiyet ve çok fazla yorgunluk yaşayabilirsin. Duygularında da dalgalanmalar olabilir. Bütün bunlar yaygındır.\n\nBakımın genellikle yaklaşık iki haftada ebeden sağlık ziyaretçisine devredilir. Bu ziyaretler arasında, ne kadar küçük olursa olsun, seni endişelendiren her şeyi sormakta sakınca yoktur. Planlı bir kontrol beklemeden, fiziksel bir sorun için aile hekimine ya da sağlık ziyaretçine her zaman başvurabilirsin.\n\nKarın kasların hamilelik sırasında genellikle biraz ayrılır. Bu aralık genellikle yaklaşık sekiz haftada kapanır. Nazik pelvik taban ve derin karın egzersizleri yardımcı olabilir; mekik, plank, ağır kaldırma ve yüksek şiddetli egzersizler ise kontrolün yapılana kadar ertelenmelidir. Öksürdüğünde ya da güldüğünde biraz idrar kaçırmak da yaygındır ve bunu azaltacak yollar vardır.",
+      "deep": "**Altı haftalık kontrol.** Doğumdan yaklaşık altı ila sekiz hafta sonra, bebeğinin kontrolünden ayrı olarak senin için bir kontrol yapılması önerilmelidir (ikisi aynı gün de olabilir). Önerilmediyse sen de isteyebilirsin. Genellikle zihinsel durumunu ve ruh halini, varsa kanama ya da akıntıyı, adetlerinin dönüp dönmediğini, varsa dikiş ya da izlerin nasıl iyileştiğini, doğum kontrolünü, emzirmeyi ve hamilelik ya da doğum sırasında sorun yaşadıysan bazen tansiyonu kapsar. Ayrıca idrar ya da bağırsak sorunlarından veya cinsel ilişki sırasındaki ağrıdan bahsetmek için de uygun bir andır.\n\n**Bir liste yap.** Sorularını önceden yazmak yardımcı olur. Üzüntü, endişe ya da idrar kaçırma gibi konular dahil hiçbir şey açmak için çok küçük ya da çok utandırıcı değildir.\n\n**Doğurganlık.** Emziriyor olsan ve adetlerin henüz dönmemiş olsa bile, doğumdan yaklaşık üç hafta sonra yeniden hamile kalabilirsin. Hamile kalmaktan kaçınmak istiyorsan, doğum kontrolünü erkenden düşünmek değerlidir.",
+      "when_to_see_doctor": "- Doğum sonrası fiziksel ya da duygusal bir endişen varsa aile hekiminden, ebenden ya da sağlık ziyaretçinden yardım alabilirsin. Kontrolünü beklemene gerek yok.\n- Ateşin, giderek artan ya da alışılmadık kokulu kanaman, kötüleşen karın ağrın ya da vajinan ile makat arasındaki artan ağrın varsa bunu söyle. Bunlar enfeksiyonun işareti olabilir.\n- Kendini çökkün, kaygılı ya da başa çıkamıyor hissediyorsan ya da duyguların yaklaşık iki haftadan sonra hafiflemiyorsa bunu söyle.\n- Karın kaslarındaki aralık yaklaşık sekiz haftada hâlâ belirgin hissediliyorsa, bir fizyoterapiste yönlendirebilecek aile hekimine danış.",
+      "red_flags": "- Birden, çok şiddetli kanama ya da başının dönmesi, bayılacak gibi olman ya da kalbinin hızla çarpması: {{emergency}} numarasını ara ya da acil servise git.\n- Kendine ya da bebeğine zarar verme düşüncelerin varsa, hemen yardım al: {{emergency}} numarasını ara ya da acil servise git."
+    },
     "respect-not-control": {
       "title": "Kontrol değil, saygı",
       "aliases": [
@@ -985,6 +1314,22 @@
       "when_to_see_doctor": null,
       "red_flags": "Kendinizde veya bir ilişkide ciddiye alınmaya değer, kontrol edici veya istismarcı davranışlara ilişkin uyarı işaretleri:\n\n- **İzleme veya tecrit etme**: telefonunu kontrol etmek, konumunu takip etmek veya onu\n  arkadaşlarından ve ailesinden koparmak.\n- **Seçenekler üzerinde kontrol**: para, ne giydiği, nereye gittiği, kimi gördüğü.\n- **Aşk olarak çerçevelenen kıskançlık**, sürekli suçlamalar veya her zaman nerede olduğunu bilme ihtiyacı.\n- **Aşağılamak, suçlamak ya da onu korkutmak**, ona suçluluk duygusu yaşatmak ya da sürekli \"diken üstünde\" hissettirmek.\n- İstediğini yaptırmak için seks, ayrılma veya kendine zarar verme konusunda **baskı veya tehditler**.\n- **Herhangi bir fiziksel güç, gözdağı veya korku.** Eğer bu mevcutsa, bu istismardır; yukarıdaki yardım\n  kaynaklarına ulaşın. Asla bir mazeret yoktur ve bu asla onun hatası değildir."
     },
+    "safer-sex": {
+      "title": "Daha güvenli seks",
+      "aliases": [
+        "güvenli seks",
+        "korunma",
+        "oral seks bariyeri",
+        "iç prezervatif",
+        "CYBE'lerden korunma",
+        "cinsel korunma"
+      ],
+      "glance": "Daha güvenli seks, enfeksiyon ve planlanmamış hamilelik riskini düşürmek demektir: prezervatif gibi bariyerler, düzenli test ve dürüst konuşma.",
+      "overview": "“Daha güvenli seks”, cinsel yolla bulaşan bir enfeksiyonu (CYBE) kapma ya da bulaştırma ve planlanmamış hamilelik olasılığını düşüren adımlar demektir. Hiçbir tek adım her şeye karşı korumaz; bu yüzden genellikle birkaç adımın bir karışımı gerekir.\n\nPrezervatif ana araçtır. Genital temastan önce takılmalı ve vajinal, anal ve oral seks için kullanılmalıdır. Her seferinde yeni bir tane kullan, son kullanma tarihine bak ve aynı anda yalnızca bir tane kullan. İç prezervatifler (vajinanın içine takılan) da işe yarar. Oral seks için “dental dam” adı verilen ince bir lateks örtü de kullanılabilir. Lateks prezervatiflerle birlikte su bazlı ya da silikon bazlı bir kayganlaştırıcı seç, çünkü yağ bazlı ürünler lateksi zayıflatabilir. Prezervatif yırtılır ya da kayarsa, hemen bir eczacıdan ya da cinsel sağlık kliniğinden tavsiye al: acil doğum kontrolü ve bir CYBE testi gerekebilir.\n\nHap, implant ya da enjeksiyon gibi diğer doğum kontrol yöntemleri hamileliği önlemeye yardımcı olur, ama CYBE'lere karşı koruma sağlamaz. Prezervatifler genital bölgenin tüm derisini kapatmadığı için, HPV gibi bazı enfeksiyonların riskini düşürür ama ortadan kaldırmaz. HPV ve hepatit B'ye karşı aşılar ek koruma sağlar.\n\nTest de daha güvenli seksin bir parçasıdır. Birçok CYBE belirti vermez; bu yüzden yeni bir partnerden sonra ya da prezervatif yırtıldıysa kontrol ettirmek, hem kendin hem de partnerlerin için özenli bir davranıştır. Klinikler gizlidir ve genellikle ücretsizdir.",
+      "deep": "Cinsel ilişkiden önce korunma hakkında konuşmak yardımcı olur; ateşli anlarda değil. “Prezervatif kullanmamızı isterim” ya da “ikimiz de test yaptırsak mı?” gibi sade ve özenli cümleler kurabilirsin. Sana saygı duyan biri bunu ciddiye alır. Alkol ya da madde etkisindeyken kendini korumak zorlaşabilir ve kimse korunmayı atlaman için baskı yapmamalı.",
+      "when_to_see_doctor": "- Korunmadan cinsel ilişki yaşadıysan, prezervatif yırtıldıysa ya da bir partnerin sana bir CYBE'si olduğunu söylediyse bir cinsel sağlık kliniğine ya da doktora görün.\n- Olağandışı akıntı, yaralar, şişlikler, kaşıntı, idrar yaparken yanma ya da ağrı fark edersen kontrol ettir; birçok enfeksiyon bunların hiçbirine yol açmasa da.\n- Doğum kontrolü ya da prezervatif istiyorsan bir klinik ya da doktor seçenekleri konuşabilir.",
+      "red_flags": null
+    },
     "safety-plan": {
       "title": "Bir güvenlik planı hazırlama",
       "aliases": [
@@ -999,6 +1344,21 @@
       "deep": null,
       "when_to_see_doctor": "- Durumunuza uygun bir plan yapmak için bir şiddet karşıtı merkeze veya yardım hattına (İtalya'da **1522**) başvurun — bu kurumlar her gün bu tür yardımları gizlilik içinde sunuyor ve pratik, hukuki ve duygusal adımlar konusunda size yardımcı olabilir.\n- Yaşadıklarınızı kayda alıyorsanız, bu kayıtları özel ve güvenli bir yerde saklayın.",
       "red_flags": "- Eğer **acil bir tehlike** altındaysanız, hemen acil yardım hizmetlerini arayın: AB'de (İtalya dahil) **112**, Birleşik Krallık'ta **999**, ABD ve Kanada'da **911**.\n- İtalya'da **1522** numaralı hat — ücretsiz, 24 saat hizmet veren, anonim ve çok dilli — acil güvenlik planlaması da dahil olmak üzere telefon veya sohbet yoluyla yardım sunabilir."
+    },
+    "sex-after-birth": {
+      "title": "Doğum sonrası cinsellik",
+      "aliases": [
+        "doğum sonrası seks",
+        "doğum sonrası yakınlık",
+        "doğum sonrası cinsel ilişki",
+        "doğumdan sonra ağrılı seks",
+        "bebekten sonra düşük cinsel istek"
+      ],
+      "glance": "Yeniden başlamak için belirli bir zaman yoktur. Hazır hissettiğinde yavaşça başla; hassasiyet, kuruluk ve düşük istek yaygındır ve genellikle geçer.",
+      "overview": "Bebek doğurduktan sonra yeniden cinsel ilişkiye ne zaman girilmesi gerektiğine dair bir kural yoktur. Kimileri birkaç hafta içinde hazır hisseder, kimileri aylar alır; ikisi de normaldir. Hassas ya da çok yorgun olabilirsin ve bir süre canın istemeyebilir. Acele etmeye gerek yok. Bu arada, başka yollarla yakınlık ve sevgi gösterimi de aynı derecede anlamlı olabilir.\n\nDoğumdan sonraki hormon değişiklikleri, özellikle emzirirken, vajinanın olağandan daha kuru olmasına yol açabilir. Su bazlı bir kayganlaştırıcı işleri daha rahat hale getirebilir. Penetrasyon acıtıyorsa durmak ve partnerine söylemek sorun değildir. Kendini daha iyi hissedene kadar başka yakınlık biçimlerini keşfedebilirsin; yavaş gitmek, belki kendi parmaklarınla başlamak, neyin rahat olduğunu bulmana yardımcı olabilir.\n\nİstek de değişebilir. Yorgunluk, değişen bedenin, başka bir hamilelik ya da kendine zarar gelmesinden duyulan endişe bunda rol oynayabilir. İkinizin nasıl hissettiği hakkında partnerinle açıkça konuşmak, çoğu zaman sessizlikten daha çok yardımcı olur.",
+      "deep": "**Ağrı.** Bir miktar hassasiyet yaygındır; özellikle bir yırtık, dikiş ya da sezaryen izin varsa. Geçmeyen ağrı ya da vajinan ile makat arasındaki ağrı bir sağlık uzmanına söylenmeye değer. Pelvik taban egzersizleri ve gerekirse pelvik sağlık alanında uzmanlaşmış bir fizyoterapist yardımcı olabilir.\n\n**Doğum kontrolü.** Emziriyor olsan ve adetlerin dönmemiş olsa bile, doğumdan yaklaşık üç hafta sonra yeniden hamile kalabilirsin. Henüz başka bir hamilelik istemiyorsan, cinsel ilişkiye her girdiğinde doğum kontrolüne ihtiyaç vardır. Bir sağlık uzmanı seçenekleri seninle konuşabilir.\n\n**Rıza.** Hazır olmak senin kararındır ve sevgi dolu bir partner “henüz değil” cevabına saygı gösterir.",
+      "when_to_see_doctor": "- Cinsel ilişki ağrılı kalmaya devam ederse, ağrı zamanla düzelmiyorsa ya da vajinan ile makat arasında ağrın varsa aile hekimine, ebeye ya da sağlık ziyaretçine söyle.\n- Kuruluk, cinsel ilişkiden sonra kanama, idrar kaçırma ya da bedeninin nasıl hissettiğiyle ilgili endişeleri gündeme getir. Bunlar yaygındır ve sağlık uzmanları bunları pek çok kez duymuştur.\n- Doğumdan yaklaşık altı ila sekiz hafta sonraki doğum sonrası kontrolün, bunların herhangi birini gündeme getirmek için iyi bir zamandır.\n- Düşük ruh hali ya da kaygı ilişkini ya da hayatını etkiliyorsa bunu söyle. Destek mevcuttur.",
+      "red_flags": null
     },
     "sex-during-your-period": {
       "title": "Adet döneminde cinsel ilişki",
@@ -1034,6 +1394,22 @@
       "when_to_see_doctor": "- Cinsel ilişkinin sizin için güvenli olduğundan emin değilseniz ya da cinsellik veya partnerinizle ilişkiniz hakkındaki endişeler sizi bunaltıyorsa **ebenizle veya doktorunuzla** konuşun.\n- Hamilelikte **herhangi bir kanama** olursa, yeniden cinsel ilişkiye girmeden önce kontrol ettirin — ebenize, doktorunuza veya doğum servisine başvurun.\n- Sizde veya partnerinizde CYBE olma ihtimali varsa bir **cinsel sağlık kliniğine** gidin.",
       "red_flags": "- **Su kesenizin patladığını** düşünüyorsanız hemen **doğum servisinize** başvurun ve muayene edilene kadar cinsel ilişkiye girmeyin.\n- **Ağır kanamanız** varsa, özellikle de **şiddetli karın ağrısı** veya bayılma hissi eşlik ediyorsa, **{{emergency}} numarasını arayın veya acil servise gidin**."
     },
+    "sexual-desire": {
+      "title": "Cinsel istek (libido)",
+      "aliases": [
+        "libido",
+        "cinsel istek",
+        "cinsel dürtü",
+        "düşük cinsel istek",
+        "libido kaybı",
+        "uyumsuz istek"
+      ],
+      "glance": "Cinsel istek (libido) hayat boyunca doğal olarak yükselip alçalır. Değişiklikler yaygındır ve seni rahatsız ediyorsa yardım mevcuttur.",
+      "overview": "Cinsel istek, libido ya da cinsel dürtü olarak da bilinir; cinselliğe ve cinsel düşüncelere duyulan ilgidir. Beyin tarafından yönlendirilir ve herkeste farklıdır. “Normal” bir miktar yoktur. Haftadan haftaya ve yıllar içinde de değişebilir; sakin bir dönem çok yaygındır.\n\nİsteği artıran ya da azaltan birçok şey vardır. Stres, yorgunluk, çökkün ruh hali, kaygı ve ilişki endişeleri sık görülen nedenlerdir. Hormon değişiklikleri de rol oynar; örneğin hamilelik ve yenidoğan bakımı çevresinde ya da menopoz sırasında, hormon düzeyleri düştüğünde istek azalabilir ve kuruluğa yol açabilir. Bazı ilaçlar (bunların arasında bazı antidepresanlar ve bazı tansiyon tedavileri) ile bazı hormonal doğum kontrol yöntemleri de etkileyebilir. Aşırı alkol kullanımı ve uzun süreli sağlık durumları da etkili olabilir. Hormonlar adet döngüsü boyunca da hareket eder; bu yüzden bazı kişiler isteğinin onunla birlikte yükselip alçaldığını fark eder, diğerleri ise hiçbir şey fark etmez.\n\nİki partnerin cinsel ilişkiyi farklı zamanlarda ya da farklı sıklıklarda istemesi de çok yaygındır. Bu, ikinizden birinde bir sorun olduğunun işareti değildir. Suçlamadan, her birinizin ne istediği ve neyin iyi hissettirdiği hakkında açıkça konuşmak, çoğu zaman bunu görmezden gelmekten ya da konudan kaçmaktan daha yardımcıdır. Yakınlık cinsel ilişki anlamına gelmek zorunda değildir ve istemediğin bir cinsel ilişkiyi kabul etmek zorunda asla değilsin.",
+      "deep": null,
+      "when_to_see_doctor": "- İstekteki bir değişiklik seni rahatsız ediyorsa ya da ağrı, kuruluk veya düşük ruh hali eşlik ediyorsa aile hekimine ya da doktora görün.\n- Bir ilacın ya da doğum kontrol yönteminin bunda rolü olabileceğini düşünüyorsan bunu söyle. İlacı kendi başına bırakma; bir doktor seçenekleri seninle konuşabilir.\n- Bebek doğurduktan epey sonra isteğin her zamanki düzeyine dönmediyse tavsiye al.\n- Bir doktor olası nedenlere bakabilir ve cinsel zorluklar konusunda eğitimli biriyle konuşma terapisini (bazen psikoseksüel terapi denir) önerebilir. Uzman hizmetlerde bekleme süreleri uzun olabileceğinden, erken sormaya değer.",
+      "red_flags": null
+    },
     "sexual-violence": {
       "title": "Cinsel şiddet ve rıza",
       "aliases": [
@@ -1049,6 +1425,22 @@
       "deep": null,
       "when_to_see_doctor": "- Size bakım sağlayabilecek, yaralarınızı tedavi edebilecek ve — isterseniz — ihbar etme ve kanıtları koruma konusunda yardımcı olabilecek bir **sağlık hizmetine, hastaneye veya cinsel saldırı mağdurlarına yönelik özel bir servise** başvurabilirsiniz.\n- Bazı sağlık önlemleri **zamana duyarlıdır** — örneğin acil kontrasepsiyon veya enfeksiyonun önlenmesi — bu nedenle **en kısa sürede** yardım istemek faydalı olabilir. Ancak destek almak için bir zaman sınırı yoktur ve bildirimde bulunup bulunmamak her zaman sizin tercihinizdir.",
       "red_flags": "- Eğer **acil bir tehlike** altındaysanız, hemen acil yardım hizmetlerini arayın: AB'de (İtalya dahil) **112**, Birleşik Krallık'ta **999**, ABD ve Kanada'da **911**.\n- Yakın zamanda bir saldırıya uğradıysanız, **bir hastane veya uzman bir hizmet acil yardım sağlayabilir**. İtalya’da **1522** (ücretsiz, 7/24, anonim, çok dilli — telefon veya sohbet) numarası sizi doğru bakım hizmetine yönlendirebilir."
+    },
+    "sexually-transmitted-infections": {
+      "title": "Cinsel yolla bulaşan enfeksiyonlar (CYBE)",
+      "aliases": [
+        "CYBE",
+        "STI",
+        "cinsel yolla bulaşan hastalıklar",
+        "klamidya",
+        "gonore",
+        "STI testi"
+      ],
+      "glance": "CYBE'ler cinsel yolla geçen yaygın enfeksiyonlardır. Birçoğu belirti vermez; bu yüzden tek bilmenin yolu test yaptırmaktır ve çoğu tedavi edilebilir.",
+      "overview": "Cinsel yolla bulaşan enfeksiyonlar (CYBE), vajinal, anal ve oral seks ile bazen yakın cilt teması dahil cinsel temas yoluyla bir kişiden diğerine geçen enfeksiyonlardır. Yaygın olanlar arasında klamidya, gonore, trikomonas, genital herpes, genital siğiller, frengi, HPV ve HIV yer alır. Bir CYBE'ye sahip olmak, değerin ya da karakterin hakkında hiçbir şey söylemez. Çok yaygındırlar ve cinsel ilişkisi olan herkes bunu kapabilir.\n\nBilmen gereken en önemli şey, birçok CYBE'nin hiç belirti vermediği ya da kolayca mantar enfeksiyonu ya da idrar yolu enfeksiyonu gibi başka bir şeyle karıştırılan hafif belirtiler verdiğidir. Farkında olmadan bir CYBE taşıyabilir ve bulaştırabilirsin. Bu yüzden emin olmanın tek yolu test yaptırmaktır. Belirtiler ortaya çıktığında olağandışı akıntı, yaralar ya da şişlikler, kaşıntı, idrar yaparken ya da cinsel ilişki sırasında ağrı ya da pelvik ağrı olabilir.\n\nBirçok CYBE tedavi edilebilir; çoğu zaman antibiyotiklerle, diğerleri ise ilaçlarla iyi yönetilebilir. Tedavi edilmezse klamidya ve gonore gibi bazıları, hamile kalmada zorluk da dahil uzun vadeli sorunlara yol açabilir; bu yüzden erken olmak daha iyidir.",
+      "deep": "Test genellikle basittir: idrar örneği, sürüntü ya da kan testi, bazen de laboratuvara gönderilen evde test seti. Belirtin yoksa test genellikle ilgili cinsel ilişkiden birkaç hafta sonra en güvenilir sonucu verir; bu yüzden klinik zamanlama konusunda tavsiye verir. Bir cinsel sağlık kliniği bunun için genellikle uygun yerdir. Çoğu zaman aile hekiminden sevk gerekmez ve bir kadın ya da erkek klinisyen istemek mümkündür. Ziyaretler gizlidir; klinik izin olmadan aile hekimine haber vermez. Kamu cinsel sağlık klinikleri varsa test ve tedavi genellikle ücretsizdir; prezervatif de çoğu zaman orada ücretsiz verilir. Klinikler, seni ismen açıklamadan eski partnerlerine haber vermende de yardımcı olabilir.\n\nPrezervatif ve oral seks için “dental dam” adı verilen ince lateks örtü, çoğu CYBE riskini düşürür. HPV ve hepatit B'ye karşı aşılar vardır. Hap gibi doğum kontrol yöntemleri CYBE'lere karşı koruma sağlamaz.",
+      "when_to_see_doctor": "- Yeni bir partnerden sonra, prezervatifsiz cinsel ilişkiden sonra, prezervatif yırtıldıysa ya da bir partnerin sana bir CYBE'si olduğunu söylediyse test yaptır.\n- Olağandışı akıntı, yaralar, şişlikler, kaşıntı, idrar yaparken yanma, cinsel ilişki sırasında ağrı ya da cinsel ilişkiden sonra kanama fark edersen bir cinsel sağlık kliniğine ya da doktora görün.\n- Belirtileri bekleme. Düzenli kontroller, kendine özen göstermenin normal ve mantıklı bir parçasıdır.",
+      "red_flags": "- Özellikle ateşle ya da kendini çok hasta hissetmenle birlikte şiddetli pelvik ya da alt karın ağrısı acil tıbbi bakım gerektirir.\n- Hamile olabilirsen ve tek taraflı ağrın ya da kanaman varsa acil bakım al.\n- Acil bir durumda {{emergency}} numarasını ara."
     },
     "signs-of-labour": {
       "title": "Doğum belirtileri",
@@ -1080,6 +1472,22 @@
       "deep": null,
       "when_to_see_doctor": "- Test sonucu pozitif çıkarsa, hamilelik (doğum öncesi) bakımınıza erken başlamak için bir **ebe veya aile hekimiyle** iletişime geçin.\n- Adetiniz gecikmişse ve testler negatif çıkmış olsa da belirtiler devam ediyorsa, başka ne gibi bir durum söz konusu olabileceğini değerlendirmek için bir\n  aile hekimine danışmanızda fayda vardır.",
       "red_flags": null
+    },
+    "sleep-with-a-newborn": {
+      "title": "Yenidoğanla uyku",
+      "aliases": [
+        "yenidoğan uykusu",
+        "doğum sonrası yorgunluk",
+        "bölünmüş uyku",
+        "gece emzirmeleri",
+        "güvenli uyku",
+        "ani bebek ölümü"
+      ],
+      "glance": "Bölünen geceler yeni bir bebekle hayatın normal bir parçasıdır ve zamanla hafifler. Mümkün olduğunda dinlen, yükü paylaş ve zorlanıyorsan yardım iste.",
+      "overview": "Yenidoğanlar gün boyu kısa aralıklarla uyur, bu yüzden senin uykun da bölünür. Aşırı yorgun hissetmek çok yaygındır ve yanlış bir şey yaptığının işareti değildir. Ayrıca geçicidir: bebekler büyüdükçe daha uzun süre uyumaya başlar.\n\nBirkaç şey bu haftaları kolaylaştırabilir. Bebek uyurken sen de dinlen; aşırı uyuyup kalmaktan endişeleniyorsan alarm kurmayı düşün. Bir partnerin ya da başka bir yardımcın varsa geceyi paylaşın: bez değiştirme, bebeği yatıştırma veya emzirme düzgün gittikten sonra sağılmış sütle bir mama vermek gibi işleri üstlenebilirler; böylece sen daha uzun bir uyku bloğu alabilirsin. Arkadaşlar ve aile sen kestirirken bebeği tutabilir. Dışarıda kısa bir yürüyüş, hatta markete kadar bile, yorgunluğu beklediğinden fazla hafifletebilir.\n\nUyku sorunları bir işaret de olabilir. Bebek uyurken bile uyuyamıyorsan ya da çökkün, umutsuz hissediyor veya normalde keyif aldığın şeylere karşı ilgini kaybettiysen, bu yaygın ve tedavi edilebilir olan doğum sonrası depresyonun bir işareti olabilir.",
+      "deep": "**Bebeğin için kısa bir güvenli uyku hatırlatması.** Yorgunluk, güvenli uyku alışkanlıklarını daha az değil, daha da önemli kılar. Sağlık hizmetleri şunları öneriyor:\n\n- Bebeğini sırt üstü yatır; ayakları beşiğin ya da sepetin dibine doğru olsun.\n- Sert, düz bir yatak kullan; yastık, yorgan, bumper, gevşek battaniye, yumuşak oyuncak, pod ya da yuva olmasın.\n- Bebeğinin beşiğini ya da sepetini her uykuda odanda tut; en az ilk altı ay boyunca.\n- Bebeğini kucağında tutarken asla kanepede ya da koltukta uyuyakalma.\n- Odayı rahat serin tut; hafif yatak takımı ya da bebek uyku tulumu kullan.\n- Bebeğinden dumanı uzak tut.\n- Bebek erken ya da küçük doğduysa, ya da sen veya partnerin sigara içiyorsa, alkol aldıysa ya da uykuya neden olan ilaç ya da madde kullandıysa, yatakta birlikte uyumak daha risklidir.\n\nGece emzirirken uykuya dalabileceğini düşünüyorsan, bebek için güvenli bir yer önceden planla ve bunu bir ebeye ya da sağlık ziyaretçine sor.",
+      "when_to_see_doctor": "- Sürekli yorgun hissediyorsan, başa çıkmakta zorlanıyorsan ya da fırsatın olduğunda bile uyuyamıyorsan aile hekiminle ya da sağlık ziyaretçinle konuş.\n- Çökkün, umutsuz hissediyorsan ya da hiçbir şeye ilgin kalmadıysa bunu söyle.\n- Ağlayan ya da huzursuz bebekler için ebeveyn ve aile destek hatları vardır. Sağlık ziyaretçin bölgendekileri gösterebilir.",
+      "red_flags": "- Kendine ya da bebeğine zarar verme düşüncelerin varsa, hemen yardım al: {{emergency}} numarasını ara ya da acil servise git.\n- Bebeğin nefes almayı bırakırsa, uyanmazsa ya da nefes almakta zorlanıyorsa hemen {{emergency}} numarasını ara."
     },
     "smoking-in-pregnancy": {
       "title": "Hamilelikte sigara içme",
@@ -1184,6 +1592,22 @@
       "when_to_see_doctor": "- Onları (baskı yapmadan) bir yardım hattına veya şiddetle mücadele merkezine başvurmaya teşvik edin; bu kurumlar, bundan sonra ne yapmanız gerektiği konusunda ikinize de rehberlik edebilir. Aramayı yapmalarına veya numarayı bulmalarına yardımcı olmayı teklif edebilirsiniz.\n- Yaralanmışlarsa, bir aile hekimi veya hastane yardım edebilir — ve onları destek hizmetlerine yönlendirebilir.",
       "red_flags": "- Eğer **acil bir tehlike** altındaysa, acil servisleri arayın: AB’de (İtalya dahil) **112**, Birleşik Krallık’ta **999**, ABD ve Kanada’da **911**.\n- İtalya'da **1522** (ücretsiz, 7/24, anonim, çok dilli — telefon veya sohbet) numarası da birine nasıl yardım edebileceğiniz konusunda size bilgi verebilir."
     },
+    "talking-about-sex-and-needs": {
+      "title": "Cinsellik, ihtiyaçlar ve sınırlar hakkında konuşmak",
+      "aliases": [
+        "iletişim",
+        "sınırlar",
+        "hayır demek",
+        "rıza",
+        "istediğini söylemek",
+        "cinsel iletişim"
+      ],
+      "glance": "İstediğini ve istemediğini söyleyebilirsin. Rıza, her an değişebilen özgür bir evettir ve kimseye cinsel ilişki borçlu değilsin.",
+      "overview": "Sağlıklı yakınlık, dürüst konuşmaya dayanır. Buna sevdiğini söylemek, denemek isteyebileceğin şeyleri, emin olmadığın şeyleri ve kesin bir hayırı paylaşmak da dahildir. İletişim, her iki kişinin de rahat hissetmesine yardımcı olur ve cinsel ilişkiyi daha keyifli ve daha güvenli kılmanın en güvenilir yollarından biridir. Bu konuda garip hissetmek normaldir; pratikle kolaylaşır.\n\nRıza, neyin olduğunu baskı olmadan özgürce kabul etmek demektir. Uykudayken, alkol ya da madde etkisindeyken olmak rıza değildir; sessiz kalmak ya da daha önce evet demiş olmak da değildir. Bir ilişkide olmak ya da evli olmak rızanın verildiği anlamına gelmez. Rıza ayrıca sürekli bir şeydir: her an, işlerin ortasında bile geri alınabilir ve bir şeye verilen evet her şeye verilen evet değildir. Net bir “hayır” ya da tereddütlü bir “emin değilim” tam bir cevaptır.\n\nSınırların senindir. Bir gerekçeye ihtiyacın yoktur, açıklama yapmak zorunda da değilsin. Sana saygı duyan bir partner dinler ve durur. Biri hayır dedikten sonra somurtur, suçluluk duygusu yaratır, tehdit eder ya da ısrar etmeye devam ederse, bu rıza değil baskıdır.",
+      "deep": "Konuşmayı başlatmanın yolları:\n\n- **Sakin bir an seç**, yatak odasının dışında, kimsenin acele etmediği ya da üzgün olmadığı bir zamanda.\n- **“Ben” cümleleri kullan:** “Hoşuma gidiyor ama...”, “... için hazır değilim”, “Prezervatif kullansak kendimi daha güvende hissederdim.”\n- **Cinsel ilişki sırasında kontrol et;** “İyi mi?” gibi basit sorular sor ve beden dilini de fark et.\n- **İstediğin zaman dur de.** Söylemek yeter; gerekçe göstermene gerek yoktur.\n- **Partnerinin cevaplarını kendini savunmadan dinle.** Onların sınırları da senin sınırların kadar saygıyı hak eder.\n\nİhtiyaçların ve partnerinin ihtiyaçları farklı olabilir ve bu normaldir. Amaç her konuda hemfikir olmak değil, ikinizin de iyi hissettiği şeyleri bulmaktır.",
+      "when_to_see_doctor": "- Cinsel ilişki ağrılıysa ya da istek, uyarılma veya orgazmla ilgili endişelerin varsa, bir doktor ya da cinsel sağlık kliniği yargılamadan yardımcı olabilir.\n- Rızan dışında bir şey yaşandıysa, suç sende değildir. Hazır hissettiğinde doktoruna, bir cinsel sağlık hizmetine ya da yerel bir destek hizmetine konuşabilirsin; bunun için bir zaman sınırı yoktur.\n- Şu anda kendini güvende hissetmiyorsan {{emergency}} numarasını ara.",
+      "red_flags": null
+    },
     "the-coil": {
       "title": "Spiral (bakırlı ve hormonlu)",
       "aliases": [
@@ -1216,6 +1640,38 @@
       "deep": "Bu günlerde gerçekten yardımcı olanlar:\n\n- **Yükünü hafifletin.** Sizden istenmesini beklemeden ev işlerini, yemeği ya da zihinsel yapılacaklar listesini üstlenin.\n- **Düzeltmek değil, rahatlatmak.** Sıcaklık, dinlenme, bir sıcak su torbası ya da en sevdiği yemeği sunun — ve\n  ne hissediyorsa onu hissetmesine izin verin.\n- **Önce dinleyin.** Üzgünse, \"bu gerçekten zor görünüyor\" demek her zaman \"sakin ol\" demekten iyidir.\n- **Hesap tutmayın.** Daha zor geçen bir gün, onun size sonradan ödeyeceği bir borç değildir.\n- **Neye ihtiyacı olduğunu sorun** — kimisi yakınlık ister, kimisi alan. İkisi de olur; cevabına saygı gösterin.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "thrush": {
+      "title": "Kandida (vajinal mantar enfeksiyonu)",
+      "aliases": [
+        "vajinal mantar",
+        "kandida",
+        "kandidiyazis",
+        "mantar enfeksiyonu",
+        "kaşıntılı akıntı",
+        "maya enfeksiyonu"
+      ],
+      "glance": "Mantar enfeksiyonu, kaşıntıya ve kalın beyaz akıntıya yol açan yaygın bir maya enfeksiyonudur. Cinsel yolla bulaşan bir enfeksiyon değildir ve genellikle kolay tedavi edilir.",
+      "overview": "Mantar enfeksiyonuna Candida adı verilen bir maya türü neden olur; bu maya normalde vücudunda sorun çıkarmadan yaşar. Bazen, özellikle sıcak ve nemli yerlerde, normalden fazla çoğalır ve belirtiler ortaya çıkar. Çok yaygındır ve utanılacak bir şey değildir.\n\nVajina ve vulvada mantar enfeksiyonu genellikle kaşıntıya ve tahrişe, çoğu zaman lor peynirine benzetilen, kokusuz ve kalın beyaz bir akıntıya yol açar. Cinsel ilişki ya da idrar yapmak yanabilir ya da acıtabilir. Bazı insanların hiç belirtisi olmaz.\n\nMantar enfeksiyonu olasılığını artıran etkenler arasında antibiyotik kullanımı, hamilelik, kontrolsüz diyabet, zayıflamış bağışıklık sistemi ve tahriş olmuş cilt yer alır. Cinsel yolla bulaşan bir enfeksiyon olarak sınıflandırılmaz, ancak cinsel ilişki bazen tetikleyebilir ya da bulaştırabilir.",
+      "deep": "Mantar enfeksiyonu diğer durumlara benzeyebilir, bu yüzden yanlış tahmin etmek kolaydır. Bakteriyel vajinoz (BV) genellikle ince, gri renkli, balık kokulu bir akıntıya ve çoğu zaman az kaşıntıya yol açar; mantar enfeksiyonu ise kaşıntılı olma eğilimindedir ve akıntısı kalın, kokusuzdur. Bazı cinsel yolla bulaşan enfeksiyonlar da akıntıya ve rahatsızlığa neden olabilir. Belirtiler birbirine karıştığı için bir sağlık uzmanı neler olduğunu anlamak amacıyla sürüntü alabilir.\n\nYılda dörtten fazla tekrarladığında mantar enfeksiyonu tekrarlayan olarak tanımlanır. Bu olursa bir doktora görünmek değerlidir; doktor adetin ya da cinsel ilişkinin gibi tetikleyicileri araştırabilir ve daha uzun bir tedavi kürü konusunu konuşabilir.",
+      "when_to_see_doctor": "Şu durumlarda aile hekimine ya da doktora görünmek iyi olur:\n\n- bu belirtileri ilk kez yaşıyorsan\n- 16 yaşın altında ya da 60 yaşın üstündeysen\n- hamileysen ya da emziriyorsan\n- diyabetin ya da zayıflamış bir bağışıklık sistemin varsa\n- tedavi işe yaramadıysa ya da mantar enfeksiyonu geri geliyorsa\n- mantar enfeksiyonu olup olmadığından emin değilsen, örneğin akıntının güçlü bir kokusu varsa\n\nDaha önce mantar enfeksiyonu teşhisi konmuş ve belirtileri tanıyorsan bir eczacı seçenekleri anlatabilir. Sık sık tedaviye ihtiyaç duyduğunu düşünüyorsan, kendi başına tekrarlamak yerine bir eczacıya ya da doktora danış. Cinsel sağlık kliniği de iyi bir başvuru yeridir.",
+      "red_flags": null
+    },
+    "thyroid-and-periods": {
+      "title": "Tiroid ve adetlerin",
+      "aliases": [
+        "tiroid",
+        "tiroid bezi",
+        "hipotiroidi",
+        "hipertiroidi",
+        "tiroid ve adet",
+        "tiroid ve doğurganlık"
+      ],
+      "glance": "Tiroid, boynundaki küçük bir bez olup adet döngünü yönlendirmeye yardımcı olur. Tiroid hormonu az ya da fazla olduğunda adetlerin ve doğurganlığın değişebilir.",
+      "overview": "Tiroid, boynunun ön kısmında yer alan küçük, kelebek şeklinde bir bezdir. Vücudunun enerji kullanımının hızını belirleyen hormonlar üretir ve bu hormonlar adet döngüsünü kontrol etmeye de yardımcı olur. Tiroid çok yavaş (az çalışan) ya da çok hızlı (aşırı çalışan) çalıştığında adetlerin değişebilir.\n\nAz çalışan tiroidde adetler daha çok ağır ya da düzensiz olma eğilimindedir. Aşırı çalışan tiroidde ise hafifleyebilir ya da seyrekleşebilir. İki durumda da adetler bir süreliğine durabilir. Tiroid sorunları yumurtlamaya da engel olabilir; bu da hamile kalmayı zorlaştırabilir.\n\nBu durumlar yaygındır, basit bir kan testiyle saptanır ve kontrol altına alınabilir. Döngündeki değişiklikler erken ipuçlarından biri olabilir; bu yüzden bunlara dikkat etmek yararlıdır.",
+      "deep": "Az çalışan tiroide işaret eden belirtiler yavaşça birikme eğilimindedir: çok yorgun hissetmek, üşümek, kilo almak, kabızlık, çökkün ruh hali, kuru cilt ve saç, saç incelmesi, konsantrasyon güçlüğü ve kısık ses.\n\nAşırı çalışan tiroide işaret eden belirtiler arasında gergin, endişeli ya da huysuz hissetmek, uyku sorunu, sıcak basması, terleme, titreyen eller, hızlı ya da düzensiz kalp atışı ve çaba harcamadan kilo vermek yer alır.\n\nBu belirtilerin birçoğunun başka nedenleri olabileceğinden, tek başlarına neyin olup bittiğini söyleyemezler. Doktor belirtilerini sorabilir ve tiroidini kan testiyle kontrol edebilir. Bir tiroid durumu bulunursa doktor seninle tedavi seçeneklerini konuşabilir. Hamileysen ya da hamile kalmayı planlıyorsan bunu özellikle bildirmen önemlidir; çünkü tiroid düzeyleri hamilelik için önemlidir ve daha yakından takip edilmesi gerekebilir.\n\nBazı tiroid durumları otoimmündür; yani vücudun savunma sistemi yanlışlıkla bezi hedef alır. Bazı kişilerde yumurtalıklar da benzer şekilde etkilenebilir; doktorların bütün tabloya bakmasının bir nedeni de budur.",
+      "when_to_see_doctor": "Şu durumlarda aile hekimine ya da doktora görünmek iyi olur:\n\n- adetlerin belirgin şekilde ağırlaştı, hafifledi, düzensizleşti ya da durdu ve nedenini bilmiyorsun\n- hamile kalmakta zorlanıyorsun\n- birlikte birkaç tiroid tipi belirtin var; örneğin alışılmadık yorgunluk, üşüme ya da sıcak basması, kilo değişiklikleri, çökkün ruh hali ya da kaygı veya hızlı çarpan bir kalp\n- boynunun ön kısmında şişlik fark ediyorsun\n- bilinen bir tiroid durumun var ve hamileysen ya da hamile kalmayı planlıyorsan",
+      "red_flags": "- **Acil** tıbbi yardım al — **{{emergency}}** numarasını ara ya da acil servise git — eğer tiroid durumun varken **çok hızlı ya da düzensiz kalp atışın ile göğüs ağrın ya da nefes almakta zorluğun** varsa veya **kendini çok kötü, kafan karışık ya da uyuşuk hissediyorsan**."
     },
     "twin-pregnancy": {
       "title": "İkiz ve çoğul gebelik",
@@ -1276,6 +1732,37 @@
       "deep": null,
       "when_to_see_doctor": "Aşağıdaki belirtileri fark ederseniz bir aile hekimine veya cinsel sağlık kliniğine başvurun:\n\n- akıntınızda bir değişiklik — rengi, kokusu veya kıvamında bir değişiklik ya da normalden çok daha fazla akıntı\n- vajina veya vulva çevresinde kaşıntı, ağrı veya tahriş\n- adet dönemleri arasında veya cinsel ilişki sonrası kanama\n- idrar yaparken ağrı veya karnınız ile uyluklarınızın arasındaki alt bölgede ağrı (pelvik ağrı)\n\nBunlar sık görülen ve genellikle kolayca tedavi edilebilen durumlardır — akıntıda bir değişiklik, sadece vajinal mantar enfeksiyonu gibi hafif bir enfeksiyon\nanlamına gelebilir. Tahminde bulunmak yerine, muayene yaptırarak kesin bir sonuca ulaşabilirsiniz.",
       "red_flags": null
+    },
+    "vaginismus": {
+      "title": "Vajinismus",
+      "aliases": [
+        "vajinismus",
+        "vajinal kasılma",
+        "ağrılı penetrasyon",
+        "tampon kullanamıyorum",
+        "pelvik taban gerginliği"
+      ],
+      "glance": "Vajinismus, bir şey girmeye çalışırken vajinanın etrafındaki kasların kendiliğinden kasılmasıdır. Bu kafanın içinde değildir ve tedavi edilebilir.",
+      "overview": "Vajinismus, vajinanın etrafındaki kasların bir şey girmek üzereyken istemsiz olarak kasılması demektir. “İstemsiz” demek, bunu kasten yapmadığın ve sadece istemeyle durduramayacağın anlamına gelir. Otomatik bir koruyucu reflekstir.\n\nBu durum penetrasyonlu cinsel ilişkiyi ağrılı hale getirebilir ya da imkânsız gibi hissettirebilir. Tampon kullanırken, rahim ağzı taramasında ya da diğer muayenelerde de olabilir; hatta sadece penetrasyon beklenirken bile. Ağrı genellikle yanma ya da batma olarak tarif edilir. En sık geç ergenlik yıllarından otuzların başına kadar fark edilir, ama vajinası olan herkesi etkileyebilir.\n\nÇoğu zaman nedeni açık değildir. Cinsel ilişki ya da ağrıya karşı korku veya kaygıyla, ağrılı ya da üzücü geçmiş bir deneyimle, zor geçen bir tıbbi muayene ya da doğumla, cinsel saldırı ya da istismarla ya da mantar enfeksiyonu gibi ağrılı bir durumla bağlantılı olabilir. Bu, sende bir şeyin yanlış olduğunun işareti değildir ve arzu duyamayacağın ya da yakınlığın diğer türlerinden zevk alamayacağın anlamına gelmez.",
+      "deep": "İyi haber, vajinismusun tedavi edilebilir olmasıdır. Tedavi, penetrasyona karşı korkuyu azaltmaya ve rahatlığı adım adım, kendi temponda kurmaya odaklanır. Doktorun ya da terapistin görüşebileceği konular şunlardır:\n\n- cinsellik ve yakınlık üzerine konuşma terapisi olan psikoseksüel terapi\n- yavaş nefes alma, farkındalık ve nazik kendine dokunma gibi gevşeme teknikleri\n- pelvik taban kaslarının gevşemesini öğrenmek ve uygulamak\n- vajinal eğiticiler; girişe alışmak için kendi zamanında kullanabileceğin, yavaş yavaş büyüyen pürüzsüz nesnelerden oluşan bir set\n- bir partnerin varsa ve dahil etmek istiyorsan, partnerinle yakınlığı ve gevşemeyi yeniden kurma egzersizleri\n\nBir aile hekimi genellikle belirtilerini sorarak başlar ve bir enfeksiyon gibi başka bir nedeni kontrol edebilir. Kontrol sende: bir kadın doktor isteyebilirsin, güvendiğin birini yanında getirebilirsin ya da istediğin an durmasını söyleyebilirsin. Birçok kişi cinsel terapist gibi bir uzmana yönlendirilir.\n\nVajinismus travmatik bir şeyle bağlantılıysa, ne kadar ya da ne az anlatacağına sen karar verirsin. İstediğinde destek hazırdır.",
+      "when_to_see_doctor": "Şu durumlarda aile hekimine ya da bir cinsel sağlık kliniğine görünmek iyi olur:\n\n- kasılma ya da ağrı yüzünden tampon kullanamıyor, cinsel ilişki yapamıyor ya da muayene olamıyorsan\n- penetrasyon ağrılıysa ya da ondan korkuyorsan\n- bu durum ilişkini, özgüvenini ya da ruh halini etkiliyorsa\n\n“Yeterince kötü” olana kadar beklemen gerekmez. Hekimler bunu sık görür ve yargılamak için değil, yardım etmek için oradadırlar.",
+      "red_flags": "- Ağrı şiddetliyse ya da **ateş, olağandışı akıntı ya da kanama** eşlik ediyorsa kısa sürede tıbbi yardım al; bu, tedavi gerektiren başka bir nedene işaret edebilir."
+    },
+    "vulvodynia": {
+      "title": "Vulvodini",
+      "aliases": [
+        "vulvodini",
+        "vulva ağrısı",
+        "vulvar ağrı",
+        "vestibülodini",
+        "yanan vulva",
+        "kronik vulva ağrısı"
+      ],
+      "glance": "Vulvodini, belirgin bir nedeni olmayan, süregelen vulva ağrısıdır. Gerçektir, sanıldığından daha yaygındır ve yardımcı olabilecek yollar vardır.",
+      "overview": "Vulva, kadın genital organlarının dış kısmıdır ve vajina girişinin çevresinde yer alır. Vulvodini, orada en az 3 ay süren ve genellikle dışarıdan görülebilen bir neden olmadan, enfeksiyon gibi açık bir nedeni olmayan ağrı demektir.\n\nAğrı yanma, batma, acı, zonklama ya da çiğ hissi gibi hissettirebilir. Sürekli olabileceği gibi gelip geçici de olabilir. Tüm vulvayı ya da tek bir noktayı etkileyebilir; bazen iç uyluklara ya da kalçanın etrafına yayılabilir. Bazı kişilerde yalnızca bölge dokunulduğunda ortaya çıkar; örneğin tampon kullanırken, cinsel ilişki sırasında, dar giysilerle ya da uzun süre otururken.\n\nDoktorlar tam olarak neyin neden olduğunu henüz bilmiyor. Olası katkıda bulunan etkenler arasında tahriş olmuş ya da aşırı hassaslaşmış sinirler, geçmiş enfeksiyonlar, hormon değişiklikleri ve gergin ya da zayıf pelvik taban kasları yer alır. Uyku, konsantrasyon, ruh hali ve ilişkileri etkileyebilir; ve sana inanılması çok önemlidir.",
+      "deep": "Tek bir çözüm yoktur ve birçok kişi farklı yaklaşımları bir arada kullanır. Doktor belirtilerini sorar ve benzer ağrıya yol açabilecek enfeksiyon ya da cilt durumlarını kontrol edebilir. Bakım çoğu zaman birden fazla uzmanı da içerir.\n\nDoktorun görüşebileceği konular arasında sinir ağrısını dindiren ya da bölgeyi uyuşturan ilaçlar, pelvik taban fizyoterapisi, rahatsızlığı azaltmak için tampon biçimli vajinal eğiticiler ve ağrıyla yaşamanın stresiyle baş etmeye yardımcı olan BDT ya da psikoseksüel terapi gibi psikolojik tedaviler bulunur. Cerrahi nadiren kullanılır ve yalnızca diğer seçenekler yardımcı olmadığında söz konusu olur.\n\nBazı günlük alışkanlıklar tahrişi önlemeye yardımcı olabilir: yumuşak, nefes alabilen iç çamaşırı seçmek, kokulu sabun ve ürünlerden kaçınmak, vajinanın içini yıkamaktan (vajinal duş) kaçınmak, çok sıcak banyolardan uzak durmak ve uzun süre otururken aralar vermek. Ağrıyı neyin iyileştirdiğini ya da kötüleştirdiğini not etmek doktoruna yardımcı olabilir.",
+      "when_to_see_doctor": "Şu durumlarda aile hekimine ya da doktora görünmek iyi olur:\n\n- geçmeyen ya da sürekli geri gelen vulva ağrın, yanmanın ya da hassasiyetin varsa\n- tampon kullanmayı, cinsel ilişkiyi, bisiklete binmeyi ya da oturmayı rahatsız edici hale getiriyorsa\n- uyku, ruh hali ya da ilişkilerini etkiliyorsa\n\nKadın bir doktor isteyebilir ya da yanında birinin olmasını talep edebilirsin. İlk randevuda seni dinlendiğini hissetmediysen başka bir görüş almak ya da bir uzmana sevk istemek sorun değildir.",
+      "red_flags": "- Vulva ağrısına **ateş, yeni yara, kabarcık, şişlik, olağandışı kanama** ya da akıntı eşlik ederse veya bölge aniden kızarıp şişerse, hemen bir doktora görün; bunlar farklı tedavi gerektiren bir şeye işaret edebilir."
     }
   },
   "categories": {

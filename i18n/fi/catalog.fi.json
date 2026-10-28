@@ -57,6 +57,21 @@
       "when_to_see_doctor": "- Ota yhteyttä **kätilöön tai omalääkäriisi heti, kun saat tietää olevasi raskaana**, jotta seurantasi voi alkaa ajoissa – mieluiten niin, että ehdit ensimmäiselle käynnille ennen noin 10–12 raskausviikkoa.\n- Yritä käydä **kaikilla** neuvolakäynneillä, vaikka voisit täysin hyvin – monen tarkastuksen tarkoitus on löytää oireettomat ongelmat ajoissa.",
       "red_flags": null
     },
+    "baby-blues": {
+      "title": "Herkistymisvaihe (baby blues)",
+      "aliases": [
+        "baby blues",
+        "herkistymisvaihe",
+        "itkuisuus synnytyksen jälkeen",
+        "mielialan vaihtelut synnytyksen jälkeen",
+        "itku synnytyksen jälkeen"
+      ],
+      "glance": "Herkistymisvaihe (baby blues) on hyvin yleinen: muutaman päivän ajan synnytyksen jälkeen voi olla itkuinen, ahdistunut tai alavireinen olo. Se menee yleensä noin kahdessa viikossa ohi.",
+      "overview": "Monet vastasyntyneiden vanhemmat tuntevat itsensä alavireisiksi, itkuisiksi, ahdistuneiksi tai ärtyneiksi ensimmäisinä päivinä synnytyksen jälkeen. Tätä kutsutaan usein nimellä **baby blues**. Se on hyvin yleistä, eikä se ole sairaus tai merkki siitä, ettet selviä.\n\nHerkistyminen alkaa yleensä ensimmäisen viikon aikana, osittain suurten hormonimuutosten, hyvin vähäisen unen ja tapahtuneen valtavan muutoksen takia. Saatat itkeä ilman syytä, tuntea olosi ylivoimaiseksi ja hetken päästä iloiseksi tai olla huolissasi vauvastasi. Yleensä tämä helpottaa itsekseen noin kahdessa viikossa.\n\nMikä auttaa, on useimmiten lempeää: lepää silloin, kun voit, ota vastaan käytännön apua, syö ja juo, ja kerro jollekulle, miltä sinusta oikeasti tuntuu. Kun puhut kumppanillesi, ystävällesi tai kätilöllesi, olo usein helpottuu.",
+      "deep": "**Miten se eroaa synnytyksen jälkeisestä masennuksesta.** Herkistymisvaihe on lievä, se alkaa ensimmäisinä päivinä ja hiipuu itsestään noin kahdessa viikossa. Synnytyksen jälkeinen masennus on syvempi ja kestää pidempään. Se voi alkaa raskauden aikana, pian synnytyksen jälkeen tai milloin tahansa ensimmäisen vuoden aikana. Se voi tuoda mukanaan alavireisyyden, joka ei helpota, kiinnostuksen menettämisen asioihin, joista yleensä nautit, toivottomuuden tai syyllisyyden tunteita, unihäiriöitä silloinkin, kun vauva nukkuu, jatkuvaa ahdistusta tai vaikeuksia muodostaa side vauvaan. Toisin kuin herkistymisvaiheessa, siihen tarvitaan yleensä tukea ja usein hoitoa, ja tilanne paranee hyvin avun myötä.\n\nJos et osaa sanoa, kumpaa koet, se on ihan ok. Sinun ei tarvitse selvittää sitä yksin. Kätilösi, neuvolan terveydenhoitaja tai yleislääkäri voi käydä asian kanssasi läpi.",
+      "when_to_see_doctor": "- Puhu yleislääkärin, kätilön tai neuvolan terveydenhoitajan kanssa, jos tunteet kestävät yli noin kaksi viikkoa, pahenevat tai alkavat vasta myöhemmin kuin ensimmäisinä viikkoina.\n- Ota yhteyttä, jos sinun on vaikea selviytyä, pitää huolta itsestäsi tai vauvastasi tai nauttia mistään.\n- Myös kumppanit voivat tuntea itsensä alavireisiksi synnytyksen jälkeen, ja he voivat pyytää apua samalla tavalla.",
+      "red_flags": "- Harvoin, ensimmäisinä päivinä tai viikkoina synnytyksen jälkeen voi alkaa äkillisesti vakava sairaus, jota kutsutaan **synnytyksen jälkeiseksi psykoosiksi**: näet tai kuulet asioita, joita ei ole, uskot asioihin, jotka eivät todennäköisesti pidä paikkaansa, olet hyvin korkealla tai ylivirittynyt tai hyvin sekava. Se on hätätilanne: soita {{emergency}} tai mene heti päivystykseen. Kumppani tai läheinen voi huomata sen ensin.\n- Jos sinulla on ajatuksia itsesi tai vauvasi vahingoittamisesta tai tunnet, että muut voisivat voida paremmin ilman sinua, hae apua heti: soita {{emergency}} tai mene päivystykseen. Nämä ajatukset voivat olla osa sairautta, ja kiireellistä apua on saatavilla."
+    },
     "babys-movements": {
       "title": "Vauvan liikkeet",
       "aliases": [
@@ -90,6 +105,21 @@
       "when_to_see_doctor": "Ota viipymättä yhteyttä **omalääkäriisi tai kätilöön**, jos selkäkipusi:\n\n- on **voimakasta** tai alkaa **toisella tai kolmannella raskauskolmanneksella** (se voi joskus olla merkki alkavasta synnytyksestä)\n- liittyy **kuumeeseen, emätinverenvuotoon tai kipuun virtsatessa**\n- tuntuu **kyljessä tai kyljissä, kylkiluiden alla**",
       "red_flags": "- Soita **hätänumeroon {{emergency}} tai mene päivystykseen**, jos **jaloistasi, pakaroistasi tai sukupuolielintesi alueelta katoaa tunto** tai menetät virtsarakon tai suolen hallinnan. Tämä on harvinaista, mutta vaatii päivystyksellistä hoitoa."
     },
+    "bacterial-vaginosis": {
+      "title": "Bakteerivaginoosi (BV)",
+      "aliases": [
+        "bakteerivaginoosi",
+        "BV",
+        "kalanhajuinen valkovuoto",
+        "emättimen haju",
+        "emättimen bakteeritasapaino"
+      ],
+      "glance": "BV on yleinen muutos emättimen bakteerikannassa, joka voi aiheuttaa kalanhajuista valkovuotoa. Se ei ole sukupuolitauti, ja sitä voi hoitaa.",
+      "overview": "Bakteerivaginoosi eli BV syntyy, kun emättimen luonnollinen bakteeritasapaino muuttuu. Asiantuntijat eivät vielä tiedä täysin, miksi se alkaa. Se on hyvin yleinen, eikä se tarkoita, että olisit epäsiisti.\n\nPääoire on muutos valkovuodossa: se voi muuttua ohuemmaksi, harmahtavan valkoiseksi, ja siinä voi olla voimakas kalanhajuinen tuoksu, joka voi tuntua selvemmin seksin jälkeen. Kutina ja arkuus eivät yleensä kuulu BV:hen. Monilla ei ole lainkaan oireita.\n\nBV ei ole luokiteltu sukupuolitautina, ja sitä voivat saada myös ihmiset, joilla ei ole koskaan ollut seksiä. Seksi voi silti laukaista sen, ja se voi siirtyä kumppanien välillä, joilla on emätin. Uusi kumppani, kierukan (kohdunsisäisen ehkäisyvälineen) käyttö tai hajustettujen tuotteiden käyttö emättimessä tai sen ympärillä voi lisätä riskiä.",
+      "deep": "BV voi helpottaa sukupuolitautien saamista, koska emättimen tavalliset puolustuskeinot ovat silloin heikommat. Se myös palaa usein, tavallisesti muutaman kuukauden sisällä. Jos se toistuu, lääkäri voi auttaa etsimään kuvioita, esimerkiksi yhteyttä seksiin tai kuukautisiin, ja keskustella hallintakeinoista.\n\nRaskauden aikana BV aiheuttaa pienen lisäriskin komplikaatioille, kuten ennenaikaiselle synnytykselle tai keskenmenolle. Useimmat BV:tä sairastavat raskaudet eivät kärsi siitä, mutta tarkistus ja hoito kannattaa silti.",
+      "when_to_see_doctor": "Hakeudu omalääkärin tai seksuaaliterveysklinikan puheille, jos epäilet BV:tä. Se ei ole hätätilanne, mutta hoito kannattaa. Lääkäri kysyy yleensä muutamia kysymyksiä, tutkii sinut ja voi ottaa näytteen, jolla varmistetaan BV ja suljetaan pois samankaltaiset infektiot. Hoito on yleensä antibioottikuuri, jonka lääkäri selittää sinulle.\n\nHakeudu tutkittavaksi erityisesti, jos:\n\n- olet raskaana ja valkovuotosi on muuttunut\n- oireet palaavat jatkuvasti\n- sinulla on myös kipua alavatsassa, kipua seksin aikana tai verenvuotoa kuukautisten välissä",
+      "red_flags": null
+    },
     "basal-body-temperature": {
       "title": "Peruslämpö",
       "aliases": [
@@ -122,6 +152,23 @@
       "when_to_see_doctor": "- **Ota aina yhteyttä synnytysosastolle** (tai, jos raskautesi on alle 20 viikkoa tai sinulla ei ole heidän numeroaan, alkuraskauden poliklinikalle tai **päivystävään lääkäriin**), jos sinulla on raskauden aikana **mitä tahansa** verenvuotoa emättimestä, myös vähäistä tiputteluvuotoa – jotta syy voidaan selvittää.",
       "red_flags": "- Soita **hätänumeroon {{emergency}} tai mene päivystykseen**, jos sinulla on **runsasta verenvuotoa** – esimerkiksi side kastuu läpi pian sen vaihtamisen jälkeen – etenkin jos siihen liittyy **voimakas vatsakipu, kipu olkapään kärjessä, pahoinvointi, pyörtymisen tunne, huimaus tai tajunnan menetys.** Tämä vaatii päivystyksellistä hoitoa."
     },
+    "body-image": {
+      "title": "Kehonkuva",
+      "aliases": [
+        "kehonkuva",
+        "keholuottamus",
+        "kehon vääristynyt kokemus",
+        "itsensä vertaaminen",
+        "some ja keho",
+        "itsetunto",
+        "syömiseen liittyvät huolet"
+      ],
+      "glance": "Kehonkuva on se, miten näet kehosi ja miltä se sinusta tuntuu. Epäilykset ovat tavallisia, ja ystävälliset tavat ja tuki voivat auttaa.",
+      "overview": "Kehonkuva on se, miten näet kehosi, mitä ajattelet ja tunnet siitä ja mitä teet näiden ajatusten vuoksi. Terve kehonkuva ei tarkoita, että rakastaisit joka osaa aina. Se tarkoittaa kehosi hyväksymistä silloinkin, kun se ei ole täsmälleen sellainen kuin valitsisit, ja tietoa siitä, että olet paljon muutakin kuin ulkonäkösi.\n\nNiin sanotusti jokainen on ajoittain tyytymätön johonkin kehonsa osaan. Murrosikä on tavallinen ajankohta tähän, koska keho muuttuu nopeasti ja luonnollisesti, ja tunteet voivat palata myöhemmin kehon jatkaessa muuttumista iän ja elämäntapahtumien myötä. Kehojen kuuluukin muuttua.\n\nSosiaalinen media ja mainonta voivat tehdä asiasta vaikeampaa. Jatkuva virta kiillotettuja, muokattuja tai huolellisesti aseteltuja kuvia houkuttelee jatkuvaan vertailuun, eivätkä nämä kuvat usein näytä todellisia kehoja. Voi auttaa, että kyseenalaistat näkemäsi, mykistät tai lopetat sellaisten tilien seuraamisen, jotka saavat olosi huonommaksi, ja kiinnität huomiota siihen, mitä kehosi tekee puolestasi, eikä vain siihen, miltä se näyttää. Todelliset kehot vaihtelevat paljon, myös osissa, joita näemme harvoin, kuten ulkosynnyttimissä, joissa jokaisen muoto on erilainen.",
+      "deep": "Joitakin pieniä tapoja, jotka monet kokevat hyödyllisiksi:\n\n- Vietä aikaa ihmisten kanssa, jotka saavat sinut tuntemaan olosi hyväksi.\n- Puhu itsellesi samaan sävyyn kuin puhuisit ystävälle.\n- Valitse mukavia vaatteita ja toimintoja, joista nautit, sen sijaan että valitsisit sellaisia, joilla pyritään muuttamaan vartaloasi.\n- Pidä taukoja sosiaalisesta mediasta tai muokkaa seuraamiasi sisältöjä.\n- Kerro tunteistasi jollekulle, johon luotat.",
+      "when_to_see_doctor": "- Keskustele lääkärin kanssa, jos huolet kehostasi ovat vaikeasti hallittavia, saavat sinut tuntemaan alakuloa tai ahdistusta tai haittaavat arkisia asioita kuten pukeutumista, syömistä tai muiden seurassa olemista.\n- Hae apua, jos huomaat syömis- tai liikuntatottumustesi muuttuvan ulkonäön vuoksi, esimerkiksi aterioiden väliin jättämisen, kalorien laskemisen, ruokien välttelyn tai runsaan liikunnan ilman lepoa. Nämä voivat olla syömishäiriön varhaisia merkkejä, jota voidaan hoitaa, ja tukea on helpompi saada ajoissa.\n- Jos et pysty lopettamaan ajattelua johonkin kehosi osaan tai vältät peilejä tai sosiaalisia tilanteita, kerro siitä lääkärille. Kyseessä voi olla hoidettavissa oleva tila.",
+      "red_flags": "- Jos sinulla on ajatuksia itsesi vahingoittamisesta tai hengen riistämisestä, ota heti yhteyttä numeroon {{emergency}} tai luotettuun ihmiseen. Et ole yksin, ja apua on saatavilla."
+    },
     "breast-awareness": {
       "title": "Rintojen omatarkkailu",
       "aliases": [
@@ -139,6 +186,22 @@
       "when_to_see_doctor": "Hakeudu omalääkärin vastaanotolle, jos huomaat muutoksen, joka ei ole sinulle normaali, esimerkiksi:\n\n- kyhmy tai turvotus rinnassa, rintakehällä tai kainalossa\n- ihomuutos, kuten kuoppaisuus (se voi näyttää appelsiininkuorelta) tai punoitus\n- muutos toisen tai molempien rintojen koossa tai muodossa\n- eritettä nännistä (jos et ole raskaana tai imetä), ja siinä voi olla verta\n- muutos nännin ulkonäössä, esimerkiksi nänni kääntyy sisäänpäin\n- kipu rinnassa tai kainalossa, joka ei mene ohi\n\nUseimmat rintojen muutokset eivät ole syöpää, vaan osoittautuvat vaarattomiksi – mutta muutos kannattaa aina tarkistuttaa viipymättä, sillä jos jokin vaatii hoitoa, varhainen löytäminen auttaa.",
       "red_flags": null
     },
+    "breast-pain": {
+      "title": "Rintakipu",
+      "aliases": [
+        "rintakipu",
+        "rintojen arkuus",
+        "kipeät rinnat",
+        "rintojen aristus",
+        "mastalgia",
+        "kiertoon liittyvä rintakipu"
+      ],
+      "glance": "Rintakipu on yleistä ja liittyy yleensä kuukautiskiertoon. Yksinään se ei todennäköisesti ole merkki syövästä.",
+      "overview": "Aristavat, painavat tai arat rinnat ovat hyvin yleisiä. Useimmiten kipu on kiertoon liittyvää eli seuraa kuukautiskiertoa. Se voi alkaa jopa kaksi viikkoa ennen kuukautisia, voimistua ja helpottaa kuukautisten alettua. Se tuntuu yleensä tylsältä, painavalta tai särkevältä, koskee tavallisesti molempia rintoja ja voi säteillä kainaloon.\n\nKipua, joka ei seuraa mitään kaavaa, kutsutaan kiertoon liittymättömäksi. Se voi tulla rinnasta itsestään, esimerkiksi tulehduksesta kuten rintatulehduksesta (mastiitti), tai läheisiltä alueilta, sillä rasittunut niska-, olka- tai selkälihas voi tuntua rinnassa. Myös jotkin lääkkeet, kuten tietyt ehkäisypillerit ja masennuslääkkeet, raskaus ja vaihdevuosien hormonimuutokset voivat aiheuttaa sitä.\n\nRintakipu yksinään ei todennäköisesti ole syövän oire. Silti on hyvä hetki tutustua rintojesi tavalliseen ulkonäköön ja tuntuun, jotta huomaat muut muutokset.",
+      "deep": "Yksinkertaiset asiat voivat auttaa: hyvin istuva tukeva rintaliivi päivällä ja pehmeä yöllä sekä käsikauppalääke tai kipua lievittävä geeli apteekkarin neuvojen mukaan. Todisteita siitä, että lisäravinteet kuten E-vitamiini tai kuunkukkaöljy auttaisivat, on vähän.\n\nJos voit olla raskaana, aristavat rinnat voivat olla varhainen merkki, joten raskaustestin tekeminen voi kannattaa ennen lääkärille menoa.",
+      "when_to_see_doctor": "Varaa aika lääkärille, jos:\n\n- kipu ei helpotu tai särkylääke ei auta\n- se haittaa unta, työtä tai arkea\n- suvussasi on rintasyöpää ja haluat keskustella siitä\n- luulet olevasi raskaana",
+      "red_flags": "Hakeudu pikaisesti lääkärin tai päivystyksen puheille, jos rintakipuun liittyy:\n\n- korkea kuume tai kuuma, kylmä ja väristelevä olo\n- punainen, kuuma tai turvonnut rinta\n- kova patti, joka ei liiku\n- nännivuoto, jossa voi olla verijuovia\n- rinnan muodon muutos, ihon kuoppaisuus, nännin ihottuma tai nännin kääntyminen sisäänpäin"
+    },
     "breastfeeding": {
       "title": "Imetys",
       "aliases": [
@@ -155,6 +218,22 @@
       "deep": null,
       "when_to_see_doctor": "- Pyydä **kätilöltä tai neuvolan terveydenhoitajalta** apua ajoissa, jos imetys on kivuliasta tai vaikeaa tai olet huolissasi siitä, saako vauvasi tarpeeksi maitoa – tuki voi auttaa todella paljon.\n- Se, miten ruokit vauvasi, on henkilökohtainen päätös, ja tukea on saatavilla, valitsitpa minkä tahansa; tärkeintä on, että sinä ja vauvasi voitte hyvin.",
       "red_flags": null
+    },
+    "breastfeeding-challenges": {
+      "title": "Imetyksen haasteet",
+      "aliases": [
+        "arkaat nännit",
+        "halkeilleet nännit",
+        "rintaan kiinnittyminen",
+        "rintojen turvotus",
+        "vähän maitoa",
+        "imetysongelmat"
+      ],
+      "glance": "Imetys on taito, jonka opitte yhdessä vauvasi kanssa. Arkaat nännit, täyteen kasvaneet rinnat ja huolet maidon riittävyydestä ovat yleisiä, ja apua on saatavilla.",
+      "overview": "Imetys on luonnollista, mutta se ei aina ole helppoa alussa. Vaikeudet eivät tarkoita, että tekisit jotain väärin. Useimpia alkuvaiheen ongelmia voi parantaa, usein pienillä muutoksilla ja vähän käsin tehtävällä avulla.\n\n**Arkaat tai halkeilleet nännit** johtuvat useimmiten siitä, miten vauva on asettunut rinnalle tai kiinnittynyt siihen. Kivun sietäminen voi pahentaa asiaa, joten kannattaa pyytää apua ajoissa. Jatkuva kipu tai kutina sekä muutokset nännin ulkonäössä kannattaa tarkistuttaa.\n\n**Rintojen turvotus** tarkoittaa, että rinnat täyttyvät hyvin paljon, kovettuvat ja ovat arat. Sitä esiintyy yleensä ensimmäisinä päivinä, kun maito nousee, tai silloin, kun syötöt harvenevat. Se yleensä tasaantuu, kun maidontuotanto vastaa vauvan tarvetta. Tavallisesti suositellaan tiheää syöttämistä ja vähän käsin lypsämistä niin paljon, että paine helpottaa.\n\n**Huolet maidon riittävyydestä** ovat hyvin yleisiä. Vauvan syöttäminen aina, kun hän sitä haluaa, molempien rintojen tarjoaminen ja paljon ihokontaktia auttavat kaikki elimistöäsi tuottamaan maitoa. Jos olet huolissasi siitä, että vauva ei saa tarpeeksi, puhu jollekulle, joka voi seurata syöttöä. Merkkejä siitä, että asiat sujuvat hyvin, ovat kuuluva nielemisen ääni, rauhallinen vauva useimpien syöttöjen jälkeen, tasainen painonnousu ja runsaasti kastuneita ja ulosteisia vaippoja, kun ensimmäiset päivät ovat ohi.",
+      "deep": "**Kiinnittyminen.** Kivulias syöttö tai vauva, joka vaikuttaa vielä nälkäiseltä syötön jälkeen, voi tarkoittaa, että kiinnittymistä (sitä, miten vauva ottaa rinnan suuhunsa) pitää säätää. Koulutettu henkilö voi näyttää asentoja ja otteita, jotka toimivat teille molemmille.\n\n**Kielijänne.** Joskus vauvan kielen alla oleva kalvo on lyhyt ja rajoittaa liikkumista, mikä vaikeuttaa syöttämistä. Terveydenhuollon ammattilainen voi tarkistaa asian ja tarvittaessa kertoa, mitä asialle voi tehdä.\n\n**Muut asiat, joista kannattaa tietää.** Tukkeutunut maitotiehyt voi aiheuttaa arkuutta tuntuvan kyhmyn, ja sieni-infektio, kuten hiivatulehdus, voi aiheuttaa nännin tai rinnan kipua. Molemmat kannattaa tarkistuttaa. Jos tukkeutunut tiehyt ei parane, siitä voi seurata rintatulehdus (mastiitti).\n\n**Mistä apua löytyy.** Aloita kätilöstä tai neuvolan terveydenhoitajasta. Monilla alueilla on imetysasiantuntijoita, vertaistukijoita ja puhelinneuvontapalveluja. Myös yleislääkäri voi auttaa. Halu yhdistää ruokintatapoja tai lopettaa imetys on myös pätevä syy pyytää tukea. Ruokintavalinnat kuuluvat sinulle, ja tärkeintä on, että sinä ja vauvasi voitte hyvin.",
+      "when_to_see_doctor": "- Ota yhteyttä kätilöön, neuvolan terveydenhoitajaan tai yleislääkäriin, jos rinnan tai nännin kipu ei häviä.\n- Pyydä neuvoa kutinaan tai muutoksiin nännin tai rinnan ulkonäössä.\n- Pyydä neuvoa, jos luulet, ettei vauva saa tarpeeksi maitoa, esimerkiksi jos kastuneita tai ulosteisia vaippoja on odotettua vähemmän tai painonnousu on heikkoa.\n- Jos rinta on kuuma, turvonnut ja kipeä ja sinulla on flunssan kaltaisia oireita, ota yhteyttä yleislääkäriin, erityisesti jos tilanne ei parane 12–24 tunnissa.\n- Syöttämiseen liittyvät vaikeudet voivat olla tunnetasolla hyvin raskaita. Kerro kätilölle, neuvolan terveydenhoitajalle tai yleislääkärille, jos olet alavireinen tai ylikuormittunut.",
+      "red_flags": "- Jos vauvasi vaikuttaa hyvin huonovointiselta tai häntä on vaikea herättää, ota yhteyttä virka-ajan ulkopuoliseen lääkäriin tai mene päivystykseen. Jos vauvasi kamppailee hengittämisen kanssa, soita {{emergency}}."
     },
     "brown-discharge": {
       "title": "Ruskea vuoto",
@@ -345,6 +424,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "contraception-after-birth": {
+      "title": "Ehkäisy synnytyksen jälkeen",
+      "aliases": [
+        "ehkäisy synnytyksen jälkeen",
+        "ehkäisy vauvan syntymän jälkeen",
+        "ehkäisy imetyksen aikana",
+        "imetysehkäisy",
+        "LAM",
+        "imetysamenorrea"
+      ],
+      "glance": "Voit tulla uudelleen raskaaksi jo noin kolmen viikon kuluttua synnytyksestä, vaikka imettäisit. Monet menetelmät sopivat, ja ammattilainen voi auttaa valinnassa.",
+      "overview": "Hedelmällisyys voi palata aikaisemmin kuin useimmat odottavat. Voit tulla raskaaksi noin kolmen viikon kuluttua synnytyksestä, vaikka imettäisit ja kuukautiset eivät olisi palanneet, sillä ovuloit ennen ensimmäisiä kuukautisia. Jos et halua vielä uutta raskautta, tarvitset ehkäisyä siitä lähtien.\n\nSinun ei tarvitse odottaa synnytyksen jälkeistä tarkastusta aloittaaksesi. Kätilösi puhuu yleensä vaihtoehdoista synnytyksen jälkeen, ja voit keskustella myös yleislääkärin, neuvolan terveydenhoitajan tai seksuaaliterveysklinikan kanssa milloin tahansa. Terveyspalvelut suosittelevat yleensä jättämään ainakin vuoden väliin ennen seuraavaa raskautta, sillä lyhyet välit voivat lisätä joitakin terveysriskejä.\n\nSopivin menetelmä riippuu ajoituksesta, siitä imetätkö, terveyshistoriastasi ja omista toiveistasi. Alla oleva tieto on tarkoitettu keskusteltavaksi ammattilaisen kanssa. Se ei ole henkilökohtaista neuvoa.",
+      "deep": "**Mikä on yleisesti saatavilla milloin.** Terveyspalvelut kuvaavat seuraavat ajoitukset:\n\n- **Heti synnytyksen jälkeen, myös imettäessä:** implantti, injektio, pelkkä progestiinipilleri ja kondomit.\n- **Kierukka (IUD tai IUS):** voidaan asentaa 48 tunnin kuluessa synnytyksestä. Jos ei, se asennetaan yleensä noin neljän viikon kuluttua.\n- **Estrogeenia sisältävät menetelmät (yhdistelmäpilleri, emätinrengas, laastari):** näitä harkitaan yleensä noin kolmen viikon kuluttua, jos et imetä ja lääkäri on arvioinut verihyytymäriskisi. Jos imetät, yleinen ohje on odottaa vähintään kuuden viikon ajan ja keskustella asiasta ensin.\n- **Pessaari tai kohdunsuun suojus:** yleensä noin kuuden viikon kuluttua. Jos olet käyttänyt sellaista aiemmin, se voi tarvita uuden sovituksen koon vuoksi.\n\n**Imetys ehkäisynä (LAM).** Imetysamenorrean menetelmä perustuu imetykseen ovulaation lykkäämiseksi. Se toimii vain, kun vauva on alle kuuden kuukauden ikäinen, kuukautiset eivät ole palanneet (jopa kevyt tahraaminen lasketaan) ja imetät hyvin tiheään ja säännöllisesti niin, että vauva saa pelkkää rintamaitoa. Menetelmä lakkaa olemasta luotettava, jos imetykset harvenevat, yöimetykset loppuvat, tuttia, korviketta tai kiinteää ruokaa tulee mukaan tai maidon sijaan pumpataan. Kun jokin näistä muuttuu, on aika vaihtaa toiseen menetelmään.\n\n**Jos jokin menee pieleen.** Jos olet ollut seksiä ilman suojaa, hätäehkäisy on saatavilla. Apteekkari tai ammattilainen voi kertoa, mikä sopii sinulle synnytyksen jälkeen ja imettäessä.",
+      "when_to_see_doctor": "- Kysy kätilöltäsi, yleislääkäriltäsi, neuvolan terveydenhoitajalta tai seksuaaliterveysklinikalta ehkäisystä jo varhain, ennen kuin aloitat seksin uudelleen, jos haluat välttää raskauden.\n- Ota asia puheeksi synnytyksen jälkeisessä tarkastuksessa, johon yleensä kuuluu ehkäisy.\n- Keskustele ammattilaisen kanssa, jos sinulla on ollut verihyytymiä, korkea verenpaine tai muita sairauksia, ennen estrogeenia sisältävien menetelmien käyttöä.",
+      "red_flags": null
+    },
     "contraception-and-weight": {
       "title": "Ehkäisy ja paino",
       "aliases": [
@@ -394,6 +489,22 @@
       "deep": null,
       "when_to_see_doctor": "- Hakeudu omalääkärille, jos kuukautisesi muuttuvat epäsäännöllisiksi, loppuvat tai muuttuvat tavalla, joka ei ole sinulle tavallista – pitkään jatkuvat muutokset voivat joskus viitata johonkin, mikä kannattaa selvittää.\n- Asiasta kannattaa keskustella myös, jos kuukautisongelmat haittaavat arkeasi, jotta saat tukea sen sijaan, että vain kestät ne.",
       "red_flags": null
+    },
+    "cystitis": {
+      "title": "Virtsarakkotulehdus",
+      "aliases": [
+        "virtsarakkotulehdus",
+        "virtsatietulehdus",
+        "kystiitti",
+        "UTI",
+        "virtsatieinfektio",
+        "polttava tunne virtsatessa"
+      ],
+      "glance": "Virtsarakkotulehdus on yleinen rakon infektio, joka tekee virtsaamisesta kivuliasta. Se on usein helppo hoitaa, mutta jotkin tilanteet vaativat lääkärin apua nopeasti.",
+      "overview": "Virtsarakkotulehdus eli kystiitti on virtsarakon tulehdus, joka on useimmiten bakteerin aiheuttama. Sitä kutsutaan myös virtsatietulehdukseksi eli UTI:ksi. Se on hyvin yleinen, eikä se ole merkki huolimattomuudesta tai epäsiisteydestä.\n\nTyypillisiä merkkejä ovat kipu tai polttava tunne virtsatessa sekä tarve virtsata tavallista useammin tai äkillisemmin, joskus yöllä. Virtsa voi näyttää samealta tai tummemmalta, se voi haista voimakkaasti, ja siinä voi olla verta. Voit tuntea myös kipua alavatsassa.\n\nLievät tapaukset voivat helpottaa muutamassa päivässä, ja riittävä juominen, jotta virtsa pysyy vaaleana, voi auttaa odottaessa. Jotkin arjen tavat liittyvät vähempiin infektioihin: pyyhkiminen edestä taaksepäin, rakon tyhjentäminen kokonaan, virtsaamisen pidättelemättä jättäminen silloin, kun on tarve, ja virtsaaminen pian seksin jälkeen. Hajustettujen saippuoiden ja tuotteiden välttäminen sukupuolielinten ympärillä voi myös auttaa. Jotkut käyttävät karpalotuotteita, mutta niiden tehosta on vain vähän näyttöä.",
+      "deep": "Infektio voi joskus edetä rakosta munuaisiin. Munuaistulehdus on vakavampi ja vaatii nopeaa lääkärin hoitoa, joten kuumetta, vilunväristyksiä tai kipua selässä kylkiluiden alapuolella ei pidä koskaan vähätellä.\n\nVirtsarakkotulehdus voi näyttää erilaiselta joillakin. Pienillä lapsilla se voi näkyä kuumeena, ärtyneisyytenä tai huonona syömisenä. Vanhemmilla ihmisillä tai virtsakatetria käyttävillä se voi ilmetä uutena sekavuutena tai rakon hallinnan heikkenemisenä. Osalla infektiot toistuvat, ja lääkäri voi etsiä laukaisevia tekijöitä ja keskustella keinoista vähentää niitä.",
+      "when_to_see_doctor": "Ota yhteyttä omalääkäriin tai lääkäriin viipymättä, tai apteekkiin, jos sitä palvelua on saatavilla alueellasi, jos:\n\n- epäilet virtsarakkotulehdusta ja olet raskaana\n- olet mies, lapsi tai ikääntynyt\n- sinulla on diabetes, heikentynyt immuunijärjestelmä tai virtsakatetri\n- virtsassasi on verta\n- sinulla on kipua alavatsassa tai selässä\n- oireesi pahenevat nopeasti tai eivät ole parantuneet parin päivän jälkeen\n- saat infektioita toistuvasti, esimerkiksi kaksi kuuden kuukauden sisällä\n\nJoissakin maissa apteekkari voi arvioida yksinkertaisen infektion ja auttaa siinä aikuisia naisia, jotka eivät ole raskaana. Kysy, mitä palveluja on saatavilla alueellasi.",
+      "red_flags": "- Hae kiireellistä lääkärin apua, esimerkiksi päivystävältä lääkäriltä virka-ajan ulkopuolella tai päivystykseen, jos sinulla on **korkea kuume, vilunväristyksiä tai kipua selässä tai kyljessä** virtsaamisoireiden kanssa. Nämä voivat olla merkkejä munuaistulehduksesta.\n- Soita **{{emergency}}** tai mene päivystykseen, jos sinä tai joku, joka on kanssasi, on **sekava, hyvin uneliaan oloinen tai puhuu vaikeasti**."
     },
     "economic-abuse": {
       "title": "Taloudellinen väkivalta",
@@ -527,6 +638,22 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "fibroids": {
+      "title": "Myoomat",
+      "aliases": [
+        "myoomat",
+        "myooma",
+        "kohdun myooma",
+        "kohdun kasvain",
+        "hyvänlaatuinen kohdunkasvain",
+        "leiomyooma"
+      ],
+      "glance": "Myoomat ovat yleisiä, hyvänlaatuisia kasvaimia kohdussa tai sen ympärillä. Monilla niitä ei ole oireina, osalla kuukautiset ovat runsaat tai kivuliaat.",
+      "overview": "Myoomat ovat lihaskudoksesta muodostuvia kasvaimia, jotka syntyvät kohdussa tai sen ympärillä. Ne ovat hyvin yleisiä, lähes aina hyvänlaatuisia ja koskettavat useimmiten ihmisiä, jotka eivät ole vielä saavuttaneet vaihdevuosia. Niitä voi olla yksi tai useampia, ja ne voivat olla pieniä tai melko suuria.\n\nMonet eivät koskaan tiedä, että heillä on myoomia. Kun ne aiheuttavat oireita, yleisimpiä ovat runsaat tai kivuliaat kuukautiset. Muita oireita ovat alavatsan tai alaselän kipu, täyteyden tai paineen tunne lantiossa, tarve virtsata useammin, ummetus, turvotus ja kipu seksin aikana.\n\nTarkkaa syytä ei tiedetä. Myoomia esiintyy todennäköisemmin, jos sinulla on läheinen sukulainen, jolla niitä on, jos olet ylipainoinen, jos sinulla on korkea verenpaine tai diabetes, tai jos olet afrikkalaisesta tai karibialaisesta taustasta tai aasialaisesta taustasta. Ne eivät aina tarvitse hoitoa.",
+      "deep": "Myoomat voivat painaa läheisiä elimiä. Paine rakkoon voi aiheuttaa tarvetta käydä vessassa useammin tai äkillisesti. Paine suoleen voi aiheuttaa ummetusta tai epämukavuutta. Hyvin suuret myoomat voivat saada alavatsan näyttämään isommalta.\n\nRunsaita kuukautisia kannattaa ottaa vakavasti, sillä pitkään jatkunut verenmenetys voi johtaa rautavajauksen aiheuttamaan anemiaan, joka tuo väsymystä ja hengenahdistusta. Myoomeja löydetään joskus myös silloin, kun kuvaus tehdään jonkin muun syyn vuoksi.\n\nLääkäri kysyy oireista ja voi tutkia vatsan ja lantion. Seuraava vaihe on yleensä ultraäänitutkimus, josta näkyy, kuinka monta myoomaa on, kuinka suuria ne ovat ja missä ne sijaitsevat.\n\nHoito riippuu oireistasi, myoomien koosta ja sijainnista sekä siitä, toivotko raskautta. Jos sinulla ei ole oireita, hoitoa ei ehkä tarvita. Lääkäri voi keskustella esimerkiksi kipulääkkeistä, lääkkeistä tai hormonaalisista menetelmistä verenvuodon vähentämiseksi, toimenpiteestä, jossa myoomien verenkierto tukitaan niin, että ne kutistuvat, sekä leikkauksesta, jossa myoomat tai kohtu poistetaan. Jotkin hoidot voivat vaikuttaa hedelmällisyyteen, joten on hyvä kertoa suunnitelmistasi lasten suhteen.",
+      "when_to_see_doctor": "Kannattaa hakeutua omalääkärin tai lääkärin puheille, jos:\n\n- sinulla on runsaat tai kivuliaat kuukautiset tai muita oireita, jotka voivat johtua myoomista\n- oireet vaikuttavat arkeesi, työhösi tai ihmissuhteisiisi\n- kipulääkkeet eivät auta\n- olet usein väsynyt tai hengästynyt, mikä voi olla merkki rautavajauksesta\n- sinulla on vaikeuksia tulla raskaaksi, tai olet raskaana ja tiedät, että sinulla on myoomia",
+      "red_flags": "- Hae **kiireellistä** lääkärin apua: ota yhteyttä päivystävään lääkäriin tai **virka-ajan ulkopuoliseen palveluun**, tai soita **{{emergency}}** tai mene päivystykseen, jos oireet ovat vakavia. Hae apua, jos **kastat yhden tai useamman terveysiteen joka tunti usean tunnin ajan**, jos sinulla on **äkillinen, voimakas lantion kipu**, tai jos tunnet **pyörrytystä, huimausta tai hengenahdistusta**."
+    },
     "first-period": {
       "title": "Kuukautisten alkaminen (ensimmäiset kuukautiset)",
       "aliases": [
@@ -541,6 +668,22 @@
       "overview": "Ensimmäiset kuukautiset – joita kutsutaan joskus menarkeksi – tarkoittavat, että kuukautiskierto alkaa ensimmäistä kertaa. Useimmilla ne alkavat noin 12-vuotiaana, mutta mikä tahansa ikä noin 8 ja 17 vuoden välillä on normaali. Ne tulevat usein noin kaksi vuotta sen jälkeen, kun rinnat alkavat kehittyä.\n\nEnnen niitä on yleensä merkkejä: kainalo- ja häpykarvoitus kasvaa, ja edeltävinä kuukausina voi tulla vähän kirkasta tai valkoista valkovuotoa. Kun tietää näiden olevan tulossa, ensimmäiset kuukautiset voivat tuntua vähemmän yllättäviltä.\n\nAlussa kuukautiset ovat usein epäsäännöllisiä – välit voivat olla pitkiä tai lyhyitä, ja kehollasi voi kestää useita kuukausia, jopa pari vuotta, asettua tasaisempaan rytmiin. Kun niin käy, kuukautiset tulevat yleensä noin 23–35 päivän välein ja kestävät noin 2–7 päivää. Alkuvaiheen epäsäännöllisyys on normaalia eikä siitä tarvitse huolestua.",
       "deep": null,
       "when_to_see_doctor": "- Hakeudu omalääkärille, jos kuukautiset **eivät ole alkaneet 15 ikävuoteen mennessä** tai **13 ikävuoteen mennessä, jos muita murrosiän merkkejä ei ole** (kuten rintojen kehittymistä tai karvoitusta). Tämä on vain sen varmistamiseksi, että kehitys etenee odotetusti – yleensä kaikki on hyvin.",
+      "red_flags": null
+    },
+    "first-time-sex": {
+      "title": "Ensimmäinen kerta seksissä",
+      "aliases": [
+        "ensimmäinen kerta",
+        "neitsyyden menettäminen",
+        "neitsyys",
+        "ensimmäinen seksi",
+        "neitsytkalvo",
+        "valmis seksiin"
+      ],
+      "glance": "Ensimmäiselle kerralle seksissä ei ole oikeaa aikaa eikä oikeaa tapaa. Sen pitäisi olla sinun valintasi, kaikkien haluama ja suojattu.",
+      "overview": "Ei ole mitään tiettyä ikää tai hetkeä, jolloin sinun ”pitäisi” harrastaa seksiä ensimmäisen kerran. Ainoa hyvä syy on, että haluat itse ja myös toinen osapuoli haluaa. Hermostuneisuus on normaalia. Jos tunnet painetta, epävarmuutta tai stressiä, on täysin ok hidastaa tai odottaa. Monet odottavat, ja se on täysin terve valinta.\n\nSuostumus on tärkeää alusta loppuun asti. Se tarkoittaa, että kaikki suostuvat vapaasti ilman painostusta. Yhden kerran kyllä ei tarkoita kyllä kaikelle, ja voit muuttaa mieltäsi milloin tahansa, myös sen jälkeen, kun on jo alettu. Kenelläkään ei ole velvollisuutta harrastaa seksiä, mitä ennen on tapahtunut tai millainen suhde on. Suostumusikä vaihtelee maittain, joten kannattaa tietää, mitä laki sanoo asuinpaikassasi.\n\nMuutama asia kannattaa tietää etukäteen. Ensimmäinen kerta voi tuntua hieman kiusalliselta tai epämukavalta, mutta sen ei pitäisi olla kovin kivuliasta. Osa vuotaa hieman ensimmäisellä kerralla ja monet eivät; molemmat ovat normaaleja. Emättimen aukon ohut ihopoimu (neitsytkalvo) voi venyä monin tavoin, myös urheilun tai tamponien käytön myötä. Se ei ole mikään ”todiste” mistään. Voimakas tai jatkuva kipu kannattaa kertoa lääkärille.\n\nVoit tulla raskaaksi ja saada sukupuolitautitartunnan (STI) ensimmäisellä kerralla samoin kuin milloin tahansa muulloinkin. Kondomit suojaavat molemmilta. Jos kondomi liukui tai seksi tapahtui ilman suojaa, hätäehkäisy voi auttaa estämään raskauden, jos sitä käytetään tarpeeksi pian, ja sukupuolitautitarkistus on hyvä ajatus.",
+      "deep": "Ennen ensimmäistä kertaa voi auttaa miettiä muutamaa kysymystä. Haluanko tätä, vai teenkö sitä kumppanin, kavereiden tai netistä näkemäni paineen takia? Tunnenko voivani sanoa stop? Olemmeko puhuneet suojaamisesta? Monissa paikoissa seksuaaliterveyspalvelut tarjoavat ehkäisyä ja kondomeja maksutta ja luottamuksellisesti, myös nuorille.\n\nJos jotain tapahtui, mitä et halunnut, tai et ole varma, se ei ole sinun syysi. Tukea on saatavilla silloin, kun tunnet olosi valmiiksi, eikä sinun tarvitse päättää mitään heti.",
+      "when_to_see_doctor": "- Hakeudu lääkärin tai seksuaaliterveysklinikan puheille, jos seksi sattuu tai jos kipu ei helpota ajan, rentoutumisen ja hitaan etenemisen myötä.\n- Kysy neuvoa, jos harrastit suojaamatonta seksiä tai kondomi petti: hätäehkäisy toimii sitä paremmin, mitä aikaisemmin sitä käytetään, ja sukupuolitautitarkistus voidaan suositella.\n- Puhu jollekulle, johon luotat, lääkärille tai paikalliselle tukipalvelulle, jos tunsit painetta tai jos jotain tapahtui ilman suostumustasi.",
       "red_flags": null
     },
     "folic-acid": {
@@ -658,6 +801,22 @@
       "when_to_see_doctor": "- Jos sinulle kerrotaan, että kannat B-ryhmän streptokokkia – nyt tai aiemmassa raskaudessa – **kerro siitä kätilölle tai synnytysosaston henkilökunnalle**, jotta synnytyksenaikainen antibioottihoito voidaan suunnitella. Se on yksinkertainen toimenpide, jolla on todellista merkitystä.",
       "red_flags": null
     },
+    "healthy-relationships": {
+      "title": "Terveet ihmissuhteet",
+      "aliases": [
+        "terve parisuhde",
+        "epäterve parisuhde",
+        "varoitusmerkit parisuhteessa",
+        "mustasukkaisuus",
+        "kontrolloiva kumppani",
+        "myrkyllinen suhde"
+      ],
+      "glance": "Terveessä ihmissuhteessa tunnet olosi turvalliseksi, kunnioitetuksi ja vapaaksi olemaan oma itsesi. Pelko, kontrolli ja eristäminen ovat varoitusmerkkejä.",
+      "overview": "Terve ihmissuhde, olipa se romanttinen, seksuaalinen tai ystävyyssuhde, rakentuu avoimelle kommunikoinnille, rehellisyydelle, luottamukselle, tasa-arvolle ja kunnioitukselle. Voitte nauttia yhdessäolosta ja erillään olosta. Isot päätökset tehdään yhdessä, ja kummallakin on yhtäläinen sananvalta. Voitte olla eri mieltä ja jopa riidellä ilman pelkoa ja ilman alistamista.\n\nOn myös normaalia, että ihmissuhteissa on nousuja ja laskuja. Tärkeintä on, miten sinua kohdellaan ja miltä sinusta tuntuu: enimmäkseen turvalliselta, arvostetulta ja vapaalta sanomaan ei, pitämään omia ystäviä ja harrastuksia ja olemaan oma itsesi.\n\nJotkin käytöstavat ovat varoitusmerkkejä. Niitä ovat kumppani, joka on hyvin mustasukkainen tai tarkistaa jatkuvasti missä olet, lukee viestisi tai seuraa puhelintasi; joka vähättelee sinua tai syyttää sinua omasta käytöksestään; joka yrittää eristää sinut ystävistä ja perheestä; joka kontrolloi rahojasi, vaatteitasi tai valintojasi; joka painostaa sinua seksiin; tai joka uhkailee tai satuttaa sinua. Toinen merkki on pelätä kumppaniaan tai muuttaa käytöstään välttääkseen hänen reaktionsa.\n\nNämä kuviot voivat kehittyä hitaasti ja sekoittua ystävällisyyteen ja anteeksipyyntöihin, minkä vuoksi niitä on vaikea nähdä sisältä käsin. Mikään väkivalta ei ole hyväksyttävää sukupuolesta, seksuaalisuudesta tai iästä riippumatta, eikä se ole koskaan sinun syytäsi.",
+      "deep": "Jos tunnistat tästä osan, sinun ei tarvitse olla varma eikä sinulla tarvitse olla ”todisteita” ennen kuin otat yhteyttä. Voit puhua ystävälle, luotettavalle aikuiselle, lääkärille tai hoitajalle tai paikalliselle tukipalvelulle omaan tahtiisi. Tukea on saatavilla kaikille sukupuolesta ja seksuaalisuudesta riippumatta sekä ihmisille, jotka ovat huolissaan omasta käytöksestään ja haluavat muuttua.",
+      "when_to_see_doctor": "- Keskustele luottamuksellisesti lääkärin tai hoitajan kanssa, jos ihmissuhde vaikuttaa terveyteesi, uneesi, mielialaasi tai turvallisuuteesi tai jos sinua on satutettu. He voivat hoitaa vammat ja ohjata sinut erikoistuneen tuen piiriin.\n- Paikallinen tukipalvelu tai auttava puhelin voi auttaa sinua miettimään asioita ilman painetta päättää mitään.",
+      "red_flags": "- Jos sinä tai joku muu on välittömässä vaarassa, ota yhteyttä numeroon {{emergency}}.\n- Uhkaukset satuttaa tai tappaa sinut, kuristaminen tai tukehduttaminen, seuraaminen tai vainoaminen tai pelko lastesi puolesta ovat merkkejä vakavasta riskistä. Hae apua kiireellisesti ja lue lisää kohdasta ”Mistä saa apua”."
+    },
     "heartburn-in-pregnancy": {
       "title": "Närästys ja ruoansulatusvaivat raskauden aikana",
       "aliases": [
@@ -692,6 +851,37 @@
       "when_to_see_doctor": "Hakeudu omalääkärille, jos:\n\n- runsaat kuukautiset vaikuttavat arkeesi\n- vuotosi on runsasta monta tuntia tai kuukautisesi kestävät pitkään\n- sinulla on myös kovia kuukautiskipuja tai kipua yhdynnän aikana, virtsatessa tai ulostaessa\n- sinulla on verenvuotoa kuukautisten välillä tai yhdynnän jälkeen\n- tunnet itsesi usein väsyneeksi tai hengästyneeksi (tämä voi olla merkki raudanpuutteesta)\n\nOmalääkäri voi etsiä syytä ja keskustella kanssasi siitä, mikä voisi auttaa.",
       "red_flags": "- Hakeudu **kiireellisesti** hoitoon – ota yhteyttä lääkäriin tai **päivystysvastaanotolle** tai soita **hätänumeroon {{emergency}}** / mene sairaalan päivystykseen, jos tilanne on vakava – jos **vuoto on niin runsasta, että vähintään yksi side kastuu täysin läpi joka tunti muutaman tunnin ajan peräkkäin**, tai sinulla on **pyörtymisen tunnetta, huimausta tai hengenahdistusta**. Nämä voivat olla merkkejä liiallisesta verenmenetyksestä."
     },
+    "hpv": {
+      "title": "HPV (ihmisen papilloomavirus)",
+      "aliases": [
+        "HPV",
+        "ihmisen papilloomavirus",
+        "sukuelinten syylät",
+        "HPV-rokote",
+        "kohdunkaulasyövän ehkäisy"
+      ],
+      "glance": "HPV on hyvin yleinen virus, joka yleensä häviää itsestään. Jotkin tyypit aiheuttavat syyliä tai harvoin kohdunkaulasyövän; rokote ja seulonta suojaavat sinua.",
+      "overview": "Ihmisen papilloomavirus (HPV) on hyvin yleinen virusryhmä, jossa on yli 100 tyyppiä. Se leviää ihokontaktissa sukuelinalueella, mukaan lukien emätin-, peräaukko- ja suuseksi sekä seksileluiden jakaminen. Tunkeutumista ei tarvita, ja useimmat seksuaalisesti aktiiviset kohtaavat HPV:n jossain vaiheessa. Se ei yleensä aiheuta oireita, joten ihmiset harvoin tietävät saaneensa sen, ja useimmissa tapauksissa elimistö poistaa sen noin kahdessa vuodessa.\n\nJotkin tyypit aiheuttavat sukuelinsyyliä, jotka ovat kivuttomia kyhmyjä tai kasvaimia sukuelinten tai peräaukon ympärillä. Toiset ”korkean riskin” tyypit voivat vuosien kuluessa aiheuttaa solumuutoksia, jotka voivat kehittyä syöväksi, jos niitä ei löydetä. Lähes kaikki kohdunkaulasyövät aiheutuvat HPV:stä, ja sitä on yhdistetty myös joihinkin häpyhuulten, emättimen, peräaukon, peniksen, suun ja kurkun syöpiin. Siksi infektiota otetaan vakavasti, vaikka syöpä on harvinainen ja kehittyy hitaasti.\n\nSinulla on kaksi vahvaa suojaa. HPV-rokote suojaa tyypeiltä, jotka aiheuttavat suurimman osan sukuelinsyylistä ja kohdunkaulasyövistä. Sitä tarjotaan monissa maissa nuorille teineille, ja joissakin maissa vanhemmille ryhmille tarjotaan lisärokotuksia. Kohdunkaulan seulonta etsii korkean riskin HPV:tä ja solumuutoksia, jotta mahdolliset ongelmat voidaan hoitaa ajoissa. Rokotetutkin tarvitsevat seulontaa, koska rokote ei kata kaikkia tyyppejä.",
+      "deep": "HPV:tä ei voi todeta verikokeella. Se löydetään kohdunkaulan seulonnassa, jota tarjotaan kohdunkaulan omaaville ihmisille 20 vuoden iästä tai 20-vuotiaiden puolivälistä alkaen asuinpaikasta riippuen. Kondomit vähentävät riskiä saada HPV, mutta ne eivät peitä kaikkea ihoa, joten ne eivät suojaa täysin. Tupakoimattomuudesta on myös hyötyä, sillä tupakointi heikentää immuunijärjestelmän kykyä poistaa virus. HPV-diagnoosi ei ole merkki uskottomuudesta: virus voi pysyä elimistössä hiljaisena vuosia.",
+      "when_to_see_doctor": "- Vastaa kohdunkaulan seulontakutsuun, ja kysy lääkäriltä, jos et ole varma, kuuluuko sinun jo olla seulonnassa.\n- Kysy lääkäriltä tai koulun terveydenhuollosta HPV-rokotteesta, jos et ole saanut sitä ja olet epävarma, kuuluuko sinun siihen.\n- Hakeudu seksuaaliterveysklinikalle tai lääkärin puheille, jos huomaat kyhmyjä tai kasvaimia sukuelinten tai peräaukon ympärillä.\n- Hakeudu lääkärin puheille, jos sinulla on verenvuotoa kuukautisten välillä, seksin jälkeen tai vaihdevuosien jälkeen, tai epätavallista valkovuotoa.",
+      "red_flags": null
+    },
+    "iron-deficiency-anaemia": {
+      "title": "Rautavajausanemia",
+      "aliases": [
+        "rautavajausanemia",
+        "anemia",
+        "rautavajaus",
+        "matala rauta",
+        "rautapuutos",
+        "väsymys"
+      ],
+      "glance": "Rautavajausanemia tarkoittaa, että verestäsi puuttuu riittävästi rautaa, jotta se kuljettaisi happea hyvin. Runsaat kuukautiset ja raskaus ovat yleisiä syitä.",
+      "overview": "Elimistösi tarvitsee rautaa hemoglobiinin valmistamiseen. Hemoglobiini on punasolujen osa, joka kuljettaa happea elimistössä. Jos rautaa ei ole tarpeeksi, voit saada anemian eli punasolujen vähäisyyden. Se on yleisin anemian muoto.\n\nYleisimpiä merkkejä ovat väsymys, vähäinen energia, hengenahdistus, sydämen tykyttely, päänsärky ja tavallista vaaleampi iho. Harvemmin voi esiintyä kipeä kieli, hiustenlähtö, hauraat tai lusikanmuotoiset kynnet tai halu syödä ei-ruokaa, kuten jäätä tai multaa. Oireet hiipivät usein hitaasti, joten ne on helppo selittää kiireisellä elämällä.\n\nKaksi yleisintä syytä naisilla ovat runsaat kuukautiset ja raskaus, jolloin elimistö tarvitsee enemmän rautaa. Myös verenvuoto ruoansulatuskanavassa voi aiheuttaa sen, esimerkiksi tietyistä kipulääkkeistä tai mahahaavoista, ja siksi syy kannattaa selvittää arvailun sijaan.",
+      "deep": "Lääkäri kysyy yleensä kuukautisista, ruokavaliosta ja sairaushistoriasta ja tilaa verikokeen, jolla tarkistetaan punasolut. Jos syy ei ole selvä, lääkäri voi tutkia piilevää verta ulosteesta tai lähettää sinut erikoislääkärille. Jos taustalla ovat runsaat kuukautiset, niiden hoito voi auttaa, joten kerro, kuinka runsaita ne ovat.\n\nHoitamaton anemia voi rasittaa sydäntä, ja raskauden aikana se voi lisätä riskejä synnytyksen ympärillä, joten tarkistus kannattaa.",
+      "when_to_see_doctor": "Varaa ei-kiireellinen aika omalääkärille tai lääkärille, jos tunnet olosi usein väsyneeksi, hengästyneeksi tai kalpeaksi, erityisesti jos kuukautisesi ovat runsaat tai olet raskaana tai suunnittelet raskautta. Älä aloita rautalisiä itse ennen testausta, sillä lääkäri voi selvittää, mikä oireidesi taustalla todella on.",
+      "red_flags": "- Hae kiireellistä lääkärin apua: ota yhteyttä päivystävään lääkäriin tai virka-ajan ulkopuoliseen palveluun, tai mene päivystykseen, jos sinulla on **rintakipua, pyörtymistä tai vaikeaa hengenahdistusta**. Soita **{{emergency}}**, jos tilanne on vakava."
+    },
     "lh": {
       "title": "Luteinisoiva hormoni (LH)",
       "aliases": [
@@ -725,6 +915,21 @@
       "when_to_see_doctor": null,
       "red_flags": null
     },
+    "lochia": {
+      "title": "Synnytyksen jälkeinen verenvuoto (lochia)",
+      "aliases": [
+        "lochia",
+        "synnytyksen jälkeinen verenvuoto",
+        "synnytysvuoto",
+        "vuoto synnytyksen jälkeen",
+        "synnytyksen jälkeinen erite"
+      ],
+      "glance": "Lochia on verenvuoto ja erite synnytyksen jälkeen. Se kevenee hitaasti useiden viikkojen aikana, mutta runsas verenvuoto, kuume tai paha haju kannattaa tarkistuttaa.",
+      "overview": "Synnytyksen jälkeen elimistösi poistaa kohdun limakalvon ja kohdan, johon istukka oli kiinnittynyt. Tämä tulee ulos emättimestä verenvuotona ja eritteenä, jota kutsutaan **lochiaksi** (lausutaan ”LOH-kee-uh”). Sitä esiintyy sekä alatiesynnytyksen että keisarileikkauksen jälkeen.\n\nAluksi se on yleensä runsasta ja kirkkaan punaista, ja saatat päästää pieniä hyytymiä. Seuraavina päivinä ja viikkoina se yleensä kevenee ja muuttaa väriä: vaaleanpunaisesta tai ruskeasta kermamaiseen tai kellertävään eritteeseen. Se loppuu yleensä noin kuudessa tai kahdeksassa viikossa, vaikka se voi kestää hieman pidempään. Se tulee usein ja menee, eikä vähene suoraviivaisesti.\n\nSaatat huomata enemmän verenvuotoa, kun olet ollut aktiivisempi tai kun imetät, koska imetys saa kohdun supistumaan. Supistuminen voi tuntua myös kuukautiskipuja muistuttavina kouristuksina, joita kutsutaan joskus jälkikivuiksi. Tänä aikana käytetään yleensä terveyssiteitä.",
+      "deep": null,
+      "when_to_see_doctor": "Ota yhteyttä kätilöön, neuvolan terveydenhoitajaan tai yleislääkäriin, jos sinulla on verenvuotoa ja jokin seuraavista:\n\n- kuume yli 38 °C\n- lochia, jossa on epätavallinen tai epämiellyttävä haju\n- vatsakipu, joka pahenee\n- verenvuoto, joka voimistuu tai ei rauhoitu\n- verihyytymiä, erityisesti suuria\n- kipu emättimen ja peräaukon välissä, joka lisääntyy\n\nNämä voivat olla merkkejä infektiosta tai siitä, että kohtu ei parane kuten pitäisi, ja ne ovat yleensä hoidettavissa, kun ne huomataan ajoissa. Jos verenvuoto palaa runsaana sen jälkeen, kun se oli melkein loppunut, soita myös.",
+      "red_flags": "- Äkillisesti hyvin runsas verenvuoto tai tunne pyörrytyksestä, huimauksesta tai sydämen hakkaamisesta: soita {{emergency}} tai mene heti päivystykseen. Tämä voi olla synnytyksen jälkeinen verenvuoto (runsas verenvuoto synnytyksen jälkeen), joka vaatii kiireellistä hoitoa."
+    },
     "luteal-phase": {
       "title": "Luteaalivaihe",
       "aliases": [
@@ -739,6 +944,22 @@
       "deep": "Luteaalivaiheen pituus on yleensä hieman tasaisempi kuin kierron ensimmäisen puoliskon, usein suunnilleen kaksi viikkoa, vaikka normaalia vaihtelua ihmisten välillä onkin. Koska vaiheen loppu liittyy progesteronin laskuun, kuukautisten alkaminen on oikeastaan näkyvä merkki hormonipitoisuuksien laskusta. Kun seuraat vointiasi luteaalivaiheen aikana, voit paremmin erottaa, mikä on sinulle tuttu kuvio ja mikä on uutta tai sellaista, josta kannattaa keskustella ammattilaisen kanssa.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "mastitis": {
+      "title": "Rintatulehdus (mastiitti)",
+      "aliases": [
+        "rintatulehdus",
+        "mastiitti",
+        "rintainfektio",
+        "kuuma ja kipeä rinta",
+        "tukkeutunut maitotiehy",
+        "imetysinfektio"
+      ],
+      "glance": "Mastiitti tarkoittaa turvonnutta, kuumaa ja kipeää rintaa, useimmiten imetyksen aikana. Monet tapaukset helpottavat syöttämisellä ja levolla, mutta osa vaatii antibiootteja.",
+      "overview": "Mastiitti tarkoittaa rinnan tulehdusta ja joskus infektiota. Se on yleisintä imettävillä, usein silloin, kun maitoa kertyy rinnan osaan, esimerkiksi tukkeutuneen maitotiehyen tai vauvan vajaan tyhjennyksen takia. Se voi tulla myös, vaikka et imettäisi.\n\nSe koskee yleensä toista rintaa ja voi alkaa nopeasti. Saatat huomata kuuman, arkaan, turvonneen alueen, kovan kiilamaisen kohdan, polttavaa kipua tai punoitusta, joka voi olla vaikeampi nähdä tummemmalla iholla. Osa tuntee flunssan kaltaisia oireita, kuten kipua, vilunväristyksiä, kuumetta ja väsymystä.\n\nLempeitä keinoja, joita yleisesti suositellaan, ovat syöttäminen tai lypsäminen jatkuvasti, jotta rinta tyhjenee, vauvan asennon ja kiinnittymisen tarkistaminen, lepo, mukava rintaliivi sekä kylmäpakkaus syöttöjen välillä. Imetyksen äkillinen lopettaminen voi pahentaa tilannetta. Rintojen voimakas hieronta tai painaminen ei auta. Apteekkari tai ammattilainen voi neuvoa kipulääkkeen, joka sopii imettäessä.",
+      "deep": "Jos mastiitti ei parane tai sitä ei hoideta, siitä voi joskus seurata rintapaise, eli märkäpesäke, joka voi vaatia tyhjennystä. Imetys voi yleensä jatkua hoidon aikana. Kun antibiootteja tarvitaan, ammattilainen voi valita sellaiset, jotka sopivat imettäessä.\n\nJos mastiitti palaa toistuvasti, se voi liittyä siihen, miten vauva on asettunut tai kiinnittynyt rinnalle. Kätilö, neuvolan terveydenhoitaja tai imetysasiantuntija voi seurata syöttöä ja auttaa.",
+      "when_to_see_doctor": "- Hakeudu yleislääkärin tai lääkärin puheille, jos oireet eivät ole parantuneet 12–24 tunnin kuluessa siitä, kun olet hoitanut itseäsi, tai jos voit huonommin missä vaiheessa tahansa.\n- Hakeudu puheille, jos oireet eivät parane noin 48 tunnin kuluessa antibioottikuurin aloittamisesta.\n- Hakeudu puheille, jos sinulla on rintatulehduksen oireita etkä imetä.\n- Pyydä apua kätilöltä, neuvolan terveydenhoitajalta tai imetysasiantuntijalta, jos tulehdus palaa toistuvasti.",
+      "red_flags": "- Jos voit todella huonosti, hae kiireellistä apua virka-ajan ulkopuoliselta lääkäriltä tai päivystyksestä. Jos olet hyvin pyörryksissä tai sinulla on vaikeuksia hengittää, soita {{emergency}}."
     },
     "menopause": {
       "title": "Vaihdevuodet (menopaussi)",
@@ -806,6 +1027,23 @@
       "when_to_see_doctor": "- Ota yhteyttä omalääkäriin, kätilöön tai alkuraskauden poliklinikalle (tai päivystävään lääkäriin), jos sinulla on **verenvuotoa tai tiputteluvuotoa raskauden aikana**, vaikka se olisi vähäistä ja kipua olisi vain vähän tai ei lainkaan – jotta tilanne voidaan tarkistaa.\n- Kysy lähimmästä **alkuraskauden poliklinikasta**, joka on tarkoitettu juuri tällaisia tilanteita varten.",
       "red_flags": "- Soita **hätänumeroon {{emergency}} tai mene päivystykseen**, jos sinulla on raskauden aikana **voimakasta vatsakipua, kipua olkapään kärjessä, runsasta verenvuotoa tai pyörtymisen tunnetta tai olet hyvin huonovointinen**. Nämä voivat olla merkkejä vakavasta ongelmasta, kuten kohdunulkoisesta raskaudesta, joka vaatii kiireellistä hoitoa."
     },
+    "missed-periods": {
+      "title": "Myöhästyneet tai poisjääneet kuukautiset",
+      "aliases": [
+        "kuukautiset jäivät tulematta",
+        "kuukautiset myöhässä",
+        "myöhästyneet kuukautiset",
+        "ei kuukautisia",
+        "kuukautisten poisjäänti",
+        "amenorrea",
+        "kuukautiset loppuivat"
+      ],
+      "glance": "Myöhästyneillä tai poisjääneillä kuukautisilla on monia mahdollisia syitä raskaudesta ja stressistä hormoneihin. Ne ovat usein vaarattomia, mutta kannattaa selvittää, jos toistuvat.",
+      "overview": "Kuukautiskierto ei käy kuin kello. Kuukautiset voivat tulla muutaman päivän etuajassa tai myöhässä, ja se on normaalia. Poisjääneet kuukautiset ovat sellaiset, jotka eivät tule odotettuna aikana, ja syitä on monia.\n\nYleisin syy on raskaus, joten raskaustesti on järkevä ensimmäinen askel, jos olet harrastanut seksiä. Muita yleisiä syitä ovat stressi, suuri painonlasku tai -nousu, hyvin kova liikunta ja imettäminen. Myös hormonaalinen ehkäisy, kuten pilleri, pistos tai hormonikierukka, voi tehdä kuukautisista niukemmat, epäsäännölliset tai lopettaa ne kokonaan.\n\nHormonitoimintaan liittyvät tilat kuten PCOS (monirakkulainen munasarjaoireyhtymä) voivat tehdä kuukautisista harvoin tulevat tai poisjääneet. Nelikymppisenä ja sen jälkeen kuukautiset voivat muuttua epäsäännöllisiksi siirtyessäsi perimenopaussiin eli vaihdevuosia edeltäviin vuosiin.",
+      "deep": null,
+      "when_to_see_doctor": "Keskustele lääkärin kanssa, jos:\n\n- kuukautiset ovat jääneet kolmesti peräkkäin pois\n- ensimmäisiä kuukautisia ei ole tullut noin 15 vuoden ikään mennessä\n- kuukautiset ovat jääneet pois ja raskaustesti on negatiivinen\n- kuukautisesi ovat muuttuneet epäsäännöllisiksi etkä tiedä miksi\n- huomaat myös väsymystä, painon muutoksia, lisääntynyttä karvankasvua kasvoilla tai ihon muutoksia\n\nLääkäri voi etsiä syytä ja käydä vaihtoehdot läpi kanssasi. Poisjääneet kuukautiset ovat yleisiä ja usein helposti selitettävissä, joten kysymistä ei tarvitse jännittää.",
+      "red_flags": "- Jos voit olla raskaana ja sinulla on **voimakasta toispuoleista vatsakipua, olkapään kärkeen säteilevää kipua tai runsasta verenvuotoa**, hakeudu kiireellisesti päivystykseen tai soita numeroon **{{emergency}}**. Nämä voivat olla merkkejä kohdun ulkopuolisesta raskaudesta."
+    },
     "morning-sickness": {
       "title": "Raskauspahoinvointi",
       "aliases": [
@@ -822,6 +1060,21 @@
       "deep": null,
       "when_to_see_doctor": "Ota yhteyttä kätilöön, omalääkäriin tai päivystävään lääkäriin, jos:\n\n- oksennat kaiken takaisin etkä pysty pitämään mitään ruokaa tai juomaa sisälläsi 24 tunnin ajan\n- virtsasi on hyvin tummaa tai et ole virtsannut yli 8 tuntiin\n- tunnet itsesi hyvin heikoksi, sinua huimaa tai tunnet pyörtyväsi noustessasi seisomaan\n- sinulla on vatsakipua tai kuumetta tai oksennat verta\n- painosi laskee",
       "red_flags": "- Jos oksennat kaikki juomasi nesteet etkä pysty pitämään niitä sisälläsi ja virtsasi on hyvin tummaa tai sitä ei tule lainkaan, se voi tarkoittaa, että olet kuivumassa (vaikea raskauspahoinvointi) – **ota yhteyttä kätilöön, omalääkäriin tai päivystävään lääkäriin samana päivänä**, sillä saatat tarvita hoitoa, jotta tilanne ei pahene."
+    },
+    "ovarian-cysts": {
+      "title": "Munasarjakystat",
+      "aliases": [
+        "munasarjakysta",
+        "munasarjakystat",
+        "kysta munasarjassa",
+        "toiminnallinen kysta",
+        "follikkelikysta"
+      ],
+      "glance": "Munasarjakystat ovat nestettä sisältäviä pusseja munasarjassa tai sen pinnalla. Useimmat ovat harmittomia ja häviävät itsestään, mutta äkillinen voimakas kipu vaatii nopeaa apua.",
+      "overview": "Munasarjakysta on nestettä sisältävä pussi, joka muodostuu munasarjan pinnalle tai sen sisälle. Kystat ovat hyvin yleisiä, ja useimmat kystaa sairastavat eivät koskaan tiedä, että heillä on sellainen.\n\nYleisin tyyppi on toiminnallinen kysta. Se syntyy kuukautiskierron normaalina osana, esimerkiksi silloin, kun munaa sisältävä pieni rakko (follikkeli) ei aukea odotetusti. Nämä kystat ovat yleensä harmittomia ja lyhytikäisiä, ja ne katoavat usein muutamassa kuukaudessa. Harvinaisemmat kystat syntyvät muista syistä, kuten endometrioosista. Hyvin pieni osa on syöpäisiä, ja se on todennäköisempää vaihdevuosien jälkeen.\n\nKun kystat aiheuttavat oireita, ne voivat olla tylsä kipu tai paineen tunne alavatsan toisella puolella, turvotus tai nopeasti tuleva täyteyden tunne, kipu seksin aikana, tarve virtsata useammin tai muutokset kuukautisissa. Kysta ei yleensä vaikuta hedelmällisyyteen.",
+      "deep": "Kystat löydetään usein sattumalta, kun kuvaus tehdään jostakin muusta syystä. Jos lääkäri epäilee kystaa, tavallinen tutkimus on ultraäänikuvaus, jolla katsotaan sen kokoa ja ulkonäköä.\n\nJatko riippuu kystasta, oireistasi ja siitä, oletko ollut vaihdevuosissa. Usein suunnitelma on yksinkertaisesti odottaa ja toistaa kuvaus muutaman kuukauden päästä, sillä monet kystat pienenevät itsekseen. Vaihdevuosien jälkeen lääkäri voi ehdottaa kuvauksia ja verikokeita pidemmältä ajalta. Leikkaus voi olla tarpeen, jos kysta on suuri, aiheuttaa oireita tai näyttää epätavalliselta, ja kirurgit yrittävät suojella hedelmällisyyttä aina kun mahdollista.\n\nÄkillisesti alkava kipu on se, mihin kannattaa kiinnittää huomiota. Kysta voi puhjeta, mikä aiheuttaa äkillisen terävän kivun ja joskus sisäistä verenvuotoa. Kysta voi myös olla niin painava, että munasarja kiertyy. Silloin verenkierto katkeaa ja seurauksena on voimakas kipu, usein pahoinvoinnin tai oksentelun kanssa. Molemmat tilanteet vaativat nopeaa lääkärin hoitoa.",
+      "when_to_see_doctor": "Kannattaa hakeutua omalääkärin tai lääkärin puheille, jos:\n\n- sinulla on jatkuvaa lantion tai alavatsan kipua, turvotusta tai täyteyden tunnetta\n- kuukautisesi muuttuvat tavalla, joka on sinulle uutta\n- kipu seksin aikana tai vessassa käydessä on uutta\n- sinulle on kerrottu, että sinulla on kysta, ja oireesi pahenevat\n\nHae kiireellinen aika tai ota yhteyttä päivystävään lääkäriin virka-ajan ulkopuolella, jos sinulla on **äkillinen, voimakas lantion kipu** tai vatsakipu pahoinvoinnin tai oksentelun kanssa.",
+      "red_flags": "- Hae **kiireellistä** lääkärin apua – soita **{{emergency}}** tai mene päivystykseen – jos sinulla on **äkillinen, voimakas vatsa- tai lantiokipu**, **kipu kuumeen tai oksentelun kanssa**, tai tunnet **pyörrytystä, heikkoutta tai hengität tavallista nopeammin**. Nämä voivat olla merkkejä puhjenneesta tai kiertyneestä kystasta."
     },
     "ovulation": {
       "title": "Ovulaatio",
@@ -890,6 +1143,23 @@
       "when_to_see_doctor": "Omalääkärille kannattaa hakeutua, jos huomaat yllä kuvattuun sopivia asioita, etenkin jos ne vaikuttavat päivittäiseen vointiisi:\n\n- kuukautiset ovat epäsäännölliset, hyvin harvat tai ovat loppuneet\n- selvästi lisääntynyt karvankasvu kasvoissa tai vartalossa, pitkäaikainen akne tai hiusten oheneminen\n- vaikeus tulla raskaaksi, kun olet yrittänyt jonkin aikaa\n- vaikeasti laskeva painonnousu muiden oireiden ohella\n\nOmalääkäri voi selvittää, mistä on kyse, varmistaa, onko kyseessä PCOS vai jokin muu, ja käydä kanssasi läpi sinulle sopivan suunnitelman. PCOS:ään liittyy myös alakuloa ja ahdistusta – jos vointisi on raskas, kerro siitäkin omalääkärillesi; se on osa kokonaiskuvaa, ja tukea on saatavilla.",
       "red_flags": null
     },
+    "pelvic-floor": {
+      "title": "Lantionpohja",
+      "aliases": [
+        "lantionpohjalihakset",
+        "lantionpohjan harjoitukset",
+        "kegel-harjoitukset",
+        "virtsankarkailu",
+        "rasitusinkontinenssi",
+        "vuotaa yskiessä",
+        "heikko lantionpohja"
+      ],
+      "glance": "Lantionpohja on lihasten muodostama riippumatto, joka tukee virtsarakkoa, suolta ja kohtua. Harjoitukset voivat vahvistaa sitä, ja vuotaminen on yleistä ja hoidettavissa.",
+      "overview": "**Lantionpohjasi** on lihasryhmä, joka ulottuu riippumaton tavoin häpyluusta edessä selkärangan tyveen takana. Se tukee virtsarakkoa, kohtua ja suolta ja auttaa hallitsemaan virtsaamista, ulostamista ja ilmavaivojen pidätystä. Sillä on osansa myös seksissä.\n\nKuten mitkä tahansa lihakset, lantionpohja voi heikentyä. Raskaus, alatiesynnytys, ylimääräinen paino, pitkäaikainen yskä, ummetus ja ponnistelu sekä ikääntyminen voivat rasittaa sitä. Yleinen merkki on pienen virtsamäärän vuotaminen yskiessä, aivastaessa, nauraessa tai liikkuessa, mitä kutsutaan **rasitusinkontinenssiksi**. Toinen on äkillinen voimakas virtsaamistarve, jota on vaikea pidättää. Kumpaakaan ei tarvitse vain sietää.\n\nLantionpohjan harjoituksia suositellaan laajasti kaikille, ei vain synnytyksen jälkeen. Löydät lihakset kuvittelemalla, että yrität pidättää ilmavaivoja tai pysäyttää virtsasuihkun, ja tunnet lempeän puristuksen ja nousun sisälläsi. Kokeile lyhyitä, nopeita puristuksia ja hitaampia, pidempiä pitoja, rentouta täysin jokaisen välillä, hengitä normaalisti ja lisää määrää vähitellen. Säännöllistä tekemistä tarvitaan yleensä muutaman kuukauden ajan, ennen kuin muutos tuntuu.",
+      "deep": "**Muita auttavia asioita.** Vähemmän iskuja aiheuttava liikunta kuten pilates, lantionpohjan jännittäminen ennen kuin nostat jotain painavaa, ummetuksen hoitaminen ajoissa ponnistelun sijaan, tasainen nesteen saanti sekä kofeiinin ja alkoholin vähentäminen voivat kaikki vähentää vuotamista. Myös tupakoimattomuus auttaa, sillä jatkuva yskä rasittaa lihaksia.\n\n**Lantionpohjafysioterapeutit.** Jos et tunne lihasten toimivan, et ole varma tekeväsi harjoituksia oikein tai et parane, lantionpohjaan erikoistunut fysioterapeutti voi arvioida tilanteesi ja suunnitella sinulle sopivan ohjelman. Lääkäri voi antaa lähetteen.\n\n**Synnytyksen jälkeen.** Lempeät lantionpohjan ja syvien vatsalihasten harjoitukset voi aloittaa jo toipumisen alkuvaiheessa, ja apua voi pyytää synnytyksen jälkeisessä tarkastuksessa. Vuotaminen synnytyksen jälkeen on yleistä, mutta se kannattaa tarkistuttaa, jos se jatkuu.",
+      "when_to_see_doctor": "- Mene lääkärille, jos virtsaa vuotaa, minkä tyyppistä tahansa. Ammattilainen voi selvittää syyn ja ehdottaa vaihtoehtoja, myös fysioterapiaa.\n- Mene lääkärille, jos suolen hallinta on hankalaa, emättimessä tuntuu painoa tai pullistumaa tai yhdyntä sattuu.\n- Pyydä apua, jos vuotaminen ei ole parantunut muutaman kuukauden säännöllisten harjoitusten jälkeen.\n- Jos huomaat verta virtsassa, virtsatessa polttaa tai et saa rakkoa tyhjäksi, hakeudu pikaisesti lääkärille.",
+      "red_flags": "- Jos et yhtäkkiä pysty virtsaamaan tai sinulla on voimakasta alaselän tai vatsan kipua ja kuumetta, ota yhteyttä päivystävään lääkäriin tai mene päivystykseen."
+    },
     "perimenopause": {
       "title": "Perimenopaussi",
       "aliases": [
@@ -942,6 +1212,38 @@
       "deep": null,
       "when_to_see_doctor": "- Jos sinulla on **pitkäaikaissairaus** tai käytät **säännöllistä lääkitystä**, käy omalääkärin vastaanotolla ennen kuin alat yrittää – jotkin sairaudet ja lääkkeet vaativat suunnittelua. **Älä lopeta mitään määrättyä lääkettä** keskustelematta ensin lääkärisi kanssa.\n- Omalääkäri voi myös neuvoa foolihapon käytössä (myös siinä, tarvitsetko suuremman annoksen) ja terveen painon saavuttamisessa ennen raskautta.",
       "red_flags": null
+    },
+    "pleasure-and-orgasm": {
+      "title": "Nautinto ja orgasmi",
+      "aliases": [
+        "orgasmi",
+        "klitoris",
+        "ulkosynnyttimet",
+        "huipennus",
+        "en saa orgasmia",
+        "seksuaalinen nautinto",
+        "orgasmin puute",
+        "kiihottuminen"
+      ],
+      "glance": "Nautinto on luonnollinen osa seksuaaliterveyttä. Kehot ovat erilaisia, eikä orgasmi tule kaikille joka kerta – se on tavallista.",
+      "overview": "Seksuaaliterveys on enemmän kuin sairauksien tai raskauden välttämistä. Maailman terveysjärjestön mukaan siihen kuuluu mahdollisuus nautinnollisiin ja turvallisiin kokemuksiin ilman painostusta, syrjintää ja väkivaltaa. Nautinto on luonnollinen ja terve osa elämää, ja se, kuinka paljon ja millä tavoin haluat sitä, on sinun päätettävissäsi.\n\nHieman anatomiaa auttaa. **Ulkosynnyttimet** ovat sukuelinten ulkoinen osa: isot ja pienet huulet, klitoris sekä virtsaputken (josta virtsa tulee ulos) ja emättimen aukot. **Emätin** on sisäinen käytävä, joka johtaa kohdunkaulaan. **Klitoris** on erittäin herkkä ja täynnä hermopäätteitä, ja sen tehtävä on nautinto. Ulospäin näkyy vain pieni nyppylä ulkosynnyttimien yläosassa ihopoimun suojassa; loput on kehon sisällä ja voi olla noin 10 cm pitkä. Ulkosynnyttimet ovat muodoltaan, kooltaan ja väriltään hyvin erilaiset, ja kaikki nämä ovat normaaleja.\n\nOrgasmi on nautinnon huippu ja kertyneen jännityksen purkautuminen. Monille auttaa eniten emättimen ulkopuolinen kosketus klitoriksen ympäristössä, eikä orgasmi aina synny pelkästä penetraatiosta. On hyvin tavallista, että orgasmi vie aikaa, riippuu siitä miten rento tai turvallinen olo on tai ettei se tule joskus lainkaan. Stressi, väsymys, alakulo, jotkin lääkkeet ja suorituspaineet voivat kaikki olla tiellä.",
+      "deep": "Sen oppiminen, mikä tuntuu sinusta hyvältä, yksin tai kumppanin kanssa, on luonnollinen tapa tutustua omaan kehoonsa. Se, että kerrot kumppanillesi mistä pidät, sanoin tai ohjaamalla, auttaa paljon enemmän kuin toivominen, että hän arvaisi. Kenenkään ei pidä tuntea painetta saada orgasmi, ja seksi voi olla hyvää ilman sitä.",
+      "when_to_see_doctor": "- Mene lääkärin vastaanotolle, jos kiihottumisen tai orgasmin vaikeus vaivaa sinua tai on muuttunut yhtäkkiä. Hän voi selvittää lääketieteellisiä syitä, myös lääkkeiden vaikutuksen, ja ehdottaa keskusteluterapiaa seksuaalisiin vaikeuksiin perehtyneen ammattilaisen kanssa.\n- Hakeudu neuvoon, jos sinulla on kipua, verenvuotoa, arkuutta, ihottumaa tai epätavallista valkovuotoa ulkosynnytinten alueella.",
+      "red_flags": null
+    },
+    "pmdd": {
+      "title": "PMDD (premenstruaalinen dysforinen häiriö)",
+      "aliases": [
+        "pmdd",
+        "premenstruaalinen dysforinen häiriö",
+        "vaikea PMS",
+        "vaikea premenstruaalinen oireyhtymä"
+      ],
+      "glance": "PMDD on huomattavasti voimakkaampi muoto PMS:stä, jossa mielialaoireet ovat vahvoja kuukautisia edeltävinä päivinä. Se on todellinen, ja apua on saatavilla.",
+      "overview": "PMDD tarkoittaa premenstruaalista dysforista häiriötä. Se on vaikea muoto premenstruaalisesta oireyhtymästä (PMS). Oireet muistuttavat PMS:n oireita, mutta ne ovat paljon voimakkaampia ja voivat vaikuttaa vakavasti työhön, opintoihin ja ihmissuhteisiin. Se koskettaa vain pientä osaa kuukautisia kokevista ihmisistä.\n\nTunneperäinen puoli erottuu usein: voimakasta ahdistusta, vihaisuutta tai ärtyneisyyttä, hyvin alavireinen olo tai jopa ajatuksia siitä, ettet halua olla enää täällä. Mukana voi tulla myös fyysisiä oireita, kuten päänsärkyä, nivel- tai lihaskipuja, unihäiriöitä ja liiallista syömistä. Tärkeä vihje on ajoitus. Oireet kasvavat kuukautisia edeltävinä päivinä ja helpottavat, kun kuukautiset alkavat.\n\nSyy ei ole täysin selvä. Se näyttää liittyvän siihen, miten herkästi elimistösi ja aivosi reagoivat kierron normaaleihin hormonimuutoksiin, ja joskus myös perittyihin geeneihin. Kyse ei ole heikkoudesta, eikä siitä, että keksisit oireita.",
+      "deep": "Koska ajoitus on niin tärkeä, oirepäiväkirja on hyödyllisin työkalu. Kirjaa mielialasi ja muut oireet päivittäin vähintään kahden kierron ajan, jolloin näet, seuraavatko ne kiertoa. Monille sovellus tai kalenteri toimii hyvin. Voit ottaa tämän tiedon mukaan vastaanotolle.\n\nLääkäri haluaa myös varmistaa, etteivät oireet ole jokin toinen sairaus, kuten masennus tai ahdistuneisuus, joka vain pahenee ennen kuukautisia. Tämä on yksi lisäsyy siihen, miksi selkeä päiväkirja auttaa.\n\nLääkärin kanssa voidaan keskustella esimerkiksi arjen keinoista, kuten säännöllisestä liikunnasta, tasapainoisesta ruokavaliosta, hyvästä unesta ja stressin lievittämisestä. Jos ne eivät riitä, vaihtoehtoja voivat olla hormonaalinen ehkäisy, puhehoito, kuten kognitiivinen käyttäytymisterapia (KKT), tai masennuslääkkeet. Pitkäkestoisissa tapauksissa lääkäri voi ohjata sinut erikoislääkärille. Ravintolisien ja täydentävien hoitojen tueksi on vain vähän näyttöä, joten tarkista asia lääkäriltä tai apteekista ennen niiden aloittamista, varsinkin jos käytät muita lääkkeitä.",
+      "when_to_see_doctor": "Kannattaa hakeutua omalääkärin tai lääkärin puheille, jos:\n\n- ennen kuukautisia ilmenevät oireesi, erityisesti alavireisyys, ahdistus tai viha, ovat niin voimakkaita, että ne häiritsevät arkeasi\n- arjen muutokset eivät ole auttaneet\n- huomaat kuvion toistuvan joka kierrossa\n\nOta mukaan oirepäiväkirjasi, jos sinulla on sellainen. Oireitasi on syytä ottaa vakavasti.",
+      "red_flags": "- Jos sinulla on PMDD-oireita ja **tunnet itsetuhoisia ajatuksia tai et usko pystyväsi huolehtimaan turvallisuudestasi**, hae apua heti: **soita {{emergency}} tai mene päivystykseen.** Älä aja itse. Pyydä joku viemään sinut tai pyydä ambulanssi. Jos voit, ota lääkkeesi mukaan."
     },
     "postnatal-depression": {
       "title": "Synnytyksen jälkeinen masennus",
@@ -1029,6 +1331,22 @@
       "when_to_see_doctor": "- Soita **kätilölle tai synnytysosastolle** milloin tahansa, kun raskautesi on **alle 37 viikkoa** ja olet epävarma tai huolissasi – on aina ok tarkistaa.",
       "red_flags": "Ota **välittömästi yhteyttä kätilöön tai synnytysosastolle** – päivällä tai yöllä – jos sinulla on **ennen 37. raskausviikkoa** jokin seuraavista:\n\n- säännöllisiä **supistuksia tai kiristyksiä** tai kuukautiskipujen kaltaisia kipuja\n- **nesteen purkautumista tai tihkumista** emättimestä (lapsivedet menevät)\n- **selkäkipua**, joka ei ole sinulle tavallista, tai painon tunnetta alhaalla"
     },
+    "premature-ovarian-insufficiency": {
+      "title": "Ennenaikainen munasarjojen vajaatoiminta",
+      "aliases": [
+        "POI",
+        "ennenaikainen munasarjojen vajaatoiminta",
+        "ennenaikaiset vaihdevuodet",
+        "varhaiset vaihdevuodet",
+        "munasarjojen toiminnan loppuminen",
+        "primaarinen munasarjojen vajaatoiminta"
+      ],
+      "glance": "Ennenaikainen munasarjojen vajaatoiminta (POI) tarkoittaa, että munasarjat lakkaavat toimimasta normaalisti ennen 40 ikävuotta. Diagnoosin saaminen auttaa suojaamaan luita ja sydäntä.",
+      "overview": "Ennenaikainen munasarjojen vajaatoiminta eli POI tarkoittaa, että munasarjat lakkaavat toimimasta odotetulla tavalla ennen 40 ikävuotta. Munasarjat tuottavat vähemmän estrogeenia, ja ovulaatio muuttuu epäsäännölliseksi tai loppuu. Kuukautiset voivat muuttua epäsäännöllisiksi tai loppua. Siitä käytetään myös nimitystä ennenaikaiset vaihdevuodet, vaikka POI:ssa munasarjat voivat joskus vielä toimia ajoittain.\n\nMerkkejä voivat olla väliin jääneet tai epäsäännölliset kuukautiset, kuumat aallot, yöhikoilu, emätinkuivuus, unihäiriöt, alavireisyys tai ahdistus, vähentynyt seksuaalinen halu sekä vaikeudet muistissa tai keskittymisessä. Nämä ovat samoja muutoksia kuin vaihdevuosissa, mutta paljon odotettua aikaisemmin.\n\nJoskus on selkeä syy, kuten syöpähoito, munasarjaleikkaus tai suku. Joitakin autoimmuunisairauksia, joissa elimistön puolustusjärjestelmä vaikuttaa munasarjoihin, voi liittyä tilaan. Usein syytä ei kuitenkaan löydetä. Et ole aiheuttanut sitä millään tekemälläsi.",
+      "deep": "Miksi diagnoosi on tärkeä? Estrogeeni auttaa pitämään luut vahvoina ja tukee sydäntä. Jos sitä ei ole monta vuotta, luukato (osteoporoosi) ja sydänsairaudet yleistyvät. Puuttuvien hormonien korvaaminen, esimerkiksi hormonikorvaushoidolla tai tietyillä ehkäisymuodoilla, on asia, josta lääkäri voi keskustella kanssasi. Sitä pidetään yleensä tärkeänä, kun vaihdevuodet tulevat näin aikaisin, ellei ole lääketieteellistä syytä olla tekemättä niin. Liikunta ja kalsiumia sisältävät ruoka-aineet auttavat myös luita.\n\nDiagnoosi alkaa yleensä keskustelulla kuukautisistasi ja oireistasi, minkä jälkeen otetaan verikokeita, joita toistetaan usein. Niissä tarkistetaan hormonit, kuten FSH, jonka pitoisuus on yleensä korkea, kun munasarjat hidastavat toimintaansa. Lääkäri voi myös etsiä muita mahdollisia syitä, kuten kilpirauhasongelmia.\n\nHedelmällisyys on iso osa tätä. Raskaaksi tuleminen voi olla vaikeaa, ja monelle se on todellinen suru. Pieni osa POI:n sairastavista tulee kuitenkin vielä raskaaksi, joten keskustele lääkärin kanssa ehkäisystä, jos et halua raskautta. Jos toivot lapsia, hedelmällisyysasiantuntija voi käydä läpi vaihtoehdot, joihin voi kuulua lahjoitetun munasolun käyttö. Keskusteluapu ja vertaistukiryhmät voivat auttaa tunnepuolella.",
+      "when_to_see_doctor": "Kannattaa hakeutua omalääkärin tai lääkärin puheille, jos:\n\n- kuukautisesi muuttuvat epäsäännöllisiksi tai loppuvat, ja olet alle 45-vuotias (erityisesti alle 40)\n- sinulla on vaihdevuosityyppisiä oireita, kuten kuumia aaltoja tai yöhikoilua, nuorella iällä\n- olet yrittänyt tulla raskaaksi jo jonkin aikaa, ja kuukautisesi ovat epäsäännölliset tai puuttuvat\n- sinulla on ollut syöpähoito tai munasarjaleikkaus ja huomaat nämä muutokset\n\nRaskaustesti on usein järkevä ensimmäinen askel, jos kuukautiset loppuvat, ja lääkäri voi järjestää muut tutkimukset.",
+      "red_flags": "- Hae kiireellistä lääkärin apua – soita **{{emergency}}** tai mene päivystykseen – jos sinulla on koskaan **ajatuksia itsesi vahingoittamisesta tai tunne, ettet pysty huolehtimaan turvallisuudestasi**. Tämän diagnoosin tunnepaino on todellinen, ja apua on saatavilla."
+    },
     "premenstrual-syndrome": {
       "title": "PMS (premenstruaalioireyhtymä)",
       "aliases": [
@@ -1095,6 +1413,21 @@
       "when_to_see_doctor": "- Voit puhua jonkun kanssa luottamuksellisesti heti, kun olet valmis – omalääkärin tai hoitajan, väkivaltaa kokeneiden tukikeskuksen tai auttavan puhelimen kanssa (Italiassa **1522**, maksuton ja avoinna aina). Et tarvitse ensin todisteita, suunnitelmaa tai päätöstä; he ovat siellä kuuntelemassa ja auttamassa sinua ymmärtämään vaihtoehtojasi.\n- Terveydenhuollon ammattilainen voi myös hoitaa mahdolliset vammat ja ohjata sinut huomaamattomasti erityistuen piiriin.",
       "red_flags": "- Jos olet **välittömässä vaarassa**, ota heti yhteyttä hätäpalveluihin: **112** EU:ssa (myös Italiassa), **999** Isossa-Britanniassa, **911** Yhdysvalloissa ja Kanadassa.\n- Italiassa **1522** – maksuton valtakunnallinen väkivallan ja vainoamisen vastainen auttava puhelin – palvelee 24 tuntia vuorokaudessa nimettömästi puhelimitse tai chatissa useilla kielillä."
     },
+    "recovery-after-birth": {
+      "title": "Palautuminen synnytyksen jälkeen",
+      "aliases": [
+        "synnytyksen jälkeinen palautuminen",
+        "palautuminen synnytyksen jälkeen",
+        "kuuden viikon tarkastus",
+        "synnytyksen jälkeinen tarkastus",
+        "neljäs trimesteri"
+      ],
+      "glance": "Kehosi tarvitsee viikkoja parantuakseen synnytyksen jälkeen. Verenvuoto, väsymys ja mielialan vaihtelut ovat yleisiä, ja kuuden–kahdeksan viikon tarkastus on olemassa sinua varten.",
+      "overview": "Synnytys on suuri fyysinen tapahtuma, ja paraneminen vie aikaa. Ensimmäisinä päivinä ja viikkoina voi olla verenvuotoa emättimestä, kouristelua kohdun supistuessa takaisin, arkuutta, jos sinulla oli repeämä, ompeleita tai keisarileikkaus, sekä paljon väsymystä. Tunteesi voivat myös heilahdella. Kaikki tämä on yleistä.\n\nHoito siirtyy yleensä kätilöltä neuvolan terveydenhoitajalle noin kahden viikon kohdalla. Näiden käyntien välillä on ihan ok kysyä mistä tahansa, mikä tuntuu huolestuttavalta, olipa asia kuinka pieni tahansa. Voit kysyä yleislääkäriltä tai neuvolan terveydenhoitajalta fyysisestä ongelmasta milloin tahansa, ei vain sovitussa tarkastuksessa.\n\nVatsalihakset voivat raskauden aikana erkaantua hieman toisistaan. Rako sulkeutuu yleensä noin kahdeksassa viikossa. Hellävaraiset lantionpohjan ja syvien vatsalihasten harjoitukset voivat auttaa. Vatsalihasliikkeet, laudat, raskaiden esineiden nostaminen ja rasittava liikunta kannattaa sen sijaan jättää tarkastuksen jälkeiseen aikaan. Myös pieni virtsavuoto yskiessä tai nauraessa on yleistä, ja siihen on keinoja, jotka auttavat.",
+      "deep": "**Kuuden viikon tarkastus.** Noin kuuden–kahdeksan viikon kuluttua synnytyksestä sinulle pitäisi tarjota oma tarkastus, erillään vauvasi tarkastuksesta (ne voivat olla samana päivänä). Voit pyytää sitä myös, jos sitä ei ole tarjottu. Siinä käydään yleensä läpi, miltä sinusta tuntuu mielessäsi ja mielialassasi, mahdollinen verenvuoto tai erite, ovatko kuukautiset palanneet, miten ompeleet tai arvet paranevat, ehkäisy, imetys ja joskus verenpaine, jos raskaudessa tai synnytyksen jälkeen oli ongelmia. Se on myös hetki mainita virtsarakon tai suolen ongelmat tai kipu seksin aikana.\n\n**Tee lista.** Kannattaa kirjoittaa kysymykset valmiiksi. Mikään ei ole liian pientä tai kiusallista tuotavaksi esiin, myös surua, huolta tai virtsavuotoa.\n\n**Hedelmällisyys.** Voit tulla uudelleen raskaaksi noin kolmen viikon kuluttua synnytyksestä, vaikka imettäisit ja kuukautiset eivät olisi palanneet. Jos haluat välttää raskauden, kannattaa miettiä ehkäisyä ajoissa.",
+      "when_to_see_doctor": "- Yleislääkärisi, kätilösi tai neuvolan terveydenhoitajasi voi auttaa mistä tahansa fyysisestä tai tunnepitoisesta huolesta synnytyksen jälkeen. Sinun ei tarvitse odottaa tarkastustasi.\n- Kerro heille, jos sinulla on kuumetta, verenvuoto voimistuu tai haisee epätavalliselta, vatsakipu pahenee tai kipu emättimen ja peräaukon välissä lisääntyy. Nämä voivat olla infektion merkkejä.\n- Kerro heille, jos tunnet olosi alavireiseksi, ahdistuneeksi tai et pysty selviytymään, tai jos tunteet eivät helpota noin kahden viikon jälkeen.\n- Jos vatsalihasten rako tuntuu edelleen selvältä noin kahdeksan viikon kohdalla, kysy yleislääkäriltä, joka voi lähettää sinut fysioterapeutille.",
+      "red_flags": "- Äkillinen, hyvin runsas verenvuoto tai tunne pyörrytyksestä, huimauksesta tai sydämen hakkaamisesta: soita {{emergency}} tai mene päivystykseen.\n- Jos sinulla on ajatuksia itsesi tai vauvasi vahingoittamisesta, hae apua heti: soita {{emergency}} tai mene päivystykseen."
+    },
     "respect-not-control": {
       "title": "Kunnioitusta, ei kontrollia",
       "aliases": [
@@ -1113,6 +1446,22 @@
       "when_to_see_doctor": null,
       "red_flags": "Kontrolloivan tai väkivaltaisen käytöksen varoitusmerkit – jotka kannattaa ottaa vakavasti, niin itsessäsi kuin parisuhteessa:\n\n- **Valvominen tai eristäminen**: hänen puhelimensa tarkistaminen, hänen sijaintinsa seuraaminen tai hänen erottamisensa ystävistä ja perheestä.\n- **Valintojen kontrollointi**: raha, mitä hän pukee päälleen, minne hän menee, keitä hän tapaa.\n- **Rakkaudeksi naamioitu mustasukkaisuus**, jatkuvat syytökset tai tarve tietää koko ajan, missä hän on.\n- **Vähättely, syyttely tai pelon herättäminen hänessä**, syyllistäminen tai se, että hän joutuu kulkemaan ”kuin munankuorilla”.\n- **Painostus tai uhkailu**, joka liittyy seksiin, eroon tai itsensä vahingoittamiseen, jotta hän taipuisi.\n- **Mikä tahansa fyysinen voimankäyttö, pelottelu tai pelko.** Jos tätä esiintyy, kyse on väkivallasta – hae yllä mainittua apua. Sille ei ole koskaan tekosyytä, eikä se ole koskaan hänen syytään."
     },
+    "safer-sex": {
+      "title": "Turvaseksi",
+      "aliases": [
+        "turvallinen seksi",
+        "suojautuminen",
+        "suuseksisuoja",
+        "naisten kondomi",
+        "sukupuolitautien ehkäisy",
+        "seksisuoja"
+      ],
+      "glance": "Turvaseksi tarkoittaa sitä, että vähennät tartunnan ja ei-toivotun raskauden riskiä: suojat kuten kondomi, säännölliset testit ja avoin puhuminen.",
+      "overview": "”Turvaseksillä” tarkoitetaan toimia, jotka pienentävät riskiä saada tai tartuttaa sukupuolitauti sekä riskiä ei-toivottuun raskauteen. Mikään yksittäinen keino ei suojaa kaikelta, joten yleensä käytetään usean keinon yhdistelmää.\n\nKondomi on tärkein väline. Se puetaan ennen mitään genitaalikosketusta, ja sitä tulee käyttää emätin-, anaali- ja suuseksissä. Käytä joka kerta uutta, tarkista viimeinen käyttöpäivä ja käytä vain yhtä kerrallaan. Myös naisten kondomi (emättimen sisällä pidettävä) toimii. Suuseksissä voi käyttää ohutta suojaa nimeltä suuseksisuoja (ohut lateksikalvo). Lateksikondomien kanssa valitse vesi- tai silikonipohjainen liukuvoide, sillä öljypohjaiset tuotteet voivat vahingoittaa lateksia. Jos kondomi repeää tai luisuu pois, hakeudu nopeasti neuvoon apteekkiin tai seksuaaliterveysklinikalle: jälkiehkäisy ja sukupuolitautitesti voivat olla tarpeen.\n\nMuu ehkäisy, kuten pilleri, implantti tai pistos, auttaa ehkäisemään raskautta mutta ei suojaa sukupuolitaudeilta. Kondomit eivät peitä kaikkea sukuelinten ympärillä olevaa ihoa, joten ne vähentävät joidenkin tartuntojen, kuten HPV:n, riskiä mutta eivät poista sitä. HPV- ja hepatiitti B -rokotteet lisäävät suojaa.\n\nTestaaminen kuuluu myös turvaseksiin. Monet sukupuolitaudit eivät aiheuta oireita, joten testaus uuden kumppanin jälkeen tai jos kondomi petti, on välittävä teko itseäsi ja kumppaneitasi kohtaan. Klinikat ovat luottamuksellisia ja yleensä maksuttomia.",
+      "deep": "Suojautumisesta on hyvä puhua ennen seksiä, ei kesken kiihkeän hetken. Voit sanoa ”haluaisin, että käytämme kondomia” tai ”mentäisiinkö molemmat testiin?” tavallisina, huolehtivina lauseina. Jokainen, joka kunnioittaa sinua, ottaa sen vakavasti. Päihtyneenä on vaikeampi suojautua, eikä kenenkään pidä painostaa sinua jättämään suojaa pois.",
+      "when_to_see_doctor": "- Mene seksuaaliterveysklinikalle tai lääkärille, jos sinulla oli seksiä ilman suojaa, kondomi petti tai kumppani kertoo, että hänellä on sukupuolitauti.\n- Käy tarkastettavana, jos huomaat epätavallista valkovuotoa, haavaumia, patteja, kutinaa, polttelua virtsatessa tai kipua – vaikka monet infektiot eivät aiheuta mitään näistä.\n- Jos haluat ehkäisyä tai kondomeja, klinikalla tai lääkärillä voi käydä läpi vaihtoehdot.",
+      "red_flags": null
+    },
     "safety-plan": {
       "title": "Turvasuunnitelman tekeminen",
       "aliases": [
@@ -1128,6 +1477,21 @@
       "deep": null,
       "when_to_see_doctor": "- Ota yhteyttä väkivaltaa kokeneiden tukikeskukseen tai auttavaan puhelimeen (Italiassa **1522**) tehdäksesi tilanteeseesi sopivan suunnitelman – he tekevät tätä joka päivä, luottamuksellisesti, ja voivat auttaa käytännön, oikeudellisissa ja tunnetason asioissa.\n- Jos kirjaat ylös tapahtumia, säilytä muistiinpanot yksityisessä ja turvallisessa paikassa.",
       "red_flags": "- Jos olet **välittömässä vaarassa**, ota heti yhteyttä hätäpalveluihin: **112** EU:ssa (myös Italiassa), **999** Isossa-Britanniassa, **911** Yhdysvalloissa ja Kanadassa.\n- Italiassa **1522** – maksuton, avoinna 24 tuntia vuorokaudessa, nimetön, monikielinen – voi auttaa puhelimitse tai chatissa, myös kiireellisen turvasuunnitelman tekemisessä."
+    },
+    "sex-after-birth": {
+      "title": "Seksi synnytyksen jälkeen",
+      "aliases": [
+        "seksi vauvan syntymän jälkeen",
+        "läheisyys synnytyksen jälkeen",
+        "seksi synnytyksen jälkeen",
+        "kivulias yhdyntä synnytyksen jälkeen",
+        "vähäinen halu vauvan jälkeen"
+      ],
+      "glance": "Aloittamiselle ei ole kiinteää aikaa. Aloita, kun tunnet olevasi valmis, ja mene rauhallisesti. Arkuus, kuivuus ja vähäinen halu ovat tavallisia ja yleensä helpottavat.",
+      "overview": "Siitä, milloin seksiä voi harrastaa uudelleen vauvan syntymän jälkeen, ei ole sääntöjä. Osa tuntee olevansa valmis muutamassa viikossa, toiset tarvitsevat kuukausia, ja molemmat ovat normaaleja. Voit olla arka tai hyvin väsynyt, eikä halua ehkä ole vähään aikaan. Kiirehtimiseen ei ole tarvetta. Läheisyys ja hellyys muilla tavoin voivat olla sillä välin yhtä merkityksellisiä.\n\nSynnytyksen jälkeiset hormonimuutokset, erityisesti imettäessä, voivat tehdä emättimestä tavallista kuivemman. Vesipohjainen liukuvoide voi tehdä olosta mukavamman. Jos penetraatio sattuu, on aivan sallittua lopettaa ja kertoa siitä kumppanille. Voitte kokeilla muunlaista läheisyyttä, kunnes olo helpottuu, ja hitaasti eteneminen, ehkä omilla sormillasi aloittaen, voi auttaa löytämään sen, mikä tuntuu mukavalta.\n\nHalusi voi myös muuttua. Väsymys, muuttunut keho, huoli uudesta raskaudesta tai pelko satuttamisesta voivat kaikki vaikuttaa. Avoin keskustelu kumppanin kanssa siitä, miltä kummastakin tuntuu, auttaa usein enemmän kuin vaikeneminen.",
+      "deep": "**Kipu.** Jonkin verran arkuutta on tavallista, etenkin jos sinulla oli repeämä, ompeleita tai keisarileikkauksen arpi. Kipu, joka ei helpotu, tai kipu emättimen ja peräaukon välissä kannattaa mainita hoitajalle tai lääkärille. Lantionpohjalihasten harjoitukset ja tarvittaessa lantionpohjaan erikoistunut fysioterapeutti voivat auttaa.\n\n**Ehkäisy.** Voit tulla uudelleen raskaaksi jo noin kolmen viikon kuluttua synnytyksestä, vaikka imettäisit ja kuukautisesi eivät olisi palanneet. Jos et vielä halua uutta raskautta, tarvitset ehkäisyä joka kerta, kun harrastat seksiä. Hoitaja tai lääkäri voi käydä vaihtoehdot läpi kanssasi.\n\n**Suostumus.** Se, milloin olet valmis, on sinun päätöksesi, ja rakastava kumppani kunnioittaa vastausta ”ei vielä”.",
+      "when_to_see_doctor": "- Kerro lääkärille, kätilölle tai neuvolan terveydenhoitajalle, jos seksi on edelleen kivuliasta, jos kipu ei ajan myötä helpotu tai jos sinulla on kipua emättimen ja peräaukon välissä.\n- Ota puheeksi kuivuus, verenvuoto yhdynnän jälkeen, vuotaminen tai huoli siitä, miltä kehosi tuntuu. Nämä ovat tavallisia, ja ammattilaiset ovat kuulleet niistä monta kertaa.\n- Synnytyksen jälkeinen tarkastus noin kuudesta kahdeksaan viikon kohdalla on hyvä hetki ottaa mikä tahansa näistä puheeksi.\n- Jos alakulo tai ahdistus vaikuttaa parisuhteeseesi tai elämääsi, kerro siitä. Tukea on saatavilla.",
+      "red_flags": null
     },
     "sex-during-your-period": {
       "title": "Seksi kuukautisten aikana",
@@ -1163,6 +1527,22 @@
       "when_to_see_doctor": "- Keskustele **kätilön tai lääkärin** kanssa, jos et ole varma, onko seksi sinulle turvallista, tai jos seksiin tai parisuhteeseesi liittyvät huolet painavat mieltäsi.\n- Jos sinulla on raskauden aikana **mitä tahansa verenvuotoa**, tarkistuta se ennen kuin olet taas yhdynnässä – ota yhteyttä kätilöön, lääkäriin tai synnytysosastolle.\n- Hakeudu **seksuaaliterveysklinikalle**, jos sinulla tai kumppanillasi saattaa olla sukupuolitauti.",
       "red_flags": "- Ota heti yhteyttä **synnytysosastolle**, jos epäilet, että **lapsivetesi ovat menneet**, äläkä ole yhdynnässä ennen kuin sinut on tutkittu.\n- Soita **hätänumeroon {{emergency}} tai mene päivystykseen**, jos sinulla on **runsasta verenvuotoa**, etenkin jos siihen liittyy **voimakasta vatsakipua** tai pyörtymisen tunnetta."
     },
+    "sexual-desire": {
+      "title": "Seksuaalinen halu (libido)",
+      "aliases": [
+        "libido",
+        "seksuaalinen halukkuus",
+        "vähäinen seksihalu",
+        "halun väheneminen",
+        "vähäinen halu",
+        "erilaiset halut parisuhteessa"
+      ],
+      "glance": "Seksuaalinen halu (libido) nousee ja laskee luonnostaan elämän varrella. Muutokset ovat tavallisia, ja apua on, jos ne vaivaavat sinua.",
+      "overview": "Seksuaalinen halu eli libido on kiinnostusta seksiin ja seksuaalisiin ajatuksiin. Sitä ohjaa aivot, ja se on jokaisella erilainen. ”Normaalia” määrää ei ole. Se voi myös vaihdella viikosta toiseen ja vuosien mittaan, ja hiljaisempi jakso on hyvin tavallinen.\n\nMonet asiat voivat nostaa tai laskea halua. Stressi, väsymys, alakulo, ahdistus ja parisuhteen huolet ovat yleisiä syitä. Myös hormonimuutoksilla on osansa, esimerkiksi raskauden ja vastasyntyneen hoidon aikana tai vaihdevuosien aikana, jolloin laskevat hormonitasot voivat vähentää halua ja aiheuttaa kuivuutta. Jotkin lääkkeet, kuten tietyt masennuslääkkeet ja jotkin verenpainelääkkeet, sekä jotkin hormonaaliset ehkäisyvalmisteet voivat vaikuttaa siihen. Samoin runsas alkoholinkäyttö ja pitkäaikaissairaudet. Hormonit vaihtelevat myös kuukautiskierron aikana, joten osa huomaa halunsa nousevan ja laskevan kierron mukana, kun taas toiset eivät huomaa mitään.\n\nOn myös hyvin tavallista, että kaksi kumppania haluaa seksiä eri aikoina tai eri määriä. Se ei kerro, että kummassakaan olisi jotain vialla. Avoin, syyllistämätön keskustelu siitä, mitä kumpikin haluaa ja mikä tuntuu hyvältä, auttaa yleensä enemmän kuin teeskentely tai aiheen välttely. Läheisyys ei aina tarkoita seksiä, eikä sinun tarvitse koskaan suostua seksiin, jota et halua.",
+      "deep": null,
+      "when_to_see_doctor": "- Mene lääkärille, jos halun muutos vaivaa sinua tai jos siihen liittyy kipua, kuivuutta tai alakuloa.\n- Mainitse asiasta, jos epäilet lääkkeen tai ehkäisyn vaikuttavan siihen. Älä lopeta lääkettä omin päin; lääkäri voi käydä vaihtoehdot läpi.\n- Hakeudu neuvoon, jos halu ei ole palannut tavalliselle tasolleen kohtuullisen ajan kuluttua synnytyksestä.\n- Lääkäri voi selvittää mahdollisia syitä ja ehdottaa keskusteluterapiaa seksuaalisiin vaikeuksiin koulutetun ammattilaisen kanssa (jota kutsutaan joskus seksuaaliterapiaksi). Erikoispalveluiden jonotusajat voivat olla pitkiä, joten asiasta kannattaa kysyä ajoissa.",
+      "red_flags": null
+    },
     "sexual-violence": {
       "title": "Seksuaalinen väkivalta ja suostumus",
       "aliases": [
@@ -1180,6 +1560,24 @@
       "deep": null,
       "when_to_see_doctor": "- Voit mennä **terveyspalveluun, sairaalaan tai seksuaaliväkivallan uhrien erityispalveluun**, jossa sinusta huolehditaan, mahdolliset vammat hoidetaan ja – jos haluat – sinua autetaan rikosilmoituksen tekemisessä ja todisteiden säilyttämisessä.\n- Jotkin terveyteen liittyvät toimet ovat **aikasidonnaisia** – esimerkiksi jälkiehkäisy tai infektioiden ehkäisy – joten yhteydenotto **pian** voi auttaa. Tuen hakemiselle ei kuitenkaan ole aikarajaa, ja on aina sinun valintasi, teetkö rikosilmoituksen.",
       "red_flags": "- Jos olet **välittömässä vaarassa**, ota heti yhteyttä hätäpalveluihin: **112** EU:ssa (myös Italiassa), **999** Isossa-Britanniassa, **911** Yhdysvalloissa ja Kanadassa.\n- Äskettäisen seksuaalisen väkivallan jälkeen **sairaala tai erityispalvelu voi auttaa kiireellisesti**. Italiassa **1522** (maksuton, 24/7, nimetön, monikielinen – puhelin tai chat) voi ohjata sinut oikean hoidon piiriin."
+    },
+    "sexually-transmitted-infections": {
+      "title": "Sukupuolitaudit",
+      "aliases": [
+        "sukupuolitaudit",
+        "sukupuolitautitesti",
+        "klamydia",
+        "tippuri",
+        "herpes",
+        "kuppa",
+        "trikomoniaasi",
+        "sukupuolitautien testaus"
+      ],
+      "glance": "Sukupuolitaudit ovat yleisiä seksin välityksellä tarttuvia infektioita. Monet eivät aiheuta oireita, joten testaus on ainoa tapa tietää, ja useimmat ovat hoidettavissa.",
+      "overview": "Sukupuolitaudit ovat infektioita, jotka tarttuvat ihmisestä toiseen seksuaalisessa kontaktissa, mukaan lukien emätin-, anaali- ja suuseksi sekä joskus tiivis ihokosketus. Yleisiä ovat klamydia, tippuri, trikomoniaasi, genitaaliherpes, kondyloomat (sukupuolielinten syylät), kuppa, HPV ja HIV. Sukupuolitauti ei kerro mitään arvostasi tai luonteestasi. Ne ovat hyvin yleisiä, ja kuka tahansa seksiä harrastava voi saada sellaisen.\n\nTärkein tietää on, että monet sukupuolitaudit eivät aiheuta lainkaan oireita tai vain lieviä, joita on helppo luulla joksikin muuksi, kuten hiivatulehdukseksi tai virtsatietulehdukseksi. Sinulla voi olla sukupuolitauti ja voit tartuttaa sitä eteenpäin tietämättäsi. Siksi ainoa varma tapa on testata. Oireita voivat, kun niitä ilmenee, olla epätavallinen valkovuoto, haavaumat tai patit, kutina, kipu virtsatessa tai yhdynnän aikana tai alavatsakipu.\n\nMonet sukupuolitaudit voidaan parantaa, usein antibiooteilla, ja toisia voidaan hoitaa lääkkeillä hyvin. Hoitamattomina jotkin, kuten klamydia ja tippuri, voivat johtaa pitkäaikaisiin ongelmiin, kuten vaikeuksiin tulla raskaaksi, joten mitä aiemmin, sen parempi.",
+      "deep": "Testaus on yleensä yksinkertaista: virtsanäyte, vanutikkunäyte tai verikoe, ja joskus laboratorioon lähetettävä kotitesti. Jos sinulla ei ole oireita, testi on yleensä luotettavin muutaman viikon kuluttua kyseisestä seksikerrasta, joten klinikalta saa ohjeen ajoituksesta. Seksuaaliterveysklinikka on tavallinen paikka hakeutua. Usein et tarvitse lähetettä, ja voit pyytää tietyn sukupuolen edustajaa hoitajaksi. Käynnit ovat luottamuksellisia, eikä klinikka kerro asiasta omalääkärillesi ilman lupaasi. Testaus ja hoito ovat yleensä maksuttomia siellä, missä on julkisia seksuaaliterveysklinikoita, ja kondomeja on usein saatavilla ilmaiseksi. Klinikat voivat myös auttaa ilmoittamaan aiemmille kumppaneille mainitsematta sinun nimeäsi.\n\nKondomit ja suuseksissä huulisuojukset (lateksista tehty ohut suojakalvo) pienentävät useimpien sukupuolitautien riskiä. HPV:tä ja hepatiitti B:tä vastaan on rokotteet. Ehkäisy, kuten pilleri, ei suojaa sukupuolitaudeilta.",
+      "when_to_see_doctor": "- Käy testissä uuden kumppanin jälkeen, seksin jälkeen ilman kondomia, jos kondomi petti tai jos kumppani kertoo, että hänellä on sukupuolitauti.\n- Mene seksuaaliterveysklinikalle tai lääkärille, jos huomaat epätavallista valkovuotoa, haavaumia, patteja, kutinaa, polttelua virtsatessa, kipua yhdynnän aikana tai verenvuotoa yhdynnän jälkeen.\n- Älä odota oireita. Säännölliset tarkastukset ovat normaali ja järkevä osa itsestä huolehtimista.",
+      "red_flags": "- Voimakas lantion tai alavatsan kipu, etenkin kuumeen kanssa tai jos tunnet olosi hyvin sairaaksi, vaatii kiireellistä lääkärinhoitoa.\n- Jos voit olla raskaana ja sinulla on toispuolista kipua tai verenvuotoa, hakeudu kiireellisesti hoitoon.\n- Hätätilanteessa ota yhteyttä numeroon {{emergency}}."
     },
     "signs-of-labour": {
       "title": "Synnytyksen merkit",
@@ -1214,6 +1612,22 @@
       "deep": null,
       "when_to_see_doctor": "- Jos testi on positiivinen, ota yhteyttä **kätilöön tai omalääkäriin**, jotta raskauden seuranta (neuvola) voi alkaa ajoissa.\n- Jos kuukautisesi ovat myöhässä ja testit ovat negatiivisia, mutta oireet jatkuvat, kannattaa käydä omalääkärillä selvittämässä, mistä muusta voisi olla kyse.",
       "red_flags": null
+    },
+    "sleep-with-a-newborn": {
+      "title": "Uni vastasyntyneen kanssa",
+      "aliases": [
+        "vastasyntyneen uni",
+        "väsymys synnytyksen jälkeen",
+        "katkonainen uni",
+        "yöimetykset",
+        "turvallinen uni vauvalle",
+        "äkillinen vauvakuolema"
+      ],
+      "glance": "Katkonaiset yöt ovat normaali osa elämää vastasyntyneen kanssa, ja ne helpottavat. Lepää, kun voit, jaa kuormaa ja pyydä apua, jos kamppailet.",
+      "overview": "Vastasyntyneet nukkuvat ympäri vuorokauden lyhyissä pätkissä, joten myös sinun unesi katkeilee. Uupumus on hyvin yleistä, eikä se ole merkki siitä, että tekisit jotain väärin. Se on myös väliaikaista: vauvat nukkuvat pidempiä pätkiä kasvaessaan.\n\nMuutama asia voi tehdä viikoista helpompia. Lepää, kun vauvasi lepää, ja harkitse herätyskellon asettamista, jos pelkäät nukkuvasi liian pitkään. Jos sinulla on kumppani tai muu auttaja, jakakaa yövuorot: hän voi hoitaa vaipat, rauhoittaa vauvan tai antaa pullollisen pumpattua maitoa, kun imetys sujuu hyvin, jotta saat pidemmän unijakson. Ystävät ja sukulaiset voivat pitää vauvaa, kun nukahdat päiväunille. Lyhyt ulkoilu, vaikka kauppaan, voi piristää väsymystä enemmän kuin luulisi.\n\nUnihäiriöt voivat olla myös merkki. Jos et saa unta, vaikka vauva nukkuu, tai tunnet olosi alavireiseksi, toivottomaksi tai olet menettänyt kiinnostuksesi asioihin, joista yleensä pidät, se voi olla synnytyksen jälkeisen masennuksen merkki. Se on yleistä ja hoidettavissa.",
+      "deep": "**Lyhyt muistutus vauvasi turvallisesta unesta.** Väsymys tekee turvallisen nukkumisen tavoista entistä tärkeämpiä. Terveyspalvelut neuvovat:\n\n- Laita vauvasi nukkumaan selälleen, jalat kohti sängyn tai koriin päätyä.\n- Käytä tukevaa, tasaista patjaa ilman tyynyjä, peittoja, pehmusteita, löysiä peittoja, pehmoleluja tai pesiä.\n- Pidä vauvan sänky tai kori huoneessasi jokaisella unijaksolla vähintään ensimmäisten kuuden kuukauden ajan.\n- Älä koskaan nuku vauvan kanssa sohvalla tai nojatuolissa.\n- Pidä huone mukavan viileänä ja käytä kevyitä vuodevaatteita tai vauvan makuupussia.\n- Pidä savu poissa vauvasta.\n- Yhteinen nukkuminen on riskialttiimpaa, jos vauvasi syntyi ennenaikaisesti tai pienenä, tai jos sinä tai kumppanisi tupakoitte, olette nauttineet alkoholia tai olette ottaneet huumeita tai lääkkeitä, jotka saavat nukahtamaan.\n\nJos luulet nukahtavasi yöllä syöttäessäsi, suunnittele etukäteen turvallinen paikka vauvalle ja kysy asiasta kätilöltä tai neuvolan terveydenhoitajalta.",
+      "when_to_see_doctor": "- Puhu yleislääkärille tai neuvolan terveydenhoitajalle, jos olet koko ajan väsynyt, kamppailet selviytymisen kanssa tai et pysty nukkumaan, vaikka saisit mahdollisuuden.\n- Kerro heille, jos tunnet olosi alavireiseksi, toivottomaksi tai olet menettänyt kiinnostuksesi asioihin.\n- Itkuisille tai levottomille vauvoille on olemassa vanhempien ja perheiden tukilinjoja. Neuvolan terveydenhoitaja voi kertoa, mitä niitä on alueellasi.",
+      "red_flags": "- Jos sinulla on ajatuksia itsesi tai vauvasi vahingoittamisesta, hae apua heti: soita {{emergency}} tai mene päivystykseen.\n- Jos vauvasi lakkaa hengittämästä, ei herää tai kamppailee hengittämisen kanssa, soita {{emergency}} välittömästi."
     },
     "smoking-in-pregnancy": {
       "title": "Tupakointi raskauden aikana",
@@ -1333,6 +1747,22 @@
       "when_to_see_doctor": "- Kannusta häntä (painostamatta) ottamaan yhteyttä auttavaan puhelimeen tai väkivaltaa kokeneiden tukikeskukseen, josta voidaan neuvoa teitä molempia siinä, mitä tehdä seuraavaksi. Voit tarjoutua auttamaan häntä soittamaan tai etsimään numeron.\n- Jos hän on loukkaantunut, omalääkäri tai sairaala voi auttaa – ja ohjata hänet tukipalveluihin.",
       "red_flags": "- Jos hän on **välittömässä vaarassa**, soita hätäpalveluihin: **112** EU:ssa (myös Italiassa), **999** Isossa-Britanniassa, **911** Yhdysvalloissa ja Kanadassa.\n- Italiassa **1522** (maksuton, 24/7, nimetön, monikielinen – puhelin tai chat) voi neuvoa myös sinua siinä, miten voit auttaa toista."
     },
+    "talking-about-sex-and-needs": {
+      "title": "Seksistä, tarpeista ja rajoista puhuminen",
+      "aliases": [
+        "kommunikointi",
+        "rajat",
+        "ei:n sanominen",
+        "suostumus",
+        "pyydä mitä haluat",
+        "seksuaalinen kommunikointi"
+      ],
+      "glance": "Voit sanoa, mitä haluat ja mitä et. Suostumus on vapaasti annettu kyllä, joka voi muuttua milloin tahansa, etkä koskaan ole kenellekään seksiä velkaa.",
+      "overview": "Hyvä läheisyys perustuu rehelliseen keskusteluun. Siihen kuuluu sanoa, mistä pidät, mitä haluaisit kokeilla, mistä et ole varma ja mikä on varma ei. Kommunikointi auttaa molempia tuntemaan olonsa mukavaksi, ja se on yksi luotettavimmista tavoista tehdä seksistä nautinnollisempaa ja turvallisempaa. Kiusallinen olo on normaali; se helpottuu harjoituksella.\n\nSuostumus tarkoittaa vapaata myöntymistä siihen, mitä tapahtuu, ilman painostusta. Nukkuminen, humalassa tai päihtyneenä olo ei ole suostumus, eikä myöskään vaikeneminen tai aiempi kyllä. Parisuhteessa tai avioliitossa oleminen ei tarkoita, että suostumus olisi annettu. Suostumus on myös jatkuva: sen voi perua milloin tahansa, kesken kaiken, ja kyllä yhteen asiaan ei ole kyllä kaikkeen. Selkeä ”ei” tai epäröivä ”en ole varma” on täydellinen vastaus.\n\nRajasi ovat sinun omasi. Et tarvitse perustetta etkä sinun tarvitse selittää. Sinua kunnioittava kumppani kuuntelee ja lopettaa. Jos joku mutristaa, yrittää herättää syyllisyyttä, uhkailee tai jatkaa painostamista ei:n jälkeen, se on painostusta eikä suostumusta.",
+      "deep": "Tapoja aloittaa keskustelu:\n\n- **Valitse rauhallinen hetki** makuuhuoneen ulkopuolella, kun kenelläkään ei ole kiire tai paha mieli.\n- **Käytä minä-lauseita:** ”Pidän siitä, kun...”, ”En ole valmis...”, ”Tuntisin oloni turvallisemmaksi, jos käyttäisimme kondomia.”\n- **Tarkista tilanne seksin aikana** yksinkertaisilla kysymyksillä kuten ”Onko tämä okei?” ja huomioi myös kehonkieli.\n- **Sano lopeta milloin tahansa.** Sanat riittävät; sinun ei tarvitse koskaan perustella niitä.\n- **Kuuntele kumppanisi vastauksia** puolustautumatta. Hänen rajansa ansaitsevat saman kunnioituksen kuin omasi.\n\nSinun ja kumppanisi tarpeet voivat poiketa toisistaan, ja se on okei. Tavoite ei ole olla samaa mieltä kaikesta vaan löytää asioita, joista kumpikin tuntee hyvää oloa.",
+      "when_to_see_doctor": "- Jos seksi on kivuliasta tai sinulla on huolia haluun, kiihottumiseen tai orgasmiin liittyen, lääkäri tai seksuaaliterveysklinikka voi auttaa tuomitsematta.\n- Jos jotain tapahtui ilman suostumustasi, vika ei ole sinun. Voit puhua lääkärille, seksuaaliterveyspalvelulle tai paikalliselle tukipalvelulle, kun tunnet olevasi valmis, eikä siihen ole aikarajaa.\n- Jos tunnet olosi nyt turvattomaksi, ota yhteyttä numeroon {{emergency}}.",
+      "red_flags": null
+    },
     "the-coil": {
       "title": "Kierukka (kuparikierukka ja hormonikierukka)",
       "aliases": [
@@ -1366,6 +1796,38 @@
       "deep": "Mikä näinä päivinä oikeasti auttaa:\n\n- **Kevennä hänen kuormaansa.** Ota hoitaaksesi kotityöt, ruoanlaitto tai arjen muistilista pyytämättä.\n- **Lohduta, älä korjaa.** Tarjoa lämpöä, lepoa, lämpöpulloa ja hänen lempiruokaansa – ja anna hänen tuntea, mitä hän tuntee.\n- **Kuuntele ensin.** Jos hän on pahalla mielellä, ”tuo kuulostaa tosi raskaalta” toimii aina paremmin kuin ”rauhoitu”.\n- **Älä pidä kirjaa.** Vaikeampi päivä ei ole velka, jonka hän on sinulle myöhemmin velkaa.\n- **Kysy, mitä hän tarvitsee** – jotkut haluavat läheisyyttä, jotkut tilaa. Kumpikin on ok; kunnioita hänen vastaustaan.",
       "when_to_see_doctor": null,
       "red_flags": null
+    },
+    "thrush": {
+      "title": "Emättimen hiivatulehdus",
+      "aliases": [
+        "hiivatulehdus",
+        "emättimen hiivatulehdus",
+        "sieni-infektio",
+        "kandidiaasi",
+        "Candida",
+        "kutiava valkovuoto"
+      ],
+      "glance": "Hiivatulehdus on yleinen hiivasienen aiheuttama infektio, joka aiheuttaa kutinaa ja paksua valkoista valkovuotoa. Se ei ole sukupuolitauti, ja sitä on yleensä helppo hoitaa.",
+      "overview": "Hiivatulehduksen aiheuttaa Candida-niminen hiivasieni, joka elää normaalisti elimistössä ilman ongelmia. Joskus se lisääntyy tavallista enemmän, erityisesti lämpimissä ja kosteissa paikoissa, ja silloin oireet alkavat. Se on hyvin yleinen, eikä siitä tarvitse hävetä.\n\nEmättimessä ja häpyhuulissa hiivatulehdus tuo tyypillisesti kutinaa ja ärsytystä sekä paksua, valkoista valkovuotoa, jota kuvataan usein rahkamaiseksi ja joka ei yleensä haise. Seksi tai virtsaaminen voivat tuntua pistelevältä tai arkana. Joillakin ei ole lainkaan oireita.\n\nHiivatulehduksen riskiä lisäävät esimerkiksi antibiootit, raskaus, huonosti hoidettu diabetes, heikentynyt immuunijärjestelmä ja ärtynyt iho. Hiivatulehdusta ei luokitella sukupuolitautina, vaikka seksi voi joskus laukaista sen tai siirtää sen.",
+      "deep": "Hiivatulehdus voi muistuttaa muita sairauksia, joten arvaaminen on helppoa väärin. Bakteerivaginoosi (BV) aiheuttaa yleensä ohuen, harmaan valkovuodon, jossa on kalanhajua, ja usein vain vähän kutinaa, kun taas hiivatulehdus on yleensä kutiava ja siinä on paksu, hajuton valkovuoto. Jotkin sukupuolitaudit voivat myös aiheuttaa valkovuotoa ja epämukavuutta. Koska oireet menevät päällekkäin, lääkäri voi ottaa näytteen, jotta selviää, mistä on kyse.\n\nHiivatulehdus katsotaan toistuvaksi, jos se palaa yli neljä kertaa vuodessa. Silloin kannattaa hakeutua lääkärin puheille, joka voi etsiä laukaisevia tekijöitä, kuten kuukautisia tai seksiä, ja keskustella pidemmästä hoitokuurista.",
+      "when_to_see_doctor": "Hakeudu omalääkärin puheille, jos:\n\n- oireet ovat ensimmäistä kertaa\n- olet alle 16-vuotias tai yli 60-vuotias\n- olet raskaana tai imetät\n- sinulla on diabetes tai heikentynyt immuunijärjestelmä\n- hoito ei ole auttanut tai hiivatulehdus palaa jatkuvasti\n- et ole varma, onko kyse hiivatulehduksesta, esimerkiksi jos valkovuodossa on voimakas haju\n\nJos sinulle on aiemmin todettu hiivatulehdus ja tunnistat oireet, apteekkari voi kertoa vaihtoehdoista. Jos tarvitset hoitoa usein, tarkista asia apteekkarilta tai lääkäriltä sen sijaan, että toistat hoidon itse. Seksuaaliterveysklinikka on myös hyvä paikka mennä.",
+      "red_flags": null
+    },
+    "thyroid-and-periods": {
+      "title": "Kilpirauhanen ja kuukautiset",
+      "aliases": [
+        "kilpirauhanen",
+        "kilpirauhasen vajaatoiminta",
+        "kilpirauhasen liikatoiminta",
+        "kilpirauhasongelma",
+        "kilpirauhanen ja hedelmällisyys",
+        "kilpirauhanen ja kuukautiset"
+      ],
+      "glance": "Kilpirauhanen on pieni rauhanen kaulassasi, ja se auttaa ohjaamaan kiertoasi. Liian vähän tai liikaa kilpirauhashormonia voi muuttaa kuukautisia ja hedelmällisyyttä.",
+      "overview": "Kilpirauhanen on pieni, perhosen muotoinen rauhanen kaulasi etuosassa. Se tuottaa hormoneja, jotka säätelevät elimistösi energiankäytön tahtia, ja ne auttavat myös säätelemään kuukautiskiertoa. Kun kilpirauhanen toimii liian hitaasti (vajaatoiminta) tai liian nopeasti (liikatoiminta), kuukautiset voivat muuttua.\n\nKilpirauhasen vajaatoiminnassa kuukautiset ovat todennäköisemmin runsaat tai epäsäännölliset. Liikatoiminnassa ne voivat muuttua niukemmiksi tai harvemmiksi. Molemmissa tapauksissa kuukautiset voivat joskus loppua hetkeksi. Kilpirauhasongelmat voivat myös häiritä ovulaatiota, mikä voi vaikeuttaa raskaaksi tulemista.\n\nNämä sairaudet ovat yleisiä, ne löydetään yksinkertaisella verikokeella, ja niitä voi hoitaa. Kierron muutokset voivat olla yksi varhaisemmista vihjeistä, joten niiden huomaaminen on hyödyllistä.",
+      "deep": "Vajaatoiminnan merkit kehittyvät yleensä hitaasti: voimakas väsymys, kylmyyden tunne, painonnousu, ummetus, alavireisyys, kuiva iho ja hiukset, hiusten ohentuminen, keskittymisvaikeudet ja käheä ääni.\n\nLiikatoiminnan merkkejä ovat hermostuneisuus, ahdistus tai ärtyneisyys, unihäiriöt, kuumotuksen tunne, hikoilu, vapiseva käsi, nopea tai epäsäännöllinen syke ja laihtuminen ilman yritystä.\n\nMonilla näistä oireista on muitakin syitä, joten ne eivät yksinään kerro, mitä on tekeillä. Lääkäri voi kysyä oireistasi ja tarkistaa kilpirauhasen verikokeella. Jos kilpirauhassairaus löytyy, lääkäri voi keskustella kanssasi hoitovaihtoehdoista. Jos olet raskaana tai suunnittelet raskautta, kerro siitä erityisesti, sillä kilpirauhasarvot vaikuttavat raskauteen ja voivat vaatia tarkempaa seurantaa.\n\nOsa kilpirauhassairauksista on autoimmuunisia, mikä tarkoittaa, että elimistön puolustusjärjestelmä kohdistuu virheellisesti rauhaseen. Joillakin munasarjat voivat vaikuttua samankaltaisesti, ja tämä on yksi syy siihen, miksi lääkärit katsovat kokonaiskuvaa.",
+      "when_to_see_doctor": "Kannattaa hakeutua omalääkärin tai lääkärin puheille, jos:\n\n- kuukautisesi ovat selvästi runsaammat, niukemmat tai epäsäännölliset tai ne ovat loppuneet, eikä syy ole tiedossa\n- raskaaksi tuleminen on vaikeaa\n- sinulla on samaan aikaan useita kilpirauhasoireita, kuten epätavallinen väsymys, kylmyyden tai kuumuuden tunne, painomuutoksia, alavireisyys tai ahdistus tai nopea sydämen syke\n- huomaat turvotusta kaulasi etuosassa\n- sinulla on tunnettu kilpirauhassairaus ja olet raskaana tai suunnittelet raskautta",
+      "red_flags": "- Hae **kiireellistä** lääkärin apua – soita **{{emergency}}** tai mene päivystykseen – jos sinulla on **hyvin nopea tai epäsäännöllinen syke rintakivun tai hengitysvaikeuksien kanssa**, tai tunnet **olosi erittäin huonoksi, sekavaksi tai uneliaaksi** kilpirauhassairauden kanssa."
     },
     "twin-pregnancy": {
       "title": "Kaksos- ja monisikiöraskaus",
@@ -1434,6 +1896,37 @@
       "deep": null,
       "when_to_see_doctor": "Hakeudu omalääkärille tai seksuaaliterveysklinikalle, jos huomaat:\n\n- muutoksen valkovuodossasi – sen värissä, hajussa tai koostumuksessa – tai sitä on paljon tavallista enemmän\n- kutinaa, arkuutta tai ärsytystä emättimen tai ulkosynnyttimien alueella\n- verenvuotoa kuukautisten välillä tai yhdynnän jälkeen\n- kipua virtsatessa tai kipua alhaalla vatsan ja reisien välissä (lantion alueen kipua)\n\nNämä ovat yleisiä ja usein helposti hoidettavissa – valkovuodon muutos voi tarkoittaa yksinkertaisesti lievää infektiota, kuten hiivatulehdusta. Tarkistuttaminen on tapa saada varmuus arvailun sijaan.",
       "red_flags": null
+    },
+    "vaginismus": {
+      "title": "Vaginismus",
+      "aliases": [
+        "vaginismus",
+        "emättimen krampit",
+        "kivulias tunkeutuminen",
+        "tamponin käyttö ei onnistu",
+        "lantionpohjan jännittyneisyys"
+      ],
+      "glance": "Vaginismus tarkoittaa, että emättimen ympärillä olevat lihakset kiristyvät itsestään, kun jotakin viedään sisään. Se ei ole kuvitelmaa, ja sitä voi hoitaa.",
+      "overview": "Vaginismus tarkoittaa, että emättimen ympärillä olevat lihakset kiristyvät tahattomasti, kun jotakin on viemässä sisään. Tahattomasti tarkoittaa, ettet tee sitä tarkoituksella, etkä voi vain päättää lopettaa sitä. Kyse on automaattisesta suojareflekistä.\n\nSe voi tehdä tunkeutuvasta seksistä kivuliasta tai mahdotonta. Se voi tapahtua myös tamponia käytettäessä, kohdunkaulan seulonnassa tai muissa tutkimuksissa, tai jopa silloin, kun vain odotat tunkeutumista. Kipua kuvataan usein polttavaksi tai pistelevaksi. Sitä huomataan useimmiten myöhäisteini-iästä kolmenkymmenen ikävuoden alkuun, mutta se voi koskea ketä tahansa, jolla on emätin.\n\nSyy on usein epäselvä. Se voi liittyä pelkoon tai ahdistukseen seksiä tai kipua kohtaan, kivuliaaseen tai järkyttävään aiempaan kokemukseen, vaikeaan lääketieteelliseen tutkimukseen tai synnytykseen, seksuaaliseen väkivaltaan tai hyväksikäyttöön tai kivuliaaseen sairauteen, kuten hiivatulehdukseen. Se ei ole merkki siitä, että sinussa olisi jotain vialla, eikä se tarkoita, ettet voisi tuntea halua tai nauttia muunlaisesta läheisyydestä.",
+      "deep": "Hyvä uutinen on, että vaginismusta voi hoitaa. Hoito keskittyy pelon lievittämiseen tunkeutumisen ympärillä ja mukavuuden rakentamiseen askel kerrallaan omassa tahdissasi. Lääkäri tai terapeutti voi keskustella esimerkiksi seuraavista asioista:\n\n- psykoseksuaalinen terapia, eräänlainen puhehoito seksistä ja läheisyydestä\n- rentoutumismenetelmät, kuten hidas hengitys, mindfulness ja lempeä itsensä koskettaminen\n- lantionpohjan lihasten rentouttamisen oppiminen ja harjoittelu\n- emätinharjoittimet, eli porrastettu sarja sileitä esineitä, joiden avulla tottua tunkeutumiseen omassa tahdissasi\n- harjoitukset läheisyyden ja rentoutumisen palauttamiseksi kumppanin kanssa, jos sinulla on kumppani ja haluat ottaa hänet mukaan\n\nYleislääkäri kysyy yleensä oireistasi ja voi tarkistaa muun syyn, kuten infektion. Sinä päätät: voit pyytää naislääkäriä, tuoda mukaasi jonkun, johon luotat, tai pyytää pysähtymistä milloin tahansa. Moni ohjataan erikoislääkärille, kuten seksuaaliterapeutille.\n\nJos vaginismus liittyy johonkin traumaattiseen, voit kertoa siitä niin paljon tai vähän kuin haluat. Tuki on saatavilla silloin, kun sitä haluat.",
+      "when_to_see_doctor": "Kannattaa hakeutua yleislääkärin tai seksuaaliterveysklinikan puheille, jos:\n\n- et voi käyttää tamponia, harrastaa seksiä tai tulla tutkituksi kiristymisen tai kivun vuoksi\n- tunkeutuminen on kivuliasta tai pelkäät sitä\n- se vaikuttaa parisuhteeseesi, itseluottamukseesi tai mielialaasi\n\nSinun ei tarvitse odottaa, että tilanne on ”tarpeeksi paha”. Lääkärit näkevät tätä usein, ja he ovat siellä auttamassa, eivät tuomitsemassa.",
+      "red_flags": "- Hae lääkärin apua pian, jos kipu on voimakasta tai siihen liittyy **kuumetta, epätavallista valkovuotoa tai verenvuotoa**, sillä ne voivat viitata muuhun syyhyn, joka vaatii hoitoa."
+    },
+    "vulvodynia": {
+      "title": "Vulvodynia",
+      "aliases": [
+        "vulvodynia",
+        "vulvakipu",
+        "häpyhuulten kipu",
+        "vestibulodynia",
+        "polttava vulva",
+        "krooninen vulvakipu"
+      ],
+      "glance": "Vulvodynia on jatkuvaa kipua ulkosynnyttimissä ilman selvää syytä. Se on todellinen, yleisempi kuin luullaan, ja siihen on keinoja, jotka voivat auttaa.",
+      "overview": "Vulva on naisen ulkoiset sukuelimet emättimen aukon ympärillä. Vulvodynia tarkoittaa siellä ilmenevää kipua, joka kestää vähintään 3 kuukautta, yleensä ilman mitään näkyvää, eikä siihen ole selvää syytä, kuten infektiota.\n\nKipu voi tuntua polttavalta, pistelevältä, arkana, sykkivänä tai raakana. Se voi olla jatkuvaa tai tulla ja mennä. Se voi koskea koko vulvaa tai yhtä kohtaa, ja joskus se leviää sisäreisiin tai peräaukon ympäristöön. Joillakin se ilmenee vain, kun aluetta kosketetaan, esimerkiksi tamponilla, seksin aikana, tiukkojen vaatteiden kanssa tai pitkään istuessa.\n\nLääkärit eivät vielä tiedä tarkalleen, mikä sen aiheuttaa. Mahdollisia taustatekijöitä ovat ärtyneet tai yliherkät hermot, aiemmat infektiot, hormonimuutokset sekä kireät tai heikot lantionpohjan lihakset. Se voi vaikuttaa uneen, keskittymiseen, mielialaan ja ihmissuhteisiin, ja se, että sinua uskotaan, on erittäin tärkeää.",
+      "deep": "Ei ole yhtä ainoaa korjausta, ja monet käyttävät erilaisten lähestymistapojen yhdistelmää. Lääkäri kysyy oireistasi ja voi tutkia infektiot tai ihosairaudet, jotka voisivat aiheuttaa samankaltaista kipua. Hoito sisältää usein useamman asiantuntijan.\n\nLääkäri voi keskustella esimerkiksi lääkkeistä, jotka rauhoittavat hermokipua tai puuduttavat aluetta, lantionpohjan fysioterapiasta, tamponinmuotoisista emätinharjoittimista, jotka helpottavat epämukavuutta, sekä psykologisista hoidoista, kuten KKT:stä tai psykoseksuaalisesta terapiasta, jotka auttavat kivun kanssa elämisen aiheuttamaan stressiin. Leikkausta käytetään harvoin, ja vain jos muut keinot eivät ole auttaneet.\n\nJotkin arjen tavat voivat auttaa ärsytyksen välttämisessä: pehmeiden ja hengittävien alusvaatteiden valitseminen, hajustettujen saippuoiden ja tuotteiden välttäminen, huuhtelun (emättimen sisäpuolen pesemisen) välttäminen, erittäin kuumista kylvyistä pidättäytyminen sekä tauot, jos istut pitkään. Pidä kirjaa siitä, mikä helpottaa tai pahentaa kipua, sillä se auttaa lääkäriäsi.",
+      "when_to_see_doctor": "Kannattaa hakeutua yleislääkärin tai lääkärin puheille, jos:\n\n- sinulla on vulvakipua, polttelua tai arkuutta, joka ei katoa tai palaa jatkuvasti\n- se tekee tamponin käytöstä, seksistä, pyöräilystä tai istumisesta epämukavaa\n- se vaikuttaa uneesi, mielialaasi tai ihmissuhteisiisi\n\nVoit pyytää naislääkäriä tai sitä, että joku on mukanasi. Jos ensimmäisen käynnin jälkeen et tunne, että sinua on kuunneltu, on täysin oikein pyytää toista mielipidettä tai lähetettä erikoislääkärille.",
+      "red_flags": "- Hakeudu lääkärin puheille nopeasti, jos vulvakipuun liittyy **kuumetta, uusia haavaumia, rakkuloita, kyhmyä, epätavallista verenvuotoa** tai valkovuotoa, tai jos alue näyttää äkisti punaiselta ja turvonneelta, sillä ne voivat viitata johonkin, joka vaatii erilaista hoitoa."
     }
   },
   "categories": {
