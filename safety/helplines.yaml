@@ -34,9 +34,22 @@
 # 116), Nicaragua (128 vs 911), Morocco (15 vs 150), Afghanistan (102, one source),
 # Cameroon (112 vs 119), Namibia, Angola (116 vs 112), Mozambique.
 #
-# Countries with only an emergency number (no single verified national dv line):
-# RU and CA — no clear single national anti-violence line, so the app should fall
-# back to the findahelpline directory for these.
+# SECOND PASS (2026-10-28): 48 more dv_helpline lines, each read on the service's own
+# site or a government page (CY, HU, MT on the EU e-Justice portal, whose national
+# sites would not load). 116 006 entries (HR, CZ, EE, LV) are the national victim-
+# support line, which takes domestic-violence calls. Hours only where the official
+# page states them.
+# Left out on purpose:
+#   DO *212 and UY *4141 — iOS does not dial tel: links with "*" (UY's 0800 4141 is
+#     landline-only); AE 800 111 covers Dubai only; PK 1099 is a general legal-advice
+#     line; VN 111 is run first as the child-protection line.
+#   No single national line confirmed on an official page: BA (entity lines 1265 /
+#     1264), BG (Animus contract ended June 2026, 116 016 not yet live), CA, CR, CU,
+#     EC, JM, MC, RU, VE, BH, IQ, JO, KW, KG, MO, NG, OM, SN, and the candidates whose
+#     official sites would not load: TH 1300, TN 1899, EG 15115, KE 1195, UG 116,
+#     DZ 1527, IR 123, BN 141, TZ 116.
+# Every country without a dv_helpline gets a "Find help near you" link to
+# findahelpline.com in the app instead (iOS EmergencyNumbers.helplineDirectory).
 
 helplines:
   - code: EU
@@ -379,6 +392,11 @@ helplines:
     medical: "116"
     medical_source: https://www.gov.uk/foreign-travel-advice/andorra/getting-help
     medical_notes: "112 is mountain rescue."
+    dv_helpline:
+      name: "Servei d'Atenció a les Víctimes de Violència de Gènere i Violència Domèstica, telèfon 181 (Gender and Domestic Violence Victim Support Service)"
+      number: "181"
+      hours: "24/7"
+      url: https://www.govern.ad/ca/w/el-servei-d-atencio-a-les-victimes-de-violencia-de-genere-i-violencia-domestica-respondra-al-telefon-181-les-24-hores-1
 
   - code: AR
     country: Argentina
@@ -386,6 +404,12 @@ helplines:
     medical: "911"
     medical_source: https://www.argentina.gob.ar/tema/emergencias
     medical_notes: "107 (SAME) only in Buenos Aires city and province."
+    dv_helpline:
+      name: "Línea 144 (national line for people in gender-based violence situations)"
+      number: "144"
+      hours: "24/7"
+      url: https://www.argentina.gob.ar/generos/linea-144
+      chat: true
 
   - code: BH
     country: Bahrain
@@ -398,6 +422,10 @@ helplines:
     emergency: "999"
     medical: "999"
     medical_source: https://www.gov.uk/foreign-travel-advice/bangladesh/getting-help
+    dv_helpline:
+      name: "National Helpline Centre 109 (Jatiyo Helpline Kendro, Ministry of Women and Children Affairs)"
+      number: "109"
+      url: https://bangladesh.gov.bd/pages/static-pages/69a55ba386514399668e4e89
 
   - code: BY
     country: Belarus
@@ -405,6 +433,10 @@ helplines:
     emergency_notes: "Police."
     medical: "103"
     medical_source: https://www.gov.uk/foreign-travel-advice/belarus/getting-help
+    dv_helpline:
+      name: "Республиканская горячая линия для пострадавших от насилия в семье (national hotline for victims of domestic violence)"
+      number: "8 801 100 8 801"
+      url: https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2019/april/33854/
 
   - code: BA
     country: Bosnia and Herzegovina
@@ -420,6 +452,12 @@ helplines:
     medical: "192"
     medical_source: https://www.gov.br/saude/pt-br/composicao/saes/samu-192
     medical_notes: "190 is the police."
+    dv_helpline:
+      name: "Ligue 180 - Central de Atendimento à Mulher (Women's Assistance Hotline)"
+      number: "180"
+      hours: "24/7"
+      url: https://www.gov.br/pt-br/servicos/denunciar-e-buscar-ajuda-a-vitimas-de-violencia-contra-mulheres
+      chat: true
 
   - code: BN
     country: Brunei
@@ -440,12 +478,22 @@ helplines:
     emergency_notes: "Police."
     medical: "131"
     medical_source: https://www.gov.uk/foreign-travel-advice/chile/getting-help
+    dv_helpline:
+      name: "Fono de orientación en violencias de género 1455 (SernamEG gender-violence guidance line)"
+      number: "1455"
+      hours: "08:00-24:00, every day including holidays"
+      url: https://www.chileatiende.gob.cl/fichas/11937-fono-de-orientacion-en-violencia-contra-las-mujeres-1455
+      chat: true
 
   - code: CO
     country: Colombia
     emergency: "123"
     medical: "123"
     medical_source: https://www.gov.uk/foreign-travel-advice/colombia/getting-help
+    dv_helpline:
+      name: "Línea 155 (Sistema SALVIA, Ministerio de Igualdad y Equidad)"
+      number: "155"
+      url: https://www.minigualdadyequidad.gov.co/programa-abordaje-integral-violencias-contra-mujeres
 
   - code: CR
     country: Costa Rica
@@ -458,6 +506,11 @@ helplines:
     emergency: "112"
     medical: "112"
     medical_source: https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm
+    dv_helpline:
+      name: "Nacionalni pozivni centar za žrtve kaznenih djela i prekršaja (National Call Centre for Victims of Crimes and Misdemeanours)"
+      number: "116 006"
+      hours: "24/7"
+      url: https://mpudt.gov.hr/highlights/victim-and-witness-support/q-a/how-is-the-victim-and-witness-support-system-organised-in-croatia/what-kind-of-information-can-be-obtained-via-helpline-116-006/25878
 
   - code: CU
     country: Cuba
@@ -471,12 +524,21 @@ helplines:
     emergency: "112"
     medical: "112"
     medical_source: https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm
+    dv_helpline:
+      name: "Γραμμή 1440 - Domestic Violence hotline (SPAVO, Association for the Prevention and Handling of Violence in the Family)"
+      number: "1440"
+      url: https://e-justice.europa.eu/topics/your-rights/victims-crime/victims-rights-country/5-my-rights-support-and-assistance/cy_en
 
   - code: CZ
     country: Czechia
     emergency: "112"
     medical: "112"
     medical_source: https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm
+    dv_helpline:
+      name: "Linka pomoci obětem (Bílý kruh bezpečí, victim help line)"
+      number: "116 006"
+      hours: "24/7"
+      url: https://www.bkb.cz/
 
   - code: CI
     country: "Côte d'Ivoire"
@@ -484,6 +546,11 @@ helplines:
     emergency_notes: "Ambulance (SAMU); sources disagree on the police number."
     medical: "185"
     medical_source: https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/getting-help
+    dv_helpline:
+      name: "Ligne verte 1308 (Programme National de Lutte contre les VBG, Ministere de la Femme, de la Famille et de l'Enfant)"
+      number: "1308"
+      hours: "24/7"
+      url: https://famille.gouv.ci/engagement-vbg
 
   - code: DO
     country: Dominican Republic
@@ -511,24 +578,42 @@ helplines:
     medical: "132"
     medical_source: https://www.presidencia.gob.sv/el-sistema-de-emergencias-medicas-del-gobierno-responde-las-24-horas-con-protocolos-de-accion-rapida/
     medical_notes: "911 also reaches SEM 132."
+    dv_helpline:
+      name: "Línea 126 (ISDEMU, Instituto Salvadoreño para el Desarrollo de la Mujer)"
+      number: "126"
+      url: https://isdemu.gob.sv/2022/02/14/las-mujeres-podemos-enfrentarnos-a-situaciones-de-violencia-en-cualquier-momento-y-lugar-por-ello-nosotras-estamos-cerca-de-ti-todos-los-dias-y-a-cualquier-hora/
+      chat: true
 
   - code: EE
     country: Estonia
     emergency: "112"
     medical: "112"
     medical_source: https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm
+    dv_helpline:
+      name: "Ohvriabi kriisitelefon (Victim support crisis line, Sotsiaalkindlustusamet)"
+      number: "116 006"
+      url: https://sotsiaalkindlustusamet.ee/en/child-and-adult-need-help/support-victims/womens-support-centers
 
   - code: GH
     country: Ghana
     emergency: "112"
     medical: "112"
     medical_source: https://nas.gov.gh/
+    dv_helpline:
+      name: "DOVVSU Helpline (Domestic Violence and Victim Support Unit, Ghana Police Service)"
+      number: "055 100 0900"
+      url: https://police.gov.gh/en/index.php/domestic-violence-victims-support-unit-dovvsu/
 
   - code: GR
     country: Greece
     emergency: "112"
     medical: "112"
     medical_source: https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm
+    dv_helpline:
+      name: "Εθνική Γραμμή SOS 15900 (National SOS Helpline 15900 for women victims of violence)"
+      number: "15900"
+      hours: "24/7"
+      url: https://www.womensos.gr/
 
   - code: GT
     country: Guatemala
@@ -537,24 +622,42 @@ helplines:
     medical: "122"
     medical_source: https://www.gov.uk/foreign-travel-advice/guatemala/getting-help
     medical_notes: "122 and 123 are the two fire brigades, both run ambulances."
+    dv_helpline:
+      name: "Línea Exclusiva para atención de mujeres víctimas de violencia 1572 (Ministerio Público)"
+      number: "1572"
+      url: https://www.mp.gob.gt/contactanos/
 
   - code: HN
     country: Honduras
     emergency: "911"
     medical: "911"
     medical_source: https://www.gov.uk/foreign-travel-advice/honduras/getting-help
+    dv_helpline:
+      name: "Línea 114 - Mujer Vivir Sin Miedo (Policía Nacional de Honduras)"
+      number: "114"
+      hours: "24/7"
+      url: https://policianacional.gob.hn/linea-114/
 
   - code: HU
     country: Hungary
     emergency: "112"
     medical: "112"
     medical_source: https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm
+    dv_helpline:
+      name: "Országos Kríziskezelő és Információs Telefonszolgálat, OKIT (National Crisis Management and Information Telephone Service)"
+      number: "06 80 205 520"
+      url: https://e-justice.europa.eu/topics/your-rights/victims-crime/victims-rights-country/5-my-rights-support-and-assistance/hu_en
 
   - code: IS
     country: Iceland
     emergency: "112"
     medical: "112"
     medical_source: https://www.gov.uk/foreign-travel-advice/iceland/getting-help
+    dv_helpline:
+      name: "Kvennaathvarfið vaktsími (Women's Shelter crisis line)"
+      number: "561 1205"
+      hours: "24/7"
+      url: https://kvennaathvarf.is/
 
   - code: IN
     country: India
@@ -562,6 +665,11 @@ helplines:
     medical: "112"
     medical_source: https://www.gov.uk/foreign-travel-advice/india/getting-help
     medical_notes: "ERSS 112 is pan-India; 108 is state-run."
+    dv_helpline:
+      name: "NCW 24x7 Women Helpline (National Commission for Women)"
+      number: "14490"
+      hours: "24/7"
+      url: https://www.ncw.gov.in/contact-us/
 
   - code: IR
     country: Iran
@@ -584,6 +692,10 @@ helplines:
     emergency_notes: "Police."
     medical: "101"
     medical_source: https://www.gov.uk/foreign-travel-advice/israel/getting-help
+    dv_helpline:
+      name: "Ministry of Welfare and Social Affairs Information and Assistance Hotline (118)"
+      number: "118"
+      url: https://me.health.gov.il/en/parenting/know-more/family-parental-welfare/warning-signs-of-domestic-violence/
 
   - code: JM
     country: Jamaica
@@ -604,6 +716,11 @@ helplines:
     medical: "103"
     medical_source: https://www.gov.uk/foreign-travel-advice/kazakhstan/getting-help
     medical_notes: "Some phones forward 103 to 112."
+    dv_helpline:
+      name: "Единый контакт-центр 111 (unified contact centre for family, women and children's rights)"
+      number: "111"
+      hours: "24/7"
+      url: https://www.gov.kz/situations/677/1457
 
   - code: KE
     country: Kenya
@@ -630,6 +747,11 @@ helplines:
     emergency: "112"
     medical: "112"
     medical_source: https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm
+    dv_helpline:
+      name: "Atbalsta tālrunis cietušajiem 116006 (Support line for victims, Tiesu administrācija / Skalbes)"
+      number: "116 006"
+      hours: "12:00-22:00 daily"
+      url: https://www.ta.gov.lv/lv/atbalsta-talrunis-cietusajiem-116006
 
   - code: LB
     country: Lebanon
@@ -637,6 +759,10 @@ helplines:
     emergency_notes: "Police."
     medical: "140"
     medical_source: https://www.redcross.org.lb/ems-article/
+    dv_helpline:
+      name: "Internal Security Forces domestic violence hotline 1745"
+      number: "1745"
+      url: https://kafa.org.lb/en/node/86
 
   - code: LI
     country: Liechtenstein
@@ -644,18 +770,34 @@ helplines:
     medical: "144"
     medical_source: https://www.gov.uk/foreign-travel-advice/liechtenstein/getting-help
     medical_notes: "112 also works."
+    dv_helpline:
+      name: "Frauenhaus Liechtenstein, Notruf Tag und Nacht (women's shelter emergency line)"
+      number: "+423 380 02 03"
+      hours: "24/7"
+      url: https://www.frauenhaus.li
 
   - code: LT
     country: Lithuania
     emergency: "112"
     medical: "112"
     medical_source: https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm
+    dv_helpline:
+      name: "Pagalbos moterims linija (Helpline for women)"
+      number: "8 800 66366"
+      hours: "24/7"
+      url: https://pagalbosmoterimslinija.lt/
+      chat: true
 
   - code: LU
     country: Luxembourg
     emergency: "112"
     medical: "112"
     medical_source: https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm
+    dv_helpline:
+      name: "Helpline violence (violence.lu)"
+      number: "2060 1060"
+      hours: "24/7"
+      url: https://violence.lu/en
 
   - code: MO
     country: Macao
@@ -668,24 +810,42 @@ helplines:
     emergency: "999"
     medical: "999"
     medical_source: https://www.gov.uk/foreign-travel-advice/malaysia/getting-help
+    dv_helpline:
+      name: "Talian Kasih 15999 (Kementerian Pembangunan Wanita, Keluarga dan Masyarakat)"
+      number: "15999"
+      hours: "24/7"
+      url: https://www.kpwkm.gov.my/portal-main/article?id=talian-kasih
 
   - code: MT
     country: Malta
     emergency: "112"
     medical: "112"
     medical_source: https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm
+    dv_helpline:
+      name: "Supportline 179 (Appoġġ, Foundation for Social Welfare Services)"
+      number: "179"
+      url: https://e-justice.europa.eu/topics/your-rights/victims-crime/victims-rights-country/5-my-rights-support-and-assistance/mt_en
 
   - code: MX
     country: Mexico
     emergency: "911"
     medical: "911"
     medical_source: https://www.gov.uk/foreign-travel-advice/mexico/getting-help
+    dv_helpline:
+      name: "Línea de las Mujeres (Secretaría de las Mujeres) - dial 079, option 1"
+      number: "079"
+      hours: "24/7"
+      url: https://www.gob.mx/mujeres/prensa/secretaria-de-las-mujeres-y-tiktok-incorporaron-la-linea-079-opcion-1-a-la-plataforma-viral
 
   - code: MD
     country: Moldova
     emergency: "112"
     medical: "112"
     medical_source: https://www.gov.uk/foreign-travel-advice/moldova/getting-help
+    dv_helpline:
+      name: "Telefonul de Încredere pentru Femei și Fete (Trust Line for Women and Girls), La Strada"
+      number: "0 8008 8008"
+      url: https://lastrada.md
 
   - code: MC
     country: Monaco
@@ -699,6 +859,10 @@ helplines:
     medical: "124"
     medical_source: https://www.hitna.me/
     medical_notes: "National ambulance service, all municipalities; 112 also reaches it."
+    dv_helpline:
+      name: "Nacionalna SOS linija za žrtve nasilja u porodici (National SOS Line for victims of domestic violence), coordinated by SOS telefon Nikšić"
+      number: "080 111 111"
+      url: https://sosnk.org/en/
 
   - code: NG
     country: Nigeria
@@ -726,6 +890,11 @@ helplines:
     emergency: "911"
     medical: "911"
     medical_source: https://www.gov.uk/foreign-travel-advice/panama/getting-help
+    dv_helpline:
+      name: "Línea 182 (Ministerio de la Mujer)"
+      number: "182"
+      hours: "24/7"
+      url: https://sertv.gob.pa/ministerio-de-la-mujer-lanza-campana-no-normalices-la-violencia-contra-la-mujer/
 
   - code: PY
     country: Paraguay
@@ -733,30 +902,54 @@ helplines:
     medical: "911"
     medical_source: https://travel.gc.ca/destinations/paraguay
     medical_notes: "Health calls to 911 go to SEME 141."
+    dv_helpline:
+      name: "Línea 137 SOS Mujer (Ministerio de la Mujer)"
+      number: "137"
+      hours: "24/7"
+      url: https://www.ip.gov.py/ip/2024/01/03/ministerio-de-la-mujer-ofrece-diversos-servicios-gratuitos-en-todo-el-pais-para-combatir-la-violencia-de-genero/
+      chat: true
 
   - code: PH
     country: Philippines
     emergency: "911"
     medical: "911"
     medical_source: https://www.gov.uk/foreign-travel-advice/philippines/getting-help
+    dv_helpline:
+      name: "Aleng Pulis hotline (PNP Women and Children Protection Center)"
+      number: "0919 777 7377"
+      url: https://iacvawc.gov.ph/report-abuse/
 
   - code: PR
     country: Puerto Rico
     emergency: "911"
     medical: "911"
     medical_source: https://dsp.pr.gov/lineas-de-emergencia
+    dv_helpline:
+      name: "Línea de Orientación (Oficina de la Procuradora de las Mujeres)"
+      number: "787 722 2977"
+      hours: "24/7"
+      url: https://www.mujer.pr.gov/
 
   - code: QA
     country: Qatar
     emergency: "999"
     medical: "999"
     medical_source: https://www.gov.uk/foreign-travel-advice/qatar/getting-help
+    dv_helpline:
+      name: "Aman Centre (Protection and Social Rehabilitation Center) hotline"
+      number: "919"
+      url: https://www.aman.org.qa/en/service/67
 
   - code: RO
     country: Romania
     emergency: "112"
     medical: "112"
     medical_source: https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm
+    dv_helpline:
+      name: "Linia telefonică gratuită ANES (Agentia Nationala pentru Egalitatea de Sanse intre Femei si Barbati; free helpline for victims of domestic violence)"
+      number: "0800 500 333"
+      hours: "24/7"
+      url: https://anes.gov.ro
 
   - code: SM
     country: San Marino
@@ -765,6 +958,11 @@ helplines:
     medical: "118"
     medical_source: https://www.gov.uk/foreign-travel-advice/san-marino/getting-help
     medical_notes: "112 is the police; from a mobile 118 may reach an Italian centre that passes the call on."
+    dv_helpline:
+      name: "Centro d'Ascolto antiviolenza (Listening Centre against violence), ISS San Marino"
+      number: "0549 994800"
+      hours: "24/7"
+      url: https://www.unirsm.sm/en/segreteria-studenti/studiare-unirsm/contrasto-alla-violenza/
 
   - code: SA
     country: Saudi Arabia
@@ -773,6 +971,11 @@ helplines:
     medical: "997"
     medical_source: https://travel.gc.ca/destinations/saudi-arabia
     medical_notes: "Saudi Red Crescent; the unified 911 is not live in every region."
+    dv_helpline:
+      name: "Domestic Violence Reporting Center 1919 (Ministry of Human Resources and Social Development)"
+      number: "1919"
+      hours: "24/7"
+      url: https://www.hrsd.gov.sa/en/ministry/about-ministry/about-us/ministry-sectors/767581
 
   - code: SN
     country: Senegal
@@ -788,6 +991,11 @@ helplines:
     medical: "194"
     medical_source: https://www.gov.uk/foreign-travel-advice/serbia/getting-help
     medical_notes: "112 not confirmed to dispatch ambulances."
+    dv_helpline:
+      name: "SOS telefon Autonomnog ženskog centra (Autonomous Women's Centre SOS helpline)"
+      number: "0800 100 007"
+      hours: "Mon-Fri 10:00-20:00"
+      url: https://www.womenngo.org.rs/en/support-for-women/sos-helpline
 
   - code: SG
     country: Singapore
@@ -796,18 +1004,33 @@ helplines:
     medical: "995"
     medical_source: https://www.gov.uk/foreign-travel-advice/singapore/getting-help
     medical_notes: "999 is the police."
+    dv_helpline:
+      name: "National Anti-Violence and Sexual Harassment (NAVH) Helpline"
+      number: "1800 777 0000"
+      url: https://www.msf.gov.sg/what-we-do/break-the-silence/get-help/i-am-experiencing-abuse
 
   - code: SK
     country: Slovakia
     emergency: "112"
     medical: "112"
     medical_source: https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm
+    dv_helpline:
+      name: "Národná linka pre ženy zažívajúce násilie (National Line for Women Experiencing Violence)"
+      number: "0800 212 212"
+      hours: "24/7"
+      url: https://www.employment.gov.sk/sk/ministerstvo/rovnost/rodovo-podmienene-nasilie/dolezite-kontakty.html
 
   - code: SI
     country: Slovenia
     emergency: "112"
     medical: "112"
     medical_source: https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm
+    dv_helpline:
+      name: "SOS telefon za ženske in otroke žrtve nasilja (SOS Helpline for Women and Children Victims of Violence)"
+      number: "080 11 55"
+      hours: "24/7"
+      url: https://www.drustvo-sos.si
+      chat: true
 
   - code: ZA
     country: South Africa
@@ -816,6 +1039,11 @@ helplines:
     medical: "112"
     medical_source: https://www.westerncape.gov.za/know-who-you-can-call-emergency
     medical_notes: "112 from a mobile; 10177 is the ambulance number."
+    dv_helpline:
+      name: "GBV Command Centre (Department of Social Development)"
+      number: "0800 428 428"
+      hours: "24/7"
+      url: https://www.gov.za/news/media-statements/minister-bathabile-dlamini-launch-pilot-phase-command-centre-gender-based
 
   - code: LK
     country: Sri Lanka
@@ -823,6 +1051,10 @@ helplines:
     emergency_notes: "Police."
     medical: "1990"
     medical_source: https://www.gov.uk/foreign-travel-advice/sri-lanka/getting-help
+    dv_helpline:
+      name: "Women Helpline (Ministry of Women and Child Affairs)"
+      number: "1938"
+      url: https://www.childwomenmin.gov.lk/contact
 
   - code: CH
     country: Switzerland
@@ -830,6 +1062,11 @@ helplines:
     medical: "144"
     medical_source: https://www.gov.uk/foreign-travel-advice/switzerland/getting-help
     medical_notes: "112 also works."
+    dv_helpline:
+      name: "Opferhilfe Schweiz, nationale Nummer 142 (Victim support Switzerland)"
+      number: "142"
+      hours: "24/7"
+      url: https://www.opferhilfe-schweiz.ch/en/where-can-i-find-support/
 
   - code: TZ
     country: Tanzania
@@ -851,6 +1088,10 @@ helplines:
     emergency_notes: "Police."
     medical: "811"
     medical_source: https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago/getting-help
+    dv_helpline:
+      name: "National Domestic Violence Hotline (Gender Affairs Division, Ministry of the People, Social Development and Family Services)"
+      number: "800 7283"
+      url: https://www.social.gov.tt/the-government-reaffirms-its-national-commitment-to-mitigating-gender-based-violence/
 
   - code: TN
     country: Tunisia
