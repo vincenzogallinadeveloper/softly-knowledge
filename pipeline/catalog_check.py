@@ -4,7 +4,8 @@ Run by `pipeline.build --strict` (every problem is a warning, so --strict fails 
 
 Per article, category and path, in every target language:
 - every field the English entry has (non-empty) is there and non-empty;
-- numbers of 3+ digits (helplines, "1522", "112", doses) are the same numbers as in English;
+- numbers of 3+ digits (helplines, "1522", "112", doses) are the same numbers as in English
+  (a few reviewed localisations are listed in `NUMBER_OK`);
 - the same number of bullet lines and of `**` markers (bold pairs) as English, and the `**` even;
 - aliases: a non-empty list of non-empty strings;
 - a title identical to English is flagged, unless allowlisted (`IDENTICAL_TITLE_OK`): it usually
@@ -22,8 +23,47 @@ SOURCE_LANG = "en"
 
 # Titles that are rightly the same as English in some languages (an acronym, a Latin name, a
 # brand). Per language, or "*" for all.
+#
+# Reviewed 12 Nov 2026: the rest are the real medical term in that language (Latin/Greek names such
+# as "Lichen sclerosus", "Vaginismus", "Mastitis", "Endometriosis"; "Stalking" and "Safer Sex" in
+# German/Nordic/Dutch/Italian; "Contraception" in French) or, for Filipino, the English clinical
+# term that Filipino health writing keeps as is (the body text and the other titles already do).
 IDENTICAL_TITLE_OK: dict[str, set[str]] = {
     "*": {"pcos", "lh", "fsh", "hpv", "pmdd"},
+    "af": {"lichen-sclerosus", "mastitis"},
+    "ca": {"estrogen", "hormones", "mastitis"},
+    "cs": {"estrogen", "lichen-sclerosus", "vaginismus"},
+    "da": {"lichen-sclerosus", "stalking", "vaginismus"},
+    "de": {"lichen-sclerosus", "perimenopause", "safer-sex", "stalking", "vaginismus"},
+    "es": {"endometriosis", "mastitis"},
+    "eu": {"lichen-sclerosus"},
+    "fi": {"lichen-sclerosus", "vaginismus", "vulvodynia"},
+    "fil": {"adenomyosis", "bacterial-vaginosis", "body-image", "cervical-mucus", "endometriosis", "estrogen", "female-genital-mutilation", "fibroids", "follicular-phase", "gestational-diabetes", "group-b-strep", "hormone-blood-tests", "iron-deficiency-anaemia", "lichen-sclerosus", "luteal-phase", "mammogram", "mastitis", "menopause", "pelvic-inflammatory-disease", "pelvic-organ-prolapse", "pelvic-ultrasound", "perimenopause", "pre-eclampsia", "pregnancy-test", "premature-ovarian-insufficiency", "premenstrual-syndrome", "progesterone", "sti-testing", "urinary-incontinence", "vaginismus", "vulvodynia"},
+    "fr": {"contraception", "hormones", "ovulation"},
+    "ga": {"lichen-sclerosus", "vaginismus", "vulvodynia"},
+    "hr": {"estrogen", "mastitis"},
+    "hu": {"lichen-sclerosus"},
+    "id": {"endometriosis", "estrogen", "lichen-sclerosus", "mastitis", "menopause", "perimenopause", "vaginismus"},
+    "it": {"lichen-sclerosus", "pre-eclampsia", "progesterone", "stalking"},
+    "ms": {"endometriosis", "estrogen", "lichen-sclerosus", "mastitis", "vaginismus"},
+    "nb": {"lichen-sclerosus", "perimenopause", "stalking"},
+    "nl": {"lichen-sclerosus", "stalking"},
+    "pl": {"estrogen"},
+    "sk": {"lichen-sclerosus"},
+    "sl": {"estrogen", "lichen-sclerosus", "mastitis"},
+    "sv": {"lichen-sclerosus", "stalking"},
+    "sw": {"adenomyosis", "bacterial-vaginosis", "endometriosis", "lichen-sclerosus"},
+    "vi": {"estrogen", "progesterone"},
+}
+
+# Numbers of 3+ digits that rightly differ from English in one field: (lang, entry id, field) -> numbers.
+# Both are localisations, not mistakes.
+NUMBER_OK: dict[tuple[str, str, str], set[str]] = {
+    # "24/7" written the Japanese way, 24時間365日.
+    ("ja", "respect-not-control", "deep"): {"365"},
+    ("ja", "sexual-violence", "red_flags"): {"365"},
+    # "a coin (about the size of a quarter)": a quarter means nothing in Korea, so the 500-won coin.
+    ("ko", "period-pain", "when_to_see_doctor"): {"500"},
 }
 
 _NUMBER = re.compile(r"\d{3,}")
@@ -83,7 +123,12 @@ def check_entry(lang: str, kind: str, entry_id: str, source: dict, target: dict 
             continue
         if not isinstance(value, str) or not isinstance(english, str):
             continue
-        if _numbers(value) != _numbers(english):
+        allowed = NUMBER_OK.get((lang, entry_id, field), set())
+        extra = list(_numbers(value))
+        for n in sorted(allowed):
+            if n in extra:
+                extra.remove(n)
+        if sorted(extra) != _numbers(english):
             problems.append(f"{where}: {field} numbers {_numbers(value)} differ from English {_numbers(english)}")
         if _bullets(value) != _bullets(english):
             problems.append(f"{where}: {field} has {_bullets(value)} bullet(s), English {_bullets(english)}")

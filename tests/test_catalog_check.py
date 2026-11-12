@@ -50,6 +50,15 @@ class CheckEntryTests(unittest.TestCase):
         # Native digits are the same number.
         self.assertEqual(self.problems(good(glance="اتصلي **١٥٢٢** أو **١١٢**."), lang="ar"), [])
 
+    def test_a_reviewed_number_localisation_is_allowed(self):
+        # ko period-pain: "a quarter" became the 500-won coin (listed in NUMBER_OK); only that number.
+        en = {"title": "Period pain", "when_to_see_doctor": "A clot larger than a coin."}
+        ko = {"title": "생리통", "when_to_see_doctor": "500원짜리 동전보다 큰 혈전."}
+        self.assertEqual(check_entry("ko", "atom", "period-pain", en, ko), [])
+        other = {"title": "생리통", "when_to_see_doctor": "600원짜리 동전보다 큰 혈전."}
+        self.assertTrue(any("numbers" in p for p in check_entry("ko", "atom", "period-pain", en, other)))
+        self.assertTrue(any("numbers" in p for p in check_entry("ko", "atom", "other-atom", en, ko)))
+
     def test_bullets_and_bold_markers(self):
         self.assertTrue(any("bullet" in p for p in self.problems(good(overview="Cosa fare:\n- chiama\n- scrivi"))))
         self.assertTrue(any("unpaired" in p for p in self.problems(good(glance="Chiama il **1522 o il **112** ora."))))
