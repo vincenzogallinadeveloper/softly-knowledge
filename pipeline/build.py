@@ -16,6 +16,7 @@ import sys
 from pathlib import Path
 
 from . import __version__
+from .catalog_check import check_catalogs
 from .compile_sqlite import compile_db
 from .loader import SOURCE_LANG, LoadError, load_corpus
 from .rules import check
@@ -60,7 +61,7 @@ def _parse_args(argv):
     p.add_argument("--check", action="store_true",
                    help="validate only; do not compile the database")
     p.add_argument("--strict", action="store_true",
-                   help="treat warnings as errors")
+                   help="treat warnings as errors; also check the translation catalogs")
     p.add_argument("--quiet", action="store_true",
                    help="print only errors and the final status line")
     return p.parse_args(argv)
@@ -94,8 +95,17 @@ def main(argv=None) -> int:
 
     report = check(corpus, schema, path_schema)
 
-    for w in report.warnings:
+    # --strict also holds every translation catalog to the English one (fields, numbers, bullets,
+    # bold markers, aliases, untranslated titles). Long lists are summarised.
+    catalog_problems = check_catalogs(args.i18n_dir) if args.strict else []
+    report.warnings.extend(catalog_problems)
+
+    catalog_set = set(catalog_problems)
+    shown = [w for w in report.warnings if w not in catalog_set] + catalog_problems[:60]
+    for w in shown:
         say(f"  ⚠ {w}")
+    if len(catalog_problems) > 60:
+        say(f"  ⚠ … and {len(catalog_problems) - 60} more catalog problem(s)")
     for e in report.errors:
         print(f"  ✗ {e}", file=sys.stderr)
 
