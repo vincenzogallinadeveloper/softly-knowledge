@@ -86,6 +86,8 @@ class Corpus:
     category_ids: set = field(default_factory=set)
     paths: List["LearningPath"] = field(default_factory=list)
     paths_checksum: str = ""
+    moments: List[tuple] = field(default_factory=list)  # (moment id, [atom ids])
+    moments_checksum: str = ""
     helplines: List[dict] = field(default_factory=list)
     helplines_checksum: str = ""
 
@@ -191,6 +193,23 @@ def load_categories(path: Path):
     return cats, checksum
 
 
+def load_moments(path: Path):
+    """Load categories/moments.yaml. Returns ([(id, [atom ids])], checksum).
+    A missing file is not an error — it just means no moments yet."""
+    if not path.is_file():
+        return [], ""
+    raw = path.read_bytes()
+    doc = yaml.safe_load(raw.decode("utf-8"))
+    if not isinstance(doc, dict) or not isinstance(doc.get("moments"), list):
+        raise LoadError(f"{path}: expected a top-level 'moments:' list")
+    moments = []
+    for entry in doc["moments"]:
+        if not isinstance(entry, dict):
+            raise LoadError(f"{path}: every moment must be a mapping")
+        moments.append((entry.get("id") or "", list(entry.get("atoms") or [])))
+    return moments, hashlib.sha256(raw).hexdigest()
+
+
 def load_paths(path: Path):
     """Load learning paths from paths/paths.yaml. Returns (paths, checksum).
     A missing file is not an error — it just means no paths yet."""
@@ -240,6 +259,7 @@ def load_corpus(content_dir: Path, categories_file: Path,
     paths, paths_checksum = ([], "")
     if paths_file is not None:
         paths, paths_checksum = load_paths(paths_file)
+    moments, moments_checksum = load_moments(categories_file.with_name("moments.yaml"))
     helplines, helplines_checksum = ([], "")
     if helplines_file is not None:
         helplines, helplines_checksum = load_helplines(helplines_file)
@@ -252,4 +272,6 @@ def load_corpus(content_dir: Path, categories_file: Path,
         paths_checksum=paths_checksum,
         helplines=helplines,
         helplines_checksum=helplines_checksum,
+        moments=moments,
+        moments_checksum=moments_checksum,
     )

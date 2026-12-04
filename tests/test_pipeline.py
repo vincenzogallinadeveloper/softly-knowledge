@@ -368,6 +368,39 @@ class PathTests(unittest.TestCase):
             self.assertTrue(any("duplicate path id" in e for e in fx.report().errors))
 
 
+class MomentTests(unittest.TestCase):
+    def _fixture(self, tmp, moments_yaml):
+        fx = Fixture(Path(tmp))
+        fx.write_atom("estrogen.md", atom_md())
+        (fx.tmp / "moments.yaml").write_text(moments_yaml, "utf-8")
+        return fx
+
+    def test_moments_compile_in_order(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            fx = self._fixture(tmp, "moments:\n  - id: menopause\n    atoms: [estrogen]\n")
+            self.assertEqual(fx.report().errors, [])
+            out = fx.tmp / "out.sqlite"
+            compile_db(fx.corpus(), out)
+            conn = sqlite3.connect(out)
+            rows = conn.execute("SELECT moment, ord, atom_id FROM moment_atoms").fetchall()
+            conn.close()
+            self.assertEqual(rows, [("menopause", 0, "estrogen")])
+
+    def test_unknown_or_repeated_atom_fails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            fx = self._fixture(tmp, "moments:\n  - id: menopause\n    atoms: [nope, estrogen, estrogen]\n")
+            errors = " ".join(map(str, fx.report().errors))
+            self.assertIn("not a published atom", errors)
+            self.assertIn("twice", errors)
+
+    def test_loss_article_is_never_offered(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            fx = self._fixture(tmp, "moments:\n  - id: pregnancy\n    atoms: [miscarriage]\n")
+            fx.write_atom("miscarriage.md", atom_md(id="miscarriage", type="concept", title="Miscarriage"))
+            errors = " ".join(map(str, fx.report().errors))
+            self.assertIn("never be offered", errors)
+
+
 class OverlayTests(unittest.TestCase):
     """Target-language overlays: translated strings win, English fills the gaps."""
 

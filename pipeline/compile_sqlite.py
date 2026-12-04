@@ -84,6 +84,13 @@ CREATE TABLE atom_phases (
   PRIMARY KEY (atom_id, phase)
 );
 
+CREATE TABLE moment_atoms (
+  moment  TEXT NOT NULL,
+  ord     INTEGER NOT NULL,        -- editorial priority inside the moment
+  atom_id TEXT NOT NULL REFERENCES atoms(id),
+  PRIMARY KEY (moment, atom_id)
+);
+
 CREATE TABLE relations (
   source_id TEXT NOT NULL REFERENCES atoms(id),
   type      TEXT NOT NULL,
@@ -198,7 +205,8 @@ def _overlay_value(field: str, translated: dict, english: dict):
 
 
 def _content_checksum(published: List[Atom], categories_checksum: str,
-                      paths_checksum: str = "", helplines_checksum: str = "") -> str:
+                      paths_checksum: str = "", helplines_checksum: str = "",
+                      moments_checksum: str = "") -> str:
     h = hashlib.sha256()
     for atom in sorted(published, key=lambda a: a.id):
         h.update(atom.id.encode("utf-8"))
@@ -211,6 +219,9 @@ def _content_checksum(published: List[Atom], categories_checksum: str,
     h.update(paths_checksum.encode("utf-8"))
     h.update(b"\nhelplines\0")
     h.update(helplines_checksum.encode("utf-8"))
+    if moments_checksum:
+        h.update(b"\nmoments\0")
+        h.update(moments_checksum.encode("utf-8"))
     return h.hexdigest()
 
 
@@ -310,6 +321,13 @@ def compile_db(corpus: Corpus, out_path: Path, lang: str = SOURCE_LANG,
                 "INSERT INTO relations(source_id, type, target_id) VALUES (?, ?, ?)",
                 (source_id, rtype, target_id),
             )
+
+        for moment_id, atom_ids in corpus.moments:
+            for ord_, atom_id in enumerate(a for a in atom_ids if a in published_ids):
+                conn.execute(
+                    "INSERT INTO moment_atoms(moment, ord, atom_id) VALUES (?, ?, ?)",
+                    (moment_id, ord_, atom_id),
+                )
 
         # Learning paths — only published paths, whose steps are all published
         # atoms (validated; guarded again so a stray draft step can't leak).
@@ -422,7 +440,7 @@ def compile_db(corpus: Corpus, out_path: Path, lang: str = SOURCE_LANG,
         # Build metadata + semantic content version.
         checksum = _content_checksum(
             published, corpus.categories_checksum, corpus.paths_checksum,
-            corpus.helplines_checksum,
+            corpus.helplines_checksum, corpus.moments_checksum,
         )
         meta = {
             "db_schema_version": str(DB_SCHEMA_VERSION),

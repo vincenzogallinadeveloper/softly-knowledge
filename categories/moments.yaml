@@ -1,0 +1,23 @@
+# Moments of life -> articles, in editorial priority order (first = most useful).
+# These are labels used by the apps to choose what to show; they add no medical text.
+# Rules enforced by the build: published atoms only, no duplicates inside a moment,
+# nothing from safety-and-support or for-partners, nothing about pregnancy loss.
+moments:
+  - id: trying-to-conceive
+    atoms: [planning-pregnancy, fertile-window, folic-acid, ovulation, cervical-mucus, basal-body-temperature, signs-of-pregnancy, pregnancy-test]
+  - id: late-period
+    atoms: [missed-periods, pregnancy-test, stress-and-your-periods, thyroid-and-periods]
+  - id: pregnancy
+    atoms: [antenatal-care, bleeding-in-pregnancy, common-pregnancy-symptoms, foods-to-avoid, exercise-in-pregnancy, pregnancy]
+  - id: pregnancy-first-trimester
+    atoms: [antenatal-care, folic-acid, morning-sickness, bleeding-in-pregnancy, foods-to-avoid, alcohol-in-pregnancy, smoking-in-pregnancy, common-pregnancy-symptoms]
+  - id: pregnancy-second-trimester
+    atoms: [babys-movements, antenatal-care, pre-eclampsia, gestational-diabetes, exercise-in-pregnancy, common-pregnancy-symptoms, heartburn-in-pregnancy, back-pain-in-pregnancy, sex-in-pregnancy]
+  - id: pregnancy-third-trimester
+    atoms: [babys-movements, signs-of-labour, premature-labour, pre-eclampsia, pain-relief-in-labour, group-b-strep, breastfeeding, back-pain-in-pregnancy, heartburn-in-pregnancy]
+  - id: after-birth
+    atoms: [recovery-after-birth, lochia, baby-blues, postnatal-depression, breastfeeding, breastfeeding-challenges, mastitis, sleep-with-a-newborn, contraception-after-birth, pelvic-floor, sex-after-birth]
+  - id: perimenopause
+    atoms: [perimenopause, menopause, hormone-therapy-menopause, vaginal-dryness]
+  - id: menopause
+    atoms: [menopause, hormone-therapy-menopause, vaginal-dryness, urinary-incontinence, pelvic-floor]

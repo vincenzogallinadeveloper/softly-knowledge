@@ -72,6 +72,9 @@ def check(corpus: Corpus, schema: dict, path_schema: dict | None = None,
     # --- graph reachability (orphans) --------------------------------------
     _check_orphans(atoms, report)
 
+    # --- moments -----------------------------------------------------------
+    _check_moments(corpus, status_by_id, report)
+
     # --- learning paths ----------------------------------------------------
     _check_paths(corpus, path_schema, status_by_id, report)
 
@@ -169,6 +172,33 @@ def _check_review(atom: Atom, today: date, report: Report) -> None:
                 report.warn(f"{atom.path}: review overdue (nextReviewDue {due})")
         except ValueError:
             pass  # schema validation already flags a malformed date
+
+
+# Categories and articles that must never be offered because of a moment of life.
+_NEVER_IN_MOMENTS_CATEGORIES = {"safety-and-support", "for-partners"}
+_NEVER_IN_MOMENTS_ATOMS = {"miscarriage", "stillbirth", "ectopic-pregnancy"}
+
+
+def _check_moments(corpus: Corpus, status_by_id: dict, report) -> None:
+    category_by_id = {a.id: a.frontmatter.get("category") for a in corpus.atoms}
+    seen = set()
+    for moment_id, atom_ids in corpus.moments:
+        where = f"moments.yaml::{moment_id or '<no id>'}"
+        if not moment_id:
+            report.error(f"{where}: " + "a moment has no id")
+        elif moment_id in seen:
+            report.error(f"{where}: " + f"duplicate moment id '{moment_id}'")
+        seen.add(moment_id)
+        if not atom_ids:
+            report.error(f"{where}: " + "moment lists no atoms")
+        if len(set(atom_ids)) != len(atom_ids):
+            report.error(f"{where}: " + "moment lists an atom twice")
+        for atom_id in atom_ids:
+            if status_by_id.get(atom_id) != "published":
+                report.error(f"{where}: " + f"'{atom_id}' is not a published atom")
+            elif (category_by_id.get(atom_id) in _NEVER_IN_MOMENTS_CATEGORIES
+                    or atom_id in _NEVER_IN_MOMENTS_ATOMS):
+                report.error(f"{where}: " + f"'{atom_id}' must never be offered by a moment")
 
 
 def _check_paths(corpus: Corpus, path_schema, status_by_id: dict,
