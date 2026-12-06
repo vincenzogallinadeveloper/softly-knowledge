@@ -368,6 +368,42 @@ class PathTests(unittest.TestCase):
             self.assertTrue(any("duplicate path id" in e for e in fx.report().errors))
 
 
+class ReadingOrderTests(unittest.TestCase):
+    def _fixture(self, tmp, order_yaml):
+        fx = Fixture(Path(tmp))
+        fx.write_atom("estrogen.md", atom_md())
+        (fx.tmp / "reading-order.yaml").write_text(order_yaml, "utf-8")
+        return fx
+
+    def _category(self, fx):
+        return fx.corpus().atoms[0].frontmatter["category"]
+
+    def test_order_compiles(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            fx = self._fixture(tmp, "order: []\n")
+            category = self._category(fx)
+            (fx.tmp / "reading-order.yaml").write_text(
+                f"order:\n  - category: {category}\n    atoms: [estrogen]\n", "utf-8")
+            self.assertEqual(fx.report().errors, [])
+            out = fx.tmp / "out.sqlite"
+            compile_db(fx.corpus(), out)
+            conn = sqlite3.connect(out)
+            rows = conn.execute("SELECT category, ord, atom_id FROM category_atoms").fetchall()
+            conn.close()
+            self.assertEqual(rows, [(category, 0, "estrogen")])
+
+    def test_unknown_repeated_or_missing_atom_fails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            fx = self._fixture(tmp, "order: []\n")
+            category = self._category(fx)
+            (fx.tmp / "reading-order.yaml").write_text(
+                f"order:\n  - category: {category}\n    atoms: [nope, nope]\n", "utf-8")
+            errors = " ".join(map(str, fx.report().errors))
+            self.assertIn("not a published atom", errors)
+            self.assertIn("twice", errors)
+            self.assertIn("no place in the order", errors)
+
+
 class MomentTests(unittest.TestCase):
     def _fixture(self, tmp, moments_yaml):
         fx = Fixture(Path(tmp))

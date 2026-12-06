@@ -88,6 +88,8 @@ class Corpus:
     paths_checksum: str = ""
     moments: List[tuple] = field(default_factory=list)  # (moment id, [atom ids])
     moments_checksum: str = ""
+    reading_order: List[tuple] = field(default_factory=list)  # (category id, [atom ids])
+    reading_order_checksum: str = ""
     helplines: List[dict] = field(default_factory=list)
     helplines_checksum: str = ""
 
@@ -193,6 +195,23 @@ def load_categories(path: Path):
     return cats, checksum
 
 
+def load_reading_order(path: Path):
+    """Load categories/reading-order.yaml. Returns ([(category id, [atom ids])], checksum).
+    A missing file is not an error — the apps then list a category by title."""
+    if not path.is_file():
+        return [], ""
+    raw = path.read_bytes()
+    doc = yaml.safe_load(raw.decode("utf-8"))
+    if not isinstance(doc, dict) or not isinstance(doc.get("order"), list):
+        raise LoadError(f"{path}: expected a top-level 'order:' list")
+    order = []
+    for entry in doc["order"]:
+        if not isinstance(entry, dict):
+            raise LoadError(f"{path}: every entry must be a mapping")
+        order.append((entry.get("category") or "", list(entry.get("atoms") or [])))
+    return order, hashlib.sha256(raw).hexdigest()
+
+
 def load_moments(path: Path):
     """Load categories/moments.yaml. Returns ([(id, [atom ids])], checksum).
     A missing file is not an error — it just means no moments yet."""
@@ -260,6 +279,8 @@ def load_corpus(content_dir: Path, categories_file: Path,
     if paths_file is not None:
         paths, paths_checksum = load_paths(paths_file)
     moments, moments_checksum = load_moments(categories_file.with_name("moments.yaml"))
+    reading_order, reading_order_checksum = load_reading_order(
+        categories_file.with_name("reading-order.yaml"))
     helplines, helplines_checksum = ([], "")
     if helplines_file is not None:
         helplines, helplines_checksum = load_helplines(helplines_file)
@@ -274,4 +295,6 @@ def load_corpus(content_dir: Path, categories_file: Path,
         helplines_checksum=helplines_checksum,
         moments=moments,
         moments_checksum=moments_checksum,
+        reading_order=reading_order,
+        reading_order_checksum=reading_order_checksum,
     )

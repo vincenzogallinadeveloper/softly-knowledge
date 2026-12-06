@@ -74,6 +74,7 @@ def check(corpus: Corpus, schema: dict, path_schema: dict | None = None,
 
     # --- moments -----------------------------------------------------------
     _check_moments(corpus, status_by_id, report)
+    _check_reading_order(corpus, status_by_id, report)
 
     # --- learning paths ----------------------------------------------------
     _check_paths(corpus, path_schema, status_by_id, report)
@@ -172,6 +173,32 @@ def _check_review(atom: Atom, today: date, report: Report) -> None:
                 report.warn(f"{atom.path}: review overdue (nextReviewDue {due})")
         except ValueError:
             pass  # schema validation already flags a malformed date
+
+
+def _check_reading_order(corpus: Corpus, status_by_id: dict, report) -> None:
+    """The editorial order of the articles inside each category: every listed article is published
+    and belongs to that category, none twice — and once a category is listed, all of its published
+    articles are, so a new one cannot land in a random place."""
+    category_by_id = {a.id: a.frontmatter.get("category") for a in corpus.atoms}
+    seen = set()
+    for category_id, atom_ids in corpus.reading_order:
+        where = f"reading-order.yaml::{category_id or '<no category>'}"
+        if category_id not in corpus.category_ids:
+            report.error(f"{where}: " + "unknown category")
+        elif category_id in seen:
+            report.error(f"{where}: " + "category listed twice")
+        seen.add(category_id)
+        if len(set(atom_ids)) != len(atom_ids):
+            report.error(f"{where}: " + "an atom is listed twice")
+        for atom_id in atom_ids:
+            if status_by_id.get(atom_id) != "published":
+                report.error(f"{where}: " + f"'{atom_id}' is not a published atom")
+            elif category_by_id.get(atom_id) != category_id:
+                report.error(f"{where}: " + f"'{atom_id}' belongs to another category")
+        listed = set(atom_ids)
+        for atom_id, category in sorted(category_by_id.items()):
+            if category == category_id and status_by_id.get(atom_id) == "published" and atom_id not in listed:
+                report.error(f"{where}: " + f"published atom '{atom_id}' has no place in the order")
 
 
 # Categories and articles that must never be offered because of a moment of life.

@@ -1,0 +1,51 @@
+# Reading order of the articles inside each category (first = read first).
+# Editorial labels used by the apps to list a category; they add no medical text.
+# Rule of thumb: the article that explains the whole topic first, then the natural path or the
+# most common things, the special cases last.
+# Enforced by the build: published atoms only, each in its own category, none twice, none missing.
+order:
+  - category: cycle-and-phases
+    atoms: [menstrual-cycle, menstrual-phase, follicular-phase, ovulation, luteal-phase]
+  - category: hormones
+    atoms: [estrogen, progesterone, fsh, lh]
+  - category: fertility-and-ovulation
+    atoms: [fertile-window, cervical-mucus, basal-body-temperature]
+  - category: symptoms-and-signals
+    atoms: [period-pain, premenstrual-syndrome, heavy-periods, missed-periods, spotting, brown-discharge, breast-pain]
+  - category: conditions
+    atoms: [endometriosis, pcos, fibroids, adenomyosis, pmdd, ovarian-cysts, thrush, bacterial-vaginosis, cystitis,
+            iron-deficiency-anaemia, thyroid-and-periods, high-prolactin, vulvodynia, vaginismus, urinary-incontinence,
+            pelvic-organ-prolapse, pelvic-inflammatory-disease, lichen-sclerosus, premature-ovarian-insufficiency,
+            ovarian-cancer, womb-cancer]
+  - category: tests-and-exams
+    atoms: [cervical-screening, breast-awareness, mammogram, pelvic-ultrasound, hormone-blood-tests, sti-testing]
+  - category: contraception
+    atoms: [contraception, condoms, combined-pill, progestogen-only-pill, continuous-pill, the-coil,
+            contraceptive-implant, emergency-contraception, contraception-after-birth, contraception-and-weight]
+  - category: sexual-and-intimate-health
+    atoms: [vaginal-health, safer-sex, sexually-transmitted-infections, hpv, pleasure-and-orgasm, sexual-desire,
+            talking-about-sex-and-needs, first-time-sex, sex-during-your-period, pain-during-sex, vaginal-dryness,
+            sex-after-birth]
+  - category: pregnancy
+    atoms: [planning-pregnancy, folic-acid, signs-of-pregnancy, pregnancy-test, pregnancy, antenatal-care,
+            common-pregnancy-symptoms, morning-sickness, foods-to-avoid, alcohol-in-pregnancy, smoking-in-pregnancy,
+            exercise-in-pregnancy, sex-in-pregnancy, heartburn-in-pregnancy, back-pain-in-pregnancy, babys-movements,
+            twin-pregnancy, bleeding-in-pregnancy, pre-eclampsia, gestational-diabetes, group-b-strep,
+            premature-labour, signs-of-labour, pain-relief-in-labour, recovery-after-birth, lochia, breastfeeding,
+            breastfeeding-challenges, mastitis, sleep-with-a-newborn, baby-blues, postnatal-depression,
+            ectopic-pregnancy, miscarriage, stillbirth]
+  - category: wellbeing
+    atoms: [cycle-and-your-wellbeing, stress-and-your-periods, sleep-and-your-cycle, exercise-and-your-cycle,
+            pelvic-floor, body-image, anxiety-and-depression, eating-disorders, healthy-relationships]
+  - category: life-stages
+    atoms: [first-period, perimenopause, menopause, hormone-therapy-menopause]
+  - category: safety-and-support
+    atoms: [recognising-abuse, getting-help, safety-plan, leaving-an-abusive-relationship, coercive-control,
+            emotional-abuse, economic-abuse, digital-abuse, stalking, reproductive-coercion, abuse-in-pregnancy,
+            strangulation, sexual-violence, after-sexual-assault, sexual-harassment, drink-spiking,
+            image-based-abuse, online-harassment, online-dating-safety, children-and-domestic-abuse, child-abuse,
+            abuse-in-lgbtq-relationships, forced-marriage, female-genital-mutilation, trafficking-and-exploitation,
+            supporting-someone]
+  - category: for-partners
+    atoms: [understanding-her-cycle, supporting-her-period, the-premenstrual-days, listening-and-support,
+            consent-and-respect, respect-not-control]
