@@ -86,9 +86,9 @@ more absorbent tampon than you need, or not changing it often enough, makes TSS 
 your hands before and after changing a tampon also helps. If you've had TSS before, talk to your
 doctor before using tampons again. You may be advised to use pads or period pants instead.
 
-Sometimes a tampon can feel stuck, usually because it has moved high up or sideways, or because
-another tampon or sex pushed it further in. You can often reach it yourself: wash your hands, squat
-and bear down gently as if you were having a poo, then use one or two fingers to find and pull it out.
+Sometimes a tampon can feel stuck. A tampon can't get lost inside you, but if you can't get it out
+yourself, don't leave it: ask for help (see below). A health professional can remove it for you.
+
 A tampon that has been forgotten for a while can cause a strong smell or an unpleasant discharge.
 
 ## When to see a doctor
