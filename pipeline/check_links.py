@@ -42,6 +42,10 @@ def collect_urls(corpus) -> dict:
             urls.setdefault(dv["url"], set()).add(f"helpline:{h.get('code')}")
         if h.get("medical_source"):
             urls.setdefault(h["medical_source"], set()).add(f"medical:{h.get('code')}")
+        for label, entry in [("mental_health", h.get("mental_health"))] + [
+                ("other", o) for o in (h.get("other_lines") or [])]:
+            if isinstance(entry, dict) and entry.get("source"):
+                urls.setdefault(entry["source"], set()).add(f"{label}:{h.get('code')}")
     return {u: sorted(ids) for u, ids in sorted(urls.items())}
 
 

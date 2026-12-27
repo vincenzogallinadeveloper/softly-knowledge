@@ -89,7 +89,8 @@ def _check_helplines(corpus: Corpus, report: Report) -> None:
     """Emergency/anti-violence numbers are safety-critical: each needs a country
     code and an emergency number, codes are unique, and any dv_helpline URL is
     https. A `medical` (ambulance) number is digits only and must cite an https
-    `medical_source`."""
+    `medical_source`. A `mental_health` line and any `other_lines` need a name, a
+    number and an https `source`."""
     seen = set()
     for i, h in enumerate(corpus.helplines):
         where = f"helplines.yaml[{i}] ({h.get('code', '?')})"
@@ -109,6 +110,20 @@ def _check_helplines(corpus: Corpus, report: Report) -> None:
             src = h.get("medical_source")
             if not isinstance(src, str) or not src.startswith("https://"):
                 report.error(f"{where}: 'medical' needs an https 'medical_source'")
+        # Crisis lines and other national numbers the apps carry in code: each needs a number and the
+        # https page it was checked against, so a number is never shown without a recorded source.
+        lines = []
+        if h.get("mental_health") is not None:
+            lines.append(("mental_health", h["mental_health"]))
+        for j, other in enumerate(h.get("other_lines") or []):
+            lines.append((f"other_lines[{j}]", other))
+        for label, entry in lines:
+            if not isinstance(entry, dict) or not entry.get("number") or not entry.get("name"):
+                report.error(f"{where}: {label} needs a 'name' and a 'number'")
+                continue
+            src = entry.get("source")
+            if not isinstance(src, str) or not src.startswith("https://"):
+                report.error(f"{where}: {label} needs an https 'source'")
         dv = h.get("dv_helpline")
         if dv is not None:
             if not dv.get("number"):

@@ -623,6 +623,36 @@ class HelplineTests(unittest.TestCase):
             self.assertTrue(any("(CL)" in e and "digits" in e for e in errs))
             self.assertTrue(any("(CL)" in e and "medical_source" in e for e in errs))
 
+    def test_crisis_lines_need_a_name_a_number_and_an_https_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            fx = self._fx(tmp, textwrap.dedent("""
+                helplines:
+                  - code: FR
+                    country: France
+                    emergency: "112"
+                    mental_health:
+                      name: "3114"
+                      number: "3114"
+                      source: https://3114.fr
+                  - code: DE
+                    country: Germany
+                    emergency: "112"
+                    mental_health:
+                      name: TelefonSeelsorge
+                      number: "0800 111 0 111"
+                  - code: IT
+                    country: Italy
+                    emergency: "112"
+                    other_lines:
+                      - name: Child emergency
+                        number: "114"
+                        source: http://example.org/
+            """))
+            errs = fx.report().errors
+            self.assertFalse(any("(FR)" in e for e in errs))
+            self.assertTrue(any("(DE)" in e and "mental_health" in e and "source" in e for e in errs))
+            self.assertTrue(any("(IT)" in e and "other_lines[0]" in e and "source" in e for e in errs))
+
 
 if __name__ == "__main__":
     unittest.main()

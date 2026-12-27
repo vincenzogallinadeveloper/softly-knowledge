@@ -70,6 +70,20 @@ helplines:
       languages: [it, en, fr, es, ar]
       url: https://www.1522.eu/
       chat: true
+    mental_health:
+      name: "Telefono Amico Italia"
+      number: "02 2327 2327"
+      source: https://www.telefonoamico.it
+      notes: "24 hours a day, every day, per the service page."
+    other_lines:
+      - name: "114 Emergenza Infanzia (child emergency)"
+        number: "114"
+        source: https://114.it
+        notes: "Free and 24 hours are not stated on the page read."
+      - name: "Telefono Verde AIDS e IST, Istituto Superiore di Sanità"
+        number: "800 861 061"
+        source: https://www.issalute.it/index.php/numeri-verdi/aids
+        notes: "Free, anonymous counselling on HIV and STIs; Monday to Friday 13:00 to 18:00, not 24 hours."
 
   - code: GB
     country: United Kingdom
@@ -84,6 +98,11 @@ helplines:
       hours: "24/7"
       url: https://www.nationaldahelpline.org.uk/
       chat: true
+    mental_health:
+      name: "Samaritans"
+      number: "116 123"
+      source: https://www.samaritans.org
+      notes: "24 hours a day, free, per the service page."
 
   - code: IE
     country: Ireland
@@ -96,6 +115,11 @@ helplines:
       number: "1800 341 900"
       hours: "24/7"
       url: https://www.womensaid.ie/
+    mental_health:
+      name: "Samaritans Ireland"
+      number: "116 123"
+      source: https://www.samaritans.org/samaritans-ireland/
+      notes: "Free, day or night, per the service page."
 
   - code: US
     country: United States
@@ -108,12 +132,22 @@ helplines:
       hours: "24/7"
       url: https://www.thehotline.org/
       chat: true
+    mental_health:
+      name: "988 Suicide & Crisis Lifeline"
+      number: "988"
+      source: https://988lifeline.org
+      notes: "24/7, free and confidential, per the service page."
 
   - code: CA
     country: Canada
     emergency: "911"
     medical: "911"
     medical_source: https://www.gov.uk/foreign-travel-advice/canada/getting-help
+    mental_health:
+      name: "9-8-8 Suicide Crisis Helpline"
+      number: "988"
+      source: https://988.ca
+      notes: "24/7/365, call or text, per the service page."
 
   - code: AU
     country: Australia
@@ -126,6 +160,11 @@ helplines:
       hours: "24/7"
       url: https://1800respect.org.au/
       chat: true
+    mental_health:
+      name: "Lifeline"
+      number: "13 11 14"
+      source: https://www.lifeline.org.au
+      notes: "24/7 per the service page."
 
   - code: NZ
     country: New Zealand
@@ -149,6 +188,11 @@ helplines:
       hours: "24/7"
       url: https://www.hilfetelefon.de/
       chat: true
+    mental_health:
+      name: "TelefonSeelsorge"
+      number: "0800 111 0 111"
+      source: https://www.telefonseelsorge.de
+      notes: "Free, anonymous, day and night; the page also lists 0800 111 0 222 and 116 123."
 
   - code: FR
     country: France
@@ -160,6 +204,11 @@ helplines:
       number: "3919"
       hours: "24/7"
       url: https://arretonslesviolences.gouv.fr/
+    mental_health:
+      name: "3114, national suicide prevention number"
+      number: "3114"
+      source: https://3114.fr
+      notes: "24/7, per the service page; described as national."
 
   - code: ES
     country: Spain
@@ -171,6 +220,11 @@ helplines:
       number: "016"
       hours: "24/7"
       url: https://violenciagenero.igualdad.gob.es/
+    mental_health:
+      name: "024, suicidal behaviour helpline (Ministerio de Sanidad)"
+      number: "024"
+      source: https://www.sanidad.gob.es/linea024/home.htm
+      notes: "National, free, 24/7, per the ministry page."
 
   - code: PT
     country: Portugal
@@ -182,6 +236,11 @@ helplines:
       number: "800 202 148"
       hours: "24/7"
       url: https://www.cig.gov.pt/
+    mental_health:
+      name: "SOS Voz Amiga"
+      number: "213 544 545"
+      source: https://www.sosvozamiga.org
+      notes: "NOT 24 hours: daily 15:30 to 00:30 per the service page."
 
   - code: NL
     country: Netherlands
@@ -192,6 +251,11 @@ helplines:
       name: Veilig Thuis
       number: "0800 2000"
       url: https://www.veiligthuis.nl/nl
+    mental_health:
+      name: "113 Zelfmoordpreventie"
+      number: "0800 0113"
+      source: https://www.113.nl/over-113/over-ons
+      notes: "0800-0113 is free per the service page, which also names 113 and 0900-0113."
 
   - code: BE
     country: Belgium
