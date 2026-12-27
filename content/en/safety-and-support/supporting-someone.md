@@ -53,4 +53,4 @@ someone through this can be heavy.
   **999** in the UK, **911** in the US and Canada.
 - In Italy, **1522** (free, 24/7, anonymous, multilingual — phone or chat) can advise you on how to
   help someone, too.
-- Emergency and helpline numbers differ from country to country: the app's **Help page** shows the ones for your country.
+- Emergency and helpline numbers differ from country to country: the app's **Do you need help?** page shows the ones for your country.
