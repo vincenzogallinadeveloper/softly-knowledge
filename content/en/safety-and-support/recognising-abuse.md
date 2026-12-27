@@ -68,3 +68,4 @@ think it through safely and at your own pace.
   Italy), **999** in the UK, **911** in the US and Canada.
 - In Italy, **1522** — the free national anti-violence and stalking helpline — is available 24 hours
   a day, anonymously, by phone or chat, in several languages.
+- Emergency and helpline numbers differ from country to country: the app's **Help page** shows the ones for your country.

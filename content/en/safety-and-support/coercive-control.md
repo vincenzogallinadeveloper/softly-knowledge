@@ -60,3 +60,4 @@ clearly and think about what you want to do next, without pressure.
   Italy), **999** in the UK, **911** in the US and Canada.
 - In Italy, **1522** is free, available 24 hours a day, anonymous, and multilingual — by phone or
   chat.
+- Emergency and helpline numbers differ from country to country: the app's **Help page** shows the ones for your country.

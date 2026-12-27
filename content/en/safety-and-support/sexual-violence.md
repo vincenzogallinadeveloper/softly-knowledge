@@ -61,3 +61,4 @@ and what you do next is your choice.
   Italy), **999** in the UK, **911** in the US and Canada.
 - After a recent assault, a **hospital or specialised service can help urgently**. In Italy, **1522**
   (free, 24/7, anonymous, multilingual — phone or chat) can guide you to the right care.
+- Emergency and helpline numbers differ from country to country: the app's **Help page** shows the ones for your country.
