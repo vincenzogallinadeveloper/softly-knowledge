@@ -5,7 +5,7 @@ category: fertility-and-ovulation
 title: Ovulation tests (LH tests)
 aliases: [ovulation test, LH test, ovulation kit, ovulation predictor, OPK, LH surge, luteinising hormone test, ovulation strips, fertility monitor]
 phases: [follicular, ovulation]
-status: draft
+status: published
 
 relations:
   - { type: related-to, target: lh }

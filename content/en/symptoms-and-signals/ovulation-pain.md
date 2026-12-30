@@ -5,7 +5,7 @@ category: symptoms-and-signals
 title: Ovulation pain
 aliases: [ovulation pain, mittelschmerz, mid-cycle pain, pain in the middle of my cycle, one-sided pelvic pain, ovulation cramps, pain when I ovulate]
 phases: [ovulation]
-status: draft
+status: published
 
 relations:
   - { type: related-to, target: ovulation }

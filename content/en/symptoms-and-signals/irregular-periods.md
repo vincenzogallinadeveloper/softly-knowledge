@@ -4,7 +4,7 @@ type: symptom
 category: symptoms-and-signals
 title: Irregular periods
 aliases: [irregular periods, irregular cycle, unpredictable periods, periods all over the place, short cycle, long cycle, periods too close, periods too far apart, cycle length changes]
-status: draft
+status: published
 
 relations:
   - { type: related-to, target: menstrual-cycle }

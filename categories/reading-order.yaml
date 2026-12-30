@@ -9,9 +9,10 @@ order:
   - category: hormones
     atoms: [estrogen, progesterone, fsh, lh]
   - category: fertility-and-ovulation
-    atoms: [fertile-window, cervical-mucus, basal-body-temperature]
+    atoms: [fertile-window, ovulation-tests, cervical-mucus, basal-body-temperature]
   - category: symptoms-and-signals
-    atoms: [period-pain, premenstrual-syndrome, heavy-periods, missed-periods, spotting, brown-discharge, breast-pain]
+    atoms: [period-pain, ovulation-pain, premenstrual-syndrome, heavy-periods, missed-periods, irregular-periods, spotting,
+            brown-discharge, breast-pain]
   - category: conditions
     atoms: [endometriosis, pcos, fibroids, adenomyosis, pmdd, ovarian-cysts, thrush, bacterial-vaginosis, cystitis,
             iron-deficiency-anaemia, thyroid-and-periods, high-prolactin, vulvodynia, vaginismus, urinary-incontinence,
@@ -21,7 +22,7 @@ order:
     atoms: [cervical-screening, breast-awareness, mammogram, pelvic-ultrasound, hormone-blood-tests, sti-testing]
   - category: contraception
     atoms: [contraception, condoms, combined-pill, progestogen-only-pill, continuous-pill, the-coil,
-            contraceptive-implant, emergency-contraception, contraception-after-birth, contraception-and-weight]
+            contraceptive-implant, emergency-contraception, contraception-after-birth, contraception-and-weight, stopping-hormonal-contraception]
   - category: sexual-and-intimate-health
     atoms: [vaginal-health, safer-sex, sexually-transmitted-infections, hpv, pleasure-and-orgasm, sexual-desire,
             talking-about-sex-and-needs, first-time-sex, sex-during-your-period, pain-during-sex, vaginal-dryness,

@@ -4,7 +4,7 @@ type: contraception
 category: contraception
 title: Stopping hormonal contraception
 aliases: [coming off the pill, stopping the pill, after the pill, stopping birth control, stop contraception, fertility after the pill, post-pill, stopping the injection, stopping the mini pill]
-status: draft
+status: published
 
 relations:
   - { type: related-to, target: contraception }
