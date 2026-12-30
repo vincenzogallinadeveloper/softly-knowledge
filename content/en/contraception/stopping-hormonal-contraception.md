@@ -37,6 +37,11 @@ sources:
     url: https://www.nhs.uk/symptoms/irregular-periods/
     accessed: 2026-12-30
     license: OGL-3.0
+  - org: OWH
+    title: "Trying to conceive"
+    url: https://www.womenshealth.gov/pregnancy/you-get-pregnant/trying-conceive
+    accessed: 2026-12-30
+    license: public-domain
 
 review:
   reviewedBy: unreviewed
@@ -46,10 +51,11 @@ review:
 ---
 
 ## Glance
-After you stop hormonal contraception, fertility returns, usually within about a month for the pill and up to a year for the injection.
+You can get pregnant soon after stopping hormonal contraception: usually within about a month for the pill, and up to a year for the injection.
 
 ## Overview
-You can stop hormonal contraception whenever you choose. When you stop, the hormones leave your
+You can stop the pill whenever you choose. An implant or hormonal coil must be removed by a trained
+professional: do not try to remove it yourself. When you stop, the hormones leave your
 body, and your own cycle starts again. How fast this happens depends on the method.
 
 The NHS says that after stopping the combined pill, fertility usually returns to previous levels
@@ -58,7 +64,7 @@ month for the chance of getting pregnant to return. After the contraceptive inje
 up to a year.
 
 So if you do not want to get pregnant, you need another method of contraception from the day you
-stop. If you want to get pregnant, you may be able to start trying sooner than you expect.
+stop the pill, or from the day your next injection is due. Do not wait for your period to return. If you want to get pregnant, you may be able to start trying sooner than you expect.
 
 ## Deep
 Hormonal methods can change your periods while you use them. The NHS lists the progestogen-only pill,
@@ -66,15 +72,16 @@ the injection and a hormonal coil among the causes of irregular periods, so your
 again when you stop. Some methods are also used to help with heavy or painful periods, acne or
 endometriosis, which is something to keep in mind if you are thinking about stopping.
 
-The pill does not protect against sexually transmitted infections. A condom does, so it is worth
-using one every time you have sex if you are at risk, whichever method you use.
+Hormonal contraception does not protect against sexually transmitted infections. A condom does, so
+it is worth using one every time you have sex.
 
 If you stop and your periods do not return, or become irregular, you can find more in the articles
 on missed and irregular periods.
 
 ## When to see a doctor
 - You want to stop and would like to talk through what to use instead.
-- Your periods do not come back or stay irregular for a long time after you stop.
+- You miss three periods in a row, or your periods stay irregular. Take a pregnancy test if you have
+  had sex.
 - You were using the method for heavy or painful periods, acne or endometriosis and want to talk about what to do instead.
 - You are trying to get pregnant and have not managed to after a year (or six months if you are 35
   or older).

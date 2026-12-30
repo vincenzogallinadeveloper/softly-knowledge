@@ -53,13 +53,16 @@ An ovulation test, also called an LH test, is a urine test you can buy without a
 looks for a rise in luteinising hormone (LH) in your urine. Your body releases a surge of LH just
 before ovulation, and that surge is what triggers the egg to be released.
 
-A positive result suggests ovulation is likely to happen in the next 24 to 48 hours. People who are
-trying to get pregnant sometimes use this to get an idea of their most fertile days. Some kits are
+After a positive test, an egg is usually released within one to two days. People who are trying to
+get pregnant sometimes use this to get an idea of their most fertile days. Some kits are
 sold as fertility monitors, and they work in the same way, by detecting the LH surge.
 
 The test does not show that an egg has been released, and it does not tell you whether you can get
 pregnant. It only points to the days when ovulation is likely. The instructions on the box explain
 how to use your kit, and they differ from one brand to another.
+
+Do not use an ovulation test to avoid pregnancy. Sperm can live for up to 7 days inside the body, so
+sex before a positive test can lead to pregnancy.
 
 ## Deep
 Ovulation happens at different times in different people, and the time before ovulation can vary
@@ -68,14 +71,13 @@ to 16 days before the next period. Fertile windows differ between people, and an
 calculates them, including a kit, gives an estimate and not a guarantee.
 
 Ovulation tests are one of several ways to follow your fertile days. Others are charting your
-temperature every morning, which can confirm that ovulation has happened but cannot predict it, and
-noticing your cervical mucus, which becomes thin, slippery and stretchy just before ovulation. Using
-more than one method together is sometimes called the symptothermal method.
+temperature every morning, which shows ovulation only afterwards, and checking your cervical mucus,
+which turns clear and slippery, like raw egg white, on fertile days.
 
 Some conditions affect ovulation. With polycystic ovary syndrome (PCOS), the ovaries may not release
 an egg every month, and periods can be irregular or far apart. If your cycles are irregular, it can
 be harder to know when to test, and it is worth talking to a doctor about this rather than relying on
-a kit alone. A test is also not a form of contraception.
+a kit alone.
 
 ## When to see a doctor
 - Your periods are irregular or often missing and you would like to understand why.
@@ -84,5 +86,6 @@ a kit alone. A test is also not a form of contraception.
 - You are over 40 and trying to get pregnant. ACOG advises talking to a doctor early.
 
 ## Red flags
-- If you get a pregnancy test that is positive and you have one-sided tummy pain or bleeding, get
-  urgent medical advice. It can be a sign of an ectopic pregnancy.
+- If you could be pregnant, even without a positive test, and have one-sided tummy pain or bleeding,
+  get urgent medical advice. It can be a sign of an ectopic pregnancy.
+- If the pain is sudden and severe, or you feel faint, call **{{emergency}}**.

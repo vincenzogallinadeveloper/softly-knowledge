@@ -45,9 +45,11 @@ next one starts. But cycles vary a lot, and a cycle that is a little shorter or 
 is common. The length can also change from month to month.
 
 The NHS describes periods as irregular when the gap between them is shorter than 21 days or longer
-than 35 days. Other health services give a slightly wider range: the Office on Women's Health says
-periods are still regular if they usually come every 24 to 38 days. The exact line differs between
-sources, so what matters most is what is normal for you, and whether it changes.
+than 35 days. Other health services use a slightly different range: the Office on Women's Health says periods
+are still regular if they usually come every 24 to 38 days. Talk to a doctor if your cycles are often
+outside these ranges, or if your usual pattern changes.
+
+If a period is late and you have had sex, take a pregnancy test.
 
 Irregular periods are more likely in the first years after periods start and when menopause is
 getting closer. Writing down the first day of each period, in an app or a diary, makes any pattern
@@ -62,8 +64,8 @@ Many things can make periods irregular. According to the NHS, common causes incl
 - stress and anxiety;
 - too much exercise.
 
-Some health conditions can also cause irregular periods, including polycystic ovary syndrome (which
-the NHS now calls PMOS) and thyroid problems. Irregular periods can also make it harder to get
+Some health conditions can also cause irregular periods, including polycystic ovary syndrome (PCOS,
+now also called PMOS) and thyroid problems. Irregular periods can also make it harder to get
 pregnant, because ovulation may not happen regularly.
 
 Treatment is not always needed. When it is, it depends on the cause. For example, the combined pill
@@ -72,13 +74,14 @@ may help with PMOS, and thyroid problems are treated with medicines. A doctor ca
 ## When to see a doctor
 - Your periods are irregular, and you would like to find out why.
 - Your periods last longer than 7 days.
+- You have missed three periods in a row.
+- Your cycles are still irregular three years after your first period.
 - You bleed between periods.
 - Your irregular periods come with weight gain, tiredness, facial hair growth, or dry or oily skin.
 - Your irregular periods come with difficulty getting pregnant.
 
 ## Red flags
-- Get **urgent** medical help, or call **{{emergency}}** if it is severe, if you are **bleeding so
-  heavily that you soak through a pad or more every hour for a few hours in a row**, or you feel
-  **faint, dizzy, or short of breath**.
+- Get **urgent** medical help if you **soak through a pad or more every hour for a few hours in a
+  row**, or you feel **faint, dizzy, or short of breath**. If it is severe, call **{{emergency}}**.
 - If you could be pregnant and have **severe one-sided tummy pain, shoulder-tip pain, or heavy
   bleeding**, get urgent help from the emergency department or call **{{emergency}}**.

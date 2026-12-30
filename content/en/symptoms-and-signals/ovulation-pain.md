@@ -47,8 +47,7 @@ or a pain reliever from the pharmacy may be enough; a pharmacist can tell you wh
 
 ## Deep
 Because ovulation pain follows the cycle, noting the day it appears can help you see a pattern from
-month to month. Pain that is always in the same place at the same time of the cycle is easier for a
-doctor to make sense of than pain you only remember in general terms.
+month to month, and it helps a doctor make sense of what you describe.
 
 Other things can cause pain in the same area. These include endometriosis, ovarian cysts, some
 sexually transmitted infections such as chlamydia, scar tissue (adhesions) after surgery such as a
@@ -59,14 +58,15 @@ If ovulation pain bothers you a lot, a doctor may talk with you about contracept
 ovulation, such as the pill or an implant, or may arrange tests if they suspect another cause.
 
 ## When to see a doctor
-- The pain does not get better with a pain reliever, or it keeps coming back.
+- The pain does not get better with a pain reliever.
 - Your tummy pain is not linked to the middle of your cycle, or you are not sure what is causing it.
 - You would like to talk about ways to stop the pain from coming back each month.
 
 ## Red flags
+- Call **{{emergency}}** if your tummy pain is **sudden and severe**, or if you have tummy pain and
+  feel **faint or very dizzy**.
 - If you have severe tummy pain and a pain reliever has not helped, get urgent medical advice the
   same day.
-- If you might be pregnant and you have tummy pain, get urgent medical advice. It can be a sign of
-  an ectopic pregnancy.
-- If the pain is severe and you feel faint, cannot stand up, or have heavy bleeding, call
-  {{emergency}}.
+- If you could be pregnant and have tummy pain, get urgent medical advice, **even if a pregnancy
+  test is negative or you have not taken one**. It can be a sign of an ectopic pregnancy.
+- If tummy pain keeps coming back and does not follow your cycle, get medical advice.
