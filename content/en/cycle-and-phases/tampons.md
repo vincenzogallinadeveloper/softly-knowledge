@@ -76,8 +76,8 @@ you can switch between absorbencies as your period gets lighter or heavier. If y
 you can usually still use tampons; check with the person who fitted it if you're unsure.
 
 ## Deep
-Change your tampon regularly. Health services advise roughly every 4 to 8 hours, more often when your
-flow is heavy, and never leaving one in for more than 8 hours. If you wear a tampon overnight, change
+Change your tampon regularly. NHS inform advises changing it around every 4 to 6 hours, depending on your
+flow, and never leaving one in for more than 8 hours. If you wear a tampon overnight, change
 it as soon as you wake up. Only have one tampon in at a time, and remember to take the last one out
 when your period ends.
 
@@ -96,8 +96,8 @@ Contact a GP or sexual health service urgently, or an out-of-hours service if th
 
 - a tampon is stuck and you can't get it out yourself
 - a tampon has been in for more than 8 hours and you can't remove it
-- you're not sure whether there's still a tampon inside you
-- you notice a strong smell or an unpleasant discharge and think you may have forgotten a tampon
+- you're not sure whether there's still a tampon inside you, for example because you notice a strong smell
+  or an unpleasant discharge
 
 There's nothing to be embarrassed about. Asking for help is the right thing to do.
 
