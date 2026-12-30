@@ -51,6 +51,16 @@ sources:
     url: https://www.who.int/news-room/fact-sheets/detail/infertility
     accessed: 2026-12-30
     license: CC-BY-NC-SA-3.0-IGO
+  - org: NHS
+    title: "Ectopic pregnancy"
+    url: https://www.nhs.uk/conditions/ectopic-pregnancy/
+    accessed: 2026-12-30
+    license: OGL-3.0
+  - org: NHS
+    title: "IVF"
+    url: https://www.nhs.uk/tests-and-treatments/ivf/
+    accessed: 2026-12-30
+    license: OGL-3.0
 
 review:
   reviewedBy: unreviewed
@@ -60,7 +70,7 @@ review:
 ---
 
 ## Glance
-Many couples take a while to conceive, and most who keep trying do. If it has not happened after a year, or sooner in some situations, it is time to see a doctor.
+Many couples take a while to conceive. See a doctor if it has not happened after a year. Go sooner if you are 35 or older, or have a condition that can affect fertility.
 
 ## Overview
 Infertility means not getting pregnant after a year or more of regular sex without contraception. It is
@@ -85,44 +95,52 @@ have irregular or no periods, very painful periods, endometriosis, pelvic inflam
 more than one miscarriage. Both partners can be checked, because the cause may lie with either.
 
 **What can be behind it.** In women, the most common cause is a problem with ovulation, for example
-polycystic ovary syndrome (PCOS), a thyroid problem, or the ovaries stopping working early. Other
+polycystic ovary syndrome (PCOS, now also called PMOS), a thyroid problem, or the ovaries stopping working early. Other
 causes include blocked tubes, scarring after surgery or infection, fibroids, endometriosis, and
 pelvic inflammatory disease. In men, causes include low sperm numbers, sperm that do not move well or are
-the wrong shape, damage to the testicles, blocked ducts, and ejaculation problems. Some medicines and
-drugs, including cannabis and cocaine, can lower fertility.
+the wrong shape, damage to the testicles, blocked ducts, and ejaculation problems. Some medicines can
+affect fertility, and so can drugs such as cannabis and cocaine. Do not stop a prescribed medicine on your own: ask your doctor first.
 
-**Things that can make it harder.** Age is the biggest factor for women. Smoking, heavy drinking, being
+**Things that can make it harder.** Fertility declines with age, and in women the decline speeds up from the mid-30s. Smoking, heavy drinking, being
 very overweight or very underweight, and some sexually transmitted infections such as chlamydia can
 also affect fertility.
 
 **What may help.** The NHS suggests stopping smoking (including breathing in other people's smoke),
-staying at a healthy weight, and cutting down on alcohol. Avoiding alcohol altogether is the safest
+being at a weight that is healthy for you, and cutting down on alcohol. Avoiding alcohol altogether is the safest
 choice when trying for a baby. The NHS figures for conceiving within a year assume regular sex without contraception, every 2 or 3 days.
 
 **What a doctor does.** You are usually asked about your health, periods, past pregnancies,
 medicines and lifestyle. Women may have a pelvic exam and blood tests to check ovulation, and a
 chlamydia test. Scans, or an X-ray that checks the tubes with dye, may follow. Men usually have a semen
-test. The NHS says infertility is usually only diagnosed and treated after two years of trying, but you can
-see a doctor sooner.
+test. In the UK, the NHS says infertility is usually only diagnosed and treated after two years of trying. Do not
+wait that long to ask for help: tests can take time, so see a doctor after a year, or sooner in the situations below.
 
 **Treatment.** It depends on the cause. It may include medicines that help ovulation, surgery to
 treat conditions such as endometriosis or fibroids, or assisted conception such as intrauterine
 insemination (IUI) or in vitro fertilisation (IVF). Access and funding vary a lot from place to
 place. If you use a private clinic, check that it is licensed by your country's regulator.
 
-Infertility can be hard on the heart as well as the body. Many people find it helps to talk about it
+Trying to get pregnant can be emotionally hard. Many people find it helps to talk about it
 with a partner, a friend, or a counsellor.
 
 ## When to see a doctor
 - You have been trying for a year without getting pregnant.
-- You are 35 or older (or 36 or older, following the NHS) and have been trying for 6 months.
+- You are 35 or older and have been trying for 6 months (the Office on Women's Health). The NHS says to go
+  sooner than a year if you are 36 or older.
 - You have irregular periods, no periods, or very painful periods.
 - You know of a condition that can affect fertility, such as endometriosis, pelvic inflammatory
   disease, or PCOS.
 - You have had more than one miscarriage.
 - You or your partner have had cancer treatment, or surgery on the pelvis or testicles.
+- You think you or your partner may have had a sexually transmitted infection.
 
 ## Red flags
-- If you could be pregnant and have **severe one-sided tummy pain, shoulder-tip pain, or heavy
-  bleeding**, get urgent help from the emergency department or call **{{emergency}}**. This can be a
-  pregnancy outside the womb, which is an emergency.
+- Call **{{emergency}}** or go to the emergency department if you could be pregnant and have **sudden,
+  severe tummy pain**, **heavy bleeding**, or **tummy pain and you feel faint or very dizzy**. This can be a
+  pregnancy outside the womb (ectopic pregnancy), which needs emergency care.
+- If you could be pregnant and have **tummy pain low down on one side, any vaginal bleeding, or pain in the
+  tip of your shoulder**, get urgent medical advice straight away, even if you have not had a positive
+  pregnancy test.
+- If you are having fertility treatment and have **difficulty breathing, chest pain, swelling, tummy pain low
+  down on one side, or pain in the tip of your shoulder**, or you are very thirsty and pee less than usual,
+  call **{{emergency}}** or go to the emergency department.
