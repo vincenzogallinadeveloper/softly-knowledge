@@ -3,7 +3,7 @@ id: cystitis
 type: condition
 category: conditions
 title: Cystitis (bladder infection)
-aliases: [cystitis, bladder infection, UTI, urinary tract infection, urine infection, burning when peeing]
+aliases: [cystitis, bladder infection, UTI, urinary tract infection, urine infection, burning when peeing, burning when I pee, stinging when urinating, painful urination]
 status: published
 
 relations:

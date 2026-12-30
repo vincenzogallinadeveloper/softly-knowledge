@@ -3,7 +3,7 @@ id: breast-awareness
 type: test
 category: tests-and-exams
 title: Breast awareness
-aliases: [breast awareness, checking your breasts, breast self-exam, breast self-examination, breast check]
+aliases: [breast awareness, checking your breasts, breast self-exam, breast self-examination, breast check, lump in breast, breast lump, found a lump]
 status: published
 
 relations:

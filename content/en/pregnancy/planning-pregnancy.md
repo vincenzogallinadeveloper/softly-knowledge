@@ -3,7 +3,7 @@ id: planning-pregnancy
 type: concept
 category: pregnancy
 title: Planning a pregnancy
-aliases: [planning a pregnancy, preconception, trying to get pregnant, before pregnancy, getting ready for pregnancy]
+aliases: [planning a pregnancy, preconception, trying to get pregnant, before pregnancy, getting ready for pregnancy, how to get pregnant, trying for a baby, trying to conceive, conceiving]
 status: published
 
 relations:

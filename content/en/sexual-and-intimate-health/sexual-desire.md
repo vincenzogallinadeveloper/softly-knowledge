@@ -3,7 +3,7 @@ id: sexual-desire
 type: concept
 category: sexual-and-intimate-health
 title: Sexual desire (libido)
-aliases: [libido, sex drive, low sex drive, loss of libido, low desire, mismatched desire]
+aliases: [libido, sex drive, low sex drive, loss of libido, low desire, mismatched desire, no desire for sex, not in the mood, do not feel like having sex, lost interest in sex]
 status: published
 
 relations:

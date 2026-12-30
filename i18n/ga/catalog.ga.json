@@ -238,7 +238,11 @@
         "féinscrúdú cíche",
         "cnapán sa chíoch",
         "seiceáil chíche",
-        "breast check"
+        "breast check",
+        "cnapán i mo chíoch",
+        "cnapán cíche",
+        "fuair mé cnapán",
+        "meall sa chíoch"
       ],
       "glance": "Níl i bhfeasacht chíche ach a bheith eolach ar an gcuma agus ar an mothú a bhíonn ar do chíocha de ghnáth, ionas go dtabharfaidh tú athruithe faoi deara.",
       "overview": "Ní teicníc speisialta í feasacht chíche — níl ann ach aithne a chur ar an rud atá gnáth duitse, ionas go seasfaidh aon rud nua amach. Cabhraíonn seiceáil rialta ar do chíocha nó ar do chliabhrach leat a ngnáthchuma agus a ngnáthmhothú a fhoghlaim; is rithim mhaith é uair sa mhí.\n\nNíl aon bhealach “ceart” amháin ann. Féachann go leor daoine sa scáthán lena lámha síos agus ansin in airde, agus mothaíonn siad gach cíoch, suas go dtí an ascaill. Is é an rud atá á thógáil agat ná cur amach ar do chorp, ní diagnóis — níl sa sprioc ach athrú a thabhairt faoi deara go luath má tharlaíonn ceann.\n\nAthraíonn cíocha go nádúrtha freisin ar fud an timthrialla agus i rith an tsaoil, mar sin is gnáth go hiomlán roinnt athruithe. Is é pointe na feasachta ná do ghnáthstaid féin a bheith chomh maith sin ar eolas agat go n-aithneoidh tú rud éigin nach gnáth.",
@@ -561,7 +565,11 @@
         "UTI",
         "ionfhabhtú conair na mún",
         "ionfhabhtú mún",
-        "loscadh agus mún á dhéanamh"
+        "loscadh agus mún á dhéanamh",
+        "dó agus mé ag mún",
+        "bíonn sé nimhneach ag mún",
+        "greadfach agus mé ag déanamh mo mhúin",
+        "pian ag fualú"
       ],
       "glance": "Ionfhabhtú coitianta sa lamhnán is ea cistíteas a fhágann go bhfuil pian ort agus mún á dhéanamh agat. Is minic go bhfuil sé éasca a chóireáil, ach tá cásanna ann a bhfuil dochtúir ag teastáil go tapa iontu.",
       "overview": "Athlasadh ar an lamhnán is ea cistíteas, ionfhabhtú baictéarach is cúis leis go minic. D'fhéadfá ionfhabhtú conair na mún, nó UTI, a thabhairt air freisin. Tá sé an-choitianta, agus ní chiallaíonn sé go raibh tú míchúramach nó salach.\n\nIs iad na gnáthchomharthaí ná pian nó loscadh agus mún á dhéanamh agat, agus gá le dul níos minice nó níos tobann ná mar is gnách, san oíche uaireanta. D'fhéadfadh do mhún a bheith scamallach, níos dorcha, nó boladh láidir a bheith air, agus d'fhéadfadh fuil a bheith ann. D'fhéadfadh tinneas a bheith ort íseal i do bholg freisin.\n\nD'fhéadfadh cásanna éadroma maolú laistigh de chúpla lá, agus is féidir le go leor leachtanna a ól ionas go bhfanann do mhún éadrom cabhrú le linn duit fanacht. Tá roinnt gnáthnósanna bainteach le níos lú ionfhabhtuithe: glanadh ón tosach go dtí an cúl, do lamhnán a fholmhú go hiomlán, gan cur suas le fanacht nuair is gá duit dul, agus mún a dhéanamh go luath tar éis gnéis. D'fhéadfadh sé cabhrú freisin gallúnach chumhra agus táirgí cumhra a sheachaint thart ar na horgáin ghiniúna. Baineann roinnt daoine triail as cranberries nó táirgí den chineál sin, ach tá an fhianaise orthu teoranta.",
@@ -1551,7 +1559,11 @@
         "ag iarraidh éirí torrach",
         "roimh thoircheas",
         "ullmhú do thoircheas",
-        "planning pregnancy"
+        "planning pregnancy",
+        "conas éirí torrach",
+        "ag iarraidh leanbh a bheith agam",
+        "conas a éireoidh mé torrach",
+        "ag triail ar leanbh"
       ],
       "glance": "Tugann cúpla céim shimplí roimh ré — aigéad fólach, éirí as tobac agus as alcól — an tús is fearr do thoircheas.",
       "overview": "Má tá tú ag smaoineamh ar iarracht a dhéanamh leanbh a bheith agat, féadann dornán céimeanna roimh ré tús níos sláintiúla a thabhairt do thoircheas — go leor acu ag obair ó sula n-éiríonn tú torrach fiú.\n\nNa príomhchinn: tosú ag glacadh **aigéad fólach** (agus vitimín D), **éirí as tobac**, agus **alcól a sheachaint**. Cabhraíonn sé freisin díriú ar mheáchan sláintiúil, mar féadann sé a bheith níos deacra éirí torrach má tá tú i bhfad faoi do mheáchan ceart nó i bhfad os a chionn. Is fiú freisin a chinntiú go bhfuil do **vacsaíniú MMR** cothrom le dáta, mar féadann ionfhabhtuithe áirithe dul i bhfeidhm ar thoircheas.\n\nNí gá d'aon chuid de seo a bheith foirfe ná strusmhar. Is iad athruithe beaga cineálta roimh ré atá tábhachtach — agus tá tús beag a fháil ar cheann de na rudaí is deise is féidir leat a dhéanamh do thoircheas amach anseo.",
@@ -1887,7 +1899,11 @@
         "libido íseal",
         "libido caillte",
         "ainmhian íseal",
-        "ainmhian mhíchomhoiriúnach"
+        "ainmhian mhíchomhoiriúnach",
+        "níl fonn gnéis orm",
+        "níl aon dúil agam i ngnéas",
+        "níl an giúmar orm",
+        "chaill mé suim i ngnéas"
       ],
       "glance": "Éiríonn agus titeann ainmhian ghnéasach (libido) go nádúrtha tríd an saol. Tá athruithe coitianta, agus tá cabhair ann má chuireann siad isteach ort.",
       "overview": "Is é ainmhian ghnéasach, ar a dtugtar libido nó mian ghnéasach freisin, an spéis a mhothaíonn tú i ngnéas agus i smaointe gnéasacha. Treoraíonn an inchinn é, agus tá sé difriúil do gach duine. Níl aon mhéid “gnáth” ann. Is féidir leis athrú ó sheachtain go seachtain agus thar na blianta freisin, agus tá paiste ciúin an-choitianta.\n\nIs féidir le go leor rudaí an ainmhian a ardú nó a ísliú. Is cúiseanna coitianta iad strus, tuirse, giúmar íseal, imní agus buairt chaidrimh. Cuireann athruithe hormóin le freisin, mar shampla thart ar thoircheas agus ag tabhairt aire do leanbh nuabheirthe, nó le linn an menopause, nuair a d'fhéadfadh leibhéil hormóin atá ag titim ainmhian a laghdú agus tirimeacht a chur faoi deara. Is féidir le roinnt cógais, lena n-áirítear frithdhúlagráin áirithe agus roinnt cóireálacha brú fola, agus roinnt frithghiniúint hormónach dul i bhfeidhm air. Is féidir le húsáid throm alcóil agus riochtaí sláinte fadtéarmacha dul i bhfeidhm air freisin. Bogann hormóin trí thimthriall na míostrúaithe freisin, mar sin tugann roinnt daoine faoi deara go n-éiríonn agus go dtiteann a n-ainmhian leis, agus ní thugann daoine eile aon rud faoi deara ar chor ar bith.\n\nTá sé an-choitianta freisin go dteastaíonn gnéas ó dhá pháirtí ag amanna difriúla nó i méideanna difriúla. Ní comhartha é sin go bhfuil rud éigin cearr le ceachtar agaibh. Cabhraíonn labhairt go hoscailte, gan milleán, faoi na rudaí atá uait beirt agus faoi na rudaí a mhothaíonn go maith níos mó ná ligean ort nó an t-ábhar a sheachaint. Ní gá go gciallódh dlúthchaidreamh gnéas, agus ní gá duit aontú le gnéas nach dteastaíonn uait riamh.",
