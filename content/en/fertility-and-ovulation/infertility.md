@@ -4,7 +4,7 @@ type: condition
 category: fertility-and-ovulation
 title: Difficulty getting pregnant (infertility)
 aliases: [infertility, fertility problems, cannot get pregnant, trying for a baby for a year, trouble conceiving, difficulty conceiving, not getting pregnant, subfertility, fertility tests, when to see a doctor about getting pregnant]
-status: draft
+status: published
 
 relations:
   - { type: related-to, target: planning-pregnancy }
@@ -70,7 +70,7 @@ review:
 ---
 
 ## Glance
-Many couples take a while to conceive. See a doctor if it has not happened after a year. Go sooner if you are 35 or older, or have a condition that can affect fertility.
+Many couples take a while to conceive. See a doctor after a year of trying, or sooner if you are 35 or older or have a condition that affects fertility.
 
 ## Overview
 Infertility means not getting pregnant after a year or more of regular sex without contraception. It is
