@@ -2318,6 +2318,80 @@
       "deep": "Błona śluzowa macicy reaguje na estrogen. Wszystko, co przez dłuższy czas prowadzi do wyższego poziomu estrogenów, może zwiększać ryzyko, w tym nadwaga, brak porodów, późna menopauza, zespół policystycznych jajników i niektóre rodzaje terapii hormonalnej. Inne czynniki to cukrzyca, rodzinne występowanie raka macicy, jajnika lub jelita, dziedziczny stan zwany zespołem Lyncha oraz niektóre wcześniejsze leczenia, takie jak napromienianie miednicy lub tamoksyfen. Usunięcie macicy w histerektomii eliminuje to ryzyko.\n\nAby zbadać objawy, lekarz może zlecić USG miednicy i pobrać niewielką próbkę błony śluzowej macicy do oglądania pod mikroskopem. Zwykle wykonuje się je ambulatoryjnie. Nie ma rutynowego badania przesiewowego w kierunku raka macicy u osób bez objawów, a cytologia szyjki macicy go nie sprawdza.",
       "when_to_see_doctor": "Zgłoś się do lekarza lub lekarza rodzinnego, jeśli:\n\n- krwawisz lub plamisz po menopauzie\n- krwawisz między miesiączkami albo miesiączki stają się obfitsze niż zwykle, szczególnie jeśli masz powyżej 40 lat lub czynniki ryzyka\n- wydzielina z pochwy się zmienia i ta zmiana się utrzymuje\n- masz nowy, uporczywy ból miednicy lub ból podczas seksu\n\nJeśli przyjmujesz terapię hormonalną i masz nieoczekiwane krwawienie, również o tym wspomnij.",
       "red_flags": "- **Każde krwawienie po menopauzie, nawet lekkie lub krótkie, należy sprawdzić jak najszybciej, gdy tylko uda się umówić wizytę.** Nie czekaj, czy się powtórzy.\n- Potrzebujesz pilnej pomocy w przypadku obfitego krwawienia, które szybko przemaka podpaski, albo krwawienia połączonego z zawrotami głowy lub omdleniem."
+    },
+    "ovulation-pain": {
+      "title": "Ból owulacyjny",
+      "aliases": [
+        "ból owulacyjny",
+        "mittelschmerz",
+        "ból w połowie cyklu",
+        "ból brzucha w środku cyklu",
+        "jednostronny ból w miednicy",
+        "skurcze owulacyjne",
+        "ból podczas owulacji"
+      ],
+      "glance": "Niektóre osoby w okolicach owulacji odczuwają krótkotrwały ból po jednej stronie brzucha. Zdarza się to często i zwykle mija w ciągu dnia lub dwóch.",
+      "overview": "Ból owulacyjny to tępy ból albo ostre, nagłe ukłucie w dole brzucha mniej więcej w czasie, gdy jajnik uwalnia komórkę jajową. Zdarza się często i może dotyczyć każdej osoby, która ma owulację. Zwykle pojawia się około 14 dni przed następną miesiączką, więc konkretny dzień zależy od długości cyklu.\n\nBól zwykle odczuwa się po jednej stronie naraz i może on zmieniać stronę z cyklu na cykl, zależnie od tego, który jajnik uwalnia komórkę jajową. Może trwać od kilku minut do dnia lub dwóch. Może mu też towarzyszyć niewielkie krwawienie z pochwy lub wydzielina.\n\nU większości osób ból owulacyjny trwa krótko i nie ma powodu do niepokoju. Jeśli jest łagodny, może wystarczyć ciepła kąpiel albo lek przeciwbólowy z apteki; farmaceuta podpowie, co będzie dla ciebie odpowiednie.",
+      "deep": "Ponieważ ból owulacyjny jest związany z cyklem, zapisywanie dnia, w którym się pojawia, może pomóc dostrzec powtarzający się z miesiąca na miesiąc wzorzec, a lekarzowi łatwiej zrozumieć to, co opisujesz.\n\nBól w tej samej okolicy może mieć też inne przyczyny. Należą do nich endometrioza, torbiele jajników, niektóre zakażenia przenoszone drogą płciową, takie jak chlamydioza, zrosty (blizny wewnętrzne) po operacji, na przykład po cesarskim cięciu, oraz ciąża pozamaciczna. Dlatego o bólu, który nie pasuje do opisanego wyżej wzorca, warto porozmawiać, nawet jeśli ból owulacyjny zdarzał ci się już wcześniej.\n\nJeśli ból owulacyjny bardzo ci dokucza, lekarz może porozmawiać z tobą o antykoncepcji hamującej owulację, takiej jak tabletka lub implant, albo zlecić badania, jeśli podejrzewa inną przyczynę.",
+      "when_to_see_doctor": "- Ból nie ustępuje po leku przeciwbólowym.\n- Ból brzucha nie jest związany ze środkiem cyklu albo nie masz pewności, co go powoduje.\n- Chcesz porozmawiać o sposobach, by ból nie wracał co miesiąc.",
+      "red_flags": "- Zadzwoń pod numer **{{emergency}}**, jeśli ból brzucha jest **nagły i silny** albo jeśli boli cię brzuch i czujesz, że **zaraz zemdlejesz lub bardzo kręci ci się w głowie**.\n- Jeśli masz silny ból brzucha, a lek przeciwbólowy nie pomógł, jeszcze tego samego dnia pilnie zasięgnij porady lekarskiej.\n- Jeśli możesz być w ciąży i boli cię brzuch, pilnie zasięgnij porady lekarskiej, **nawet jeśli test ciążowy jest negatywny lub nie został zrobiony**. Może to być objaw ciąży pozamacicznej.\n- Jeśli ból brzucha ciągle wraca i nie jest związany z cyklem, skonsultuj się z lekarzem."
+    },
+    "ovulation-tests": {
+      "title": "Testy owulacyjne (testy LH)",
+      "aliases": [
+        "test owulacyjny",
+        "test LH",
+        "zestaw owulacyjny",
+        "predyktor owulacji",
+        "OPK",
+        "pik LH",
+        "test hormonu luteinizującego",
+        "paski owulacyjne",
+        "monitor płodności"
+      ],
+      "glance": "Test owulacyjny wykrywa wzrost poziomu LH, który następuje tuż przed uwolnieniem komórki jajowej. Może podpowiedzieć, kiedy są dni płodne, ale to tylko szacunek.",
+      "overview": "Test owulacyjny, nazywany też testem LH, to test z moczu, który można kupić bez recepty. Wykrywa wzrost poziomu hormonu luteinizującego (LH) w moczu. Tuż przed owulacją organizm gwałtownie wydziela LH i to właśnie ten wyrzut powoduje uwolnienie komórki jajowej.\n\nPo pozytywnym wyniku testu komórka jajowa zwykle zostaje uwolniona w ciągu jednego do dwóch dni. Osoby starające się o ciążę czasem korzystają z testów, by zorientować się, które dni są u nich najbardziej płodne. Niektóre zestawy są sprzedawane jako monitory płodności i działają tak samo, wykrywając wyrzut LH.\n\nTest nie pokazuje, że komórka jajowa została uwolniona, ani nie mówi, czy możesz zajść w ciążę. Wskazuje tylko dni, w których owulacja jest prawdopodobna. Sposób użycia zestawu wyjaśnia instrukcja na opakowaniu i różni się on w zależności od marki.\n\nNie używaj testu owulacyjnego do zapobiegania ciąży. Plemniki mogą przetrwać w organizmie do 7 dni, więc stosunek przed pozytywnym wynikiem testu może doprowadzić do ciąży.",
+      "deep": "Owulacja występuje u różnych osób w różnym czasie, a czas poprzedzający owulację może się zmieniać z miesiąca na miesiąc nawet u tej samej osoby. W regularnym cyklu owulacja zwykle następuje od około 10 do 16 dni przed następną miesiączką. Okno płodności różni się u poszczególnych osób, a każde narzędzie, które je wylicza, także zestaw testowy, daje szacunek, a nie gwarancję.\n\nTesty owulacyjne to jeden z kilku sposobów śledzenia dni płodnych. Inne to codzienne poranne mierzenie temperatury, które pokazuje owulację dopiero po fakcie, oraz obserwacja śluzu szyjkowego, który w dni płodne staje się przejrzysty i śliski, jak surowe białko jaja.\n\nNiektóre choroby wpływają na owulację. Przy zespole policystycznych jajników (PCOS) jajniki mogą nie uwalniać komórki jajowej co miesiąc, a miesiączki mogą być nieregularne lub występować w dużych odstępach. Jeśli masz nieregularne cykle, trudniej może być ustalić, kiedy robić test, i warto porozmawiać o tym z lekarzem, zamiast polegać wyłącznie na zestawie.",
+      "when_to_see_doctor": "- Twoje miesiączki są nieregularne lub często ich brakuje i chcesz zrozumieć dlaczego.\n- Starasz się o ciążę od roku bez powodzenia albo od sześciu miesięcy, jeśli masz 35 lat lub więcej. Lekarz może sprawdzić owulację i inne możliwe przyczyny.\n- Masz ponad 40 lat i starasz się o ciążę. ACOG zaleca wczesną rozmowę z lekarzem.",
+      "red_flags": "- Jeśli możesz być w ciąży, nawet bez pozytywnego testu, i masz ból brzucha po jednej stronie lub krwawienie, pilnie zasięgnij porady lekarskiej. Może to być objaw ciąży pozamacicznej.\n- Jeśli ból jest nagły i silny albo czujesz, że zaraz zemdlejesz, zadzwoń pod numer **{{emergency}}**."
+    },
+    "irregular-periods": {
+      "title": "Nieregularne miesiączki",
+      "aliases": [
+        "nieregularne miesiączki",
+        "nieregularny cykl",
+        "nieprzewidywalna miesiączka",
+        "rozregulowany okres",
+        "krótki cykl",
+        "długi cykl",
+        "za częste miesiączki",
+        "za rzadkie miesiączki",
+        "zmiany długości cyklu"
+      ],
+      "glance": "Cykle bywają różne i wiele osób ma czasem cykl nieregularny. Warto znać częste przyczyny i wiedzieć, kiedy porozmawiać z lekarzem.",
+      "overview": "Typowy cykl trwa około 28 dni, licząc od pierwszego dnia jednej miesiączki do dnia poprzedzającego początek następnej. Cykle jednak bardzo się różnią i cykl nieco krótszy lub dłuższy niż 28 dni to częsta rzecz. Długość może się też zmieniać z miesiąca na miesiąc.\n\nNHS określa miesiączki jako nieregularne, gdy odstęp między nimi jest krótszy niż 21 dni lub dłuższy niż 35 dni. Inne służby zdrowia przyjmują nieco inny zakres: według Office on Women's Health miesiączki są nadal regularne, jeśli zwykle pojawiają się co 24 do 38 dni. Porozmawiaj z lekarzem, jeśli twoje cykle często wykraczają poza te zakresy albo jeśli zmienia się twój zwykły rytm.\n\nJeśli miesiączka się spóźnia, a doszło do współżycia, zrób test ciążowy.\n\nNieregularne miesiączki są bardziej prawdopodobne w pierwszych latach po ich rozpoczęciu oraz gdy zbliża się menopauza. Zapisywanie pierwszego dnia każdej miesiączki w aplikacji lub notesie ułatwia dostrzeżenie prawidłowości.",
+      "deep": "Nieregularne miesiączki mogą mieć wiele przyczyn. Według NHS do częstych należą:\n- dojrzewanie i początek menopauzy (zwykle między 45. a 55. rokiem życia);\n- ciąża;\n- antykoncepcja hormonalna, na przykład tabletka zawierająca wyłącznie progestagen, zastrzyk lub wkładka hormonalna;\n- duży spadek lub przyrost masy ciała;\n- stres i lęk;\n- zbyt intensywny wysiłek fizyczny.\n\nNieregularne miesiączki mogą też wynikać z niektórych chorób, w tym z zespołu policystycznych jajników (PCOS, obecnie nazywanego także PMOS) i z zaburzeń tarczycy. Mogą również utrudniać zajście w ciążę, ponieważ owulacja może nie występować regularnie.\n\nLeczenie nie zawsze jest potrzebne. Jeśli jest, zależy od przyczyny. Na przykład pigułka złożona może pomóc przy PMOS, a choroby tarczycy leczy się lekami. Lekarz może pomóc znaleźć przyczynę.",
+      "when_to_see_doctor": "- Masz nieregularne miesiączki i chcesz się dowiedzieć dlaczego.\n- Twoje miesiączki trwają dłużej niż 7 dni.\n- Nie było trzech miesiączek z rzędu.\n- Twoje cykle są nadal nieregularne trzy lata po pierwszej miesiączce.\n- Krwawisz między miesiączkami.\n- Nieregularnym miesiączkom towarzyszy przyrost masy ciała, zmęczenie, zarost na twarzy albo sucha lub tłusta skóra.\n- Przy nieregularnych miesiączkach masz trudności z zajściem w ciążę.",
+      "red_flags": "- **Pilnie** szukaj pomocy medycznej, jeśli **przez kilka godzin z rzędu co godzinę przesiąka co najmniej jedna podpaska** albo czujesz, że **zaraz zemdlejesz, kręci ci się w głowie lub brakuje ci tchu**. Jeśli stan jest ciężki, zadzwoń pod numer **{{emergency}}**.\n- Jeśli możesz być w ciąży i masz **silny ból brzucha po jednej stronie, ból na szczycie barku lub obfite krwawienie**, pilnie zgłoś się po pomoc na szpitalny oddział ratunkowy lub zadzwoń pod numer **{{emergency}}**."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "Odstawienie antykoncepcji hormonalnej",
+      "aliases": [
+        "odstawienie tabletek",
+        "odstawienie pigułki",
+        "po odstawieniu pigułki",
+        "rezygnacja z antykoncepcji",
+        "jak odstawić antykoncepcję",
+        "płodność po tabletkach",
+        "okres po odstawieniu tabletek",
+        "odstawienie zastrzyku",
+        "odstawienie mini-pigułki"
+      ],
+      "glance": "Po odstawieniu antykoncepcji hormonalnej można szybko zajść w ciążę: w przypadku pigułki zwykle w ciągu około miesiąca, a po zastrzyku może to potrwać nawet rok.",
+      "overview": "Pigułkę możesz odstawić, kiedy chcesz. Implant lub wkładkę hormonalną musi usunąć przeszkolona osoba z personelu medycznego: nie próbuj usuwać ich samodzielnie. Po odstawieniu hormony znikają z organizmu i wraca twój własny cykl. To, jak szybko się to dzieje, zależy od metody.\n\nWedług NHS po odstawieniu pigułki złożonej płodność zwykle wraca do wcześniejszego poziomu po około miesiącu. Po tabletce zawierającej wyłącznie progestagen (mini-pigułce) możliwość zajścia w ciążę zwykle wraca po około miesiącu. Po zastrzyku antykoncepcyjnym może to potrwać nawet rok.\n\nJeśli więc nie chcesz zajść w ciążę, potrzebujesz innej metody antykoncepcji od dnia, w którym odstawiasz pigułkę, albo od dnia, na który przypada kolejny zastrzyk. Nie czekaj, aż wróci miesiączka. Jeśli chcesz zajść w ciążę, być może możesz zacząć starania wcześniej, niż się spodziewasz.",
+      "deep": "Metody hormonalne mogą zmieniać miesiączki w czasie ich stosowania. NHS wymienia tabletkę zawierającą wyłącznie progestagen, zastrzyk i wkładkę hormonalną wśród przyczyn nieregularnych miesiączek, więc po odstawieniu twój rytm może się znów zmienić. Niektóre metody stosuje się też, by pomóc przy obfitych lub bolesnych miesiączkach, trądziku lub endometriozie, o czym warto pamiętać, jeśli myślisz o odstawieniu.\n\nAntykoncepcja hormonalna nie chroni przed zakażeniami przenoszonymi drogą płciową. Prezerwatywa chroni, dlatego warto jej używać przy każdym stosunku.\n\nJeśli po odstawieniu miesiączki nie wracają lub stają się nieregularne, więcej znajdziesz w artykułach o braku i nieregularności miesiączek.",
+      "when_to_see_doctor": "- Chcesz przestać i porozmawiać o tym, co stosować zamiast tej metody.\n- Nie było trzech miesiączek z rzędu albo miesiączki pozostają nieregularne. Jeśli doszło do współżycia, zrób test ciążowy.\n- Stosowałaś tę metodę z powodu obfitych lub bolesnych miesiączek, trądziku lub endometriozy i chcesz porozmawiać, co zrobić zamiast tego.\n- Starasz się o ciążę i nie udało się po roku (lub po sześciu miesiącach, jeśli masz 35 lat lub więcej).",
+      "red_flags": "- Jeśli możesz być w ciąży i masz **silny ból brzucha po jednej stronie, ból na szczycie barku lub obfite krwawienie**, pilnie zgłoś się po pomoc na szpitalny oddział ratunkowy lub zadzwoń pod numer **{{emergency}}**. Mogą to być objawy ciąży poza macicą."
     }
   },
   "categories": {

@@ -2391,6 +2391,80 @@
       "deep": "Dzemdes gļotādu ietekmē estrogēns. Viss, kas ilgstoši paaugstina estrogēna līmeni, var palielināt risku, tostarp liekais svars, nekad nedzemdēts bērns, vēla menopauza, policistisko olnīcu sindroms un daži hormonterapijas veidi. Citi faktori ir diabēts, dzemdes, olnīcu vai zarnu vēzis ģimenē, iedzimts stāvoklis, ko sauc par Linča sindromu, un dažas agrāk saņemtas ārstēšanas, piemēram, iegurņa staru terapija vai tamoksifēns. Histerektomija, kurā tiek izņemta dzemde, risku novērš.\n\nLai noskaidrotu simptomu cēloni, ārsts var nozīmēt iegurņa ultraskaņu un paņemt nelielu dzemdes gļotādas paraugu izmeklēšanai zem mikroskopa. Tas parasti tiek veikts ambulatori. Cilvēkiem bez simptomiem dzemdes vēža regulāra skrīninga nav, un dzemdes kakla skrīnings to nepārbauda.",
       "when_to_see_doctor": "Vērsieties pie ārsta vai ģimenes ārsta, ja:\n\n- jums ir jebkāda asiņošana vai smērēšanās pēc menopauzes\n- jums ir asiņošana starp menstruācijām vai menstruācijas kļūst bagātīgākas, nekā jums ir normāli, īpaši, ja esat vecāka par 40 gadiem vai jums ir riska faktori\n- mainās jūsu maksts izdalījumi un šīs izmaiņas saglabājas\n- jums ir ilgstošas sāpes iegurnī vai jaunas sāpes dzimumakta laikā\n\nJa lietojat hormonterapiju un jums rodas negaidīta asiņošana, pastāstiet arī par to.",
       "red_flags": "- **Asiņošana pēc menopauzes, lai cik neliela vai īslaicīga, ir jāpārbauda, tiklīdz varat saņemt pierakstu.** Negaidiet, vai tā atkārtosies.\n- Meklējiet steidzamu palīdzību, ja asiņošana ir bagātīga un ātri piesūcina higiēniskās paketes vai ja asiņošanu pavada reibonis vai ģībonis."
+    },
+    "ovulation-pain": {
+      "title": "Ovulācijas sāpes",
+      "aliases": [
+        "ovulācijas sāpes",
+        "mittelschmerz",
+        "sāpes cikla vidū",
+        "sāpes starp menstruācijām",
+        "vienpusējas sāpes vēdera lejasdaļā",
+        "ovulācijas krampji",
+        "sāpes ovulācijas laikā"
+      ],
+      "glance": "Daži ap ovulācijas laiku jūt īslaicīgas sāpes vienā vēdera pusē. Tas ir bieži un parasti pāriet vienas vai divu dienu laikā.",
+      "overview": "Ovulācijas sāpes ir trulas smeldzošas sāpes vai asa, pēkšņa dūriena sajūta vēdera lejasdaļā ap to laiku, kad olnīca atbrīvo olšūnu. Tas ir bieži un var gadīties ikvienam, kam notiek ovulācija. Parasti tās parādās apmēram 14 dienas pirms nākamās menstruācijas, tāpēc konkrētā diena ir atkarīga no jūsu cikla garuma.\n\nSāpes parasti jūt vienā pusē vienlaikus, un no cikla uz ciklu puse var mainīties atkarībā no tā, kura olnīca atbrīvo olšūnu. Tās var ilgt no dažām minūtēm līdz vienai vai divām dienām. Līdz ar tām varat pamanīt arī nelielu asiņošanu vai izdalījumus no maksts.\n\nLielākajai daļai ovulācijas sāpes ir īslaicīgas un par tām nav jāuztraucas. Ja sāpes ir vieglas, var pietikt ar siltu vannu vai aptiekā nopērkamu pretsāpju līdzekli; farmaceits var pateikt, kas jums der.",
+      "deep": "Tā kā ovulācijas sāpes seko ciklam, atzīmējot dienu, kad tās parādās, varat pamanīt likumsakarību no mēneša uz mēnesi, un tas palīdz ārstam saprast jūsu aprakstīto.\n\nSāpes tajā pašā vietā var izraisīt arī citi iemesli. To vidū ir endometrioze, olnīcu cistas, dažas seksuāli transmisīvās infekcijas, piemēram, hlamīdijas, rētaudi (saaugumi) pēc operācijas, piemēram, ķeizargrieziena, un ārpusdzemdes grūtniecība. Tāpēc par sāpēm, kas neatbilst iepriekš aprakstītajam, ir vērts runāt, pat ja ovulācijas sāpes jums ir bijušas agrāk.\n\nJa ovulācijas sāpes jūs ļoti traucē, ārsts var ar jums pārrunāt kontracepciju, kas aptur ovulāciju, piemēram, tabletes vai implantu, vai nozīmēt izmeklējumus, ja viņam ir aizdomas par citu cēloni.",
+      "when_to_see_doctor": "- Sāpes nemazinās, lietojot pretsāpju līdzekli.\n- Jūsu vēdera sāpes nav saistītas ar cikla vidu vai jūs neesat droša, kas tās izraisa.\n- Jūs vēlētos pārrunāt, kā novērst to, ka sāpes atgriežas katru mēnesi.",
+      "red_flags": "- Zvaniet **{{emergency}}**, ja vēdera sāpes ir **pēkšņas un stipras** vai ja jums ir vēdera sāpes un jūtat **ģīboņa sajūtu vai stipru reiboni**.\n- Ja jums ir stipras vēdera sāpes un pretsāpju līdzeklis nav palīdzējis, tajā pašā dienā steidzami meklējiet medicīnisku palīdzību.\n- Ja jūs varētu būt stāvoklī un jums sāp vēders, steidzami meklējiet medicīnisku palīdzību, **pat ja grūtniecības tests ir negatīvs vai jūs to neesat veikusi**. Tā var būt ārpusdzemdes grūtniecības pazīme.\n- Ja vēdera sāpes atkārtojas un neseko jūsu ciklam, vērsieties pie ārsta."
+    },
+    "ovulation-tests": {
+      "title": "Ovulācijas testi (LH testi)",
+      "aliases": [
+        "ovulācijas tests",
+        "LH tests",
+        "ovulācijas testu komplekts",
+        "ovulācijas noteikšana",
+        "OPK",
+        "LH pīķis",
+        "luteinizējošā hormona tests",
+        "ovulācijas teststrēmeles",
+        "auglības monitors"
+      ],
+      "glance": "Ovulācijas tests nosaka LH līmeņa kāpumu, kas notiek tieši pirms olšūnas atbrīvošanās. Tas var norādīt uz jūsu auglīgajām dienām, taču tas ir tikai aptuvens novērtējums.",
+      "overview": "Ovulācijas tests, ko sauc arī par LH testu, ir urīna tests, ko var iegādāties bez receptes. Tas nosaka luteinizējošā hormona (LH) līmeņa paaugstināšanos urīnā. Tieši pirms ovulācijas organisms strauji izdala LH, un tieši šis pīķis izraisa olšūnas atbrīvošanos.\n\nPēc pozitīva testa olšūna parasti atbrīvojas vienas līdz divu dienu laikā. Tie, kas cenšas ieņemt bērnu, dažkārt to izmanto, lai gūtu priekšstatu par savām auglīgākajām dienām. Daži komplekti tiek pārdoti kā auglības monitori, un tie darbojas tāpat, nosakot LH pīķi.\n\nTests neparāda, ka olšūna ir atbrīvojusies, un nepasaka, vai jums var iestāties grūtniecība. Tas tikai norāda uz dienām, kad ovulācija ir ticama. Instrukcija uz iepakojuma paskaidro, kā lietot jūsu komplektu, un dažādiem ražotājiem tā atšķiras.\n\nNeizmantojiet ovulācijas testu, lai izvairītos no grūtniecības. Spermatozoīdi organismā var dzīvot līdz 7 dienām, tāpēc dzimumakts pirms pozitīva testa var beigties ar grūtniecību.",
+      "deep": "Ovulācija dažādiem cilvēkiem notiek atšķirīgā laikā, un laiks līdz ovulācijai var mainīties no mēneša uz mēnesi pat vienam un tam pašam cilvēkam. Regulārā ciklā ovulācija parasti notiek apmēram 10 līdz 16 dienas pirms nākamās menstruācijas. Auglīgais periods dažādiem cilvēkiem atšķiras, un jebkurš rīks, kas to aprēķina, arī testu komplekts, sniedz aplēsi, nevis garantiju.\n\nOvulācijas testi ir viens no vairākiem veidiem, kā sekot auglīgajām dienām. Citi ir temperatūras mērīšana un pierakstīšana katru rītu, kas ovulāciju parāda tikai pēc tam, un dzemdes kakla gļotu pārbaude, kas auglīgajās dienās kļūst dzidras un slidenas kā jēls olas baltums.\n\nDaži veselības stāvokļi ietekmē ovulāciju. Policistisko olnīcu sindroma (PCOS) gadījumā olnīcas var neatbrīvot olšūnu katru mēnesi, un menstruācijas var būt neregulāras vai ar lieliem starplaikiem. Ja jūsu cikli ir neregulāri, var būt grūtāk zināt, kad testēt, un par to ir vērts aprunāties ar ārstu, nevis paļauties tikai uz komplektu.",
+      "when_to_see_doctor": "- Jūsu menstruācijas ir neregulāras vai bieži iztrūkst, un jūs vēlētos saprast, kāpēc.\n- Jūs gadu bez panākumiem cenšaties ieņemt bērnu, vai sešus mēnešus, ja jums ir 35 gadi vai vairāk. Ārsts var izvērtēt ovulāciju un citus iespējamos cēloņus.\n- Jums ir vairāk nekā 40 gadu un jūs cenšaties ieņemt bērnu. ACOG iesaka aprunāties ar ārstu jau agri.",
+      "red_flags": "- Ja jūs varētu būt stāvoklī, pat bez pozitīva testa, un jums ir vienpusējas vēdera sāpes vai asiņošana, steidzami meklējiet medicīnisku palīdzību. Tā var būt ārpusdzemdes grūtniecības pazīme.\n- Ja sāpes ir pēkšņas un stipras vai jums ir ģīboņa sajūta, zvaniet **{{emergency}}**."
+    },
+    "irregular-periods": {
+      "title": "Neregulāras menstruācijas",
+      "aliases": [
+        "neregulāras menstruācijas",
+        "neregulārs cikls",
+        "neparedzamas menstruācijas",
+        "menstruācijas nāk kā pagadās",
+        "īss cikls",
+        "garš cikls",
+        "menstruācijas pārāk bieži",
+        "menstruācijas pārāk reti",
+        "cikla garuma izmaiņas"
+      ],
+      "glance": "Cikli atšķiras, un daudziem tie brīžiem ir neregulāri. Ir vērts zināt biežākos cēloņus un to, kad aprunāties ar ārstu.",
+      "overview": "Tipisks cikls ir apmēram 28 dienas, skaitot no vienas menstruācijas pirmās dienas līdz dienai pirms nākamās sākuma. Taču cikli ļoti atšķiras, un cikls, kas ir mazliet īsāks vai garāks par 28 dienām, ir bieža parādība. Arī garums var mainīties no mēneša uz mēnesi.\n\nNHS menstruācijas raksturo kā neregulāras, ja starplaiks starp tām ir īsāks par 21 dienu vai garāks par 35 dienām. Citi veselības dienesti izmanto nedaudz atšķirīgu diapazonu: Office on Women's Health uzskata, ka menstruācijas joprojām ir regulāras, ja tās parasti nāk ik pēc 24 līdz 38 dienām. Aprunājieties ar ārstu, ja jūsu cikli bieži ir ārpus šiem diapazoniem vai ja mainās jūsu ierastais ritms.\n\nJa menstruācija kavējas un jums ir bijis dzimumakts, veiciet grūtniecības testu.\n\nNeregulāras menstruācijas biežāk ir pirmajos gados pēc to sākšanās un tad, kad tuvojas menopauze. Ja katras menstruācijas pirmo dienu pierakstāt lietotnē vai dienasgrāmatā, jebkuru likumsakarību ir vieglāk pamanīt.",
+      "deep": "Menstruācijas var kļūt neregulāras daudzu iemeslu dēļ. Saskaņā ar NHS biežākie cēloņi ir:\n- pubertāte un menopauzes sākums (parasti no 45 līdz 55 gadiem);\n- grūtniecība;\n- hormonālā kontracepcija, piemēram, tikai progestagēnu saturošās tabletes, injekcija vai hormonālā spirāle;\n- liels svara zudums vai pieaugums;\n- stress un trauksme;\n- pārāk intensīva fiziskā slodze.\n\nNeregulāras menstruācijas var izraisīt arī dažas slimības, tostarp policistisko olnīcu sindroms (PCOS, tagad saukts arī par PMOS) un vairogdziedzera problēmas. Neregulāras menstruācijas var arī apgrūtināt grūtniecības iestāšanos, jo ovulācija var nenotikt regulāri.\n\nĀrstēšana ne vienmēr ir nepieciešama. Ja tā vajadzīga, tā ir atkarīga no cēloņa. Piemēram, kombinētās tabletes var palīdzēt PMOS gadījumā, un vairogdziedzera problēmas ārstē ar zālēm. Ārsts var palīdzēt noskaidrot cēloni.",
+      "when_to_see_doctor": "- Jūsu menstruācijas ir neregulāras, un jūs vēlaties noskaidrot, kāpēc.\n- Jūsu menstruācijas ilgst vairāk nekā 7 dienas.\n- Jums ir izpalikušas trīs menstruācijas pēc kārtas.\n- Jūsu cikli joprojām ir neregulāri trīs gadus pēc pirmās menstruācijas.\n- Jums ir asiņošana starp menstruācijām.\n- Neregulārās menstruācijas pavada svara pieaugums, nogurums, apmatojums uz sejas vai sausa vai taukaina āda.\n- Neregulārās menstruācijas pavada grūtības ieņemt bērnu.",
+      "red_flags": "- **Steidzami** meklējiet medicīnisku palīdzību, ja **vairākas stundas pēc kārtas katru stundu caurmērcējat vienu vai vairākas paketes** vai jūtat **ģīboņa sajūtu, reiboni vai elpas trūkumu**. Ja stāvoklis ir smags, zvaniet **{{emergency}}**.\n- Ja jūs varētu būt stāvoklī un jums ir **stipras vienpusējas vēdera sāpes, sāpes pleca galā vai stipra asiņošana**, steidzami vērsieties neatliekamās palīdzības nodaļā vai zvaniet **{{emergency}}**."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "Hormonālās kontracepcijas pārtraukšana",
+      "aliases": [
+        "tablešu pārtraukšana",
+        "pārtraukt kontracepcijas tabletes",
+        "pēc tabletēm",
+        "pretapaugļošanās līdzekļu pārtraukšana",
+        "pārtraukt kontracepciju",
+        "auglība pēc tabletēm",
+        "stāvoklis pēc tablešu pārtraukšanas",
+        "injekcijas pārtraukšana",
+        "minitablešu pārtraukšana"
+      ],
+      "glance": "Pēc hormonālās kontracepcijas pārtraukšanas grūtniecība var iestāties drīz: pēc tabletēm parasti apmēram mēneša laikā, pēc injekcijas tas var aizņemt līdz gadam.",
+      "overview": "Tabletes varat pārtraukt lietot, kad vien vēlaties. Implants vai hormonālā spirāle jāizņem apmācītam speciālistam: nemēģiniet to izņemt pati. Kad pārtraucat, hormoni izdalās no organisma un sākas jūsu pašas cikls. Cik ātri tas notiek, ir atkarīgs no metodes.\n\nNHS norāda, ka pēc kombinēto tablešu pārtraukšanas auglība parasti atgriežas iepriekšējā līmenī apmēram pēc mēneša. Pēc tikai progestagēnu saturošām tabletēm (minitabletēm) iespēja iestāties grūtniecībai parasti atgriežas apmēram mēneša laikā. Pēc kontracepcijas injekcijas tas var aizņemt līdz gadam.\n\nTāpēc, ja nevēlaties grūtniecību, jums vajadzīga cita kontracepcijas metode no dienas, kad pārtraucat tabletes, vai no dienas, kad būtu jāsaņem nākamā injekcija. Negaidiet, līdz atgriežas menstruācijas. Ja vēlaties grūtniecību, iespējams, varēsiet sākt mēģināt ātrāk, nekā gaidāt.",
+      "deep": "Hormonālās metodes lietošanas laikā var mainīt menstruācijas. NHS starp neregulāru menstruāciju cēloņiem min tikai progestagēnu saturošās tabletes, injekciju un hormonālo spirāli, tāpēc pēc pārtraukšanas jūsu ritms var atkal mainīties. Dažas metodes lieto arī, lai palīdzētu pie stiprām vai sāpīgām menstruācijām, pūtītēm vai endometriozes, un to ir vērts paturēt prātā, ja domājat par pārtraukšanu.\n\nHormonālā kontracepcija neaizsargā pret seksuāli transmisīvajām infekcijām. Prezervatīvs aizsargā, tāpēc to ir vērts lietot katrā dzimumaktā.\n\nJa pārtraucat un menstruācijas neatgriežas vai kļūst neregulāras, vairāk uzzināsiet rakstos par kavētām un neregulārām menstruācijām.",
+      "when_to_see_doctor": "- Jūs vēlaties pārtraukt un pārrunāt, ko lietot tās vietā.\n- Jums izpaliek trīs menstruācijas pēc kārtas vai menstruācijas paliek neregulāras. Ja jums ir bijis dzimumakts, veiciet grūtniecības testu.\n- Jūs lietojāt šo metodi stipru vai sāpīgu menstruāciju, pūtīšu vai endometriozes dēļ un vēlaties pārrunāt, ko darīt tās vietā.\n- Jūs cenšaties ieņemt bērnu un tas nav izdevies gada laikā (vai sešos mēnešos, ja jums ir 35 gadi vai vairāk).",
+      "red_flags": "- Ja jūs varētu būt stāvoklī un jums ir **stipras vienpusējas vēdera sāpes, sāpes pleca galā vai stipra asiņošana**, steidzami vērsieties neatliekamās palīdzības nodaļā vai zvaniet **{{emergency}}**. Tās var būt ārpusdzemdes grūtniecības pazīmes."
     }
   },
   "categories": {

@@ -2401,6 +2401,80 @@
       "deep": "Gimdos gleivinę veikia estrogenas. Viskas, kas ilgą laiką didina estrogeno kiekį, gali didinti riziką: antsvoris, niekada negimdyta, vėlyva menopauzė, policistinių kiaušidžių sindromas ir kai kurios hormonų terapijos rūšys. Kiti veiksniai: diabetas, gimdos, kiaušidžių ar žarnyno vėžys šeimoje, paveldima būklė, vadinama Linčo sindromu, ir kai kurie ankstesni gydymo būdai, pavyzdžiui, dubens spindulinė terapija ar tamoksifenas. Pašalinus gimdą operacijos metu, rizikos nebelieka.\n\nSiekdamas ištirti simptomus, gydytojas gali paskirti dubens ultragarsą ir paimti mažą gimdos gleivinės mėginį tirti mikroskopu. Paprastai tai daroma ambulatoriškai. Įprastinės gimdos vėžio patikros žmonėms be simptomų nėra, o gimdos kaklelio patikra jo netikrina.",
       "when_to_see_doctor": "Kreipkitės į gydytoją ar šeimos gydytoją, jei:\n\n- po menopauzės kraujuojate ar pastebite kruvinų išskyrų\n- kraujuojate tarp mėnesinių arba mėnesinės tapo gausesnės nei jums įprasta, ypač jei esate vyresnė nei 40 metų ar turite rizikos veiksnių\n- pakito makšties išskyros ir šis pokytis išlieka\n- jus nuolat skauda dubenį arba lytinių santykių metu atsirado naujas skausmas\n\nJei vartojate hormonų terapiją ir netikėtai pradėjote kraujuoti, taip pat apie tai pasakykite.",
       "red_flags": "- **Kraujavimas po menopauzės, kad ir koks lengvas ar trumpas, turi būti ištirtas, kai tik gausite vizitą.** Nelaukite, ar jis pasikartos.\n- Kreipkitės skubios pagalbos, jei kraujuojate taip gausiai, kad greitai prisotinate higieninius paketus, arba kraujavimą lydi svaigimas ar alpimas."
+    },
+    "ovulation-pain": {
+      "title": "Ovuliacijos skausmas",
+      "aliases": [
+        "ovuliacijos skausmas",
+        "mittelschmerz",
+        "skausmas ciklo viduryje",
+        "skausmas tarp mėnesinių",
+        "vienpusis pilvo apačios skausmas",
+        "ovuliacijos spazmai",
+        "skauda ovuliacijos metu"
+      ],
+      "glance": "Kai kurie žmonės apie ovuliaciją jaučia trumpą maudimą vienoje pilvo pusėje. Tai dažna ir paprastai praeina per dieną ar dvi.",
+      "overview": "Ovuliacijos skausmas – tai bukas maudimas arba aštrus, staigus dūris pilvo apačioje maždaug tuo metu, kai kiaušidė išleidžia kiaušinėlį. Tai dažna ir gali pasitaikyti kiekvienam, kuriam vyksta ovuliacija. Paprastai jis atsiranda maždaug 14 dienų iki kitų mėnesinių, todėl tiksli diena priklauso nuo jūsų ciklo trukmės.\n\nSkausmas paprastai jaučiamas vienu metu vienoje pusėje, o skirtingų ciklų metu pusė gali keistis, priklausomai nuo to, kuri kiaušidė išleidžia kiaušinėlį. Jis gali trukti nuo kelių minučių iki dienos ar dviejų. Kartu galite pastebėti ir nedidelį kraujavimą ar išskyras iš makšties.\n\nDaugumai ovuliacijos skausmas būna trumpas ir nėra dėl ko nerimauti. Jei skausmas silpnas, gali pakakti šiltos vonios arba vaistinėje įsigytų vaistų nuo skausmo; vaistininkas gali patarti, kas jums tinka.",
+      "deep": "Kadangi ovuliacijos skausmas seka ciklą, užsirašydami, kurią dieną jis atsiranda, galite pastebėti dėsningumą iš mėnesio į mėnesį, o gydytojui tai padeda suprasti, ką apibūdinate.\n\nSkausmą toje pačioje vietoje gali sukelti ir kitos priežastys. Tai endometriozė, kiaušidžių cistos, kai kurios lytiniu keliu plintančios infekcijos, pavyzdžiui, chlamidiozė, randinis audinys (sąaugos) po operacijos, pavyzdžiui, cezario pjūvio, ir negimdinis nėštumas. Todėl apie skausmą, kuris neatitinka aprašyto, verta pasikalbėti, net jei ovuliacijos skausmą esate jautę anksčiau.\n\nJei ovuliacijos skausmas jums labai trukdo, gydytojas gali aptarti su jumis kontracepciją, kuri stabdo ovuliaciją, pavyzdžiui, tabletes ar implantą, arba paskirti tyrimus, jei įtaria kitą priežastį.",
+      "when_to_see_doctor": "- Skausmas nepraeina išgėrus vaistų nuo skausmo.\n- Jūsų pilvo skausmas nesusijęs su ciklo viduriu arba nesate tikri, kas jį sukelia.\n- Norėtumėte pasikalbėti, kaip išvengti, kad skausmas nesikartotų kiekvieną mėnesį.",
+      "red_flags": "- Skambinkite **{{emergency}}**, jei pilvo skausmas **staigus ir stiprus** arba jei skauda pilvą ir jaučiatės, lyg **alptumėte, ar labai svaigsta galva**.\n- Jei stipriai skauda pilvą ir vaistai nuo skausmo nepadėjo, tą pačią dieną skubiai kreipkitės į medikus.\n- Jei galite būti nėščia ir skauda pilvą, skubiai kreipkitės į medikus, **net jei nėštumo testas neigiamas arba jo nedarėte**. Tai gali būti negimdinio nėštumo požymis.\n- Jei pilvo skausmas vis pasikartoja ir nesutampa su jūsų ciklu, kreipkitės į gydytoją."
+    },
+    "ovulation-tests": {
+      "title": "Ovuliacijos testai (LH testai)",
+      "aliases": [
+        "ovuliacijos testas",
+        "LH testas",
+        "ovuliacijos testų rinkinys",
+        "ovuliacijos nustatymas",
+        "OPK",
+        "LH šuolis",
+        "liuteinizuojančio hormono testas",
+        "ovuliacijos juostelės",
+        "vaisingumo monitorius"
+      ],
+      "glance": "Ovuliacijos testas aptinka LH padidėjimą, atsirandantį prieš pat kiaušinėlio išsiskyrimą. Jis gali padėti nuspėti vaisingas dienas, tačiau tai tik apytikslis įvertinimas.",
+      "overview": "Ovuliacijos testas, dar vadinamas LH testu, – tai šlapimo testas, kurį galima įsigyti be recepto. Jis aptinka liuteinizuojančio hormono (LH) padidėjimą šlapime. Prieš pat ovuliaciją organizmas staiga išskiria daug LH, ir būtent šis šuolis paskatina kiaušinėlio išsiskyrimą.\n\nPo teigiamo testo kiaušinėlis paprastai išsiskiria per vieną–dvi dienas. Bandantys pastoti kartais jį naudoja, norėdami suprasti, kurios dienos vaisingiausios. Kai kurie rinkiniai parduodami kaip vaisingumo monitoriai ir veikia taip pat – aptikdami LH šuolį.\n\nTestas neparodo, kad kiaušinėlis išsiskyrė, ir nepasako, ar galite pastoti. Jis tik nurodo dienas, kai ovuliacija tikėtina. Kaip naudoti jūsų rinkinį, paaiškinta ant pakuotės esančioje instrukcijoje, ir skirtingų gamintojų ji skiriasi.\n\nNenaudokite ovuliacijos testo nėštumui išvengti. Spermatozoidai organizme gali gyventi iki 7 dienų, todėl lytiniai santykiai prieš teigiamą testą gali baigtis nėštumu.",
+      "deep": "Skirtingiems žmonėms ovuliacija įvyksta skirtingu metu, o laikas iki ovuliacijos gali kisti kas mėnesį net tam pačiam žmogui. Reguliaraus ciklo metu ovuliacija paprastai įvyksta maždaug likus 10–16 dienų iki kitų mėnesinių. Vaisingumo laikotarpis skirtingiems žmonėms skiriasi, o bet kuri priemonė, kuri jį apskaičiuoja, taip pat ir testų rinkinys, pateikia įvertinimą, o ne garantiją.\n\nOvuliacijos testai – vienas iš kelių būdų sekti vaisingas dienas. Kiti būdai – kas rytą matuoti ir žymėtis temperatūrą, o tai ovuliaciją parodo tik vėliau, ir stebėti gimdos kaklelio gleives, kurios vaisingomis dienomis tampa skaidrios ir slidžios kaip žalias kiaušinio baltymas.\n\nKai kurios būklės turi įtakos ovuliacijai. Sergant policistinių kiaušidžių sindromu (PCOS), kiaušidės gali išleisti kiaušinėlį ne kiekvieną mėnesį, o mėnesinės gali būti nereguliarios ar retos. Jei jūsų ciklai nereguliarūs, gali būti sunkiau žinoti, kada testuotis, ir verta apie tai pasikalbėti su gydytoju, o ne pasikliauti vien rinkiniu.",
+      "when_to_see_doctor": "- Jūsų mėnesinės nereguliarios arba dažnai jų nebūna ir norėtumėte suprasti kodėl.\n- Metus nesėkmingai bandote pastoti arba šešis mėnesius, jei jums 35 metai ar daugiau. Gydytojas gali įvertinti ovuliaciją ir kitas galimas priežastis.\n- Jums daugiau nei 40 metų ir bandote pastoti. ACOG pataria anksti pasikalbėti su gydytoju.",
+      "red_flags": "- Jei galite būti nėščia, net ir be teigiamo testo, ir jaučiate vienpusį pilvo skausmą ar kraujuojate, skubiai kreipkitės į medikus. Tai gali būti negimdinio nėštumo požymis.\n- Jei skausmas staigus ir stiprus arba jaučiatės, lyg alptumėte, skambinkite **{{emergency}}**."
+    },
+    "irregular-periods": {
+      "title": "Nereguliarios mėnesinės",
+      "aliases": [
+        "nereguliarios mėnesinės",
+        "nereguliarus ciklas",
+        "nenuspėjamos mėnesinės",
+        "mėnesinės kada papuola",
+        "trumpas ciklas",
+        "ilgas ciklas",
+        "mėnesinės per dažnai",
+        "mėnesinės per retai",
+        "ciklo trukmės pokyčiai"
+      ],
+      "glance": "Ciklai skiriasi, ir daugeliui jie kartais būna nereguliarūs. Verta žinoti dažnas priežastis ir kada pasikalbėti su gydytoju.",
+      "overview": "Įprastas ciklas trunka apie 28 dienas, skaičiuojant nuo pirmosios vienų mėnesinių dienos iki dienos prieš prasidedant kitoms. Tačiau ciklai labai skiriasi, ir kiek trumpesnis ar ilgesnis nei 28 dienų ciklas yra dažnas. Trukmė taip pat gali kisti kas mėnesį.\n\nNHS mėnesines laiko nereguliariomis, kai tarpas tarp jų trumpesnis nei 21 diena arba ilgesnis nei 35 dienos. Kitos sveikatos tarnybos taiko kiek kitokį intervalą: Office on Women's Health teigia, kad mėnesinės vis dar reguliarios, jei paprastai prasideda kas 24–38 dienas. Pasikalbėkite su gydytoju, jei jūsų ciklai dažnai nepatenka į šiuos intervalus arba pasikeičia įprastas jų pobūdis.\n\nJei mėnesinės vėluoja ir turėjote lytinių santykių, atlikite nėštumo testą.\n\nNereguliarios mėnesinės labiau tikėtinos pirmaisiais metais po jų pradžios ir artėjant menopauzei. Žymintis pirmąją kiekvienų mėnesinių dieną programėlėje ar dienoraštyje, lengviau pastebėti dėsningumą.",
+      "deep": "Mėnesines nereguliarias gali padaryti daug dalykų. Pasak NHS, dažnos priežastys yra šios:\n- brendimas ir menopauzės pradžia (paprastai tarp 45 ir 55 metų);\n- nėštumas;\n- hormoninė kontracepcija, pavyzdžiui, vien progestogeno tabletės, injekcija ar hormoninė spiralė;\n- didelis svorio kritimas ar augimas;\n- stresas ir nerimas;\n- per didelis fizinis krūvis.\n\nNereguliarias mėnesines gali sukelti ir kai kurios sveikatos būklės, įskaitant policistinių kiaušidžių sindromą (PCOS, dabar dar vadinamą PMOS) ir skydliaukės sutrikimus. Dėl nereguliarių mėnesinių gali būti sunkiau pastoti, nes ovuliacija gali vykti nereguliariai.\n\nGydymo reikia ne visada. Kai jo reikia, jis priklauso nuo priežasties. Pavyzdžiui, sergant PMOS gali padėti kombinuotos tabletės, o skydliaukės sutrikimai gydomi vaistais. Gydytojas gali padėti nustatyti priežastį.",
+      "when_to_see_doctor": "- Jūsų mėnesinės nereguliarios ir norėtumėte išsiaiškinti kodėl.\n- Jūsų mėnesinės trunka ilgiau nei 7 dienas.\n- Praleidote trejas mėnesines iš eilės.\n- Jūsų ciklai vis dar nereguliarūs praėjus trejiems metams po pirmųjų mėnesinių.\n- Kraujuojate tarp mėnesinių.\n- Nereguliarias mėnesines lydi svorio augimas, nuovargis, plaukų augimas ant veido arba sausa ar riebi oda.\n- Nereguliarias mėnesines lydi sunkumai pastoti.",
+      "red_flags": "- **Skubiai** kreipkitės į medikus, jei **kelias valandas iš eilės kas valandą kiaurai permerkiate vieną ar daugiau įklotų** arba jaučiatės, lyg **alptumėte, svaigsta galva ar trūksta oro**. Jei būklė sunki, skambinkite **{{emergency}}**.\n- Jei galite būti nėščia ir jaučiate **stiprų vienpusį pilvo skausmą, skausmą peties viršūnėje arba gausiai kraujuojate**, skubiai kreipkitės į skubiosios pagalbos skyrių arba skambinkite **{{emergency}}**."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "Hormoninės kontracepcijos nutraukimas",
+      "aliases": [
+        "tablečių nutraukimas",
+        "nustoti gerti kontraceptines tabletes",
+        "po tablečių",
+        "kontraceptikų nutraukimas",
+        "nutraukti kontracepciją",
+        "vaisingumas po tablečių",
+        "laikotarpis po tablečių",
+        "injekcijos nutraukimas",
+        "mini tablečių nutraukimas"
+      ],
+      "glance": "Nutraukus hormoninę kontracepciją galima greitai pastoti: po tablečių paprastai maždaug per mėnesį, o po injekcijos gali praeiti iki metų.",
+      "overview": "Tabletes galite nustoti gerti kada panorėjusi. Implantą ar hormoninę spiralę turi išimti apmokytas specialistas: nemėginkite jų išsiimti pati. Kai nutraukiate, hormonai pasišalina iš organizmo ir vėl prasideda jūsų pačios ciklas. Kaip greitai tai įvyksta, priklauso nuo metodo.\n\nNHS teigia, kad nutraukus kombinuotas tabletes vaisingumas paprastai maždaug po mėnesio grįžta į ankstesnį lygį. Po vien progestogeno tablečių (mini tablečių) galimybė pastoti paprastai grįžta maždaug per mėnesį. Po kontraceptinės injekcijos tai gali užtrukti iki metų.\n\nTaigi, jei nenorite pastoti, jums reikia kito kontracepcijos metodo nuo tos dienos, kai nutraukiate tabletes, arba nuo tos dienos, kai turėjote gauti kitą injekciją. Nelaukite, kol sugrįš mėnesinės. Jei norite pastoti, galbūt galėsite pradėti bandyti anksčiau, nei tikitės.",
+      "deep": "Hormoniniai metodai juos vartojant gali pakeisti mėnesines. NHS tarp nereguliarių mėnesinių priežasčių nurodo vien progestogeno tabletes, injekciją ir hormoninę spiralę, todėl nutraukus jų pobūdis gali vėl pasikeisti. Kai kurie metodai taip pat naudojami esant gausioms ar skausmingoms mėnesinėms, spuogams ar endometriozei, ir tai verta turėti omenyje, jei svarstote nutraukti.\n\nHormoninė kontracepcija neapsaugo nuo lytiniu keliu plintančių infekcijų. Prezervatyvas apsaugo, todėl verta jį naudoti kaskart lytiškai santykiaujant.\n\nJei nutraukus mėnesinės nesugrįžta arba tampa nereguliarios, daugiau rasite straipsniuose apie praleistas ir nereguliarias mėnesines.",
+      "when_to_see_doctor": "- Norite nutraukti ir aptarti, ką naudoti vietoj to.\n- Praleidžiate trejas mėnesines iš eilės arba mėnesinės išlieka nereguliarios. Jei turėjote lytinių santykių, atlikite nėštumo testą.\n- Metodą naudojote dėl gausių ar skausmingų mėnesinių, spuogų ar endometriozės ir norite pasikalbėti, ką daryti vietoj to.\n- Bandote pastoti ir per metus to nepavyko (arba per šešis mėnesius, jei jums 35 metai ar daugiau).",
+      "red_flags": "- Jei galite būti nėščia ir jaučiate **stiprų vienpusį pilvo skausmą, skausmą peties viršūnėje arba gausiai kraujuojate**, skubiai kreipkitės į skubiosios pagalbos skyrių arba skambinkite **{{emergency}}**. Tai gali būti negimdinio nėštumo požymiai."
     }
   },
   "categories": {

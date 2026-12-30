@@ -2320,6 +2320,80 @@
       "deep": "Lapisan rahim dipengaruhi oleh estrogen. Apa pun yang menyebabkan kadar estrogen lebih tinggi dalam jangka panjang dapat meningkatkan risiko, termasuk kelebihan berat badan, belum pernah melahirkan, menopause yang terlambat, sindrom ovarium polikistik, dan beberapa jenis terapi hormon. Faktor lain adalah diabetes, riwayat keluarga kanker rahim, ovarium, atau usus, kondisi bawaan yang disebut sindrom Lynch, dan beberapa pengobatan di masa lalu seperti radioterapi panggul atau tamoksifen. Histerektomi yang mengangkat rahim akan menghilangkan risiko ini.\n\nUntuk menyelidiki gejala, dokter dapat mengatur USG panggul dan mungkin mengambil sampel kecil lapisan rahim untuk diperiksa di bawah mikroskop. Ini biasanya dilakukan secara rawat jalan. Tidak ada skrining rutin untuk kanker rahim pada orang tanpa gejala, dan tes serviks tidak memeriksanya.",
       "when_to_see_doctor": "Temui dokter umum jika:\n\n- Anda mengalami perdarahan atau bercak apa pun setelah menopause\n- Anda berdarah di antara haid, atau haid Anda menjadi lebih banyak dari biasanya, terutama jika Anda berusia di atas 40 tahun atau memiliki faktor risiko\n- keputihan vagina Anda berubah dan perubahan itu bertahan\n- Anda mengalami nyeri panggul yang terus-menerus, atau nyeri baru saat berhubungan seks\n\nJika Anda menjalani terapi hormon dan mengalami perdarahan yang tidak terduga, sebutkan juga hal ini.",
       "red_flags": "- **Perdarahan setelah menopause, seringan atau sesingkat apa pun, perlu diperiksa sesegera mungkin.** Jangan menunggu untuk melihat apakah perdarahan itu kembali.\n- Segera cari pertolongan untuk perdarahan hebat yang cepat membasahi pembalut, atau perdarahan disertai pusing atau pingsan."
+    },
+    "ovulation-pain": {
+      "title": "Nyeri ovulasi",
+      "aliases": [
+        "nyeri ovulasi",
+        "mittelschmerz",
+        "nyeri di tengah siklus",
+        "sakit perut di tengah siklus haid",
+        "nyeri panggul satu sisi",
+        "kram ovulasi",
+        "sakit saat masa subur"
+      ],
+      "glance": "Sebagian orang merasakan nyeri singkat di satu sisi perut sekitar waktu ovulasi. Ini umum terjadi dan biasanya hilang dalam satu atau dua hari.",
+      "overview": "Nyeri ovulasi adalah rasa pegal yang tumpul atau tusukan tajam yang tiba-tiba di perut bagian bawah, sekitar waktu ovarium melepaskan sel telur. Ini umum terjadi, dan bisa dialami siapa pun yang berovulasi. Biasanya muncul sekitar 14 hari sebelum haid berikutnya, jadi hari persisnya tergantung pada panjang siklus Anda.\n\nNyeri biasanya terasa di satu sisi pada satu waktu, dan bisa berganti sisi dari satu siklus ke siklus berikutnya, tergantung ovarium mana yang melepaskan sel telur. Nyeri dapat berlangsung dari beberapa menit hingga satu atau dua hari. Anda mungkin juga melihat sedikit perdarahan atau keputihan bersamaan dengan nyeri tersebut.\n\nBagi kebanyakan orang, nyeri ovulasi berlangsung singkat dan tidak perlu dikhawatirkan. Jika nyerinya ringan, mandi air hangat atau obat pereda nyeri dari apotek mungkin sudah cukup; apoteker dapat memberi tahu apa yang cocok untuk Anda.",
+      "deep": "Karena nyeri ovulasi mengikuti siklus, mencatat hari munculnya dapat membantu Anda melihat pola dari bulan ke bulan, dan membantu dokter memahami apa yang Anda ceritakan.\n\nHal lain juga dapat menyebabkan nyeri di area yang sama. Di antaranya endometriosis, kista ovarium, beberapa infeksi menular seksual seperti klamidia, jaringan parut (perlengketan) setelah operasi seperti operasi caesar, dan kehamilan ektopik. Itulah sebabnya nyeri yang tidak sesuai dengan pola di atas perlu dibicarakan, meskipun Anda pernah mengalami nyeri ovulasi sebelumnya.\n\nJika nyeri ovulasi sangat mengganggu Anda, dokter mungkin membicarakan kontrasepsi yang menghentikan ovulasi, seperti pil atau implan, atau mengatur pemeriksaan jika mencurigai penyebab lain.",
+      "when_to_see_doctor": "- Nyeri tidak membaik dengan obat pereda nyeri.\n- Nyeri perut Anda tidak berkaitan dengan pertengahan siklus, atau Anda tidak yakin apa penyebabnya.\n- Anda ingin membicarakan cara agar nyeri tidak datang lagi setiap bulan.",
+      "red_flags": "- Hubungi **{{emergency}}** jika nyeri perut Anda **tiba-tiba dan hebat**, atau jika Anda mengalami nyeri perut dan merasa **hampir pingsan atau sangat pusing**.\n- Jika Anda mengalami nyeri perut yang hebat dan obat pereda nyeri tidak membantu, segera cari nasihat medis pada hari yang sama.\n- Jika Anda mungkin sedang hamil dan mengalami nyeri perut, segera cari nasihat medis, **meskipun tes kehamilan negatif atau Anda belum melakukannya**. Ini bisa menjadi tanda kehamilan ektopik.\n- Jika nyeri perut terus berulang dan tidak mengikuti siklus Anda, cari nasihat medis."
+    },
+    "ovulation-tests": {
+      "title": "Tes ovulasi (tes LH)",
+      "aliases": [
+        "tes ovulasi",
+        "tes LH",
+        "alat tes masa subur",
+        "alat prediksi ovulasi",
+        "OPK",
+        "lonjakan LH",
+        "tes hormon luteinisasi",
+        "test pack masa subur",
+        "monitor kesuburan"
+      ],
+      "glance": "Tes ovulasi mendeteksi kenaikan LH yang terjadi tepat sebelum sel telur dilepaskan. Tes ini bisa memberi petunjuk tentang masa subur Anda, tetapi hanya perkiraan.",
+      "overview": "Tes ovulasi, disebut juga tes LH, adalah tes urine yang bisa dibeli tanpa resep dokter. Tes ini mendeteksi kenaikan hormon luteinisasi (LH) dalam urine Anda. Tubuh melepaskan lonjakan LH tepat sebelum ovulasi, dan lonjakan itulah yang memicu pelepasan sel telur.\n\nSetelah hasil tes positif, sel telur biasanya dilepaskan dalam satu hingga dua hari. Orang yang sedang berusaha hamil kadang menggunakannya untuk mengetahui kira-kira hari paling subur mereka. Sebagian alat dijual sebagai monitor kesuburan, dan cara kerjanya sama, yaitu dengan mendeteksi lonjakan LH.\n\nTes ini tidak menunjukkan bahwa sel telur sudah dilepaskan, dan tidak memberi tahu apakah Anda bisa hamil. Tes ini hanya menunjukkan hari-hari ketika ovulasi kemungkinan terjadi. Petunjuk pada kemasan menjelaskan cara menggunakan alat Anda, dan petunjuknya berbeda antara satu merek dan merek lain.\n\nJangan gunakan tes ovulasi untuk mencegah kehamilan. Sperma dapat bertahan hidup hingga 7 hari di dalam tubuh, jadi berhubungan seks sebelum hasil tes positif bisa menyebabkan kehamilan.",
+      "deep": "Ovulasi terjadi pada waktu yang berbeda pada setiap orang, dan lama waktu sebelum ovulasi bisa berbeda dari bulan ke bulan bahkan pada orang yang sama. Pada siklus yang teratur, ovulasi biasanya terjadi sekitar 10 hingga 16 hari sebelum haid berikutnya. Masa subur berbeda antara satu orang dan lainnya, dan alat apa pun yang menghitungnya, termasuk alat tes, memberikan perkiraan, bukan jaminan.\n\nTes ovulasi adalah salah satu dari beberapa cara untuk memantau masa subur. Cara lainnya adalah mencatat suhu tubuh setiap pagi, yang baru menunjukkan ovulasi setelah terjadi, dan memeriksa lendir serviks, yang menjadi bening dan licin, seperti putih telur mentah, pada hari-hari subur.\n\nBeberapa kondisi memengaruhi ovulasi. Pada sindrom ovarium polikistik (PCOS), ovarium mungkin tidak melepaskan sel telur setiap bulan, dan haid bisa tidak teratur atau berjarak jauh. Jika siklus Anda tidak teratur, mungkin lebih sulit menentukan kapan harus melakukan tes, dan sebaiknya bicarakan hal ini dengan dokter daripada hanya mengandalkan alat tes.",
+      "when_to_see_doctor": "- Haid Anda tidak teratur atau sering tidak datang dan Anda ingin memahami sebabnya.\n- Anda sudah berusaha hamil selama satu tahun tanpa hasil, atau selama enam bulan jika usia Anda 35 tahun atau lebih. Dokter dapat memeriksa ovulasi dan kemungkinan penyebab lainnya.\n- Usia Anda di atas 40 tahun dan sedang berusaha hamil. ACOG menyarankan untuk berbicara dengan dokter sejak dini.",
+      "red_flags": "- Jika Anda mungkin sedang hamil, meskipun tanpa hasil tes positif, dan mengalami nyeri perut di satu sisi atau perdarahan, segera cari nasihat medis. Ini bisa menjadi tanda kehamilan ektopik.\n- Jika nyerinya tiba-tiba dan hebat, atau Anda merasa hampir pingsan, hubungi **{{emergency}}**."
+    },
+    "irregular-periods": {
+      "title": "Haid tidak teratur",
+      "aliases": [
+        "haid tidak teratur",
+        "siklus tidak teratur",
+        "haid tidak bisa diprediksi",
+        "haid berantakan",
+        "siklus pendek",
+        "siklus panjang",
+        "haid terlalu dekat",
+        "haid terlalu jarang",
+        "panjang siklus berubah"
+      ],
+      "glance": "Siklus bisa bervariasi, dan banyak orang sesekali mengalami siklus yang tidak teratur. Ada baiknya mengetahui penyebab yang umum dan kapan harus berbicara dengan dokter.",
+      "overview": "Siklus pada umumnya sekitar 28 hari, dihitung dari hari pertama satu haid hingga hari sebelum haid berikutnya dimulai. Namun siklus sangat bervariasi, dan siklus yang sedikit lebih pendek atau lebih panjang dari 28 hari adalah hal biasa. Panjangnya juga bisa berubah dari bulan ke bulan.\n\nNHS menyebut haid tidak teratur jika jarak antarhaid lebih pendek dari 21 hari atau lebih panjang dari 35 hari. Layanan kesehatan lain memakai rentang yang sedikit berbeda: Office on Women's Health menyatakan haid masih teratur jika biasanya datang setiap 24 hingga 38 hari. Bicaralah dengan dokter jika siklus Anda sering berada di luar rentang ini, atau jika pola yang biasa berubah.\n\nJika haid terlambat dan Anda pernah berhubungan seks, lakukan tes kehamilan.\n\nHaid tidak teratur lebih mungkin terjadi pada tahun-tahun pertama setelah mulai haid dan menjelang menopause. Mencatat hari pertama setiap haid, di aplikasi atau buku harian, membuat pola apa pun lebih mudah terlihat.",
+      "deep": "Banyak hal dapat membuat haid tidak teratur. Menurut NHS, penyebab umumnya meliputi:\n- pubertas, dan awal menopause (biasanya antara usia 45 dan 55 tahun);\n- kehamilan;\n- kontrasepsi hormonal, seperti pil progestogen saja, suntik KB, atau spiral hormonal;\n- penurunan atau kenaikan berat badan yang besar;\n- stres dan kecemasan;\n- olahraga berlebihan.\n\nBeberapa kondisi kesehatan juga dapat menyebabkan haid tidak teratur, termasuk sindrom ovarium polikistik (PCOS, kini juga disebut PMOS) dan gangguan tiroid. Haid tidak teratur juga dapat membuat kehamilan lebih sulit, karena ovulasi mungkin tidak terjadi secara teratur.\n\nPengobatan tidak selalu diperlukan. Jika diperlukan, pengobatannya tergantung pada penyebab. Misalnya, pil kombinasi dapat membantu pada PMOS, dan gangguan tiroid diobati dengan obat-obatan. Dokter dapat membantu mencari penyebabnya.",
+      "when_to_see_doctor": "- Haid Anda tidak teratur, dan Anda ingin mengetahui sebabnya.\n- Haid Anda berlangsung lebih dari 7 hari.\n- Anda tidak haid tiga kali berturut-turut.\n- Siklus Anda masih tidak teratur tiga tahun setelah haid pertama.\n- Anda mengalami perdarahan di antara dua haid.\n- Haid tidak teratur disertai kenaikan berat badan, kelelahan, tumbuhnya rambut di wajah, atau kulit kering atau berminyak.\n- Haid tidak teratur disertai kesulitan untuk hamil.",
+      "red_flags": "- Segera cari bantuan medis **darurat** jika **satu pembalut atau lebih basah tembus setiap jam selama beberapa jam berturut-turut**, atau Anda merasa **hampir pingsan, pusing, atau sesak napas**. Jika kondisinya parah, hubungi **{{emergency}}**.\n- Jika Anda mungkin sedang hamil dan mengalami **nyeri perut hebat di satu sisi, nyeri di ujung bahu, atau perdarahan hebat**, segera dapatkan bantuan dari UGD atau hubungi **{{emergency}}**."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "Berhenti memakai kontrasepsi hormonal",
+      "aliases": [
+        "berhenti minum pil KB",
+        "lepas pil KB",
+        "setelah pil KB",
+        "berhenti KB",
+        "stop kontrasepsi",
+        "kesuburan setelah pil KB",
+        "pasca pil KB",
+        "berhenti suntik KB",
+        "berhenti minum pil mini"
+      ],
+      "glance": "Anda bisa hamil segera setelah berhenti memakai kontrasepsi hormonal: biasanya dalam waktu sekitar sebulan untuk pil, dan hingga satu tahun untuk suntik.",
+      "overview": "Anda dapat berhenti minum pil kapan pun Anda mau. Implan atau spiral hormonal harus dilepas oleh tenaga kesehatan terlatih: jangan mencoba melepasnya sendiri. Saat Anda berhenti, hormon keluar dari tubuh, dan siklus alami Anda mulai kembali. Seberapa cepat ini terjadi tergantung pada metodenya.\n\nNHS menyatakan bahwa setelah berhenti minum pil kombinasi, kesuburan biasanya kembali ke tingkat semula setelah sekitar satu bulan. Setelah pil progestogen saja (pil mini), biasanya perlu sekitar satu bulan hingga peluang untuk hamil kembali. Setelah suntik KB, bisa memakan waktu hingga satu tahun.\n\nJadi, jika Anda tidak ingin hamil, Anda memerlukan metode kontrasepsi lain sejak hari Anda berhenti minum pil, atau sejak hari suntikan berikutnya seharusnya diberikan. Jangan menunggu haid kembali. Jika Anda ingin hamil, Anda mungkin bisa mulai mencoba lebih cepat dari yang Anda kira.",
+      "deep": "Metode hormonal dapat mengubah haid selama Anda memakainya. NHS mencantumkan pil progestogen saja, suntik KB, dan spiral hormonal di antara penyebab haid tidak teratur, jadi pola haid Anda mungkin berubah lagi saat berhenti. Sebagian metode juga digunakan untuk membantu mengatasi haid berat atau nyeri, jerawat, atau endometriosis, hal yang perlu diingat jika Anda mempertimbangkan untuk berhenti.\n\nKontrasepsi hormonal tidak melindungi dari infeksi menular seksual. Kondom melindungi, jadi sebaiknya gunakan setiap kali berhubungan seks.\n\nJika Anda berhenti dan haid tidak kembali, atau menjadi tidak teratur, Anda dapat membaca lebih lanjut di artikel tentang haid terlewat dan haid tidak teratur.",
+      "when_to_see_doctor": "- Anda ingin berhenti dan ingin membicarakan metode penggantinya.\n- Anda tidak haid tiga kali berturut-turut, atau haid tetap tidak teratur. Lakukan tes kehamilan jika Anda pernah berhubungan seks.\n- Anda memakai metode tersebut untuk haid berat atau nyeri, jerawat, atau endometriosis dan ingin membicarakan apa yang bisa dilakukan sebagai gantinya.\n- Anda sedang berusaha hamil dan belum berhasil setelah satu tahun (atau enam bulan jika usia Anda 35 tahun atau lebih).",
+      "red_flags": "- Jika Anda mungkin sedang hamil dan mengalami **nyeri perut hebat di satu sisi, nyeri di ujung bahu, atau perdarahan hebat**, segera dapatkan bantuan dari UGD atau hubungi **{{emergency}}**. Ini bisa menjadi tanda kehamilan di luar rahim."
     }
   },
   "categories": {

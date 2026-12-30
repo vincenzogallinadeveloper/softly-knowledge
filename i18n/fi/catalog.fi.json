@@ -2502,6 +2502,80 @@
       "deep": "Estrogeeni vaikuttaa kohdun limakalvoon. Kaikki, mikä johtaa ajan mittaan korkeampiin estrogeenitasoihin, voi lisätä riskiä, kuten ylipaino, se ettei ole synnyttänyt, myöhäinen vaihdevuosien alku, monirakkulaisten munasarjojen oireyhtymä ja jotkin hormonihoidot. Muita tekijöitä ovat diabetes, kohtu-, munasarja- tai suolistosyöpä suvussa, perinnöllinen Lynchin oireyhtymä sekä jotkin aiemmat hoidot, kuten lantion sädehoito tai tamoksifeeni. Kohdun poistoleikkaus, jossa kohtu poistetaan, poistaa riskin.\n\nOireiden selvittämiseksi lääkäri voi järjestää lantion ultraäänitutkimuksen ja ottaa pienen näytteen kohdun limakalvosta tutkittavaksi mikroskoopilla. Nämä tehdään yleensä avohoidossa. Kohtusyövälle ei ole rutiiniseulontaa oireettomille, eikä kohdunkaulan syöpäseulonta tutki sitä.",
       "when_to_see_doctor": "Hakeudu lääkäriin, jos:\n\n- sinulla on vuotoa tai tiputtelua vaihdevuosien jälkeen\n- vuodat kuukautisten välillä tai kuukautisesi muuttuvat sinulle tavallista runsaammiksi, erityisesti jos olet yli 40-vuotias tai sinulla on riskitekijöitä\n- valkovuotosi muuttuu ja muutos pysyy\n- sinulla on jatkuvaa lantion kipua tai uutta kipua yhdynnän aikana\n\nJos käytät hormonihoitoa ja sinulla on odottamatonta vuotoa, kerro siitäkin.",
       "red_flags": "- **Vaihdevuosien jälkeinen vuoto, olipa se kuinka vähäistä tai lyhyttä tahansa, täytyy tutkituttaa heti, kun saat ajan.** Älä odota nähdäksesi, tuleeko se uudelleen.\n- Hakeudu kiireellisesti hoitoon, jos vuoto on runsasta ja kastelee siteet nopeasti tai jos vuodon mukana on huimausta tai pyörtymistä."
+    },
+    "ovulation-pain": {
+      "title": "Ovulaatiokipu",
+      "aliases": [
+        "ovulaatiokipu",
+        "mittelschmerz",
+        "keskikierron kipu",
+        "kipu kierron puolivälissä",
+        "toispuoleinen alavatsakipu",
+        "ovulaatiokrampit",
+        "kipu ovulaation aikaan"
+      ],
+      "glance": "Joillakin tuntuu lyhytaikaista särkyä toisella puolella alavatsaa ovulaation aikoihin. Se on yleistä ja menee yleensä ohi päivässä tai kahdessa.",
+      "overview": "Ovulaatiokipu on tylppää särkyä tai terävä, äkillinen vihlaisu alavatsassa niihin aikoihin, kun munasarja vapauttaa munasolun. Se on yleistä, ja sitä voi esiintyä kenellä tahansa, jolla tapahtuu ovulaatio. Se tulee yleensä noin 14 päivää ennen seuraavia kuukautisia, joten tarkka päivä riippuu kiertosi pituudesta.\n\nKipu tuntuu yleensä yhdellä puolella kerrallaan, ja se voi vaihtaa puolta kierrosta toiseen sen mukaan, kumpi munasarja vapauttaa munasolun. Se voi kestää muutamasta minuutista päivään tai kahteen. Sen yhteydessä saatat myös huomata vähäistä verenvuotoa emättimestä tai valkovuotoa.\n\nUseimmilla ovulaatiokipu on lyhytaikaista eikä siitä tarvitse huolestua. Jos kipu on lievää, lämmin kylpy tai apteekista saatava kipulääke voi riittää; farmaseutti voi kertoa, mikä sopii sinulle.",
+      "deep": "Koska ovulaatiokipu seuraa kiertoa, sen ilmaantumispäivän merkitseminen muistiin voi auttaa sinua huomaamaan säännönmukaisuuden kuukaudesta toiseen, ja se auttaa lääkäriä ymmärtämään kuvaustasi.\n\nMuutkin asiat voivat aiheuttaa kipua samalla alueella. Näitä ovat endometrioosi, munasarjakystat, jotkin sukupuolitaudit, kuten klamydia, leikkauksen, esimerkiksi keisarileikkauksen, jälkeen syntynyt arpikudos (kiinnikkeet) sekä kohdunulkoinen raskaus. Siksi kivusta, joka ei sovi yllä kuvattuun, kannattaa puhua, vaikka sinulla olisi ollut ovulaatiokipua aiemminkin.\n\nJos ovulaatiokipu haittaa sinua paljon, lääkäri voi keskustella kanssasi ovulaation estävästä ehkäisystä, kuten pilleristä tai ehkäisyimplantista, tai järjestää tutkimuksia, jos hän epäilee muuta syytä.",
+      "when_to_see_doctor": "- Kipu ei helpota kipulääkkeellä.\n- Vatsakipusi ei liity kierron puoliväliin, tai et ole varma, mistä se johtuu.\n- Haluat keskustella keinoista estää kipua palaamasta joka kuukausi.",
+      "red_flags": "- Soita **{{emergency}}**, jos vatsakipusi on **äkillistä ja voimakasta** tai jos sinulla on vatsakipua ja tunnet olosi **heikoksi tai hyvin huimaavaksi**.\n- Jos sinulla on voimakasta vatsakipua eikä kipulääke ole auttanut, hakeudu kiireellisesti lääkärin arvioon samana päivänä.\n- Jos voit olla raskaana ja sinulla on vatsakipua, hakeudu kiireellisesti lääkärin arvioon, **vaikka raskaustesti olisi negatiivinen tai et olisi tehnyt testiä**. Se voi olla merkki kohdunulkoisesta raskaudesta.\n- Jos vatsakipu palaa toistuvasti eikä se seuraa kiertoasi, hakeudu lääkäriin."
+    },
+    "ovulation-tests": {
+      "title": "Ovulaatiotestit (LH-testit)",
+      "aliases": [
+        "ovulaatiotesti",
+        "LH-testi",
+        "ovulaatiotestipakkaus",
+        "ovulaation ennustaminen",
+        "OPK",
+        "LH-piikki",
+        "luteinisoivan hormonin testi",
+        "ovulaatioliuskat",
+        "hedelmällisyysmittari"
+      ],
+      "glance": "Ovulaatiotesti havaitsee LH:n nousun, joka tapahtuu juuri ennen munasolun irtoamista. Se voi antaa vihjeen hedelmällisistä päivistäsi, mutta se on vain arvio.",
+      "overview": "Ovulaatiotesti eli LH-testi on virtsatesti, jonka voi ostaa ilman reseptiä. Se havaitsee luteinisoivan hormonin (LH) nousun virtsassa. Elimistösi vapauttaa LH-piikin juuri ennen ovulaatiota, ja juuri tämä piikki saa munasolun irtoamaan.\n\nPositiivisen testin jälkeen munasolu irtoaa yleensä yhden tai kahden päivän kuluessa. Raskautta yrittävät käyttävät testiä joskus saadakseen käsityksen hedelmällisimmistä päivistään. Joitakin pakkauksia myydään hedelmällisyysmittareina, ja ne toimivat samalla tavalla, havaitsemalla LH-piikin.\n\nTesti ei osoita, että munasolu on irronnut, eikä se kerro, voitko tulla raskaaksi. Se vain osoittaa päivät, jolloin ovulaatio on todennäköinen. Pakkauksen ohjeissa kerrotaan, miten testiäsi käytetään, ja ohjeet vaihtelevat merkistä toiseen.\n\nÄlä käytä ovulaatiotestiä raskauden ehkäisyyn. Siittiöt voivat elää elimistössä jopa 7 päivää, joten ennen positiivista testiä tapahtunut yhdyntä voi johtaa raskauteen.",
+      "deep": "Ovulaatio tapahtuu eri ihmisillä eri aikaan, ja ovulaatiota edeltävän ajan pituus voi vaihdella kuukaudesta toiseen samallakin ihmisellä. Säännöllisessä kierrossa ovulaatio tapahtuu yleensä noin 10–16 päivää ennen seuraavia kuukautisia. Hedelmällinen ikkuna on eri ihmisillä erilainen, ja mikä tahansa sitä laskeva väline, myös testipakkaus, antaa arvion eikä takuuta.\n\nOvulaatiotestit ovat yksi monista tavoista seurata hedelmällisiä päiviä. Muita ovat lämmön mittaaminen ja kirjaaminen joka aamu, mikä osoittaa ovulaation vasta jälkikäteen, sekä kohdunkaulan liman tarkkailu, sillä hedelmällisinä päivinä lima muuttuu kirkkaaksi ja liukkaaksi kuin raaka kananmunan valkuainen.\n\nJotkin sairaudet vaikuttavat ovulaatioon. Monirakkulaisessa munasarjaoireyhtymässä (PCOS) munasarjat eivät välttämättä vapauta munasolua joka kuukausi, ja kuukautiset voivat olla epäsäännölliset tai tulla harvoin. Jos kiertosi on epäsäännöllinen, voi olla vaikeampaa tietää, milloin testata, ja siitä kannattaa puhua lääkärin kanssa sen sijaan, että luottaisi pelkkään testipakkaukseen.",
+      "when_to_see_doctor": "- Kuukautisesi ovat epäsäännölliset tai jäävät usein pois, ja haluaisit ymmärtää miksi.\n- Olet yrittänyt tulla raskaaksi vuoden ajan tuloksetta, tai kuusi kuukautta, jos olet 35-vuotias tai vanhempi. Lääkäri voi tutkia ovulaatiota ja muita mahdollisia syitä.\n- Olet yli 40-vuotias ja yrität tulla raskaaksi. ACOG suosittelee keskustelemaan lääkärin kanssa jo varhain.",
+      "red_flags": "- Jos voit olla raskaana, vaikka testi ei olisi ollut positiivinen, ja sinulla on toispuoleista vatsakipua tai verenvuotoa, hakeudu kiireellisesti lääkärin arvioon. Se voi olla merkki kohdunulkoisesta raskaudesta.\n- Jos kipu on äkillistä ja voimakasta tai tunnet pyörtyväsi, soita **{{emergency}}**."
+    },
+    "irregular-periods": {
+      "title": "Epäsäännölliset kuukautiset",
+      "aliases": [
+        "epäsäännölliset kuukautiset",
+        "epäsäännöllinen kierto",
+        "arvaamattomat kuukautiset",
+        "kuukautiset miten sattuu",
+        "lyhyt kierto",
+        "pitkä kierto",
+        "kuukautiset liian usein",
+        "kuukautiset liian harvoin",
+        "kierron pituus vaihtelee"
+      ],
+      "glance": "Kierrot vaihtelevat, ja monilla kierto on ajoittain epäsäännöllinen. On hyvä tuntea yleiset syyt ja tietää, milloin puhua lääkärille.",
+      "overview": "Tyypillinen kierto on noin 28 päivää, laskettuna kuukautisten ensimmäisestä päivästä seuraavien alkua edeltävään päivään. Kierrot kuitenkin vaihtelevat paljon, ja hieman 28 päivää lyhyempi tai pidempi kierto on yleinen. Pituus voi myös vaihdella kuukaudesta toiseen.\n\nNHS kuvaa kuukautisia epäsäännöllisiksi, kun niiden väli on alle 21 päivää tai yli 35 päivää. Muut terveyspalvelut käyttävät hieman erilaista vaihteluväliä: Office on Women's Health katsoo, että kuukautiset ovat vielä säännölliset, jos ne tulevat yleensä 24–38 päivän välein. Puhu lääkärille, jos kiertosi on usein näiden rajojen ulkopuolella tai jos tavallinen rytmisi muuttuu.\n\nJos kuukautiset ovat myöhässä ja olet harrastanut seksiä, tee raskaustesti.\n\nEpäsäännölliset kuukautiset ovat todennäköisempiä ensimmäisinä vuosina kuukautisten alkamisen jälkeen ja vaihdevuosien lähestyessä. Kun merkitset jokaisten kuukautisten ensimmäisen päivän muistiin sovellukseen tai päiväkirjaan, mahdollinen säännönmukaisuus on helpompi huomata.",
+      "deep": "Monet asiat voivat tehdä kuukautisista epäsäännölliset. NHS:n mukaan yleisiä syitä ovat:\n- murrosikä ja vaihdevuosien alku (yleensä 45–55 vuoden iässä);\n- raskaus;\n- hormonaalinen ehkäisy, kuten pelkkää progestiinia sisältävä pilleri, ehkäisyruiske tai hormonikierukka;\n- suuri painonlasku tai -nousu;\n- stressi ja ahdistus;\n- liiallinen liikunta.\n\nMyös jotkin sairaudet voivat aiheuttaa epäsäännöllisiä kuukautisia, muun muassa monirakkulainen munasarjaoireyhtymä (PCOS, nykyään myös PMOS) ja kilpirauhasen häiriöt. Epäsäännölliset kuukautiset voivat myös vaikeuttaa raskaaksi tulemista, koska ovulaatio ei välttämättä tapahdu säännöllisesti.\n\nHoitoa ei aina tarvita. Kun tarvitaan, se riippuu syystä. Esimerkiksi yhdistelmäpilleri voi auttaa PMOS:ssä, ja kilpirauhasen häiriöitä hoidetaan lääkkeillä. Lääkäri voi auttaa selvittämään syyn.",
+      "when_to_see_doctor": "- Kuukautisesi ovat epäsäännölliset, ja haluat selvittää miksi.\n- Kuukautisesi kestävät yli 7 päivää.\n- Sinulta on jäänyt kolmet kuukautiset peräkkäin väliin.\n- Kiertosi on yhä epäsäännöllinen kolmen vuoden kuluttua ensimmäisistä kuukautisista.\n- Sinulla on verenvuotoa kuukautisten välillä.\n- Epäsäännöllisiin kuukautisiin liittyy painonnousua, väsymystä, karvankasvua kasvoissa tai kuivaa tai rasvaista ihoa.\n- Epäsäännöllisiin kuukautisiin liittyy vaikeuksia tulla raskaaksi.",
+      "red_flags": "- Hakeudu **kiireellisesti** lääkärin hoitoon, jos **kastelet läpimäräksi vähintään yhden siteen joka tunti usean tunnin ajan peräkkäin** tai tunnet olosi **heikoksi, huimaavaksi tai hengästyneeksi**. Jos tilanne on vakava, soita **{{emergency}}**.\n- Jos voit olla raskaana ja sinulla on **voimakasta toispuoleista vatsakipua, olkapään kärjen kipua tai runsasta verenvuotoa**, hakeudu kiireellisesti päivystykseen tai soita **{{emergency}}**."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "Hormonaalisen ehkäisyn lopettaminen",
+      "aliases": [
+        "pillereiden lopettaminen",
+        "e-pillereiden lopetus",
+        "pillereiden jälkeen",
+        "ehkäisyn lopettaminen",
+        "lopeta ehkäisy",
+        "hedelmällisyys pillereiden jälkeen",
+        "pillerin jälkeinen aika",
+        "ehkäisyruiskeen lopettaminen",
+        "minipillerin lopettaminen"
+      ],
+      "glance": "Voit tulla raskaaksi pian hormonaalisen ehkäisyn lopettamisen jälkeen: pillerin jälkeen yleensä noin kuukauden kuluessa, ruiskeen jälkeen siihen voi mennä jopa vuosi.",
+      "overview": "Voit lopettaa pillerit milloin tahansa. Ehkäisyimplantti tai hormonikierukka täytyy poistattaa koulutetulla ammattilaisella: älä yritä poistaa sitä itse. Kun lopetat, hormonit poistuvat elimistöstäsi ja oma kiertosi käynnistyy uudelleen. Se, miten nopeasti tämä tapahtuu, riippuu menetelmästä.\n\nNHS:n mukaan yhdistelmäpillerin lopettamisen jälkeen hedelmällisyys palautuu yleensä aiemmalle tasolle noin kuukaudessa. Pelkkää progestiinia sisältävän pillerin (minipillerin) jälkeen raskaaksi tulemisen mahdollisuuden palautuminen kestää yleensä noin kuukauden. Ehkäisyruiskeen jälkeen siihen voi mennä jopa vuosi.\n\nJos siis et halua tulla raskaaksi, tarvitset toisen ehkäisymenetelmän siitä päivästä alkaen, kun lopetat pillerit, tai siitä päivästä, jolloin seuraava ruiske olisi pitänyt ottaa. Älä odota kuukautisten palaamista. Jos haluat tulla raskaaksi, voit ehkä alkaa yrittää aiemmin kuin odotat.",
+      "deep": "Hormonaaliset menetelmät voivat muuttaa kuukautisia käytön aikana. NHS mainitsee pelkkää progestiinia sisältävän pillerin, ehkäisyruiskeen ja hormonikierukan epäsäännöllisten kuukautisten syiden joukossa, joten rytmisi voi muuttua uudelleen, kun lopetat. Joitakin menetelmiä käytetään myös helpottamaan runsaita tai kivuliaita kuukautisia, aknea tai endometrioosia, mikä kannattaa pitää mielessä, jos harkitset lopettamista.\n\nHormonaalinen ehkäisy ei suojaa sukupuolitaudeilta. Kondomi suojaa, joten sitä kannattaa käyttää joka kerta, kun harrastat seksiä.\n\nJos lopetat eivätkä kuukautiset palaa tai ne muuttuvat epäsäännöllisiksi, löydät lisää tietoa poisjääneitä ja epäsäännöllisiä kuukautisia käsittelevistä artikkeleista.",
+      "when_to_see_doctor": "- Haluat lopettaa ja keskustella siitä, mitä käyttää tilalla.\n- Sinulta jää kolmet kuukautiset peräkkäin väliin, tai kuukautisesi pysyvät epäsäännöllisinä. Tee raskaustesti, jos olet harrastanut seksiä.\n- Käytit menetelmää runsaisiin tai kivuliaisiin kuukautisiin, akneen tai endometrioosiin ja haluat keskustella siitä, mitä tehdä sen sijaan.\n- Yrität tulla raskaaksi etkä ole onnistunut vuodessa (tai kuudessa kuukaudessa, jos olet 35-vuotias tai vanhempi).",
+      "red_flags": "- Jos voit olla raskaana ja sinulla on **voimakasta toispuoleista vatsakipua, olkapään kärjen kipua tai runsasta verenvuotoa**, hakeudu kiireellisesti päivystykseen tai soita **{{emergency}}**. Nämä voivat olla merkkejä kohdunulkoisesta raskaudesta."
     }
   },
   "categories": {

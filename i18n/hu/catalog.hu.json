@@ -2497,6 +2497,80 @@
       "deep": "A méh nyálkahártyáját az ösztrogén befolyásolja. Bármi, ami hosszú távon magasabb ösztrogénszintet okoz, növelheti a kockázatot, például a túlsúly, az, hogy sosem szültél, a késői menopauza, a policisztás petefészek-szindróma és a hormonkezelés egyes fajtái. További tényezők a cukorbetegség, a méh-, petefészek- vagy bélrák a családban, a Lynch-szindrómának nevezett örökletes állapot, valamint egyes korábbi kezelések, például a kismedencei sugárkezelés vagy a tamoxifen. Ha a méheltávolító műtét során eltávolították a méhet, a kockázat megszűnik.\n\nA tünetek kivizsgálásához az orvos kismedencei ultrahangot rendelhet el, és kis mintát vehet a méhnyálkahártyából, hogy mikroszkóp alatt megvizsgálják. Ezeket általában járóbeteg-ellátásban végzik. Tünetmentes embereknél nincs rutinszerű szűrés a méhrákra, és a méhnyakszűrés sem vizsgálja.",
       "when_to_see_doctor": "Fordulj orvoshoz, háziorvoshoz, ha:\n\n- a menopauza után bármilyen vérzésed vagy pecsételésed van\n- menstruációk között vérzel, vagy a menstruációd erősebb lett a számodra szokásosnál, főleg ha elmúltál 40 éves, vagy vannak kockázati tényezőid\n- megváltozik a hüvelyi folyásod, és a változás tartós\n- új, tartós kismedencei fájdalmad vagy fájdalmas szexed van\n\nHa hormonkezelést kapsz, és váratlan vérzésed van, azt is említsd meg.",
       "red_flags": "- **A menopauza utáni vérzést, bármilyen enyhe vagy rövid is, meg kell vizsgáltatni, amint időpontot kapsz.** Ne várd meg, hogy visszatér-e.\n- Kérj sürgős segítséget, ha a vérzés erős, gyorsan átáztatja a betéteket, vagy ha szédüléssel, ájulással jár."
+    },
+    "ovulation-pain": {
+      "title": "Ovulációs fájdalom",
+      "aliases": [
+        "ovulációs fájdalom",
+        "mittelschmerz",
+        "ciklus közepi fájdalom",
+        "hasfájás a ciklus közepén",
+        "féloldali kismedencei fájdalom",
+        "ovulációs görcs",
+        "fáj az ovuláció"
+      ],
+      "glance": "Egyesek az ovuláció körül rövid ideig tartó fájdalmat éreznek a hasuk egyik oldalán. Ez gyakori, és általában egy-két napon belül elmúlik.",
+      "overview": "Az ovulációs fájdalom tompa fájás vagy éles, hirtelen nyilallás az alhasban, körülbelül akkor, amikor a petefészek kibocsát egy petesejtet. Gyakori, és bárkinél előfordulhat, akinek van ovulációja. Általában körülbelül 14 nappal a következő menstruáció előtt jelentkezik, így a pontos nap a ciklusod hosszától függ.\n\nA fájdalmat általában egyszerre csak az egyik oldalon érezni, és ciklusról ciklusra oldalt válthat attól függően, melyik petefészek bocsátja ki a petesejtet. Néhány perctől egy-két napig tarthat. Enyhe hüvelyi vérzést vagy folyást is észrevehetsz mellette.\n\nA legtöbb embernél az ovulációs fájdalom rövid, és nincs miért aggódni. Ha a fájdalom enyhe, elég lehet egy meleg fürdő vagy egy patikában kapható fájdalomcsillapító; a gyógyszerész megmondja, melyik való neked.",
+      "deep": "Mivel az ovulációs fájdalom a ciklust követi, ha feljegyzed, melyik napon jelentkezik, könnyebben észrevehetsz egy hónapról hónapra ismétlődő mintát, és az orvosnak is segít megérteni, amit leírsz.\n\nUgyanezen a területen más is okozhat fájdalmat. Ilyen lehet az endometriózis, a petefészek-ciszta, egyes szexuális úton terjedő fertőzések, például a chlamydia, a műtét (például császármetszés) utáni hegszövet (összenövés) és a méhen kívüli terhesség. Ezért érdemes beszélni arról a fájdalomról, amely nem illik a fenti mintába, akkor is, ha korábban már volt ovulációs fájdalmad.\n\nHa az ovulációs fájdalom nagyon zavar, az orvos beszélhet veled az ovulációt leállító fogamzásgátlásról, például a tablettáról vagy az implantátumról, vagy vizsgálatokat intézhet, ha más okra gyanakszik.",
+      "when_to_see_doctor": "- A fájdalom fájdalomcsillapítótól sem enyhül.\n- A hasi fájdalmad nem a ciklusod közepéhez kötődik, vagy nem tudod biztosan, mi okozza.\n- Szeretnél beszélni arról, hogyan lehetne megelőzni, hogy a fájdalom minden hónapban visszatérjen.",
+      "red_flags": "- **Hívd a {{emergency}} segélyhívó számot**, ha a hasi fájdalmad **hirtelen és erős**, vagy ha fáj a hasad, és **ájulásérzésed van vagy nagyon szédülsz**.\n- Ha erős hasi fájdalmad van, és a fájdalomcsillapító nem segített, még aznap kérj sürgős orvosi tanácsot.\n- Ha terhes lehetsz, és fáj a hasad, kérj sürgős orvosi tanácsot, **akkor is, ha a terhességi teszt negatív, vagy nem csináltál tesztet**. Ez a méhen kívüli terhesség jele lehet.\n- Ha a hasi fájdalom újra meg újra visszatér, és nem követi a ciklusodat, kérj orvosi tanácsot."
+    },
+    "ovulation-tests": {
+      "title": "Ovulációs tesztek (LH-tesztek)",
+      "aliases": [
+        "ovulációs teszt",
+        "LH teszt",
+        "ovulációs készlet",
+        "ovuláció előrejelző",
+        "OPK",
+        "LH-csúcs",
+        "luteinizáló hormon teszt",
+        "ovulációs tesztcsík",
+        "termékenységi monitor"
+      ],
+      "glance": "Az ovulációs teszt az LH-szint emelkedését mutatja ki, amely közvetlenül a petesejt kibocsátása előtt következik be. Jelezheti a termékeny napjaidat, de ez csak becslés.",
+      "overview": "Az ovulációs teszt, más néven LH-teszt, vizeletteszt, amelyet recept nélkül megvehetsz. A luteinizáló hormon (LH) szintjének emelkedését keresi a vizeletben. A szervezet közvetlenül az ovuláció előtt hirtelen sok LH-t bocsát ki, és ez a hullám váltja ki a petesejt kibocsátását.\n\nPozitív teszt után a petesejt általában egy-két napon belül kiszabadul. A teherbe esni próbálók olykor arra használják, hogy képet kapjanak a legtermékenyebb napjaikról. Egyes készleteket termékenységi monitorként árulnak, és ugyanígy működnek: az LH-hullámot mutatják ki.\n\nA teszt nem mutatja, hogy a petesejt kiszabadult, és nem mondja meg, teherbe eshetsz-e. Csak azokat a napokat jelzi, amikor az ovuláció valószínű. A készlet használatát a dobozon lévő útmutató írja le, és ez márkánként eltér.\n\nNe használj ovulációs tesztet a terhesség elkerülésére. A spermiumok akár 7 napig is életben maradhatnak a testben, így a pozitív teszt előtti szex is terhességhez vezethet.",
+      "deep": "Az ovuláció embereknél más-más időpontban történik, és az ovuláció előtti időszak hossza még ugyanannál az embernél is változhat hónapról hónapra. Szabályos ciklusban az ovuláció általában körülbelül 10–16 nappal a következő menstruáció előtt következik be. A termékeny időszak emberenként eltér, és bármely eszköz, amely kiszámítja, a tesztkészletet is beleértve, becslést ad, nem garanciát.\n\nAz ovulációs teszt csak az egyik módja a termékeny napok követésének. Ilyen még a hőmérséklet reggelenkénti feljegyzése, amely csak utólag mutatja az ovulációt, valamint a méhnyaknyák megfigyelése, amely a termékeny napokon tiszta és csúszós lesz, mint a nyers tojásfehérje.\n\nNéhány egészségi állapot hat az ovulációra. Policisztás ovárium szindrómában (PCOS) a petefészkek nem feltétlenül bocsátanak ki petesejtet minden hónapban, a menstruáció pedig rendszertelen vagy ritka lehet. Ha rendszertelen a ciklusod, nehezebb lehet tudni, mikor tesztelj, és érdemes erről orvossal beszélni ahelyett, hogy csak egy készletre hagyatkoznál.",
+      "when_to_see_doctor": "- A menstruációd rendszertelen vagy gyakran kimarad, és szeretnéd megérteni, miért.\n- Egy éve sikertelenül próbálsz teherbe esni, vagy hat hónapja, ha 35 éves vagy idősebb vagy. Az orvos megvizsgálhatja az ovulációt és a többi lehetséges okot.\n- Elmúltál 40 éves, és teherbe szeretnél esni. Az ACOG azt tanácsolja, hogy korán beszélj orvossal.",
+      "red_flags": "- Ha terhes lehetsz, akár pozitív teszt nélkül is, és féloldali hasi fájdalmad vagy vérzésed van, kérj sürgős orvosi tanácsot. Ez a méhen kívüli terhesség jele lehet.\n- Ha a fájdalom hirtelen és erős, vagy ájulásérzésed van, hívd a **{{emergency}}** segélyhívó számot."
+    },
+    "irregular-periods": {
+      "title": "Rendszertelen menstruáció",
+      "aliases": [
+        "rendszertelen menstruáció",
+        "rendszertelen ciklus",
+        "kiszámíthatatlan menstruáció",
+        "összevissza jön meg",
+        "rövid ciklus",
+        "hosszú ciklus",
+        "túl sűrű menstruáció",
+        "túl ritka menstruáció",
+        "ciklushossz változása"
+      ],
+      "glance": "A ciklusok különbözőek, és sokaknak időnként rendszertelen. Érdemes ismerni a gyakori okokat és tudni, mikor fordulj orvoshoz.",
+      "overview": "Egy tipikus ciklus körülbelül 28 napos, az egyik menstruáció első napjától a következő kezdete előtti napig számolva. A ciklusok azonban nagyon eltérőek, és a 28 napnál kicsit rövidebb vagy hosszabb ciklus is gyakori. A hossza hónapról hónapra is változhat.\n\nAz NHS akkor nevezi rendszertelennek a menstruációt, ha a köztük lévő idő 21 napnál rövidebb vagy 35 napnál hosszabb. Más egészségügyi szervezetek kissé eltérő tartományt használnak: az Office on Women's Health szerint a menstruáció még szabályos, ha általában 24–38 naponta jön meg. Beszélj orvossal, ha a ciklusaid gyakran kívül esnek ezeken a tartományokon, vagy ha megváltozik a megszokott mintád.\n\nHa késik a menstruáció, és volt szexuális együttléted, csinálj terhességi tesztet.\n\nA rendszertelen menstruáció valószínűbb az első menstruációt követő években és a menopauza közeledtével. Ha felírod minden menstruáció első napját egy alkalmazásban vagy naptárban, könnyebben észreveszed a mintát.",
+      "deep": "Sok minden teheti rendszertelenné a menstruációt. Az NHS szerint gyakori okok:\n- a pubertás és a menopauza kezdete (általában 45 és 55 éves kor között);\n- a terhesség;\n- a hormonális fogamzásgátlás, például a csak progesztogént tartalmazó tabletta, az injekció vagy a hormonális spirál;\n- jelentős fogyás vagy hízás;\n- a stressz és a szorongás;\n- a túl sok testmozgás.\n\nNéhány egészségi állapot is okozhat rendszertelen menstruációt, köztük a policisztás ovárium szindróma (PCOS, ma már PMOS-nak is nevezik) és a pajzsmirigy problémái. A rendszertelen menstruáció a teherbe esést is nehezítheti, mert az ovuláció nem feltétlenül rendszeres.\n\nKezelésre nem mindig van szükség. Ha mégis, az az októl függ. A PMOS-on például segíthet a kombinált tabletta, a pajzsmirigy problémáit pedig gyógyszerekkel kezelik. Az orvos segíthet megtalálni az okot.",
+      "when_to_see_doctor": "- A menstruációd rendszertelen, és szeretnéd kideríteni, miért.\n- A menstruációd 7 napnál tovább tart.\n- Egymás után háromszor kimaradt a menstruációd.\n- A ciklusaid három évvel az első menstruáció után is rendszertelenek.\n- Vérzel két menstruáció között.\n- A rendszertelen menstruációhoz hízás, fáradtság, arcszőrzet-növekedés vagy száraz, illetve zsíros bőr társul.\n- A rendszertelen menstruáció mellett nehezen esel teherbe.",
+      "red_flags": "- Kérj **sürgős** orvosi segítséget, ha **néhány órán át egymás után óránként átáztatsz egy vagy több betétet**, vagy **ájulásérzésed van, szédülsz vagy kifulladsz**. Ha súlyos, hívd a **{{emergency}}** segélyhívó számot.\n- Ha terhes lehetsz, és **erős, egyoldali hasi fájdalmat, vállcsúcsba sugárzó fájdalmat vagy erős vérzést** tapasztalsz, kérj sürgős segítséget a sürgősségi osztályon, vagy hívd a következő számot: **{{emergency}}**."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "A hormonális fogamzásgátlás abbahagyása",
+      "aliases": [
+        "tabletta abbahagyása",
+        "leállás a tablettával",
+        "tabletta után",
+        "fogamzásgátló abbahagyása",
+        "fogamzásgátlás leállítása",
+        "termékenység tabletta után",
+        "menstruáció fogamzásgátló után",
+        "injekció abbahagyása",
+        "minitabletta abbahagyása"
+      ],
+      "glance": "A hormonális fogamzásgátlás abbahagyása után hamar teherbe eshetsz: tabletta esetén általában körülbelül egy hónapon belül, injekció után akár egy évbe is telhet.",
+      "overview": "A tablettát bármikor abbahagyhatod. Az implantátumot vagy a hormonális spirált képzett egészségügyi szakembernek kell eltávolítania: ne próbáld magad kivenni. Amikor abbahagyod, a hormonok kiürülnek a szervezetedből, és újraindul a saját ciklusod. Hogy ez milyen gyors, az a módszertől függ.\n\nAz NHS szerint a kombinált tabletta abbahagyása után a termékenység általában körülbelül egy hónap múlva tér vissza a korábbi szintre. A csak progesztogént tartalmazó tabletta (minitabletta) után általában körülbelül egy hónapba telik, mire visszatér a teherbe esés esélye. A fogamzásgátló injekció után akár egy évbe is telhet.\n\nHa tehát nem szeretnél teherbe esni, másik fogamzásgátló módszerre van szükséged attól a naptól, amikor abbahagyod a tablettát, vagy attól a naptól, amikor a következő injekció esedékes lenne. Ne várd meg, hogy visszatérjen a menstruációd. Ha teherbe szeretnél esni, lehet, hogy hamarabb elkezdhetsz próbálkozni, mint gondolnád.",
+      "deep": "A hormonális módszerek használat közben megváltoztathatják a menstruációt. Az NHS a csak progesztogént tartalmazó tablettát, az injekciót és a hormonális spirált a rendszertelen menstruáció okai között sorolja fel, így a mintád az abbahagyáskor ismét megváltozhat. Egyes módszereket az erős vagy fájdalmas menstruáció, az akne vagy az endometriózis enyhítésére is használnak, ezt érdemes szem előtt tartani, ha az abbahagyáson gondolkodsz.\n\nA hormonális fogamzásgátlás nem véd a szexuális úton terjedő fertőzések ellen. Az óvszer igen, ezért érdemes minden szexuális együttlétkor használni.\n\nHa abbahagyod, és a menstruációd nem tér vissza vagy rendszertelenné válik, bővebben olvashatsz róla a kimaradt és a rendszertelen menstruációról szóló cikkekben.",
+      "when_to_see_doctor": "- Abba szeretnéd hagyni, és szeretnéd megbeszélni, mit használj helyette.\n- Egymás után háromszor kimarad a menstruációd, vagy a menstruációd rendszertelen marad. Ha volt szexuális együttléted, csinálj terhességi tesztet.\n- A módszert erős vagy fájdalmas menstruáció, akne vagy endometriózis miatt használtad, és szeretnéd megbeszélni, mit tehetsz helyette.\n- Teherbe szeretnél esni, és egy év után sem sikerült (vagy hat hónap után, ha 35 éves vagy idősebb vagy).",
+      "red_flags": "- Ha terhes lehetsz, és **erős, egyoldali hasi fájdalmat, vállcsúcsba sugárzó fájdalmat vagy erős vérzést** tapasztalsz, kérj sürgős segítséget a sürgősségi osztályon, vagy hívd a következő számot: **{{emergency}}**. Ezek a méhen kívüli terhesség jelei lehetnek."
     }
   },
   "categories": {

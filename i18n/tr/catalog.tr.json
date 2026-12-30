@@ -2322,6 +2322,80 @@
       "deep": "Rahmin iç zarı östrojenden etkilenir. Zamanla östrojen düzeyini yükseltebilecek her şey riski artırabilir: kilolu olmak, hiç bebek doğurmamış olmak, geç menopoz, polikistik over sendromu ve bazı hormon tedavisi türleri bunlara dahildir. Diğer etkenler arasında diyabet, rahim, yumurtalık ya da bağırsak kanseri öyküsü olan bir aile, Lynch sendromu adı verilen kalıtsal bir durum ve pelvik radyoterapi ya da tamoksifen gibi geçmiş bazı tedaviler sayılabilir. Rahmi çıkaran bir histerektomi riski ortadan kaldırır.\n\nBelirtileri araştırmak için doktorunuz pelvis ultrason taraması ayarlayabilir ve mikroskop altında incelemek üzere rahim iç zarından küçük bir örnek alabilir. Bunlar genellikle ayaktan hasta olarak yapılır. Belirtisi olmayan kişilerde rahim kanseri için rutin bir tarama yoktur ve serviks taraması bunu kontrol etmez.",
       "when_to_see_doctor": "Şu durumlarda bir doktora ya da aile hekimine görünün:\n\n- menopozdan sonra herhangi bir kanama ya da lekelenme varsa\n- adetler arasında kanama yapıyorsanız ya da adetleriniz sizin için normalden daha ağır hale gelmişse, özellikle 40 yaşın üzerindeyseniz ya da risk faktörleriniz varsa\n- vajinal akıntınız değişiyor ve bu değişiklik sürüyorsa\n- yeni başlamış, süregelen pelvik ağrınız ya da cinsel ilişkide yeni ağrınız varsa\n\nHormon tedavisi alıyorsanız ve beklenmedik bir kanama yaşıyorsanız, bunu da belirtin.",
       "red_flags": "- **Menopozdan sonraki kanama, ne kadar hafif ya da kısa olursa olsun, bir randevu alabildiğiniz en kısa sürede kontrol edilmelidir.** Geri gelip gelmediğini beklemeyin.\n- Pedleri hızla emen ağır kanama ya da baş dönmesi veya bayılmayla birlikte olan kanama için acil yardım alın."
+    },
+    "ovulation-pain": {
+      "title": "Yumurtlama ağrısı",
+      "aliases": [
+        "yumurtlama ağrısı",
+        "mittelschmerz",
+        "döngü ortası ağrısı",
+        "adet ortasında karın ağrısı",
+        "tek taraflı kasık ağrısı",
+        "yumurtlama krampı",
+        "yumurtlarken ağrı"
+      ],
+      "glance": "Bazı kişiler yumurtlama döneminde karnın bir tarafında kısa süren bir ağrı hisseder. Bu yaygındır ve genellikle bir iki gün içinde geçer.",
+      "overview": "Yumurtlama ağrısı, bir yumurtalığın yumurta saldığı sıralarda karnın alt kısmında hissedilen künt bir sızı ya da ani, keskin bir batmadır. Yaygındır ve yumurtlayan herkeste görülebilir. Genellikle bir sonraki adetinizden yaklaşık 14 gün önce olur; yani tam günü döngünüzün uzunluğuna bağlıdır.\n\nAğrı genellikle her seferinde tek tarafta hissedilir ve yumurtayı hangi yumurtalığın saldığına bağlı olarak bir döngüden diğerine taraf değiştirebilir. Birkaç dakikadan bir iki güne kadar sürebilir. Bununla birlikte hafif bir vajinal kanama veya akıntı da fark edebilirsiniz.\n\nÇoğu kişide yumurtlama ağrısı kısa sürer ve endişelenecek bir şey değildir. Ağrı hafifse sıcak bir banyo veya eczaneden alınan bir ağrı kesici yeterli olabilir; eczacınız size neyin uygun olduğunu söyleyebilir.",
+      "deep": "Yumurtlama ağrısı döngüyü takip ettiği için, ortaya çıktığı günü not etmek aydan aya bir düzen görmenize yardımcı olabilir ve doktorun anlattıklarınızı anlamlandırmasını kolaylaştırır.\n\nAynı bölgede ağrıya başka şeyler de yol açabilir. Bunlar arasında endometriozis, yumurtalık kistleri, klamidya gibi bazı cinsel yolla bulaşan enfeksiyonlar, sezaryen gibi ameliyatlardan sonra oluşan yapışıklıklar ve dış gebelik sayılabilir. Bu nedenle yukarıdaki düzene uymayan bir ağrıyı, daha önce yumurtlama ağrısı yaşamış olsanız bile konuşmaya değer.\n\nYumurtlama ağrısı sizi çok rahatsız ediyorsa, doktor sizinle hap veya implant gibi yumurtlamayı durduran doğum kontrol yöntemlerini konuşabilir ya da başka bir nedenden şüphelenirse testler isteyebilir.",
+      "when_to_see_doctor": "- Ağrı, ağrı kesiciyle geçmiyor.\n- Karın ağrınız döngünüzün ortasıyla bağlantılı değil ya da neyin yol açtığından emin değilsiniz.\n- Ağrının her ay geri gelmesini önlemenin yollarını konuşmak istiyorsunuz.",
+      "red_flags": "- Karın ağrınız **ani ve şiddetli** ise ya da karın ağrınız varken **bayılacak gibi veya başınız çok dönüyor** ise **{{emergency}}** numarasını arayın.\n- Şiddetli karın ağrınız varsa ve ağrı kesici işe yaramadıysa, aynı gün acil tıbbi yardım alın.\n- Hamile olabilirseniz ve karın ağrınız varsa, **gebelik testi negatif olsa veya test yapmamış olsanız bile** acil tıbbi yardım alın. Bu, dış gebeliğin işareti olabilir.\n- Karın ağrısı tekrar tekrar geliyor ve döngünüzü takip etmiyorsa doktora başvurun."
+    },
+    "ovulation-tests": {
+      "title": "Yumurtlama testleri (LH testleri)",
+      "aliases": [
+        "yumurtlama testi",
+        "LH testi",
+        "ovülasyon testi",
+        "yumurtlama kiti",
+        "OPK",
+        "LH artışı",
+        "luteinleştirici hormon testi",
+        "yumurtlama test çubuğu",
+        "doğurganlık monitörü"
+      ],
+      "glance": "Yumurtlama testi, yumurta salınmadan hemen önce görülen LH artışını arar. Doğurgan günleriniz hakkında ipucu verebilir ama yalnızca bir tahmindir.",
+      "overview": "LH testi olarak da bilinen yumurtlama testi, reçetesiz alabileceğiniz bir idrar testidir. İdrarınızda luteinleştirici hormon (LH) artışını arar. Vücudunuz yumurtlamadan hemen önce LH'yi yoğun biçimde salar ve yumurtanın salınmasını tetikleyen de bu artıştır.\n\nPozitif bir testten sonra yumurta genellikle bir iki gün içinde salınır. Hamile kalmaya çalışanlar bazen en doğurgan günleri hakkında fikir edinmek için bunu kullanır. Bazı kitler doğurganlık monitörü olarak satılır ve aynı şekilde, LH artışını saptayarak çalışır.\n\nTest, yumurtanın salındığını göstermez ve hamile kalıp kalamayacağınızı söylemez. Yalnızca yumurtlamanın olası olduğu günleri işaret eder. Kitinizin nasıl kullanılacağı kutudaki talimatlarda anlatılır ve bu talimatlar markadan markaya değişir.\n\nGebelikten korunmak için yumurtlama testi kullanmayın. Sperm vücudun içinde 7 güne kadar canlı kalabilir; bu nedenle pozitif testten önceki cinsel ilişki gebelikle sonuçlanabilir.",
+      "deep": "Yumurtlama farklı kişilerde farklı zamanlarda olur ve yumurtlamadan önceki süre aynı kişide bile aydan aya değişebilir. Düzenli bir döngüde yumurtlama genellikle bir sonraki adetten yaklaşık 10 ila 16 gün önce gerçekleşir. Doğurgan dönem kişiden kişiye değişir ve bunu hesaplayan her araç, test kiti dahil, bir garanti değil tahmin verir.\n\nYumurtlama testleri, doğurgan günlerinizi takip etmenin birkaç yolundan biridir. Diğerleri, her sabah ateşinizi kaydetmek (bu, yumurtlamayı ancak olduktan sonra gösterir) ve doğurgan günlerde çiğ yumurta akı gibi şeffaf ve kaygan hale gelen rahim ağzı salgınızı kontrol etmektir.\n\nBazı durumlar yumurtlamayı etkiler. Polikistik over sendromunda (PKOS) yumurtalıklar her ay yumurta salmayabilir ve adetler düzensiz veya seyrek olabilir. Döngüleriniz düzensizse ne zaman test yapacağınızı bilmek daha zor olabilir; yalnızca bir kite güvenmek yerine bunu bir doktorla konuşmaya değer.",
+      "when_to_see_doctor": "- Adetleriniz düzensiz veya sık sık gelmiyor ve nedenini anlamak istiyorsunuz.\n- Bir yıldır, 35 yaş veya üzerindeyseniz altı aydır hamile kalmaya çalışıyor ve başaramıyorsunuz. Doktor yumurtlamayı ve diğer olası nedenleri inceleyebilir.\n- 40 yaşın üzerindesiniz ve hamile kalmaya çalışıyorsunuz. ACOG bir doktorla erkenden konuşmanızı öneriyor.",
+      "red_flags": "- Hamile olabilirseniz, pozitif bir test olmasa bile, ve tek taraflı karın ağrınız veya kanamanız varsa acil tıbbi yardım alın. Bu, dış gebeliğin işareti olabilir.\n- Ağrı ani ve şiddetliyse ya da bayılacak gibi oluyorsanız **{{emergency}}** numarasını arayın."
+    },
+    "irregular-periods": {
+      "title": "Düzensiz adet",
+      "aliases": [
+        "düzensiz adet",
+        "adet düzensizliği",
+        "düzensiz döngü",
+        "ne zaman geleceği belli olmayan adet",
+        "kısa döngü",
+        "uzun döngü",
+        "sık adet görme",
+        "seyrek adet görme",
+        "döngü uzunluğu değişiyor"
+      ],
+      "glance": "Döngüler değişkendir ve pek çok kişi zaman zaman düzensiz bir döngü yaşar. Yaygın nedenleri ve ne zaman doktorla konuşmak gerektiğini bilmekte fayda var.",
+      "overview": "Tipik bir döngü, bir adetin ilk gününden bir sonrakinin başlamasından önceki güne kadar sayıldığında yaklaşık 28 gündür. Ancak döngüler çok değişir ve 28 günden biraz kısa veya uzun bir döngü yaygındır. Uzunluk aydan aya da değişebilir.\n\nNHS, iki adet arasındaki süre 21 günden kısa veya 35 günden uzun olduğunda adetleri düzensiz olarak tanımlar. Diğer sağlık kuruluşları biraz farklı bir aralık kullanır: Office on Women's Health, adetler genellikle her 24 ila 38 günde bir geliyorsa yine de düzenli sayıldığını belirtir. Döngüleriniz sık sık bu aralıkların dışında kalıyorsa veya alışılmış düzeniniz değişirse bir doktorla konuşun.\n\nAdetiniz gecikmişse ve cinsel ilişkiniz olduysa gebelik testi yapın.\n\nDüzensiz adet, adet görmeye başladıktan sonraki ilk yıllarda ve menopoz yaklaşırken daha olasıdır. Her adetin ilk gününü bir uygulamaya veya günlüğe yazmak, herhangi bir düzeni görmeyi kolaylaştırır.",
+      "deep": "Pek çok şey adetleri düzensizleştirebilir. NHS'ye göre yaygın nedenler arasında şunlar vardır:\n- ergenlik ve menopozun başlangıcı (genellikle 45 ile 55 yaş arası);\n- hamilelik;\n- yalnızca progestojen içeren hap, enjeksiyon veya hormonlu spiral gibi hormonal doğum kontrolü;\n- çok kilo verme veya alma;\n- stres ve kaygı;\n- aşırı egzersiz.\n\nBazı sağlık sorunları da düzensiz adete yol açabilir; bunlar arasında polikistik over sendromu (PKOS, artık PMOS olarak da adlandırılıyor) ve tiroit sorunları vardır. Düzensiz adet, yumurtlama düzenli olmayabileceği için hamile kalmayı da zorlaştırabilir.\n\nTedavi her zaman gerekli değildir. Gerektiğinde ise nedene bağlıdır. Örneğin kombine hap PMOS'ta yardımcı olabilir, tiroit sorunları da ilaçla tedavi edilir. Bir doktor nedeni bulmaya yardımcı olabilir.",
+      "when_to_see_doctor": "- Adetleriniz düzensiz ve nedenini öğrenmek istiyorsunuz.\n- Adetleriniz 7 günden uzun sürüyor.\n- Art arda üç adet kaçırdınız.\n- Döngüleriniz ilk adetinizden üç yıl sonra hâlâ düzensiz.\n- İki adet arasında kanamanız oluyor.\n- Düzensiz adetlerinize kilo alma, yorgunluk, yüzde kıllanma ya da kuru veya yağlı cilt eşlik ediyor.\n- Düzensiz adetlerinize hamile kalmada zorluk eşlik ediyor.",
+      "red_flags": "- **Birkaç saat boyunca her saatte bir veya daha fazla pedi tamamen ıslatıyorsanız** ya da **bayılacak gibi, başı dönüyor veya nefes darlığı** hissediyorsanız **acil** tıbbi yardım alın. Durum ciddiyse **{{emergency}}** numarasını arayın.\n- Hamile olabilirseniz ve **şiddetli tek taraflı karın ağrısı, omuz ucunda ağrı ya da ağır kanama** yaşıyorsanız, acil servisten acil yardım alın ya da **{{emergency}}** numarasını arayın."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "Hormonal doğum kontrolünü bırakmak",
+      "aliases": [
+        "doğum kontrol hapını bırakmak",
+        "hapı bırakmak",
+        "hap sonrası",
+        "doğum kontrolünü bırakmak",
+        "korunmayı bırakmak",
+        "haptan sonra doğurganlık",
+        "hap bıraktıktan sonra",
+        "iğneyi bırakmak",
+        "mini hapı bırakmak"
+      ],
+      "glance": "Hormonal doğum kontrolünü bıraktıktan kısa süre sonra hamile kalabilirsiniz: hapta genellikle yaklaşık bir ay içinde, enjeksiyonda ise bir yıla kadar.",
+      "overview": "Hapı istediğiniz zaman bırakabilirsiniz. İmplant veya hormonlu spiral eğitimli bir sağlık uzmanı tarafından çıkarılmalıdır: kendiniz çıkarmaya çalışmayın. Bıraktığınızda hormonlar vücudunuzdan atılır ve kendi döngünüz yeniden başlar. Bunun ne kadar hızlı olacağı yönteme bağlıdır.\n\nNHS, kombine hap bırakıldıktan sonra doğurganlığın genellikle yaklaşık bir ay içinde önceki düzeyine döndüğünü belirtiyor. Yalnızca progestojen içeren haptan (mini hap) sonra hamile kalma olasılığının geri gelmesi genellikle yaklaşık bir ay sürer. Doğum kontrol iğnesinden sonra ise bu bir yılı bulabilir.\n\nDolayısıyla hamile kalmak istemiyorsanız, hapı bıraktığınız günden itibaren ya da bir sonraki iğnenizin yapılması gereken günden itibaren başka bir doğum kontrol yöntemine ihtiyacınız vardır. Adetinizin geri gelmesini beklemeyin. Hamile kalmak istiyorsanız denemeye beklediğinizden daha erken başlayabilirsiniz.",
+      "deep": "Hormonal yöntemler, kullandığınız süre boyunca adetlerinizi değiştirebilir. NHS, yalnızca progestojen içeren hapı, iğneyi ve hormonlu spirali düzensiz adet nedenleri arasında sayıyor; bu yüzden bıraktığınızda düzeniniz yine değişebilir. Bazı yöntemler ağır veya ağrılı adetlerde, sivilcede ya da endometrioziste yardımcı olmak için de kullanılır; bırakmayı düşünüyorsanız bunu aklınızda tutun.\n\nHormonal doğum kontrolü cinsel yolla bulaşan enfeksiyonlara karşı korumaz. Prezervatif korur; bu nedenle her cinsel ilişkide kullanmaya değer.\n\nBırakırsanız ve adetleriniz geri gelmezse ya da düzensizleşirse, atlayan adetler ve düzensiz adet makalelerinde daha fazlasını bulabilirsiniz.",
+      "when_to_see_doctor": "- Bırakmak istiyorsunuz ve yerine ne kullanacağınızı konuşmak istiyorsunuz.\n- Art arda üç adet kaçırıyorsunuz ya da adetleriniz düzensiz kalmaya devam ediyor. Cinsel ilişkiniz olduysa gebelik testi yapın.\n- Yöntemi ağır veya ağrılı adetler, sivilce ya da endometriozis için kullanıyordunuz ve yerine ne yapabileceğinizi konuşmak istiyorsunuz.\n- Hamile kalmaya çalışıyorsunuz ve bir yıl (35 yaş veya üzerindeyseniz altı ay) sonunda başaramadınız.",
+      "red_flags": "- Hamile olabilirseniz ve **şiddetli tek taraflı karın ağrısı, omuz ucunda ağrı ya da ağır kanama** yaşıyorsanız, acil servisten acil yardım alın ya da **{{emergency}}** numarasını arayın. Bunlar rahim dışı gebeliğin işareti olabilir."
     }
   },
   "categories": {

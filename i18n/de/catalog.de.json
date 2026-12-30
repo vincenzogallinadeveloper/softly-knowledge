@@ -2330,6 +2330,80 @@
       "deep": "Die Schleimhaut der Gebärmutter wird vom Östrogen beeinflusst. Alles, was über längere Zeit zu höheren Östrogenspiegeln führt, kann das Risiko erhöhen, darunter Übergewicht, nie ein Kind bekommen zu haben, späte Wechseljahre, polyzystisches Ovar-Syndrom und bestimmte Formen der Hormontherapie. Weitere Faktoren sind Diabetes, eine familiäre Häufung von Gebärmutter-, Eierstock- oder Darmkrebs, eine vererbte Erkrankung namens Lynch-Syndrom sowie frühere Behandlungen wie eine Strahlentherapie des Beckens oder Tamoxifen. Eine Hysterektomie, bei der die Gebärmutter entfernt wird, beseitigt das Risiko.\n\nUm Beschwerden abzuklären, kann ein Arzt einen Ultraschall des Beckens veranlassen und eine kleine Probe der Gebärmutterschleimhaut entnehmen, die unter dem Mikroskop untersucht wird. Das geschieht in der Regel ambulant. Für Menschen ohne Beschwerden gibt es kein routinemäßiges Screening auf Gebärmutterkrebs, und der Gebärmutterhalsabstrich prüft nicht darauf.",
       "when_to_see_doctor": "Suchen Sie einen Arzt oder Hausarzt auf, wenn:\n\n- Sie nach den Wechseljahren Blutungen oder Schmierblutungen haben\n- Sie zwischen den Perioden bluten oder Ihre Periode stärker wird, als es für Sie normal ist, besonders wenn Sie über 40 sind oder Risikofaktoren haben\n- sich Ihr Scheidenausfluss verändert und die Veränderung anhält\n- Sie neue, anhaltende Beckenschmerzen oder neue Schmerzen beim Sex haben\n\nWenn Sie eine Hormontherapie einnehmen und unerwartet bluten, erwähnen Sie das ebenfalls.",
       "red_flags": "- **Blutungen nach den Wechseljahren, egal wie leicht oder kurz, sollten abgeklärt werden, sobald Sie einen Termin bekommen.** Warten Sie nicht ab, ob sie wiederkommen.\n- Holen Sie sich dringend Hilfe bei starken Blutungen, die schnell durch Binden durchtränken, oder bei Blutungen mit Schwindel oder Ohnmacht."
+    },
+    "ovulation-pain": {
+      "title": "Mittelschmerz (Schmerzen beim Eisprung)",
+      "aliases": [
+        "Mittelschmerz",
+        "Schmerzen beim Eisprung",
+        "Eisprungschmerzen",
+        "Schmerzen in der Zyklusmitte",
+        "einseitige Unterleibsschmerzen",
+        "Krämpfe beim Eisprung",
+        "Ziehen beim Eisprung"
+      ],
+      "glance": "Manche spüren rund um den Eisprung ein kurzes Ziehen auf einer Seite des Unterbauchs. Das ist häufig und geht meist innerhalb von ein bis zwei Tagen vorbei.",
+      "overview": "Der Mittelschmerz ist ein dumpfes Ziehen oder ein scharfer, plötzlicher Stich tief im Unterbauch, etwa zu der Zeit, in der ein Eierstock eine Eizelle freisetzt. Er ist häufig und kann bei allen auftreten, die einen Eisprung haben. Er kommt meist etwa 14 Tage vor der nächsten Periode, der genaue Tag hängt also davon ab, wie lang dein Zyklus ist.\n\nDer Schmerz ist meist jeweils nur auf einer Seite zu spüren und kann von Zyklus zu Zyklus die Seite wechseln, je nachdem, welcher Eierstock die Eizelle freisetzt. Er kann wenige Minuten bis ein oder zwei Tage anhalten. Vielleicht bemerkst du dabei auch eine leichte Blutung aus der Scheide oder etwas Ausfluss.\n\nBei den meisten ist der Mittelschmerz kurz und kein Grund zur Sorge. Wenn er leicht ist, können ein warmes Bad oder ein Schmerzmittel aus der Apotheke genügen; in der Apotheke kann man dir sagen, was für dich geeignet ist.",
+      "deep": "Da der Mittelschmerz dem Zyklus folgt, kann es dir helfen, den Tag zu notieren, an dem er auftritt: So erkennst du von Monat zu Monat ein Muster, und eine Ärztin oder ein Arzt kann besser einordnen, was du beschreibst.\n\nAuch anderes kann Schmerzen in derselben Gegend verursachen. Dazu gehören Endometriose, Ovarialzysten, manche sexuell übertragbare Infektionen wie Chlamydien, Verwachsungen (Narbengewebe) nach Operationen wie einem Kaiserschnitt und eine Eileiterschwangerschaft. Deshalb lohnt es sich, Schmerzen anzusprechen, die nicht zum oben beschriebenen Muster passen, auch wenn du schon früher Mittelschmerz hattest.\n\nWenn dich der Mittelschmerz sehr belastet, kann eine Ärztin oder ein Arzt mit dir über eine Verhütung sprechen, die den Eisprung unterdrückt, etwa die Pille oder ein Implantat, oder Untersuchungen veranlassen, wenn eine andere Ursache vermutet wird.",
+      "when_to_see_doctor": "- Die Schmerzen werden mit einem Schmerzmittel nicht besser.\n- Deine Bauchschmerzen hängen nicht mit der Mitte deines Zyklus zusammen, oder du bist nicht sicher, was sie verursacht.\n- Du möchtest darüber sprechen, wie du verhindern kannst, dass die Schmerzen jeden Monat wiederkommen.",
+      "red_flags": "- Rufe **{{emergency}}** an, wenn deine Bauchschmerzen **plötzlich und stark** sind oder wenn du Bauchschmerzen hast und dich **einer Ohnmacht nahe oder sehr schwindelig** fühlst.\n- Wenn du starke Bauchschmerzen hast und ein Schmerzmittel nicht geholfen hat, hole dir noch am selben Tag dringend ärztlichen Rat.\n- Wenn du schwanger sein könntest und Bauchschmerzen hast, hole dir dringend ärztlichen Rat, **auch wenn ein Schwangerschaftstest negativ ist oder du keinen gemacht hast**. Es kann ein Zeichen für eine Eileiterschwangerschaft sein.\n- Wenn Bauchschmerzen immer wiederkommen und nicht deinem Zyklus folgen, hole dir ärztlichen Rat."
+    },
+    "ovulation-tests": {
+      "title": "Ovulationstests (LH-Tests)",
+      "aliases": [
+        "Ovulationstest",
+        "LH-Test",
+        "Eisprungtest",
+        "Eisprung berechnen Test",
+        "OPK",
+        "LH-Anstieg",
+        "luteinisierendes Hormon Test",
+        "Ovulationsteststreifen",
+        "Fertilitätsmonitor"
+      ],
+      "glance": "Ein Ovulationstest sucht nach dem LH-Anstieg, der kurz vor der Freisetzung einer Eizelle auftritt. Er kann auf deine fruchtbaren Tage hindeuten, ist aber nur eine Schätzung.",
+      "overview": "Ein Ovulationstest, auch LH-Test genannt, ist ein Urintest, den du ohne Rezept kaufen kannst. Er sucht in deinem Urin nach einem Anstieg des luteinisierenden Hormons (LH). Kurz vor dem Eisprung schüttet dein Körper schlagartig viel LH aus, und dieser Schub löst die Freisetzung der Eizelle aus.\n\nNach einem positiven Test wird meist innerhalb von ein bis zwei Tagen eine Eizelle freigesetzt. Wer schwanger werden möchte, nutzt das manchmal, um eine Vorstellung von den fruchtbarsten Tagen zu bekommen. Manche Produkte werden als Fertilitätsmonitor verkauft; sie funktionieren genauso, indem sie den LH-Anstieg erkennen.\n\nDer Test zeigt nicht, dass eine Eizelle freigesetzt wurde, und er sagt dir nicht, ob du schwanger werden kannst. Er weist nur auf die Tage hin, an denen ein Eisprung wahrscheinlich ist. Die Anleitung auf der Packung erklärt, wie du deinen Test verwendest, und sie unterscheidet sich von Marke zu Marke.\n\nVerwende einen Ovulationstest nicht, um eine Schwangerschaft zu verhüten. Spermien können bis zu 7 Tage im Körper überleben, daher kann Sex vor einem positiven Test zu einer Schwangerschaft führen.",
+      "deep": "Der Eisprung findet bei verschiedenen Menschen zu unterschiedlichen Zeitpunkten statt, und die Zeit bis zum Eisprung kann selbst bei derselben Person von Monat zu Monat schwanken. In einem regelmäßigen Zyklus findet der Eisprung meist etwa 10 bis 16 Tage vor der nächsten Periode statt. Fruchtbare Fenster sind von Mensch zu Mensch verschieden, und jedes Hilfsmittel, das sie berechnet, auch ein Test, liefert eine Schätzung und keine Garantie.\n\nOvulationstests sind eine von mehreren Möglichkeiten, die fruchtbaren Tage zu verfolgen. Andere sind, jeden Morgen die Temperatur aufzuzeichnen, was den Eisprung erst im Nachhinein zeigt, und den Zervixschleim zu beobachten, der an fruchtbaren Tagen klar und glitschig wird, wie rohes Eiweiß.\n\nManche Erkrankungen beeinflussen den Eisprung. Beim polyzystischen Ovarialsyndrom (PCOS) setzen die Eierstöcke möglicherweise nicht jeden Monat eine Eizelle frei, und die Perioden können unregelmäßig sein oder weit auseinanderliegen. Wenn dein Zyklus unregelmäßig ist, kann es schwieriger sein zu wissen, wann du testen solltest, und es lohnt sich, darüber mit einer Ärztin oder einem Arzt zu sprechen, statt dich nur auf einen Test zu verlassen.",
+      "when_to_see_doctor": "- Deine Perioden sind unregelmäßig oder bleiben oft aus, und du möchtest verstehen, warum.\n- Du versuchst seit einem Jahr ohne Erfolg, schwanger zu werden, oder seit sechs Monaten, wenn du 35 oder älter bist. Eine Ärztin oder ein Arzt kann den Eisprung und andere mögliche Ursachen untersuchen.\n- Du bist über 40 und versuchst, schwanger zu werden. Die ACOG rät, früh mit einer Ärztin oder einem Arzt zu sprechen.",
+      "red_flags": "- Wenn du schwanger sein könntest, auch ohne positiven Test, und einseitige Bauchschmerzen oder Blutungen hast, hole dir dringend ärztlichen Rat. Es kann ein Zeichen für eine Eileiterschwangerschaft sein.\n- Wenn die Schmerzen plötzlich und stark sind oder du dich einer Ohnmacht nahe fühlst, rufe **{{emergency}}** an."
+    },
+    "irregular-periods": {
+      "title": "Unregelmäßige Periode",
+      "aliases": [
+        "unregelmäßige Periode",
+        "unregelmäßiger Zyklus",
+        "unberechenbare Regel",
+        "Periode kommt wann sie will",
+        "kurzer Zyklus",
+        "langer Zyklus",
+        "Periode zu oft",
+        "Periode zu selten",
+        "Zykluslänge schwankt"
+      ],
+      "glance": "Zyklen sind unterschiedlich, und viele haben zeitweise einen unregelmäßigen. Es lohnt sich, die häufigen Ursachen zu kennen und zu wissen, wann du ärztlichen Rat suchen solltest.",
+      "overview": "Ein typischer Zyklus dauert etwa 28 Tage, gezählt vom ersten Tag einer Periode bis zum Tag vor Beginn der nächsten. Zyklen sind aber sehr unterschiedlich, und ein Zyklus, der etwas kürzer oder länger als 28 Tage ist, ist häufig. Die Länge kann sich auch von Monat zu Monat ändern.\n\nDer NHS bezeichnet Perioden als unregelmäßig, wenn der Abstand zwischen ihnen kürzer als 21 Tage oder länger als 35 Tage ist. Andere Gesundheitsdienste verwenden eine etwas andere Spanne: Laut dem Office on Women’s Health gelten Perioden noch als regelmäßig, wenn sie meist alle 24 bis 38 Tage kommen. Sprich mit einer Ärztin oder einem Arzt, wenn deine Zyklen oft außerhalb dieser Bereiche liegen oder wenn sich dein gewohntes Muster ändert.\n\nWenn eine Periode überfällig ist und du Sex hattest, mache einen Schwangerschaftstest.\n\nUnregelmäßige Perioden sind in den ersten Jahren nach der ersten Periode und bei näher rückender Menopause wahrscheinlicher. Wenn du den ersten Tag jeder Periode in einer App oder einem Tagebuch festhältst, ist ein Muster leichter zu erkennen.",
+      "deep": "Vieles kann Perioden unregelmäßig machen. Laut dem NHS gehören zu den häufigen Ursachen:\n- die Pubertät und der Beginn der Menopause (meist zwischen 45 und 55);\n- eine Schwangerschaft;\n- hormonelle Verhütung, etwa die reine Gestagenpille, die Verhütungsspritze oder eine Hormonspirale;\n- eine starke Gewichtsabnahme oder -zunahme;\n- Stress und Angst;\n- zu viel Sport.\n\nAuch manche Erkrankungen können unregelmäßige Perioden verursachen, darunter das polyzystische Ovarialsyndrom (PCOS, heute auch PMOS genannt) und Probleme mit der Schilddrüse. Unregelmäßige Perioden können es außerdem erschweren, schwanger zu werden, weil der Eisprung möglicherweise nicht regelmäßig stattfindet.\n\nEine Behandlung ist nicht immer nötig. Wenn doch, hängt sie von der Ursache ab. Zum Beispiel kann die Kombinationspille bei PMOS helfen, und Probleme mit der Schilddrüse werden mit Medikamenten behandelt. Eine Ärztin oder ein Arzt kann helfen, die Ursache zu finden.",
+      "when_to_see_doctor": "- Deine Perioden sind unregelmäßig, und du möchtest herausfinden, warum.\n- Deine Perioden dauern länger als 7 Tage.\n- Du hast drei Perioden hintereinander ausgelassen.\n- Deine Zyklen sind drei Jahre nach deiner ersten Periode immer noch unregelmäßig.\n- Du hast Blutungen zwischen den Perioden.\n- Deine unregelmäßigen Perioden gehen mit Gewichtszunahme, Müdigkeit, Haarwuchs im Gesicht oder trockener oder fettiger Haut einher.\n- Deine unregelmäßigen Perioden gehen mit Schwierigkeiten einher, schwanger zu werden.",
+      "red_flags": "- Hole dir **dringend** medizinische Hilfe, wenn du **mehrere Stunden hintereinander stündlich eine Binde oder mehr durchblutest** oder dich **einer Ohnmacht nahe, schwindelig oder kurzatmig** fühlst. Wenn es stark ist, rufe **{{emergency}}** an.\n- Wenn du schwanger sein könntest und **starke einseitige Bauchschmerzen, Schmerzen in der Schulterspitze oder starke Blutungen** hast, hole dir dringend Hilfe in der Notaufnahme oder rufe **{{emergency}}** an."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "Hormonelle Verhütung absetzen",
+      "aliases": [
+        "Pille absetzen",
+        "Absetzen der Pille",
+        "nach der Pille",
+        "Verhütung absetzen",
+        "hormonelle Verhütung beenden",
+        "Fruchtbarkeit nach der Pille",
+        "Post-Pill",
+        "Dreimonatsspritze absetzen",
+        "Minipille absetzen"
+      ],
+      "glance": "Nach dem Absetzen der hormonellen Verhütung kannst du bald schwanger werden: bei der Pille meist schon nach etwa einem Monat, bei der Spritze kann es bis zu einem Jahr dauern.",
+      "overview": "Du kannst die Pille absetzen, wann immer du möchtest. Ein Implantat oder eine Hormonspirale muss von einer dafür ausgebildeten Fachperson entfernt werden: Versuche nicht, es selbst zu entfernen. Wenn du aufhörst, verlassen die Hormone deinen Körper, und dein eigener Zyklus beginnt wieder. Wie schnell das geht, hängt von der Methode ab.\n\nLaut dem NHS erreicht die Fruchtbarkeit nach dem Absetzen der Kombinationspille meist nach etwa einem Monat wieder das frühere Niveau. Nach der reinen Gestagenpille (der Minipille) dauert es meist etwa einen Monat, bis die Chance, schwanger zu werden, zurückkehrt. Nach der Verhütungsspritze kann es bis zu einem Jahr dauern.\n\nWenn du also nicht schwanger werden möchtest, brauchst du ab dem Tag, an dem du die Pille absetzt, oder ab dem Tag, an dem deine nächste Spritze fällig wäre, eine andere Verhütungsmethode. Warte nicht darauf, dass deine Periode zurückkommt. Wenn du schwanger werden möchtest, kannst du vielleicht früher damit beginnen, als du denkst.",
+      "deep": "Hormonelle Methoden können deine Perioden verändern, solange du sie anwendest. Der NHS nennt die reine Gestagenpille, die Spritze und eine Hormonspirale unter den Ursachen unregelmäßiger Perioden, daher kann sich dein Muster wieder ändern, wenn du aufhörst. Manche Methoden werden auch gegen starke oder schmerzhafte Perioden, Akne oder Endometriose eingesetzt; das solltest du bedenken, wenn du ans Absetzen denkst.\n\nHormonelle Verhütung schützt nicht vor sexuell übertragbaren Infektionen. Ein Kondom schützt davor, deshalb lohnt es sich, bei jedem Sex eines zu benutzen.\n\nWenn du die Verhütung absetzt und deine Perioden nicht zurückkommen oder unregelmäßig werden, findest du mehr in den Artikeln über ausbleibende und unregelmäßige Perioden.",
+      "when_to_see_doctor": "- Du möchtest aufhören und darüber sprechen, was du stattdessen verwenden kannst.\n- Du lässt drei Perioden hintereinander aus, oder deine Perioden bleiben unregelmäßig. Mache einen Schwangerschaftstest, wenn du Sex hattest.\n- Du hast die Methode wegen starker oder schmerzhafter Perioden, Akne oder Endometriose angewendet und möchtest darüber sprechen, was du stattdessen tun kannst.\n- Du versuchst, schwanger zu werden, und es hat nach einem Jahr noch nicht geklappt (oder nach sechs Monaten, wenn du 35 oder älter bist).",
+      "red_flags": "- Wenn du schwanger sein könntest und **starke einseitige Bauchschmerzen, Schmerzen in der Schulterspitze oder starke Blutungen** hast, hole dir dringend Hilfe in der Notaufnahme oder rufe **{{emergency}}** an. Das können Anzeichen für eine Schwangerschaft außerhalb der Gebärmutter sein."
     }
   },
   "categories": {

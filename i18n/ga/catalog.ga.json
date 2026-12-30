@@ -2414,6 +2414,80 @@
       "deep": "Bíonn tionchar ag oestrogen ar líneáil na broinne. Féadann aon rud a fhágann leibhéil oestrogen níos airde le himeacht ama an riosca a ardú, lena n-áirítear a bheith róthrom, gan leanbh a bheith agat riamh, meánpás déanach, siondróm na n-ubhagán polaicistíoch, agus roinnt cineálacha teiripe hormóin. I measc fachtóirí eile tá diaibéiteas, stair theaghlaigh ailse broinne, ubhagáin nó putóige, riocht oidhreachtúil ar a dtugtar siondróm Lynch, agus roinnt cóireálacha san am a chuaigh thart ar nós ga-theiripe peilvise nó tamoxifen. Má bhaintear an bhroinn le hystrectomy, baintear an riosca.\n\nChun siomptóim a fhiosrú, féadfaidh dochtúir scanadh ultrafhuaime den pheilvis a eagrú agus sampla beag de líneáil na broinne a thógáil le breathnú air faoi mhicreascóp. De ghnáth déantar iad seo mar othar seachtrach. Níl aon scagadh gnáthaimseartha ann d'ailse broinne i ndaoine gan siomptóim, agus ní sheiceálann scagadh ceirbheacs í.",
       "when_to_see_doctor": "Féach ar dhochtúir nó ar dhochtúir teaghlaigh (GP) má tá:\n\n- aon fhuiliú nó spotáil agat tar éis an mheánpháis\n- fuiliú idir tréimhsí agat, nó go bhfuil do thréimhsí níos troime ná mar is gnách duit, go háirithe má tá tú os cionn 40 nó fachtóirí riosca ort\n- sceitheadh na fagina athraithe agus an t-athrú ag leanúint\n- pian peilvise leanúnach nó pian nua le linn gnéis ort\n\nMá ghlacann tú teiripe hormóin agus má tá fuiliú gan choinne ort, luaigh é sin freisin.",
       "red_flags": "- **Ní mór fuiliú tar éis an mheánpháis, pé acu éadrom nó gearr é, a sheiceáil a luaithe is féidir leat coinne a fháil.** Ná fan le feiceáil an dtiocfaidh sé ar ais.\n- Faigh cabhair phráinneach le haghaidh fuiliú trom a thum ceapacha go tapa, nó fuiliú le almhaí nó fanntais."
+    },
+    "ovulation-pain": {
+      "title": "Pian ubhsceite",
+      "aliases": [
+        "pian ubhsceite",
+        "mittelschmerz",
+        "pian i lár an timthrialla",
+        "pian idir míostruithe",
+        "pian bhoilg ar thaobh amháin",
+        "crampaí ubhsceite",
+        "ovulation pain"
+      ],
+      "glance": "Mothaíonn daoine áirithe pian ghearr ar thaobh amháin den bholg timpeall am an ubhsceite. Tá sé coitianta agus imíonn sé de ghnáth laistigh de lá nó dhó.",
+      "overview": "Is pian mharbh nó arraing ghéar thobann íseal sa bholg í pian ubhsceite, timpeall an ama a scaoileann ubhagán ubh. Tá sí coitianta, agus is féidir léi tarlú do dhuine ar bith a mbíonn ubhsceitheadh aige nó aici. De ghnáth tagann sí thart ar 14 lá roimh an gcéad mhíostrú eile, mar sin braitheann an lá beacht ar fhad do thimthrialla.\n\nDe ghnáth mothaítear an phian ar thaobh amháin ag an am, agus is féidir léi taobh a athrú ó thimthriall go chéile, ag brath ar an ubhagán a scaoileann an ubh. Is féidir léi maireachtáil ó chúpla nóiméad go dtí lá nó dhó. B'fhéidir go dtabharfá faoi deara beagán fuilithe nó sileadh ón bhfaighin in éineacht léi.\n\nI gcás fhormhór na ndaoine bíonn pian ubhsceite gearr agus ní cúis imní í. Má tá an phian éadrom, d'fhéadfadh folcadh te nó faoiseamh péine ón gcógaslann a bheith go leor; is féidir le cógaiseoir a rá leat cad a oireann duit.",
+      "deep": "Ós rud é go leanann pian ubhsceite an timthriall, má bhreacann tú síos an lá a dtagann sí is féidir leis cabhrú leat patrún a fheiceáil ó mhí go mí, agus cabhraíonn sé le dochtúir ciall a bhaint as do chur síos.\n\nIs féidir le rudaí eile pian a chur san áit chéanna. Ina measc tá an t-inmheatróis, cisteanna ubhagánacha, roinnt ionfhabhtuithe gnéas-tarchurtha ar nós clamaidia, fíochán colm (greamachtaí) tar éis máinliachta ar nós gearradh Caesarach, agus toircheas eachtópach. Sin é an fáth gur fiú labhairt faoi phian nach dtagann leis an bpatrún thuas, fiú má bhí pian ubhsceite agat roimhe seo.\n\nMá chuireann pian ubhsceite isteach go mór ort, d'fhéadfadh dochtúir labhairt leat faoi fhrithghiniúint a stopann an t-ubhsceitheadh, ar nós an phiolla nó ionchlannáin, nó tástálacha a eagrú má tá amhras air nó uirthi go bhfuil cúis eile ann.",
+      "when_to_see_doctor": "- Ní fheabhsaíonn an phian le faoiseamh péine.\n- Níl baint ag do phian bhoilg le lár do thimthrialla, nó níl tú cinnte cad is cúis léi.\n- Ba mhaith leat labhairt faoi bhealaí chun stop a chur leis an bpian ag teacht ar ais gach mí.",
+      "red_flags": "- Cuir glaoch ar **{{emergency}}** má tá do phian bhoilg **tobann agus dian**, nó má tá pian bhoilg ort agus go mothaíonn tú **lag nó an-mheadhránach**.\n- Má tá pian dhian bhoilg ort agus nár chabhraigh faoiseamh péine, faigh comhairle leighis phráinneach an lá céanna.\n- Má d'fhéadfá a bheith torrach agus pian bhoilg ort, faigh comhairle leighis phráinneach, **fiú má tá tástáil toirchis diúltach nó mura ndearna tú ceann**. Is féidir gur comhartha toirchis eachtópaigh é.\n- Má thagann pian bhoilg ar ais arís agus arís eile agus mura leanann sí do thimthriall, faigh comhairle leighis."
+    },
+    "ovulation-tests": {
+      "title": "Tástálacha ubhsceite (tástálacha LH)",
+      "aliases": [
+        "tástáil ubhsceite",
+        "tástáil LH",
+        "trealamh ubhsceite",
+        "réamhaisnéis ubhsceite",
+        "OPK",
+        "borradh LH",
+        "tástáil hormóin lúitéinithe",
+        "stiallacha ubhsceite",
+        "monatóir torthúlachta"
+      ],
+      "glance": "Lorgaíonn tástáil ubhsceite an t-ardú LH a thagann díreach sula scaoiltear ubh. Is féidir léi leid a thabhairt faoi do laethanta torthúla, ach níl inti ach meastachán.",
+      "overview": "Is tástáil fuail í tástáil ubhsceite, ar a dtugtar tástáil LH freisin, is féidir leat a cheannach gan oideas. Lorgaíonn sí ardú sa hormón lúitéinitheach (LH) i do chuid fuail. Scaoileann do chorp borradh LH díreach roimh an ubhsceitheadh, agus is é an borradh sin a spreagann scaoileadh na huibhe.\n\nTar éis toradh dearfach, scaoiltear ubh de ghnáth laistigh de lá nó dhó. Uaireanta úsáideann daoine atá ag iarraidh éirí torrach í chun tuairim a fháil faoi na laethanta is torthúla acu. Díoltar roinnt trealamh mar mhonatóirí torthúlachta, agus oibríonn siad ar an mbealach céanna, trí bhorradh LH a bhrath.\n\nNí thaispeánann an tástáil gur scaoileadh ubh, agus ní insíonn sí duit an féidir leat éirí torrach. Ní dhíríonn sí ach ar na laethanta ar dóigh go dtarlóidh ubhsceitheadh. Míníonn na treoracha ar an mbosca conas do threalamh a úsáid, agus bíonn siad difriúil ó bhranda go branda.\n\nNá húsáid tástáil ubhsceite chun toircheas a sheachaint. Is féidir le speirm maireachtáil suas le 7 lá laistigh den chorp, mar sin is féidir le gnéas roimh thoradh dearfach toircheas a bheith mar thoradh air.",
+      "deep": "Tarlaíonn an t-ubhsceitheadh ag amanna difriúla i ndaoine difriúla, agus is féidir leis an am roimh an ubhsceitheadh athrú ó mhí go mí fiú sa duine céanna. I dtimthriall rialta, is iondúil go dtarlaíonn an t-ubhsceitheadh thart ar 10 go 16 lá roimh an gcéad mhíostrú eile. Bíonn an tréimhse thorthúil difriúil ó dhuine go duine, agus tugann uirlis ar bith a ríomhann í, trealamh san áireamh, meastachán agus ní ráthaíocht.\n\nIs ceann de roinnt bealaí iad tástálacha ubhsceite chun do laethanta torthúla a leanúint. I measc na mbealaí eile tá do theocht a bhreacadh gach maidin, rud nach léiríonn an t-ubhsceitheadh ach ina dhiaidh, agus do mhúcas ceirbheacsach a sheiceáil, a éiríonn glan agus sleamhain, cosúil le gealacán uibhe amh, ar laethanta torthúla.\n\nTéann roinnt riochtaí i bhfeidhm ar an ubhsceitheadh. Le siondróm ubhagán polaiciostach (PCOS), seans nach scaoileann na hubhagáin ubh gach mí, agus is féidir le míostruithe a bheith neamhrialta nó i bhfad óna chéile. Má tá do thimthriallta neamhrialta, d'fhéadfadh sé a bheith níos deacra a fhios a bheith agat cathain ba cheart tástáil a dhéanamh, agus is fiú labhairt le dochtúir faoi seo seachas brath ar threalamh amháin.",
+      "when_to_see_doctor": "- Tá do mhíostruithe neamhrialta nó is minic nach dtagann siad, agus ba mhaith leat a thuiscint cén fáth.\n- Tá tú ag iarraidh éirí torrach le bliain anuas gan rath, nó le sé mhí má tá tú 35 nó níos sine. Is féidir le dochtúir scrúdú a dhéanamh ar an ubhsceitheadh agus ar chúiseanna féideartha eile.\n- Tá tú os cionn 40 agus ag iarraidh éirí torrach. Molann ACOG labhairt le dochtúir go luath.",
+      "red_flags": "- Má d'fhéadfá a bheith torrach, fiú gan tástáil dhearfach, agus pian bhoilg ar thaobh amháin nó fuiliú ort, faigh comhairle leighis phráinneach. Is féidir gur comhartha toirchis eachtópaigh é.\n- Má tá an phian tobann agus dian, nó má mhothaíonn tú lag, cuir glaoch ar **{{emergency}}**."
+    },
+    "irregular-periods": {
+      "title": "Míostruithe neamhrialta",
+      "aliases": [
+        "míostruithe neamhrialta",
+        "timthriall neamhrialta",
+        "míostruithe dothuartha",
+        "míostruithe trína chéile",
+        "timthriall gearr",
+        "timthriall fada",
+        "míostruithe róghar dá chéile",
+        "míostruithe rófhada óna chéile",
+        "athruithe ar fhad an timthrialla"
+      ],
+      "glance": "Athraíonn timthriallta, agus bíonn ceann neamhrialta ag go leor daoine uaireanta. Is fiú na cúiseanna coitianta a bheith ar eolas agus cathain ba cheart labhairt le dochtúir.",
+      "overview": "Bíonn gnáth-thimthriall thart ar 28 lá, comhairthe ón gcéad lá de mhíostrú amháin go dtí an lá roimh thús an chéad chinn eile. Ach athraíonn timthriallta go mór, agus tá timthriall atá beagán níos giorra nó níos faide ná 28 lá coitianta. Is féidir leis an bhfad athrú ó mhí go mí freisin.\n\nDeir an NHS go bhfuil míostruithe neamhrialta nuair atá an bhearna eatarthu níos giorra ná 21 lá nó níos faide ná 35 lá. Úsáideann seirbhísí sláinte eile raon beagán difriúil: deir an Office on Women's Health go bhfuil míostruithe rialta fós má thagann siad de ghnáth gach 24 go 38 lá. Labhair le dochtúir má bhíonn do thimthriallta go minic lasmuigh de na raonta seo, nó má athraíonn do ghnáthphatrún.\n\nMá tá míostrú déanach agus go raibh gnéas agat, déan tástáil toirchis.\n\nIs dóichí go mbeidh míostruithe neamhrialta sna chéad bhlianta tar éis do mhíostruithe tosú agus nuair atá an menopause ag druidim linn. Má scríobhann tú síos an chéad lá de gach míostrú, in aip nó i ndialann, is fusa patrún ar bith a fheiceáil.",
+      "deep": "Is féidir le go leor rudaí míostruithe a dhéanamh neamhrialta. De réir an NHS, i measc na gcúiseanna coitianta tá:\n- an chaithreachas, agus tús an menopause (de ghnáth idir 45 agus 55);\n- toircheas;\n- frithghiniúint hormónach, ar nós an phiolla phrogeistigine amháin, an instealladh nó corna hormónach;\n- meáchan mór a chailleadh nó a fháil;\n- strus agus imní;\n- an iomarca aclaíochta.\n\nIs féidir le roinnt riochtaí sláinte míostruithe neamhrialta a chur freisin, lena n-áirítear siondróm ubhagán polaiciostach (PCOS, ar a dtugtar PMOS freisin anois) agus fadhbanna thíoróideacha. Is féidir le míostruithe neamhrialta é a dhéanamh níos deacra éirí torrach freisin, mar seans nach dtarlaíonn an t-ubhsceitheadh go rialta.\n\nNí bhíonn cóireáil ag teastáil i gcónaí. Nuair a theastaíonn, braitheann sí ar an gcúis. Mar shampla, d'fhéadfadh an piolla comhcheangailte cabhrú le PMOS, agus déileáiltear le fadhbanna thíoróideacha le cógais. Is féidir le dochtúir cabhrú leis an gcúis a aimsiú.",
+      "when_to_see_doctor": "- Tá do mhíostruithe neamhrialta, agus ba mhaith leat a fháil amach cén fáth.\n- Maireann do mhíostruithe níos faide ná 7 lá.\n- Chaill tú trí mhíostrú as a chéile.\n- Tá do thimthriallta fós neamhrialta trí bliana tar éis do chéad mhíostraithe.\n- Bíonn fuiliú ort idir míostruithe.\n- Tagann meáchan breise, tuirse, fás gruaige ar an aghaidh, nó craiceann tirim nó olach le do mhíostruithe neamhrialta.\n- Tagann deacracht éirí torrach le do mhíostruithe neamhrialta.",
+      "red_flags": "- Faigh cabhair leighis **phráinneach** má **bhíonn ceap nó níos mó ar maos gach uair an chloig ar feadh cúpla uair an chloig as a chéile**, nó má mhothaíonn tú **lag, meadhránach nó gearr-análach**. Má tá sé dian, cuir glaoch ar **{{emergency}}**.\n- Má d'fhéadfá a bheith torrach agus go bhfuil **pian dhian bhoilg ar thaobh amháin, pian i mbarr na gualainne, nó fuiliú trom** ort, faigh cabhair phráinneach ón roinn éigeandála nó cuir glaoch ar **{{emergency}}**."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "Éirí as frithghiniúint hormónach",
+      "aliases": [
+        "éirí as an bpiolla",
+        "stopadh den phiolla",
+        "tar éis an phiolla",
+        "stopadh den fhrithghiniúint",
+        "frithghiniúint a stopadh",
+        "torthúlacht tar éis an phiolla",
+        "iar-phiolla",
+        "stopadh den instealladh",
+        "stopadh den mhionphiolla"
+      ],
+      "glance": "Is féidir leat éirí torrach go luath tar éis éirí as frithghiniúint hormónach: de ghnáth laistigh de thart ar mhí i gcás an phiolla, agus suas le bliain i gcás an insteallta.",
+      "overview": "Is féidir leat éirí as an bpiolla am ar bith is mian leat. Ní mór do ghairmí oilte ionchlannán nó corna hormónach a bhaint: ná déan iarracht é a bhaint tú féin. Nuair a stopann tú, fágann na hormóin do chorp, agus tosaíonn do thimthriall féin arís. Braitheann cé chomh tapa agus a tharlaíonn sé sin ar an modh.\n\nDeir an NHS go bhfilleann an torthúlacht de ghnáth ar na leibhéil a bhí ann roimhe tar éis thart ar mhí tar éis duit éirí as an bpiolla comhcheangailte. Tar éis an phiolla phrogeistigine amháin (an mionphiolla), tógann sé thart ar mhí de ghnáth go bhfillfidh an seans éirí torrach. Tar éis an insteallta frithghiniúnaigh is féidir leis suas le bliain a thógáil.\n\nMar sin, mura bhfuil tú ag iarraidh éirí torrach, teastaíonn modh frithghiniúna eile uait ón lá a stopann tú an piolla, nó ón lá a bhfuil do chéad instealladh eile le tabhairt. Ná fan go bhfillfidh do mhíostrú. Más mian leat éirí torrach, b'fhéidir go mbeifeá in ann tosú ag iarraidh níos luaithe ná mar a shílfeá.",
+      "deep": "Is féidir le modhanna hormónacha do mhíostruithe a athrú fad is atá tú á n-úsáid. Liostaíonn an NHS an piolla progeistigine amháin, an instealladh agus corna hormónach i measc chúiseanna míostruithe neamhrialta, mar sin d'fhéadfadh do phatrún athrú arís nuair a stopann tú. Úsáidtear roinnt modhanna freisin chun cabhrú le míostruithe troma nó pianmhara, le haicne nó le hinmheatróis, rud ar fiú a choinneáil i gcuimhne má tá tú ag smaoineamh ar éirí astu.\n\nNí chosnaíonn frithghiniúint hormónach ar ionfhabhtuithe gnéas-tarchurtha. Cosnaíonn coiscín, mar sin is fiú ceann a úsáid gach uair a bhíonn gnéas agat.\n\nMá stopann tú agus mura bhfilleann do mhíostruithe, nó má éiríonn siad neamhrialta, is féidir leat tuilleadh a fháil sna hailt faoi mhíostruithe caillte agus neamhrialta.",
+      "when_to_see_doctor": "- Teastaíonn uait éirí as agus ba mhaith leat plé a dhéanamh ar cad ba cheart a úsáid ina áit.\n- Cailleann tú trí mhíostrú as a chéile, nó fanann do mhíostruithe neamhrialta. Déan tástáil toirchis má bhí gnéas agat.\n- Bhí tú ag úsáid an mhodha le haghaidh míostruithe troma nó pianmhara, aicne nó inmheatróis agus ba mhaith leat labhairt faoi cad ba cheart a dhéanamh ina áit.\n- Tá tú ag iarraidh éirí torrach agus níor éirigh leat tar éis bliana (nó sé mhí má tá tú 35 nó níos sine).",
+      "red_flags": "- Má d'fhéadfá a bheith torrach agus go bhfuil **pian dhian bhoilg ar thaobh amháin, pian i mbarr na gualainne, nó fuiliú trom** ort, faigh cabhair phráinneach ón roinn éigeandála nó cuir glaoch ar **{{emergency}}**. Is féidir gur comharthaí toirchis lasmuigh den bhroinn iad seo."
     }
   },
   "categories": {

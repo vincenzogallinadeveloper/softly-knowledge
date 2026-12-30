@@ -2433,6 +2433,80 @@
       "deep": "Umetokiaren barne-geruzak estrogenoarengatik eragina jasotzen du. Denborarekin estrogeno-maila altuagoak eragiten dituen edozerk arriskua handitu dezake, besteak beste gehiegizko pisuak, inoiz haurrik ez izateak, menopausia berantiarrak, obulutegi polikistikoen sindromeak eta terapia hormonal mota batzuek. Beste faktore batzuk dira diabetesa, umetoki-, obulutegi- edo heste-minbiziaren familia-aurrekariak, Lynch sindromea deitzen den herentziazko egoera bat, eta iraganeko tratamendu batzuk, adibidez pelbiseko erradioterapia edo tamoxifenoa. Umetokia kentzen duen histerektomia egiteak arriskua kentzen du.\n\nSintomak aztertzeko, medikuak pelbiseko ekografia bat antola dezake eta umetokiaren barne-geruzaren lagin txiki bat hartu mikroskopioan aztertzeko. Normalean kontsulta-ereduan egiten dira, ospitaleratu gabe. Ez dago sintomarik gabeko pertsonentzako umetoki-minbiziaren ohiko azterketarik, eta umetoki-lepoko azterketak ez du egiaztatzen.",
       "when_to_see_doctor": "Joan medikuarengana edo familia-medikuarengana:\n\n- menopausiaren ondoren odoljarioa edo odol-tantak baduzu\n- hilekoen artean odoljarioa baduzu, edo hilekoak zuretzat ohikoa baino ugariagoak bihurtzen badira, batez ere 40 urte baino gehiago badituzu edo arrisku-faktoreak badituzu\n- zure baginako isuria aldatzen bada eta aldaketa irauten badu\n- pelbiseko min iraunkorra edo sexu-harremanetan mina baduzu, berria dena\n\nTerapia hormonala hartzen baduzu eta ustekabeko odoljarioa baduzu, aipatu hori ere.",
       "red_flags": "- **Menopausiaren ondoren odoljarioa, arina edo laburra izan arren, aztertu behar da hitzordu bat lortu bezain laster.** Ez itxaron berriro gertatzen den ikusteko.\n- Eskatu laguntza premiazkoa konpresak azkar busti dituen odoljario ugaria baduzu, edo odoljarioarekin batera zorabioak edo ahultzeak."
+    },
+    "ovulation-pain": {
+      "title": "Obulazio-mina",
+      "aliases": [
+        "obulazio mina",
+        "mittelschmerz",
+        "ziklo erdiko mina",
+        "mina hilekoen artean",
+        "alde bakarreko sabelpeko mina",
+        "obulazioko krisketak",
+        "mina obulatzean"
+      ],
+      "glance": "Pertsona batzuek min labur bat sentitzen dute sabelaren alde batean obulazioaren inguruan. Ohikoa da, eta normalean egun bat edo bitan pasatzen da.",
+      "overview": "Obulazio-mina sabelaren beheko aldeko min motela edo ziztada zorrotz eta bat-batekoa da, obulutegi batek obulu bat askatzen duen garaiaren inguruan. Ohikoa da, eta obulatzen duen edonori gerta dakioke. Normalean hurrengo hilekoa baino 14 egun inguru lehenago agertzen da; beraz, egun zehatza zure zikloaren luzeraren araberakoa da.\n\nMina normalean alde batean sentitzen da aldi bakoitzean, eta ziklo batetik bestera aldez alda daiteke, obulua zein obulutegik askatzen duen. Minutu batzuetatik egun bat edo bira iraun dezake. Harekin batera, baginako odoljario edo jario txiki bat ere nabari dezakezu.\n\nGehienentzat obulazio-mina laburra da eta ez da kezkatzekoa. Mina arina bada, baliteke bainu epel bat edo farmaziako analgesiko bat nahikoa izatea; farmazialariak esan diezazuke zer komeni zaizun.",
+      "deep": "Obulazio-minak zikloari jarraitzen dionez, agertzen den eguna apuntatzeak hilabetez hilabete eredu bat ikusten lagun diezazuke, eta medikuari zuk deskribatzen duzuna ulertzen laguntzen dio.\n\nBeste gauza batzuek ere mina eragin dezakete leku berean. Horien artean daude endometriosia, obulutegiko kisteak, sexu-transmisiozko infekzio batzuk (klamidia, adibidez), ebakuntza baten ondorengo orbain-ehuna (itsaspenak), zesarea baten ondorengoa esaterako, eta haurdunaldi ektopikoa. Horregatik, goiko ereduarekin bat ez datorren minaz hitz egitea merezi du, nahiz eta lehenago obulazio-mina izan.\n\nObulazio-minak asko gogaitzen bazaitu, medikuak obulazioa eragozten duen antisorkuntza-metodo bati buruz hitz egin dezake zurekin, pilulari edo inplanteari buruz adibidez, edo probak agindu ditzake beste kausa bat susmatzen badu.",
+      "when_to_see_doctor": "- Mina ez da arintzen analgesiko batekin.\n- Zure sabeleko mina ez dago zikloaren erdialdearekin lotuta, edo ez dakizu ziur zerk eragiten duen.\n- Mina hilero itzul ez dadin zer egin daitekeen hitz egin nahi duzu.",
+      "red_flags": "- Deitu **{{emergency}}** zenbakira sabeleko mina **bat-batekoa eta gogorra** bada, edo sabeleko mina baduzu eta **zorabiatuta edo konortea galtzeko zorian** sentitzen bazara.\n- Sabeleko min gogorra baduzu eta analgesikoak lagundu ez badizu, eskatu premiazko arreta medikoa egun berean.\n- Haurdun egon bazaitezke eta sabeleko mina baduzu, eskatu premiazko arreta medikoa, **nahiz eta haurdunaldi-testa negatiboa izan edo testik egin ez**. Haurdunaldi ektopiko baten seinale izan daiteke.\n- Sabeleko mina behin eta berriz itzultzen bada eta zure zikloari jarraitzen ez badio, jo medikuarengana."
+    },
+    "ovulation-tests": {
+      "title": "Obulazio-testak (LH testak)",
+      "aliases": [
+        "obulazio testa",
+        "LH testa",
+        "obulazio kita",
+        "obulazio iragarlea",
+        "OPK",
+        "LH igoera",
+        "hormona luteinizatzailearen testa",
+        "obulazio tirak",
+        "ugalkortasun monitorea"
+      ],
+      "glance": "Obulazio-test batek obulua askatu aurretik gertatzen den LH igoera bilatzen du. Zure egun emankorrei buruzko arrasto bat eman dezake, baina estimazio bat besterik ez da.",
+      "overview": "Obulazio-testa, LH testa ere deitua, errezetarik gabe eros daitekeen gernu-proba bat da. Gernuan hormona luteinizatzailea (LH) igo den bilatzen du. Zure gorputzak LH igoera bortitz bat askatzen du obulazioaren aurretxoan, eta igoera horrek eragiten du obulua askatzea.\n\nTest positibo baten ondoren, obulua normalean egun bat edo biren barruan askatzen da. Haurdun geratzen saiatzen ari direnek batzuetan erabiltzen dute egun emankorrenen ideia bat izateko. Kit batzuk ugalkortasun-monitore gisa saltzen dira, eta modu berean funtzionatzen dute, LH igoera detektatuz.\n\nTestak ez du erakusten obulu bat askatu denik, eta ez dizu esaten haurdun gera zaitezkeen. Obulazioa gertatzeko aukera handia duten egunak baino ez ditu adierazten. Kaxako jarraibideek azaltzen dute zure kita nola erabili, eta marka batetik bestera aldatzen dira.\n\nEz erabili obulazio-test bat haurdunaldia saihesteko. Espermatozoideak 7 egunera arte bizi daitezke gorputzaren barruan; beraz, test positiboaren aurretik izandako sexu-harremanek haurdunaldia ekar dezakete.",
+      "deep": "Obulazioa une desberdinetan gertatzen da pertsona batetik bestera, eta obulazioaren aurreko denbora hilabetez hilabete alda daiteke pertsona berarengan ere. Ziklo erregular batean, obulazioa normalean hurrengo hilekoa baino 10 eta 16 egun inguru lehenago gertatzen da. Leiho emankorra desberdina da pertsonen artean, eta hura kalkulatzen duen edozein tresnak, kitek barne, estimazio bat ematen du, ez berme bat.\n\nObulazio-testak egun emankorrei jarraitzeko moduetako bat dira. Beste batzuk dira goizero tenperatura apuntatzea, obulazioa gerora bakarrik erakusten duena, eta umetoki-lepoko mukia begiratzea, egun emankorretan garden eta irristakor bihurtzen dena, arrautza gordinaren zuringoa bezala.\n\nOsasun-egoera batzuek obulazioan eragiten dute. Obulutegi polikistikoen sindromearekin (PCOS), baliteke obulutegiek hilero obulurik ez askatzea, eta hilekoak irregularrak edo oso bakanak izan daitezke. Zure zikloak irregularrak badira, zailagoa izan daiteke testa noiz egin jakitea, eta merezi du horretaz medikuarekin hitz egitea, kit batean soilik fidatu ordez.",
+      "when_to_see_doctor": "- Zure hilekoak irregularrak dira edo sarri falta dira, eta zergatia ulertu nahi duzu.\n- Urtebete daramazu haurdun geratzen saiatzen arrakastarik gabe, edo sei hilabete 35 urte edo gehiago badituzu. Medikuak obulazioa eta beste kausa posible batzuk azter ditzake.\n- 40 urtetik gora dituzu eta haurdun geratzen saiatzen ari zara. ACOGek medikuarekin goiz hitz egitea gomendatzen du.",
+      "red_flags": "- Haurdun egon bazaitezke, test positiborik gabe ere, eta alde bakarreko sabeleko mina edo odoljarioa baduzu, eskatu premiazko arreta medikoa. Haurdunaldi ektopiko baten seinale izan daiteke.\n- Mina bat-batekoa eta gogorra bada, edo konortea galtzear sentitzen bazara, deitu **{{emergency}}** zenbakira."
+    },
+    "irregular-periods": {
+      "title": "Hileko irregularrak",
+      "aliases": [
+        "hileko irregularrak",
+        "ziklo irregularra",
+        "hileko ezustekoak",
+        "hilekoa noiznahi",
+        "ziklo laburra",
+        "ziklo luzea",
+        "hilekoa maizegi",
+        "hilekoa urriegi",
+        "zikloaren luzera aldatzen da"
+      ],
+      "glance": "Zikloak aldatu egiten dira, eta askok noizbait irregularra izaten dute. Merezi du kausa ohikoak eta medikuarekin noiz hitz egin jakitea.",
+      "overview": "Ziklo tipiko batek 28 egun inguru irauten du, hileko baten lehen egunetik hurrengoa hasi aurreko egunera zenbatuta. Baina zikloak asko aldatzen dira, eta 28 egun baino apur bat laburragoa edo luzeagoa den zikloa ohikoa da. Luzera hilabetez hilabete ere alda daiteke.\n\nNHSren arabera, hilekoak irregularrak dira bien arteko tartea 21 egun baino laburragoa edo 35 egun baino luzeagoa denean. Beste osasun-zerbitzu batzuek tarte zertxobait desberdina erabiltzen dute: Office on Women's Health erakundeak dio hilekoak erregularrak direla oraindik normalean 24 eta 38 egunetik behin etortzen badira. Hitz egin medikuarekin zure zikloak sarri tarte horietatik kanpo badaude, edo zure ohiko eredua aldatzen bada.\n\nHilekoa atzeratu bada eta sexu-harremanak izan badituzu, egin haurdunaldi-test bat.\n\nHileko irregularrak ohikoagoak dira hilekoak hasi ondorengo lehen urteetan eta menopausia hurbiltzen denean. Hileko bakoitzaren lehen eguna aplikazio edo egunkari batean apuntatzeak errazago egiten du edozein eredu ikustea.",
+      "deep": "Gauza askok egin ditzakete hilekoak irregular. NHSren arabera, kausa ohikoen artean daude:\n- pubertaroa eta menopausiaren hasiera (normalean 45 eta 55 urte artean);\n- haurdunaldia;\n- antisorgailu hormonalak, hala nola progestageno hutseko pilula, injekzioa edo DIU hormonala;\n- pisu asko galtzea edo hartzea;\n- estresa eta antsietatea;\n- ariketa gehiegi egitea.\n\nOsasun-egoera batzuek ere hileko irregularrak eragin ditzakete, besteak beste obulutegi polikistikoen sindromeak (PCOS, orain PMOS ere deitua) eta tiroideko arazoek. Hileko irregularrek haurdun geratzea ere zaildu dezakete, izan ere, baliteke obulazioa erregularki ez gertatzea.\n\nTratamendua ez da beti beharrezkoa. Beharrezkoa denean, kausaren araberakoa da. Adibidez, pilula konbinatuak PMOS duenari lagun diezaioke, eta tiroideko arazoak sendagaiekin tratatzen dira. Medikuak kausa aurkitzen lagun dezake.",
+      "when_to_see_doctor": "- Zure hilekoak irregularrak dira, eta zergatia jakin nahi duzu.\n- Zure hilekoek 7 egun baino gehiago irauten dute.\n- Hiru hileko jarraian falta izan zaizkizu.\n- Zure zikloak oraindik irregularrak dira lehen hilekotik hiru urtera.\n- Hilekoen artean odola galtzen duzu.\n- Hileko irregularrekin batera pisua hartzea, nekea, aurpegiko ilea haztea edo azal lehorra edo koipetsua dituzu.\n- Hileko irregularrekin batera haurdun geratzeko zailtasunak dituzu.",
+      "red_flags": "- Eskatu **premiazko** laguntza medikoa **hainbat orduz jarraian orduro konpresa bat edo gehiago blaitzen baduzu**, edo **zorabiatuta, konortea galtzeko zorian edo arnasestuka** sentitzen bazara. Larria bada, deitu **{{emergency}}** zenbakira.\n- Haurdun egon bazaitezke eta **alde bakarreko sabeleko min gogorra, sorbaldaren puntako mina edo odoljario ugaria** baduzu, eskatu premiazko laguntza ospitaleko larrialdi-zerbitzuan edo deitu **{{emergency}}** zenbakira."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "Antisorgailu hormonalak uztea",
+      "aliases": [
+        "pilula uztea",
+        "pilula hartzeari utzi",
+        "pilularen ondoren",
+        "antisorgailuak uztea",
+        "antisorkuntza utzi",
+        "ugalkortasuna pilularen ondoren",
+        "pilula ondorengoa",
+        "injekzioa uztea",
+        "minipilula uztea"
+      ],
+      "glance": "Antisorgailu hormonala utzi eta laster gera zaitezke haurdun: pilularekin normalean hilabete inguruan, eta injekzioarekin urtebetera arte luza daiteke.",
+      "overview": "Pilula nahi duzunean utz dezakezu. Inplantea edo DIU hormonala prestatutako profesional batek kendu behar du: ez saiatu zeuk kentzen. Uzten duzunean, hormonak gorputzetik ateratzen dira, eta zure zikloa berriro hasten da. Zenbat azkar gertatzen den metodoaren araberakoa da.\n\nNHSk dioenez, pilula konbinatua utzi ondoren, ugalkortasuna normalean hilabete inguru igarota itzultzen da lehengo mailara. Progestageno hutseko pilularen (minipilula) ondoren, haurdun geratzeko aukera itzultzeko normalean hilabete inguru behar izaten da. Injekzio antisorgailuaren ondoren, urtebetera arte luza daiteke.\n\nBeraz, haurdun geratu nahi ez baduzu, beste antisorkuntza-metodo bat behar duzu pilula uzten duzun egunetik, edo hurrengo injekzioa jartzea tokatzen zen egunetik. Ez itxaron hilekoa itzuli arte. Haurdun geratu nahi baduzu, baliteke uste baino lehenago saiatzen hastea.",
+      "deep": "Metodo hormonalek zure hilekoak alda ditzakete erabiltzen dituzun bitartean. NHSk progestageno hutseko pilula, injekzioa eta DIU hormonala aipatzen ditu hileko irregularren kausen artean; beraz, baliteke uzten duzunean zure eredua berriro aldatzea. Metodo batzuk hileko ugari edo mingarriekin, aknearekin edo endometriosiarekin laguntzeko ere erabiltzen dira, eta hori kontuan izatekoa da uztea pentsatzen ari bazara.\n\nAntisorgailu hormonalek ez dute sexu-transmisiozko infekzioetatik babesten. Preserbatiboak bai; beraz, merezi du sexu-harremanak dituzun bakoitzean erabiltzea.\n\nUtzi eta hilekoak itzultzen ez badira, edo irregular bihurtzen badira, informazio gehiago aurkituko duzu falta diren eta irregularrak diren hilekoei buruzko artikuluetan.",
+      "when_to_see_doctor": "- Utzi nahi duzu eta haren ordez zer erabili hitz egin nahi duzu.\n- Hiru hileko jarraian falta zaizkizu, edo hilekoek irregularrak izaten jarraitzen dute. Egin haurdunaldi-test bat sexu-harremanak izan badituzu.\n- Metodoa hileko ugari edo mingarriengatik, akneagatik edo endometriosiagatik erabiltzen zenuen, eta haren ordez zer egin hitz egin nahi duzu.\n- Haurdun geratzen saiatzen ari zara eta urtebetean ez duzu lortu (edo sei hilabetean, 35 urte edo gehiago badituzu).",
+      "red_flags": "- Haurdun egon bazaitezke eta **alde bakarreko sabeleko min gogorra, sorbaldaren puntako mina edo odoljario ugaria** baduzu, eskatu premiazko laguntza ospitaleko larrialdi-zerbitzuan edo deitu **{{emergency}}** zenbakira. Umetokitik kanpoko haurdunaldi baten seinaleak izan daitezke."
     }
   },
   "categories": {

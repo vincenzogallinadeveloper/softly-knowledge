@@ -2489,6 +2489,80 @@
       "deep": "Sliznici dělohy ovlivňuje estrogen. Cokoli, co v čase vede k vyšším hladinám estrogenu, může zvýšit riziko, včetně nadváhy, žádného porodu, pozdní menopauzy, syndromu polycystických vaječníků a některých typů hormonální léčby. Dalšími faktory jsou cukrovka, výskyt rakoviny dělohy, vaječníků či střeva v rodině, zděděné onemocnění zvané Lynchův syndrom a některé dřívější způsoby léčby, například ozařování pánve nebo tamoxifen. Po hysterektomii, při které se odstraní děloha, riziko zaniká.\n\nK objasnění příznaků může lékař zajistit ultrazvuk pánve a odebrat malý vzorek sliznice dělohy k vyšetření pod mikroskopem. Obvykle se to provádí ambulantně. Rutinní screening rakoviny dělohy u žen bez příznaků neexistuje a screening děložního čípku ji nekontroluje.",
       "when_to_see_doctor": "Navštivte lékaře nebo praktického lékaře, pokud:\n\n- máte jakékoli krvácení nebo špinění po menopauze\n- krvácíte mezi menstruacemi, nebo je vaše menstruace silnější, než je pro vás normální, zvlášť je-li vám přes 40 let nebo máte rizikové faktory\n- se změní váš poševní výtok a změna přetrvává\n- máte přetrvávající bolest v pánvi nebo novou bolest při sexu\n\nPokud užíváte hormonální léčbu a máte neočekávané krvácení, zmiňte to také.",
       "red_flags": "- **Krvácení po menopauze, ať je jakkoli slabé nebo krátké, je třeba nechat vyšetřit, jakmile se objednáte.** Nečekejte, zda se vrátí.\n- Vyhledejte neodkladnou pomoc při silném krvácení, které rychle promáčí vložky, nebo při krvácení se závratí či mdlobou."
+    },
+    "ovulation-pain": {
+      "title": "Ovulační bolest",
+      "aliases": [
+        "ovulační bolest",
+        "mittelschmerz",
+        "bolest uprostřed cyklu",
+        "bolest břicha v polovině cyklu",
+        "bolest v pánvi na jedné straně",
+        "ovulační křeče",
+        "bolest při ovulaci"
+      ],
+      "glance": "Někteří lidé kolem ovulace cítí krátkou bolest na jedné straně břicha. Je to běžné a obvykle to do jednoho až dvou dnů přejde.",
+      "overview": "Ovulační bolest je tupá bolest nebo ostré, náhlé píchnutí v podbřišku zhruba v době, kdy vaječník uvolňuje vajíčko. Je běžná a může se objevit u každého, kdo ovuluje. Obvykle přichází asi 14 dní před další menstruací, takže konkrétní den závisí na délce vašeho cyklu.\n\nBolest bývá cítit vždy na jedné straně a mezi cykly může strany střídat podle toho, který vaječník vajíčko uvolňuje. Může trvat od několika minut do jednoho až dvou dnů. Můžete při ní také zaznamenat slabé krvácení z pochvy nebo výtok.\n\nU většiny lidí je ovulační bolest krátká a není důvod k obavám. Pokud je mírná, může stačit teplá koupel nebo lék proti bolesti z lékárny; lékárník vám poradí, co je pro vás vhodné.",
+      "deep": "Protože ovulační bolest sleduje cyklus, zapisování dne, kdy se objeví, vám může pomoci vidět, jak se opakuje z měsíce na měsíc, a lékaři to pomůže lépe pochopit, co popisujete.\n\nBolest ve stejném místě mohou způsobovat i jiné věci. Patří mezi ně endometrióza, cysty na vaječnících, některé pohlavně přenosné infekce, například chlamydie, srůsty (jizevnatá tkáň) po operaci, třeba po císařském řezu, a mimoděložní těhotenství. Proto stojí za to mluvit o bolesti, která neodpovídá popsanému vzorci, i když jste už ovulační bolest dříve mívala.\n\nPokud vás ovulační bolest hodně trápí, lékař s vámi může probrat antikoncepci, která zastavuje ovulaci, například pilulku nebo implantát, nebo může zařídit vyšetření, pokud má podezření na jinou příčinu.",
+      "when_to_see_doctor": "- Bolest se po léku proti bolesti nezlepší.\n- Bolest břicha nesouvisí s polovinou cyklu nebo si nejste jistá, co ji způsobuje.\n- Chcete probrat možnosti, jak zabránit tomu, aby se bolest každý měsíc vracela.",
+      "red_flags": "- Volejte **{{emergency}}**, pokud je bolest břicha **náhlá a silná**, nebo pokud vás bolí břicho a máte **pocit na omdlení či silné závratě**.\n- Pokud máte silnou bolest břicha a lék proti bolesti nepomohl, vyhledejte ještě týž den neodkladnou lékařskou radu.\n- Pokud byste mohla být těhotná a bolí vás břicho, vyhledejte neodkladnou lékařskou radu, **i když je test na těhotenství negativní nebo jste si ho nedělala**. Může to být příznak mimoděložního těhotenství.\n- Pokud se bolest břicha opakovaně vrací a neřídí se vaším cyklem, poraďte se s lékařem."
+    },
+    "ovulation-tests": {
+      "title": "Ovulační testy (LH testy)",
+      "aliases": [
+        "ovulační test",
+        "LH test",
+        "ovulační sada",
+        "prediktor ovulace",
+        "OPK",
+        "vzestup LH",
+        "test na luteinizační hormon",
+        "ovulační proužky",
+        "monitor plodnosti"
+      ],
+      "glance": "Ovulační test zachycuje vzestup LH, který přichází těsně před uvolněním vajíčka. Může napovědět, kdy máte plodné dny, ale je to jen odhad.",
+      "overview": "Ovulační test, nazývaný také LH test, je test z moči, který si můžete koupit bez receptu. Zjišťuje vzestup luteinizačního hormonu (LH) v moči. Těsně před ovulací tělo vyplaví velké množství LH a právě tento vzestup spustí uvolnění vajíčka.\n\nPo pozitivním testu se vajíčko obvykle uvolní během jednoho až dvou dnů. Lidé, kteří se snaží otěhotnět, ho někdy používají, aby si udělali představu o svých nejplodnějších dnech. Některé sady se prodávají jako monitory plodnosti a fungují stejně, tedy zachycením vzestupu LH.\n\nTest neukazuje, že se vajíčko uvolnilo, a neřekne vám, jestli můžete otěhotnět. Jen ukazuje na dny, kdy je ovulace pravděpodobná. Jak sadu používat, vysvětluje návod na obalu a mezi značkami se liší.\n\nOvulační test nepoužívejte k zabránění těhotenství. Spermie mohou v těle přežít až 7 dní, takže pohlavní styk před pozitivním testem může vést k těhotenství.",
+      "deep": "Ovulace nastává u různých lidí v různou dobu a doba před ovulací se může lišit z měsíce na měsíc i u téhož člověka. U pravidelného cyklu ovulace obvykle proběhne asi 10 až 16 dní před další menstruací. Plodné okno se mezi lidmi liší a každý nástroj, který ho počítá, včetně testovací sady, dává odhad, nikoli záruku.\n\nOvulační testy jsou jen jedním ze způsobů, jak sledovat plodné dny. Dalšími jsou každodenní ranní měření teploty, které ukáže ovulaci až zpětně, a sledování hlenu z děložního čípku, který v plodných dnech bývá čirý a kluzký jako syrový vaječný bílek.\n\nNěkteré zdravotní stavy ovulaci ovlivňují. U syndromu polycystických ovarií (PCOS) vaječníky nemusejí uvolnit vajíčko každý měsíc a menstruace může být nepravidelná nebo s velkými odstupy. Pokud máte nepravidelné cykly, může být těžší odhadnout, kdy testovat, a stojí za to poradit se s lékařem, místo abyste spoléhala jen na sadu.",
+      "when_to_see_doctor": "- Máte nepravidelnou nebo často vynechávající menstruaci a chtěla byste pochopit proč.\n- Snažíte se otěhotnět rok bez úspěchu, nebo šest měsíců, pokud je vám 35 let nebo více. Lékař může vyšetřit ovulaci a další možné příčiny.\n- Je vám přes 40 let a snažíte se otěhotnět. ACOG doporučuje poradit se s lékařem včas.",
+      "red_flags": "- Pokud byste mohla být těhotná, i bez pozitivního testu, a máte bolest břicha na jedné straně nebo krvácení, vyhledejte neodkladnou lékařskou radu. Může to být příznak mimoděložního těhotenství.\n- Pokud je bolest náhlá a silná nebo máte pocit na omdlení, volejte **{{emergency}}**."
+    },
+    "irregular-periods": {
+      "title": "Nepravidelná menstruace",
+      "aliases": [
+        "nepravidelná menstruace",
+        "nepravidelný cyklus",
+        "nepředvídatelná menstruace",
+        "rozházená menstruace",
+        "krátký cyklus",
+        "dlouhý cyklus",
+        "menstruace moc často",
+        "menstruace s dlouhými odstupy",
+        "změny délky cyklu"
+      ],
+      "glance": "Cykly se liší a mnoho lidí má občas nepravidelný. Stojí za to znát běžné příčiny a vědět, kdy zajít k lékaři.",
+      "overview": "Typický cyklus trvá kolem 28 dní, počítáno od prvního dne jedné menstruace do dne před začátkem další. Cykly se ale hodně liší a cyklus o něco kratší nebo delší než 28 dní je běžný. Délka se může měnit i z měsíce na měsíc.\n\nNHS označuje menstruaci za nepravidelnou, když je odstup mezi nimi kratší než 21 dní nebo delší než 35 dní. Jiné zdravotnické instituce uvádějí trochu jiné rozmezí: podle Office on Women's Health je menstruace stále pravidelná, pokud obvykle přichází každých 24 až 38 dní. Pokud jsou vaše cykly často mimo tato rozmezí nebo se změní váš obvyklý vzorec, poraďte se s lékařem.\n\nPokud se menstruace opožďuje a měla jste pohlavní styk, udělejte si test na těhotenství.\n\nNepravidelná menstruace je pravděpodobnější v prvních letech po jejím začátku a když se blíží menopauza. Když si zapisujete první den každé menstruace do aplikace nebo diáře, jakýkoli vzorec je snáz vidět.",
+      "deep": "Nepravidelnou menstruaci může způsobit řada věcí. Podle NHS mezi běžné příčiny patří:\n- puberta a začátek menopauzy (obvykle mezi 45 a 55 lety);\n- těhotenství;\n- hormonální antikoncepce, například pilulka pouze s gestagenem, injekce nebo hormonální nitroděložní tělísko;\n- velký úbytek nebo přírůstek váhy;\n- stres a úzkost;\n- příliš mnoho cvičení.\n\nNepravidelnou menstruaci mohou způsobovat i některé zdravotní stavy, včetně syndromu polycystických ovarií (PCOS, dnes nazývaného také PMOS) a potíží se štítnou žlázou. Nepravidelná menstruace také může ztížit otěhotnění, protože ovulace nemusí probíhat pravidelně.\n\nLéčba není vždy potřeba. Když je, závisí na příčině. Například kombinovaná pilulka může pomoci při PMOS a potíže se štítnou žlázou se léčí léky. Lékař vám může pomoci najít příčinu.",
+      "when_to_see_doctor": "- Máte nepravidelnou menstruaci a chtěla byste zjistit proč.\n- Vaše menstruace trvá déle než 7 dní.\n- Vynechala jste tři menstruace za sebou.\n- Vaše cykly jsou nepravidelné i tři roky po první menstruaci.\n- Krvácíte mezi menstruacemi.\n- Nepravidelnou menstruaci provází přibírání na váze, únava, růst vousů v obličeji nebo suchá či mastná pleť.\n- Nepravidelnou menstruaci provázejí potíže s otěhotněním.",
+      "red_flags": "- Vyhledejte **neodkladnou** lékařskou pomoc, pokud **několik hodin po sobě prosáknete každou hodinu jednu vložku nebo víc**, nebo máte **pocit na omdlení, závratě či dušnost**. Pokud je to vážné, volejte **{{emergency}}**.\n- Pokud byste mohla být těhotná a máte **silnou bolest na jedné straně břicha, bolest v oblasti ramene nebo silné krvácení**, vyhledejte neodkladnou pomoc na pohotovosti nebo volejte **{{emergency}}**."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "Vysazení hormonální antikoncepce",
+      "aliases": [
+        "vysazení pilulky",
+        "vysadit antikoncepci",
+        "po vysazení antikoncepce",
+        "ukončení antikoncepce",
+        "jak přestat brát pilulky",
+        "plodnost po pilulce",
+        "menstruace po vysazení",
+        "vysazení injekce",
+        "vysazení minipilulky"
+      ],
+      "glance": "Po vysazení hormonální antikoncepce můžete brzy otěhotnět: u pilulky obvykle zhruba do měsíce, u injekce to může trvat až rok.",
+      "overview": "Pilulku můžete přestat brát, kdykoli se rozhodnete. Implantát nebo hormonální nitroděložní tělísko musí vyjmout vyškolený zdravotník: nepokoušejte se je odstranit sama. Po vysazení hormony odejdou z těla a znovu se rozběhne váš vlastní cyklus. Jak rychle to bude, závisí na metodě.\n\nPodle NHS se po vysazení kombinované pilulky plodnost obvykle vrátí na dřívější úroveň asi za měsíc. Po pilulce pouze s gestagenem (minipilulce) obvykle trvá asi měsíc, než se vrátí možnost otěhotnět. Po antikoncepční injekci to může trvat až rok.\n\nPokud tedy nechcete otěhotnět, potřebujete jinou antikoncepční metodu ode dne, kdy přestanete brát pilulku, nebo ode dne, kdy byste měla dostat další injekci. Nečekejte, až se vrátí menstruace. Pokud otěhotnět chcete, možná můžete začít s pokusy dřív, než čekáte.",
+      "deep": "Hormonální metody mohou během užívání menstruaci měnit. NHS uvádí pilulku pouze s gestagenem, injekci a hormonální nitroděložní tělísko mezi příčinami nepravidelné menstruace, takže po vysazení se váš vzorec může znovu změnit. Některé metody se také používají ke zmírnění silné nebo bolestivé menstruace, akné nebo endometriózy, na což je dobré myslet, pokud o vysazení uvažujete.\n\nHormonální antikoncepce nechrání před pohlavně přenosnými infekcemi. Kondom ano, proto se vyplatí ho používat při každém pohlavním styku.\n\nPokud se po vysazení menstruace nevrátí nebo bude nepravidelná, víc najdete v článcích o vynechané a nepravidelné menstruaci.",
+      "when_to_see_doctor": "- Chcete metodu ukončit a probrat, co používat místo ní.\n- Vynechala jste tři menstruace za sebou nebo vaše menstruace zůstává nepravidelná. Pokud jste měla pohlavní styk, udělejte si test na těhotenství.\n- Metodu jste používala kvůli silné nebo bolestivé menstruaci, akné nebo endometrióze a chcete probrat, co dělat místo toho.\n- Snažíte se otěhotnět a po roce se to nepodařilo (nebo po šesti měsících, pokud je vám 35 let nebo více).",
+      "red_flags": "- Pokud byste mohla být těhotná a máte **silnou bolest na jedné straně břicha, bolest v oblasti ramene nebo silné krvácení**, vyhledejte neodkladnou pomoc na pohotovosti nebo volejte **{{emergency}}**. Mohou to být známky těhotenství mimo dělohu."
     }
   },
   "categories": {

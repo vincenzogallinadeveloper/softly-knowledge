@@ -2420,6 +2420,80 @@
       "deep": "Naaapektuhan ng oestrogen ang lining ng matris. Anumang nagdudulot ng mas mataas na antas ng oestrogen sa paglipas ng panahon ay maaaring magpataas ng panganib, kabilang ang sobrang timbang, hindi pa kailanman nagkaanak, huling menopause, polycystic ovary syndrome, at ilang uri ng hormone therapy. Iba pang salik ang diabetes, kasaysayan sa pamilya ng kanser sa matris, obaryo o bituka, isang namanang kondisyon na tinatawag na Lynch syndrome, at ilang nakaraang gamutan tulad ng pelvic radiotherapy o tamoxifen. Kapag inalis ang matris sa pamamagitan ng hysterectomy, nawawala ang panganib.\n\nPara siyasatin ang mga sintomas, maaaring mag-ayos ang doktor ng ultrasound scan ng pelvis at maaaring kumuha ng maliit na sample ng lining ng matris para tingnan sa microscope. Karaniwang ginagawa ang mga ito bilang outpatient. Walang regular na screening para sa kanser sa matris sa mga taong walang sintomas, at hindi ito sinusuri ng cervical screening.",
       "when_to_see_doctor": "Magpatingin sa doktor o family doctor kung:\n\n- may anumang pagdurugo o spotting ka pagkatapos ng menopause\n- dinudugo ka sa pagitan ng mga regla, o mas lumakas ang regla mo kaysa sa normal para sa iyo, lalo na kung lampas 40 ka na o may mga risk factor\n- nagbago ang discharge mo sa puki at tuloy-tuloy ang pagbabago\n- may bago at patuloy kang pananakit ng pelvis o sakit habang nakikipagtalik\n\nKung umiinom ka ng hormone therapy at may hindi inaasahang pagdurugo, banggitin din ito.",
       "red_flags": "- Ang **pagdurugo pagkatapos ng menopause, gaano man kahina o kaiksi, ay dapat ipasuri sa lalong madaling panahong makakuha ka ng appointment.** Huwag nang hintayin kung babalik pa ito.\n- Humingi ng agarang tulong para sa malakas na pagdurugo na mabilis bumabasa sa mga pad, o pagdurugo na may kasamang pagkahilo o pagkahimatay."
+    },
+    "ovulation-pain": {
+      "title": "Pananakit sa obulasyon",
+      "aliases": [
+        "pananakit sa obulasyon",
+        "mittelschmerz",
+        "sakit sa gitna ng cycle",
+        "masakit ang puson sa gitna ng buwan",
+        "masakit ang isang gilid ng puson",
+        "ovulation cramps",
+        "masakit kapag nag-o-ovulate"
+      ],
+      "glance": "May mga taong nakararamdam ng maikling kirot sa isang gilid ng tiyan sa bandang obulasyon. Karaniwan ito at kadalasang nawawala sa loob ng isa o dalawang araw.",
+      "overview": "Ang pananakit sa obulasyon ay mapurol na kirot o matalas at biglaang pagkirot sa ibabang bahagi ng tiyan, sa bandang panahong naglalabas ng itlog ang obaryo. Karaniwan ito, at maaaring mangyari sa sinumang nag-o-ovulate. Kadalasan itong dumarating mga 14 na araw bago ang susunod mong regla, kaya ang eksaktong araw ay depende sa haba ng iyong cycle.\n\nKadalasang nararamdaman ang pananakit sa isang gilid lang sa bawat pagkakataon, at maaari itong lumipat ng gilid mula sa isang cycle papunta sa susunod, depende kung aling obaryo ang naglalabas ng itlog. Maaari itong tumagal mula ilang minuto hanggang isa o dalawang araw. Maaari ka ring makapansin ng kaunting pagdurugo o discharge sa ari kasabay nito.\n\nPara sa karamihan, maikli lang ang pananakit sa obulasyon at hindi dapat ikabahala. Kung banayad ang sakit, maaaring sapat na ang maligamgam na paligo o gamot na pampawala ng sakit mula sa botika; masasabi ng pharmacist kung ano ang bagay sa iyo.",
+      "deep": "Dahil sumusunod sa cycle ang pananakit sa obulasyon, makatutulong ang pagtatala ng araw na lumilitaw ito para makita ang pattern buwan-buwan, at nakatutulong ito sa doktor na maintindihan ang inilalarawan mo.\n\nMay iba pang bagay na maaaring magdulot ng sakit sa parehong bahagi. Kabilang dito ang endometriosis, mga cyst sa obaryo, ilang impeksyong naipapasa sa pakikipagtalik gaya ng chlamydia, peklat sa loob (adhesions) pagkatapos ng operasyon gaya ng caesarean, at ectopic pregnancy. Kaya mainam na ipakonsulta ang sakit na hindi tugma sa pattern sa itaas, kahit nagkaroon ka na dati ng pananakit sa obulasyon.\n\nKung labis kang naaabala ng pananakit sa obulasyon, maaaring pag-usapan ninyo ng doktor ang kontrasepsyong pumipigil sa obulasyon, gaya ng pill o implant, o maaari siyang magpagawa ng mga test kung may hinala siyang ibang sanhi.",
+      "when_to_see_doctor": "- Hindi gumagaan ang sakit kahit uminom ng pampawala ng sakit.\n- Ang pananakit ng tiyan mo ay hindi konektado sa gitna ng iyong cycle, o hindi ka sigurado kung ano ang sanhi nito.\n- Gusto mong pag-usapan ang mga paraan para hindi na bumalik ang sakit buwan-buwan.",
+      "red_flags": "- Tumawag sa **{{emergency}}** kung ang pananakit ng tiyan mo ay **biglaan at matindi**, o kung masakit ang tiyan mo at pakiramdam mo ay **parang hihimatayin o hilong-hilo**.\n- Kung matindi ang pananakit ng tiyan mo at hindi nakatulong ang pampawala ng sakit, humingi ng agarang payong medikal sa araw ding iyon.\n- Kung maaaring buntis ka at masakit ang tiyan mo, humingi ng agarang payong medikal, **kahit negatibo ang pregnancy test o hindi ka pa nag-test**. Maaari itong senyales ng ectopic pregnancy.\n- Kung pabalik-balik ang pananakit ng tiyan at hindi sumusunod sa iyong cycle, magpakonsulta sa doktor."
+    },
+    "ovulation-tests": {
+      "title": "Mga ovulation test (LH test)",
+      "aliases": [
+        "ovulation test",
+        "LH test",
+        "ovulation kit",
+        "ovulation predictor",
+        "OPK",
+        "LH surge",
+        "luteinising hormone test",
+        "ovulation test strip",
+        "fertility monitor"
+      ],
+      "glance": "Hinahanap ng ovulation test ang pagtaas ng LH na nangyayari bago lang mailabas ang itlog. Maaari itong magbigay ng pahiwatig tungkol sa mga fertile mong araw, pero tantiya lang ito.",
+      "overview": "Ang ovulation test, tinatawag ding LH test, ay urine test na mabibili nang walang reseta. Hinahanap nito ang pagtaas ng luteinising hormone (LH) sa iyong ihi. Naglalabas ang katawan mo ng biglang pagtaas ng LH bago lang ang obulasyon, at ang pagtaas na iyon ang nagpapalabas sa itlog.\n\nPagkatapos ng positibong test, kadalasang nailalabas ang itlog sa loob ng isa hanggang dalawang araw. Ginagamit ito minsan ng mga gustong magbuntis para magkaroon ng ideya kung kailan sila pinaka-fertile. May mga kit na ibinebenta bilang fertility monitor, at pareho ang paraan ng paggana nila, sa pagtukoy sa LH surge.\n\nHindi ipinapakita ng test na may nailabas nang itlog, at hindi nito sinasabi kung kaya mong magbuntis. Itinuturo lang nito ang mga araw na malamang mangyari ang obulasyon. Ipinaliliwanag ng instruksyon sa kahon kung paano gamitin ang iyong kit, at nag-iiba ito sa bawat brand.\n\nHuwag gumamit ng ovulation test para umiwas sa pagbubuntis. Kayang mabuhay ng sperm nang hanggang 7 araw sa loob ng katawan, kaya ang pakikipagtalik bago ang positibong test ay maaaring mauwi sa pagbubuntis.",
+      "deep": "Nangyayari ang obulasyon sa magkakaibang panahon sa iba't ibang tao, at ang haba ng panahon bago ang obulasyon ay maaaring mag-iba buwan-buwan kahit sa iisang tao. Sa regular na cycle, kadalasang nangyayari ang obulasyon mga 10 hanggang 16 na araw bago ang susunod na regla. Magkakaiba ang fertile window ng mga tao, at anumang tool na nagkakalkula nito, pati ang kit, ay nagbibigay ng tantiya at hindi garantiya.\n\nIsa ang ovulation test sa ilang paraan para subaybayan ang iyong fertile na mga araw. Ang iba pa ay ang pagtatala ng temperatura tuwing umaga, na nagpapakita ng obulasyon pagkatapos lang itong mangyari, at ang pagsusuri sa cervical mucus, na nagiging malinaw at madulas, parang hilaw na puti ng itlog, sa mga fertile na araw.\n\nMay ilang kondisyon na nakaaapekto sa obulasyon. Sa polycystic ovary syndrome (PCOS), maaaring hindi naglalabas ng itlog ang obaryo buwan-buwan, at maaaring iregular o malayo ang pagitan ng regla. Kung iregular ang mga cycle mo, maaaring mas mahirap malaman kung kailan magte-test, at mainam na kumausap ng doktor tungkol dito kaysa umasa lang sa kit.",
+      "when_to_see_doctor": "- Iregular o madalas na hindi dumarating ang regla mo at gusto mong maintindihan kung bakit.\n- Isang taon ka nang sumusubok magbuntis nang hindi nagtatagumpay, o anim na buwan kung 35 taong gulang ka o higit pa. Maaaring suriin ng doktor ang obulasyon at iba pang posibleng sanhi.\n- Lampas 40 taong gulang ka at sumusubok magbuntis. Ipinapayo ng ACOG na kumausap ng doktor nang maaga.",
+      "red_flags": "- Kung maaaring buntis ka, kahit walang positibong test, at may pananakit ng tiyan sa isang gilid o pagdurugo, humingi ng agarang payong medikal. Maaari itong senyales ng ectopic pregnancy.\n- Kung biglaan at matindi ang sakit, o pakiramdam mo ay parang hihimatayin, tumawag sa **{{emergency}}**."
+    },
+    "irregular-periods": {
+      "title": "Iregular na regla",
+      "aliases": [
+        "iregular na regla",
+        "hindi regular na regla",
+        "iregular na cycle",
+        "pabago-bagong regla",
+        "magulo ang dating ng regla",
+        "maikling cycle",
+        "mahabang cycle",
+        "madalas na regla",
+        "malayo ang pagitan ng regla"
+      ],
+      "glance": "Nag-iiba-iba ang mga cycle, at marami ang may iregular na cycle paminsan-minsan. Mainam na alamin ang mga karaniwang sanhi at kung kailan kakausap ng doktor.",
+      "overview": "Ang karaniwang cycle ay mga 28 araw, binibilang mula sa unang araw ng isang regla hanggang sa araw bago magsimula ang susunod. Pero malaki ang pagkakaiba ng mga cycle, at karaniwan ang cycle na medyo mas maikli o mas mahaba kaysa 28 araw. Maaari ring magbago ang haba buwan-buwan.\n\nInilalarawan ng NHS na iregular ang regla kapag ang pagitan ay mas maikli sa 21 araw o mas mahaba sa 35 araw. Bahagyang iba ang saklaw na ginagamit ng ibang serbisyong pangkalusugan: ayon sa Office on Women's Health, regular pa rin ang regla kung kadalasan itong dumarating tuwing 24 hanggang 38 araw. Kumausap ng doktor kung madalas na lampas sa mga saklaw na ito ang mga cycle mo, o kung magbago ang nakasanayan mong pattern.\n\nKung huli ang regla at nakipagtalik ka, mag-pregnancy test.\n\nMas malamang ang iregular na regla sa mga unang taon pagkatapos magsimulang reglahin at kapag papalapit na ang menopause. Ang pagsusulat ng unang araw ng bawat regla, sa app o talaarawan, ay nagpapadaling makita ang anumang pattern.",
+      "deep": "Maraming bagay ang maaaring maging dahilan ng iregular na regla. Ayon sa NHS, kabilang sa mga karaniwang sanhi ang:\n- pagdadalaga o pagbibinata (puberty), at ang simula ng menopause (kadalasang sa pagitan ng 45 at 55);\n- pagbubuntis;\n- hormonal na kontrasepsyon, gaya ng progestogen-only pill, iniksyon o hormonal IUD;\n- malaking pagbawas o pagdagdag ng timbang;\n- stress at pagkabalisa;\n- sobrang ehersisyo.\n\nMay ilang kondisyong pangkalusugan ding maaaring magdulot ng iregular na regla, kabilang ang polycystic ovary syndrome (PCOS, tinatawag na rin ngayong PMOS) at mga problema sa thyroid. Maaari ring pahirapin ng iregular na regla ang pagbubuntis, dahil maaaring hindi regular ang obulasyon.\n\nHindi laging kailangan ng gamutan. Kapag kailangan, depende ito sa sanhi. Halimbawa, maaaring makatulong ang combined pill sa PMOS, at ginagamot ng gamot ang mga problema sa thyroid. Makatutulong ang doktor na hanapin ang sanhi.",
+      "when_to_see_doctor": "- Iregular ang regla mo, at gusto mong malaman kung bakit.\n- Tumatagal nang higit sa 7 araw ang regla mo.\n- Tatlong sunud-sunod na regla ang hindi dumating.\n- Iregular pa rin ang mga cycle mo tatlong taon pagkatapos ng una mong regla.\n- Dinudugo ka sa pagitan ng mga regla.\n- Ang iregular mong regla ay may kasamang pagdagdag ng timbang, pagkapagod, pagtubo ng buhok sa mukha, o tuyo o malangis na balat.\n- Ang iregular mong regla ay may kasamang hirap na magbuntis.",
+      "red_flags": "- Humingi ng **agarang** medikal na tulong kung **nababasa nang lubusan ang isang napkin o higit pa bawat oras nang ilang oras na sunud-sunod**, o pakiramdam mo ay **parang hihimatayin, nahihilo, o hinihingal**. Kung malubha, tumawag sa **{{emergency}}**.\n- Kung maaaring buntis ka at may **matinding pananakit ng tiyan sa isang gilid, pananakit sa dulo ng balikat, o malakas na pagdurugo**, humingi ng agarang tulong sa emergency department o tumawag sa **{{emergency}}**."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "Pagtigil sa hormonal na kontrasepsyon",
+      "aliases": [
+        "pagtigil sa pills",
+        "huminto sa pag-inom ng pills",
+        "pagkatapos ng pills",
+        "pagtigil sa birth control",
+        "tumigil sa kontrasepsyon",
+        "fertility pagkatapos ng pills",
+        "after pills",
+        "pagtigil sa injectable",
+        "pagtigil sa minipill"
+      ],
+      "glance": "Maaari kang mabuntis agad pagkatigil sa hormonal na kontrasepsyon: kadalasan sa loob ng mga isang buwan para sa pill, at hanggang isang taon para sa iniksyon.",
+      "overview": "Maaari mong itigil ang pill kahit kailan mo gusto. Ang implant o hormonal IUD ay dapat tanggalin ng sinanay na health professional: huwag subukang tanggalin ito nang sarili mo. Kapag tumigil ka, umaalis ang mga hormone sa iyong katawan, at nagsisimula ulit ang sarili mong cycle. Depende sa paraan kung gaano ito kabilis mangyari.\n\nAyon sa NHS, pagkatigil sa combined pill, kadalasang bumabalik ang fertility sa dating antas pagkalipas ng mga isang buwan. Pagkatapos ng progestogen-only pill (ang minipill), kadalasang inaabot ng mga isang buwan bago bumalik ang tsansang mabuntis. Pagkatapos ng contraceptive injection, maaari itong umabot nang hanggang isang taon.\n\nKaya kung ayaw mong mabuntis, kailangan mo ng ibang paraan ng kontrasepsyon mula sa araw na itigil mo ang pill, o mula sa araw na dapat sana ang susunod mong iniksyon. Huwag hintaying bumalik ang regla mo. Kung gusto mong mabuntis, maaaring makapagsimula kang sumubok nang mas maaga kaysa inaasahan mo.",
+      "deep": "Maaaring baguhin ng mga hormonal na paraan ang regla mo habang ginagamit ang mga ito. Inililista ng NHS ang progestogen-only pill, iniksyon at hormonal IUD sa mga sanhi ng iregular na regla, kaya maaaring magbago ulit ang pattern mo kapag tumigil ka. May mga paraan ding ginagamit para makatulong sa malakas o masakit na regla, tigyawat o endometriosis, na dapat mong isaisip kung pinag-iisipan mong tumigil.\n\nHindi nagpoprotekta ang hormonal na kontrasepsyon laban sa mga impeksyong naipapasa sa pakikipagtalik. Ang condom ay nagpoprotekta, kaya mainam na gumamit nito tuwing makikipagtalik ka.\n\nKung tumigil ka at hindi bumalik ang regla mo, o naging iregular, may dagdag na impormasyon sa mga artikulo tungkol sa hindi dumating na regla at iregular na regla.",
+      "when_to_see_doctor": "- Gusto mong tumigil at gusto mong pag-usapan kung ano ang ipapalit.\n- Tatlong sunud-sunod na regla ang hindi dumating, o nananatiling iregular ang regla mo. Mag-pregnancy test kung nakipagtalik ka.\n- Ginagamit mo ang paraang iyon para sa malakas o masakit na regla, tigyawat o endometriosis at gusto mong pag-usapan kung ano ang gagawin kapalit nito.\n- Sumusubok kang magbuntis at hindi pa nagtatagumpay pagkalipas ng isang taon (o anim na buwan kung 35 taong gulang ka o higit pa).",
+      "red_flags": "- Kung maaaring buntis ka at may **matinding pananakit ng tiyan sa isang gilid, pananakit sa dulo ng balikat, o malakas na pagdurugo**, humingi ng agarang tulong sa emergency department o tumawag sa **{{emergency}}**. Maaaring senyales ang mga ito ng pagbubuntis sa labas ng matris."
     }
   },
   "categories": {

@@ -2439,6 +2439,80 @@
       "deep": "Legslímhúðin verður fyrir áhrifum af estrógeni. Allt sem leiðir til hærra estrógengilda yfir tíma getur aukið áhættuna, þar á meðal ofþyngd, að hafa aldrei eignast barn, seinn tíðahvörf, fjölblöðruheilkenni eggjastokka og sumar tegundir hormónameðferðar. Aðrir þættir eru sykursýki, ættarsaga um krabbamein í legi, eggjastokkum eða ristli, arfgengur sjúkdómur sem kallast Lynch-heilkenni og sumar fyrri meðferðir eins og geislameðferð á grindarholi eða tamoxifen. Ef leg er fjarlægt með legnámi hverfur áhættan.\n\nTil að kanna einkenni getur læknir pantað ómskoðun á grindarholi og tekið lítið sýni úr legslímhúðinni til skoðunar í smásjá. Þetta er yfirleitt gert án innlagnar. Engin venjubundin skimun er fyrir krabbameini í legi hjá konum án einkenna og leghálsskimun leitar ekki að því.",
       "when_to_see_doctor": "Leitaðu til læknis eða heimilislæknis ef:\n\n- þú ert með einhverja blæðingu eða blettablæðingu eftir tíðahvörf\n- þú blæðir á milli tíða, eða blæðingarnar verða meiri en eðlilegt er hjá þér, sérstaklega ef þú ert eldri en 40 ára eða með áhættuþætti\n- útferð breytist og breytingin varir\n- þú ert með viðvarandi verk í grindarholi eða nýjan verk við kynlíf\n\nEf þú tekur hormónameðferð og færð óvænta blæðingu skaltu nefna það líka.",
       "red_flags": "- **Blæðing eftir tíðahvörf, hversu lítil eða stutt sem hún er, þarf að skoða eins fljótt og þú getur fengið tíma.** Bíddu ekki eftir að sjá hvort hún komi aftur.\n- Leitaðu tafarlaust hjálpar ef blæðingin er mikil og fyllir bindi hratt, eða ef blæðingu fylgir svimi eða yfirlið."
+    },
+    "ovulation-pain": {
+      "title": "Egglosverkir",
+      "aliases": [
+        "egglosverkur",
+        "egglosverkir",
+        "verkur við egglos",
+        "verkur í miðjum tíðahring",
+        "verkur öðrum megin í kviði",
+        "krampar við egglos",
+        "stingur við egglos"
+      ],
+      "glance": "Sum finna fyrir stuttum seyðingi öðrum megin í kviðnum í kringum egglos. Það er algengt og gengur yfirleitt yfir á einum til tveimur dögum.",
+      "overview": "Egglosverkur er daufur seyðingur eða snöggur, skarpur stingur neðarlega í kviðnum, um það leyti sem eggjastokkur losar egg. Hann er algengur og getur komið fram hjá öllum sem hafa egglos. Hann kemur yfirleitt um 14 dögum fyrir næstu blæðingar, svo það fer eftir lengd tíðahringsins hvaða dagur það er nákvæmlega.\n\nVerkurinn finnst yfirleitt öðrum megin í einu og hann getur skipt um hlið milli tíðahringja, eftir því hvor eggjastokkurinn losar eggið. Hann getur varað frá nokkrum mínútum upp í einn til tvo daga. Þú gætir líka tekið eftir smávægilegri blæðingu eða útferð úr leggöngum samhliða honum.\n\nHjá flestum er egglosverkur skammvinnur og ekkert til að hafa áhyggjur af. Ef verkurinn er vægur getur heitt bað eða verkjalyf úr apóteki dugað; lyfjafræðingur getur sagt þér hvað hentar þér.",
+      "deep": "Þar sem egglosverkur fylgir tíðahringnum getur hjálpað að skrá hjá sér daginn sem hann kemur: þannig sérðu mynstur frá mánuði til mánaðar og læknir á auðveldara með að átta sig á því sem þú lýsir.\n\nFleira getur valdið verk á sama svæði. Þar á meðal eru legslímuflakk, eggjastokkablöðrur, sumir kynsjúkdómar eins og klamydía, örvefur (samvextir) eftir skurðaðgerð á borð við keisaraskurð og utanlegsþungun. Þess vegna er vert að ræða verk sem passar ekki við mynstrið hér að ofan, jafnvel þótt þú hafir fengið egglosverk áður.\n\nEf egglosverkurinn truflar þig mikið getur læknir rætt við þig um getnaðarvörn sem stöðvar egglos, til dæmis pilluna eða hormónastaf, eða látið gera rannsóknir ef grunur er um aðra orsök.",
+      "when_to_see_doctor": "- Verkurinn lagast ekki með verkjalyfi.\n- Kviðverkurinn tengist ekki miðjum tíðahringnum, eða þú ert ekki viss um hvað veldur honum.\n- Þú vilt ræða leiðir til að koma í veg fyrir að verkurinn komi aftur í hverjum mánuði.",
+      "red_flags": "- Hringdu í **{{emergency}}** ef kviðverkurinn er **skyndilegur og mikill**, eða ef þú ert með kviðverk og finnur fyrir **yfirliðstilfinningu eða miklu sundli**.\n- Ef þú ert með mikinn kviðverk og verkjalyf hefur ekki hjálpað skaltu leita tafarlaust læknisráða samdægurs.\n- Ef þú gætir verið ófrísk og ert með kviðverk skaltu leita tafarlaust læknisráða, **jafnvel þótt þungunarpróf sé neikvætt eða þú hafir ekki tekið próf**. Það getur verið merki um utanlegsþungun.\n- Ef kviðverkur kemur aftur og aftur og fylgir ekki tíðahringnum skaltu leita læknisráða."
+    },
+    "ovulation-tests": {
+      "title": "Egglospróf (LH-próf)",
+      "aliases": [
+        "egglospróf",
+        "LH-próf",
+        "egglosstrimlar",
+        "hvenær er egglos",
+        "OPK",
+        "LH-toppur",
+        "gulbússtýrihormón próf",
+        "egglosmælir",
+        "frjósemismælir"
+      ],
+      "glance": "Egglospróf leitar að hækkuninni á LH sem verður rétt áður en egg losnar. Það getur gefið vísbendingu um frjósömu dagana þína, en það er aðeins áætlun.",
+      "overview": "Egglospróf, einnig kallað LH-próf, er þvagpróf sem hægt er að kaupa án lyfseðils. Það leitar að hækkun á gulbússtýrihormóni (LH) í þvaginu. Líkaminn losar mikið magn af LH rétt fyrir egglos og það er þessi toppur sem veldur því að eggið losnar.\n\nEftir jákvætt próf losnar egg yfirleitt innan eins til tveggja daga. Fólk sem er að reyna að verða ófrískt notar þetta stundum til að fá hugmynd um frjósömustu dagana sína. Sum próf eru seld sem frjósemismælar og þau virka á sama hátt, með því að greina LH-toppinn.\n\nPrófið sýnir ekki að egg hafi losnað og það segir þér ekki hvort þú getir orðið ófrísk. Það bendir aðeins á dagana þegar egglos er líklegt. Leiðbeiningarnar á pakkningunni útskýra hvernig þú notar prófið þitt og þær eru mismunandi eftir vörumerkjum.\n\nNotaðu ekki egglospróf til að forðast þungun. Sáðfrumur geta lifað í allt að 7 daga inni í líkamanum, svo kynlíf fyrir jákvætt próf getur leitt til þungunar.",
+      "deep": "Egglos verður á mismunandi tímum hjá ólíku fólki og tíminn fram að egglosi getur verið breytilegur frá mánuði til mánaðar, jafnvel hjá sömu manneskju. Í reglulegum tíðahring verður egglos yfirleitt um 10 til 16 dögum fyrir næstu blæðingar. Frjósemisglugginn er mismunandi milli fólks og hvert það tæki sem reiknar hann, þar á meðal próf, gefur áætlun en enga tryggingu.\n\nEgglospróf eru ein af nokkrum leiðum til að fylgjast með frjósömu dögunum. Aðrar eru að skrá líkamshitann á hverjum morgni, sem sýnir egglos aðeins eftir á, og að fylgjast með leghálsslíminu, sem verður tært og sleipt, líkt og hrá eggjahvíta, á frjósömum dögum.\n\nSumir sjúkdómar og kvillar hafa áhrif á egglos. Með fjölblöðrueggjastokkaheilkenni (PCOS) losa eggjastokkarnir ekki endilega egg í hverjum mánuði og blæðingar geta verið óreglulegar eða langt á milli þeirra. Ef tíðahringurinn þinn er óreglulegur getur verið erfiðara að vita hvenær á að prófa og þá er vert að ræða það við lækni frekar en að treysta eingöngu á próf.",
+      "when_to_see_doctor": "- Blæðingarnar eru óreglulegar eða falla oft úr og þú vilt skilja hvers vegna.\n- Þú hefur reynt að verða ófrísk í eitt ár án árangurs, eða í sex mánuði ef þú ert 35 ára eða eldri. Læknir getur skoðað egglosið og aðrar mögulegar orsakir.\n- Þú ert eldri en 40 ára og ert að reyna að verða ófrísk. ACOG ráðleggur að ræða við lækni snemma.",
+      "red_flags": "- Ef þú gætir verið ófrísk, jafnvel án jákvæðs prófs, og ert með verk öðrum megin í kviði eða blæðingu skaltu leita tafarlaust læknisráða. Það getur verið merki um utanlegsþungun.\n- Ef verkurinn er skyndilegur og mikill eða þú finnur fyrir yfirliðstilfinningu skaltu hringja í **{{emergency}}**."
+    },
+    "irregular-periods": {
+      "title": "Óreglulegar blæðingar",
+      "aliases": [
+        "óreglulegar blæðingar",
+        "óreglulegur tíðahringur",
+        "ófyrirsjáanlegar blæðingar",
+        "blæðingar í tómu rugli",
+        "stuttur tíðahringur",
+        "langur tíðahringur",
+        "blæðingar of oft",
+        "langt milli blæðinga",
+        "lengd tíðahrings breytist"
+      ],
+      "glance": "Tíðahringir eru mismunandi og mörg eru stundum með óreglulegan hring. Það er gott að þekkja algengu orsakirnar og vita hvenær á að ræða við lækni.",
+      "overview": "Dæmigerður tíðahringur er um 28 dagar, talið frá fyrsta degi blæðinga til dagsins áður en þær næstu hefjast. En tíðahringir eru mjög mismunandi og algengt er að hringur sé aðeins styttri eða lengri en 28 dagar. Lengdin getur líka breyst frá mánuði til mánaðar.\n\nNHS segir blæðingar óreglulegar þegar bilið á milli þeirra er styttra en 21 dagur eða lengra en 35 dagar. Aðrar heilbrigðisstofnanir miða við aðeins annað bil: Office on Women’s Health segir blæðingar enn reglulegar ef þær koma yfirleitt á 24 til 38 daga fresti. Ræddu við lækni ef tíðahringirnir eru oft utan þessara marka eða ef venjulega mynstrið þitt breytist.\n\nEf blæðingum seinkar og þú hefur stundað kynlíf skaltu taka þungunarpróf.\n\nÓreglulegar blæðingar eru líklegri fyrstu árin eftir að blæðingar byrja og þegar tíðahvörf nálgast. Ef þú skráir fyrsta dag hverra blæðinga í app eða dagbók er auðveldara að sjá mynstur.",
+      "deep": "Margt getur gert blæðingar óreglulegar. Samkvæmt NHS eru algengar orsakir meðal annars:\n- kynþroski og upphaf tíðahvarfa (yfirleitt á aldrinum 45 til 55 ára);\n- þungun;\n- hormónagetnaðarvarnir, svo sem prógestógenpillan, getnaðarvarnarsprautan eða hormónalykkja;\n- mikið þyngdartap eða mikil þyngdaraukning;\n- streita og kvíði;\n- of mikil hreyfing.\n\nSumir sjúkdómar og kvillar geta líka valdið óreglulegum blæðingum, þar á meðal fjölblöðrueggjastokkaheilkenni (PCOS, nú einnig kallað PMOS) og skjaldkirtilsvandamál. Óreglulegar blæðingar geta líka gert erfiðara að verða ófrísk, þar sem egglos verður ef til vill ekki reglulega.\n\nMeðferð er ekki alltaf nauðsynleg. Þegar hún er það fer hún eftir orsökinni. Til dæmis getur samsetta pillan hjálpað við PMOS og skjaldkirtilsvandamál eru meðhöndluð með lyfjum. Læknir getur hjálpað til við að finna orsökina.",
+      "when_to_see_doctor": "- Blæðingarnar eru óreglulegar og þú vilt komast að því hvers vegna.\n- Blæðingarnar standa lengur en í 7 daga.\n- Þrennar blæðingar í röð hafa fallið úr.\n- Tíðahringurinn er enn óreglulegur þremur árum eftir fyrstu blæðingar.\n- Þú færð blæðingar á milli tíða.\n- Óreglulegum blæðingum fylgir þyngdaraukning, þreyta, hárvöxtur í andliti eða þurr eða feit húð.\n- Óreglulegum blæðingum fylgja erfiðleikar við að verða ófrísk.",
+      "red_flags": "- Leitaðu **tafarlaust** læknishjálpar ef **blóð fer í gegnum eitt dömubindi eða fleiri á hverri klukkustund í nokkrar klukkustundir í röð**, eða ef þú finnur fyrir **yfirliðstilfinningu, sundli eða mæði**. Ef ástandið er alvarlegt skaltu hringja í **{{emergency}}**.\n- Ef þú gætir verið ófrísk og ert með **mikinn verk öðrum megin í kviði, verk yst í öxlinni eða miklar blæðingar** skaltu leita tafarlaust á bráðamóttöku eða hringja í **{{emergency}}**."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "Að hætta á hormónagetnaðarvörn",
+      "aliases": [
+        "hætta á pillunni",
+        "hætta að taka pilluna",
+        "eftir pilluna",
+        "hætta á getnaðarvörn",
+        "hætta getnaðarvörn",
+        "frjósemi eftir pilluna",
+        "post-pill",
+        "hætta á sprautunni",
+        "hætta á minipillunni"
+      ],
+      "glance": "Þú getur orðið ófrísk fljótlega eftir að þú hættir á hormónagetnaðarvörn: yfirleitt innan um mánaðar eftir pilluna og það getur tekið allt að ár eftir sprautuna.",
+      "overview": "Þú getur hætt á pillunni hvenær sem þú vilt. Þjálfaður heilbrigðisstarfsmaður þarf að fjarlægja hormónastaf eða hormónalykkju: ekki reyna að fjarlægja það sjálf. Þegar þú hættir fara hormónin úr líkamanum og þinn eigin tíðahringur byrjar aftur. Það fer eftir aðferðinni hversu hratt það gerist.\n\nNHS segir að eftir að hætt er á samsettu pillunni verði frjósemin yfirleitt aftur eins og áður eftir um það bil mánuð. Eftir prógestógenpilluna (minipilluna) tekur það yfirleitt um mánuð þar til möguleikinn á þungun kemur aftur. Eftir getnaðarvarnarsprautuna getur það tekið allt að ár.\n\nEf þú vilt ekki verða ófrísk þarftu því aðra getnaðarvörn frá þeim degi sem þú hættir á pillunni, eða frá þeim degi sem næsta sprauta hefði átt að vera. Bíddu ekki eftir að blæðingar byrji aftur. Ef þú vilt verða ófrísk getur verið að þú getir byrjað að reyna fyrr en þú heldur.",
+      "deep": "Hormónaaðferðir geta breytt blæðingunum meðan þú notar þær. NHS nefnir prógestógenpilluna, sprautuna og hormónalykkju meðal orsaka óreglulegra blæðinga, svo mynstrið getur breyst aftur þegar þú hættir. Sumar aðferðir eru líka notaðar við miklum eða sársaukafullum blæðingum, bólum eða legslímuflakki og gott er að hafa það í huga ef þú ert að hugsa um að hætta.\n\nHormónagetnaðarvarnir verja ekki gegn kynsjúkdómum. Það gerir smokkur, svo það er ráðlegt að nota hann í hvert skipti sem þú stundar kynlíf.\n\nEf þú hættir og blæðingarnar byrja ekki aftur, eða verða óreglulegar, finnurðu meira í greinunum um fallnar og óreglulegar blæðingar.",
+      "when_to_see_doctor": "- Þú vilt hætta og ræða hvað þú getur notað í staðinn.\n- Þrennar blæðingar í röð falla úr eða blæðingarnar eru áfram óreglulegar. Taktu þungunarpróf ef þú hefur stundað kynlíf.\n- Þú notaðir aðferðina við miklum eða sársaukafullum blæðingum, bólum eða legslímuflakki og vilt ræða hvað hægt er að gera í staðinn.\n- Þú ert að reyna að verða ófrísk og það hefur ekki tekist eftir eitt ár (eða eftir sex mánuði ef þú ert 35 ára eða eldri).",
+      "red_flags": "- Ef þú gætir verið ófrísk og ert með **mikinn verk öðrum megin í kviði, verk yst í öxlinni eða miklar blæðingar** skaltu leita tafarlaust á bráðamóttöku eða hringja í **{{emergency}}**. Þetta geta verið merki um þungun utan legs."
     }
   },
   "categories": {

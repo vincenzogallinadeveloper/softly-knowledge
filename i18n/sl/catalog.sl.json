@@ -2418,6 +2418,80 @@
       "deep": "Na sluznico maternice vpliva estrogen. Vse, kar sčasoma vodi v višje ravni estrogena, lahko poveča tveganje, med drugim prekomerna telesna teža, da nikoli niste rodili, pozna menopavza, sindrom policističnih jajčnikov in nekatere vrste hormonskega zdravljenja. Drugi dejavniki so sladkorna bolezen, rak maternice, jajčnikov ali črevesja v družini, podedovano stanje, imenovano Lynchev sindrom, in nekatera pretekla zdravljenja, kot sta obsevanje medenice ali tamoksifen. Če vam z operacijo odstranijo maternico (histerektomija), tveganja ni več.\n\nZa raziskavo simptomov lahko zdravnik uredi ultrazvok medenice in odvzame majhen vzorec sluznice maternice za pregled pod mikroskopom. To običajno opravijo ambulantno. Rednega presejanja za raka maternice pri ženskah brez simptomov ni, presejanje za raka materničnega vratu pa ga ne preverja.",
       "when_to_see_doctor": "Obiščite zdravnika, če:\n\n- imate kakršno koli krvavitev ali pikanje po menopavzi\n- krvavite med menstruacijami ali so vaše menstruacije obilnejše, kot je običajno za vas, zlasti če ste stari več kot 40 let ali imate dejavnike tveganja\n- se vaš izcedek iz nožnice spremeni in sprememba vztraja\n- imate dolgotrajno bolečino v medenici ali novo bolečino pri spolnosti\n\nČe jemljete hormonsko zdravljenje in imate nepričakovano krvavitev, to prav tako omenite.",
       "red_flags": "- **Krvavitev po menopavzi, pa naj bo še tako lahka ali kratka, je treba pregledati, takoj ko dobite termin.** Ne čakajte, ali se bo ponovila.\n- Poiščite nujno pomoč ob močni krvavitvi, ki hitro prepoji vložke, ali ob krvavitvi z omotico ali omedlevico."
+    },
+    "ovulation-pain": {
+      "title": "Ovulacijska bolečina",
+      "aliases": [
+        "ovulacijska bolečina",
+        "mittelschmerz",
+        "bolečina sredi cikla",
+        "bolečine v trebuhu na sredini cikla",
+        "enostranska bolečina v medenici",
+        "ovulacijski krči",
+        "bolečina ob ovulaciji"
+      ],
+      "glance": "Nekateri ljudje okoli ovulacije čutijo kratkotrajno bolečino na eni strani trebuha. To je pogosto in navadno mine v enem ali dveh dneh.",
+      "overview": "Ovulacijska bolečina je topa bolečina ali oster, nenaden zbodljaj nizko v trebuhu približno takrat, ko jajčnik sprosti jajčece. Je pogosta in se lahko pojavi pri vsakem, ki ima ovulacijo. Navadno nastopi približno 14 dni pred naslednjo menstruacijo, zato je točen dan odvisen od dolžine vašega cikla.\n\nBolečino navadno čutite na eni strani naenkrat in od cikla do cikla lahko menja stran, odvisno od tega, kateri jajčnik sprosti jajčece. Traja lahko od nekaj minut do enega ali dveh dni. Ob njej lahko opazite tudi rahlo krvavitev iz nožnice ali izcedek.\n\nPri večini je ovulacijska bolečina kratkotrajna in ni razlog za skrb. Če je blaga, lahko zadostuje topla kopel ali zdravilo proti bolečinam iz lekarne; farmacevt vam lahko svetuje, kaj je primerno za vas.",
+      "deep": "Ker ovulacijska bolečina sledi ciklu, vam beleženje dneva, ko se pojavi, lahko pomaga opaziti vzorec iz meseca v mesec, zdravniku pa pomaga razumeti, kar opisujete.\n\nBolečino na istem mestu lahko povzročajo tudi druge stvari. Mednje spadajo endometrioza, ciste na jajčnikih, nekatere spolno prenosljive okužbe, na primer klamidija, zarastline (brazgotinsko tkivo) po operaciji, na primer po carskem rezu, in zunajmaternična nosečnost. Zato se je o bolečini, ki se ne ujema z zgornjim vzorcem, vredno pogovoriti, tudi če ste ovulacijsko bolečino že imeli.\n\nČe vas ovulacijska bolečina zelo moti, se lahko zdravnik z vami pogovori o kontracepciji, ki zavre ovulacijo, na primer o tabletki ali vsadku, ali pa vas napoti na preiskave, če sumi na drug vzrok.",
+      "when_to_see_doctor": "- Bolečina se po zdravilu proti bolečinam ne izboljša.\n- Bolečina v trebuhu ni povezana s sredino cikla ali niste prepričani, kaj jo povzroča.\n- Želite se pogovoriti o načinih, kako preprečiti, da bi se bolečina vsak mesec vračala.",
+      "red_flags": "- Pokličite **{{emergency}}**, če je bolečina v trebuhu **nenadna in huda** ali če vas boli trebuh in imate **občutek, da boste omedleli, oziroma se vam močno vrti**.\n- Če imate hudo bolečino v trebuhu in zdravilo proti bolečinam ni pomagalo, še isti dan nujno poiščite zdravniški nasvet.\n- Če ste morda noseči in vas boli trebuh, nujno poiščite zdravniški nasvet, **tudi če je test nosečnosti negativen ali ga še niste naredili**. To je lahko znak zunajmaternične nosečnosti.\n- Če se bolečina v trebuhu vedno znova vrača in ne sledi vašemu ciklu, se posvetujte z zdravnikom."
+    },
+    "ovulation-tests": {
+      "title": "Ovulacijski testi (LH testi)",
+      "aliases": [
+        "ovulacijski test",
+        "LH test",
+        "ovulacijski komplet",
+        "napovedovalnik ovulacije",
+        "OPK",
+        "porast LH",
+        "test luteinizirajočega hormona",
+        "ovulacijski lističi",
+        "monitor plodnosti"
+      ],
+      "glance": "Ovulacijski test zazna porast LH, ki nastopi tik pred sprostitvijo jajčeca. Lahko nakaže vaše plodne dni, vendar je to le ocena.",
+      "overview": "Ovulacijski test, imenovan tudi LH test, je test urina, ki ga lahko kupite brez recepta. Zazna porast luteinizirajočega hormona (LH) v urinu. Tik pred ovulacijo telo sprosti val LH in prav ta val sproži sprostitev jajčeca.\n\nPo pozitivnem testu se jajčece navadno sprosti v enem do dveh dneh. Ljudje, ki poskušajo zanositi, ga včasih uporabljajo, da dobijo predstavo o svojih najplodnejših dneh. Nekateri kompleti se prodajajo kot monitorji plodnosti in delujejo enako, z zaznavanjem vala LH.\n\nTest ne pokaže, da se je jajčece sprostilo, in vam ne pove, ali lahko zanosite. Pokaže le dneve, ko je ovulacija verjetna. Navodila na škatli pojasnijo uporabo kompleta in se od znamke do znamke razlikujejo.\n\nOvulacijskega testa ne uporabljajte za preprečevanje nosečnosti. Semenčice lahko v telesu preživijo do 7 dni, zato lahko spolni odnos pred pozitivnim testom privede do nosečnosti.",
+      "deep": "Ovulacija se pri različnih ljudeh zgodi ob različnem času, obdobje pred ovulacijo pa se lahko iz meseca v mesec razlikuje tudi pri isti osebi. Pri rednem ciklu se ovulacija navadno zgodi od približno 10 do 16 dni pred naslednjo menstruacijo. Plodna okna se med ljudmi razlikujejo in vsak pripomoček, ki jih izračunava, vključno s kompletom, da oceno in ne zagotovila.\n\nOvulacijski testi so eden od več načinov spremljanja plodnih dni. Drugi so vsakodnevno jutranje merjenje temperature, ki pokaže ovulacijo šele pozneje, in opazovanje sluzi materničnega vratu, ki na plodne dni postane bistra in spolzka, kot surov jajčni beljak.\n\nNekatera zdravstvena stanja vplivajo na ovulacijo. Pri sindromu policističnih jajčnikov (PCOS) jajčniki morda ne sprostijo jajčeca vsak mesec, menstruacije pa so lahko nepravilne ali z velikimi razmiki. Če so vaši cikli nepravilni, je lahko težje vedeti, kdaj se testirati, zato se je o tem vredno pogovoriti z zdravnikom in se ne zanašati samo na komplet.",
+      "when_to_see_doctor": "- Vaše menstruacije so nepravilne ali pogosto izostanejo in bi radi razumeli, zakaj.\n- Že eno leto neuspešno poskušate zanositi, ali šest mesecev, če ste stari 35 let ali več. Zdravnik lahko preveri ovulacijo in druge možne vzroke.\n- Stari ste več kot 40 let in poskušate zanositi. ACOG svetuje, da se z zdravnikom posvetujete zgodaj.",
+      "red_flags": "- Če ste morda noseči, tudi brez pozitivnega testa, in imate enostransko bolečino v trebuhu ali krvavitev, nujno poiščite zdravniški nasvet. To je lahko znak zunajmaternične nosečnosti.\n- Če je bolečina nenadna in huda ali imate občutek, da boste omedleli, pokličite **{{emergency}}**."
+    },
+    "irregular-periods": {
+      "title": "Neredne menstruacije",
+      "aliases": [
+        "neredne menstruacije",
+        "nereden cikel",
+        "nepredvidljiva menstruacija",
+        "menstruacija brez reda",
+        "kratek cikel",
+        "dolg cikel",
+        "prepogosta menstruacija",
+        "preredka menstruacija",
+        "spremembe dolžine cikla"
+      ],
+      "glance": "Cikli se razlikujejo in veliko ljudi ima občasno nereden cikel. Vredno je poznati pogoste vzroke in vedeti, kdaj se pogovoriti z zdravnikom.",
+      "overview": "Običajen cikel traja okoli 28 dni, šteto od prvega dne ene menstruacije do dneva pred začetkom naslednje. Cikli pa se zelo razlikujejo in cikel, ki je nekoliko krajši ali daljši od 28 dni, je pogost. Dolžina se lahko spreminja tudi iz meseca v mesec.\n\nNHS menstruacije opisuje kot neredne, ko je razmik med njimi krajši od 21 dni ali daljši od 35 dni. Druge zdravstvene službe uporabljajo nekoliko drugačen razpon: po navedbah Office on Women's Health so menstruacije še vedno redne, če navadno pridejo na vsakih 24 do 38 dni. Pogovorite se z zdravnikom, če so vaši cikli pogosto zunaj teh razponov ali če se spremeni vaš običajni vzorec.\n\nČe menstruacija zamuja in ste imeli spolni odnos, naredite test nosečnosti.\n\nNeredne menstruacije so verjetnejše v prvih letih po začetku menstruacij in ko se bliža menopavza. Če si zapisujete prvi dan vsake menstruacije v aplikacijo ali dnevnik, je vsak vzorec lažje opaziti.",
+      "deep": "Menstruacije so lahko neredne zaradi marsičesa. Po navedbah NHS so pogosti vzroki:\n- puberteta in začetek menopavze (navadno med 45. in 55. letom);\n- nosečnost;\n- hormonska kontracepcija, na primer tabletka s samim progestagenom, injekcija ali hormonska spirala;\n- velika izguba ali pridobitev telesne teže;\n- stres in tesnoba;\n- preveč telesne vadbe.\n\nNeredne menstruacije lahko povzročajo tudi nekatera zdravstvena stanja, med njimi sindrom policističnih jajčnikov (PCOS, zdaj imenovan tudi PMOS) in težave s ščitnico. Zaradi nerednih menstruacij je lahko tudi težje zanositi, ker ovulacija morda ne poteka redno.\n\nZdravljenje ni vedno potrebno. Kadar je, je odvisno od vzroka. Pri PMOS lahko na primer pomaga kombinirana tabletka, težave s ščitnico pa se zdravijo z zdravili. Zdravnik lahko pomaga najti vzrok.",
+      "when_to_see_doctor": "- Vaše menstruacije so neredne in bi radi ugotovili, zakaj.\n- Vaše menstruacije trajajo dlje kot 7 dni.\n- Zaporedoma so izostale tri menstruacije.\n- Vaši cikli so še tri leta po prvi menstruaciji neredni.\n- Krvavite med menstruacijami.\n- Neredne menstruacije spremljajo pridobivanje telesne teže, utrujenost, rast dlak na obrazu ali suha oziroma mastna koža.\n- Ob nerednih menstruacijah imate težave z zanositvijo.",
+      "red_flags": "- Poiščite **nujno** zdravniško pomoč, če **več ur zapored vsako uro prepojite en vložek ali več** ali če imate **občutek, da boste omedleli, se vam vrti ali vam zmanjkuje sape**. Če je hudo, pokličite **{{emergency}}**.\n- Če ste morda noseči in imate **hudo enostransko bolečino v trebuhu, bolečino na vrhu rame ali hudo krvavitev**, poiščite nujno pomoč v urgentnem centru ali pokličite **{{emergency}}**."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "Prenehanje hormonske kontracepcije",
+      "aliases": [
+        "prenehanje jemanja tabletk",
+        "opustitev tabletk",
+        "po tabletkah",
+        "prenehanje kontracepcije",
+        "nehati s kontracepcijo",
+        "plodnost po tabletkah",
+        "menstruacija po tabletkah",
+        "prenehanje injekcije",
+        "prenehanje mini tabletke"
+      ],
+      "glance": "Po prenehanju hormonske kontracepcije lahko kmalu zanosite: pri tabletki navadno v približno mesecu dni, pri injekciji pa lahko traja do enega leta.",
+      "overview": "Tabletko lahko prenehate jemati, kadar se odločite. Vsadek ali hormonsko spiralo mora odstraniti usposobljen zdravstveni delavec: ne poskušajte je odstraniti sami. Ko prenehate, hormoni zapustijo telo in vaš lastni cikel se znova začne. Kako hitro se to zgodi, je odvisno od metode.\n\nPo navedbah NHS se po prenehanju kombinirane tabletke plodnost navadno vrne na prejšnjo raven po približno enem mesecu. Po tabletki s samim progestagenom (mini tabletki) navadno traja približno mesec, da se vrne možnost zanositve. Po kontracepcijski injekciji lahko traja do enega leta.\n\nČe torej ne želite zanositi, potrebujete drugo metodo kontracepcije od dne, ko prenehate jemati tabletko, ali od dne, ko bi morali prejeti naslednjo injekcijo. Ne čakajte, da se menstruacija vrne. Če želite zanositi, lahko morda začnete poskušati prej, kot pričakujete.",
+      "deep": "Hormonske metode lahko med uporabo spremenijo menstruacije. NHS med vzroki nerednih menstruacij navaja tabletko s samim progestagenom, injekcijo in hormonsko spiralo, zato se lahko vaš vzorec po prenehanju znova spremeni. Nekatere metode se uporabljajo tudi za pomoč pri močnih ali bolečih menstruacijah, aknah ali endometriozi, kar je dobro imeti v mislih, če razmišljate o prenehanju.\n\nHormonska kontracepcija ne ščiti pred spolno prenosljivimi okužbami. Kondom ščiti, zato ga je vredno uporabiti pri vsakem spolnem odnosu.\n\nČe se menstruacije po prenehanju ne vrnejo ali postanejo neredne, več najdete v člankih o izostanku menstruacije in nerednih menstruacijah.",
+      "when_to_see_doctor": "- Želite prenehati in se pogovoriti, kaj uporabljati namesto tega.\n- Zaporedoma izostanejo tri menstruacije ali vaše menstruacije ostanejo neredne. Če ste imeli spolni odnos, naredite test nosečnosti.\n- Metodo ste uporabljali zaradi močnih ali bolečih menstruacij, aken ali endometrioze in se želite pogovoriti, kaj storiti namesto tega.\n- Poskušate zanositi in vam po enem letu ni uspelo (ali po šestih mesecih, če ste stari 35 let ali več).",
+      "red_flags": "- Če ste morda noseči in imate **hudo enostransko bolečino v trebuhu, bolečino na vrhu rame ali hudo krvavitev**, poiščite nujno pomoč v urgentnem centru ali pokličite **{{emergency}}**. To so lahko znaki nosečnosti zunaj maternice."
     }
   },
   "categories": {

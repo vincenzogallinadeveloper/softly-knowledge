@@ -2322,6 +2322,80 @@
       "deep": "Livmoderens slimhinde påvirkes af østrogen. Alt, der fører til højere østrogenniveauer over tid, kan øge risikoen, herunder overvægt, aldrig at have født et barn, en sen overgangsalder, polycystisk ovarie-syndrom og visse typer hormonbehandling. Andre faktorer er diabetes, familiehistorie med livmoder-, æggestok- eller tarmkræft, en nedarvet tilstand kaldet Lynch-syndrom, og nogle tidligere behandlinger, såsom strålebehandling af bækkenet eller tamoxifen. En hysterektomi, der fjerner livmoderen, fjerner risikoen.\n\nFor at undersøge symptomer kan en læge arrangere en ultralydsscanning af bækkenet og kan tage en lille prøve af livmoderens slimhinde for at se på under mikroskop. Disse undersøgelser foregår normalt ambulant. Der er ingen rutinescreening for livmoderkræft hos personer uden symptomer, og cellprøven undersøger ikke for den.",
       "when_to_see_doctor": "Se en læge eller praktiserende læge, hvis:\n\n- du har nogen blødning eller pletblødning efter overgangsalderen\n- du blør mellem menstruationerne, eller din menstruation bliver kraftigere, end den plejer at være for dig, især hvis du er over 40 år eller har risikofaktorer\n- dit udflåd fra skeden ændrer sig, og ændringen varer ved\n- du har vedvarende eller ny smerte i bækkenet eller smerter under samleje\n\nHvis du tager hormonbehandling og får uventet blødning, så nævn det også.",
       "red_flags": "- **Blødning efter overgangsalderen, uanset hvor let eller kort den er, skal undersøges, så snart du kan få en tid.** Vent ikke for at se, om den kommer igen.\n- Søg akut hjælp ved kraftig blødning, der hurtigt gennemvæder bind, eller blødning med svimmelhed eller besvimelse."
+    },
+    "ovulation-pain": {
+      "title": "Ægløsningssmerter",
+      "aliases": [
+        "ægløsningssmerter",
+        "ondt ved ægløsning",
+        "mittelschmerz",
+        "smerter midt i cyklus",
+        "ensidige underlivssmerter",
+        "kramper ved ægløsning",
+        "jag i siden ved ægløsning"
+      ],
+      "glance": "Nogle mærker en kortvarig murren i den ene side af maven omkring ægløsningen. Det er almindeligt og går som regel over inden for en dag eller to.",
+      "overview": "Ægløsningssmerter er en dump murren eller et skarpt, pludseligt jag langt nede i maven omkring det tidspunkt, hvor en æggestok frigiver et æg. Det er almindeligt og kan ske for alle, der har ægløsning. Smerten kommer som regel omkring 14 dage før din næste menstruation, så den præcise dag afhænger af, hvor lang din cyklus er.\n\nSmerten mærkes som regel i den ene side ad gangen, og den kan skifte side fra cyklus til cyklus, alt efter hvilken æggestok der frigiver ægget. Den kan vare fra få minutter til en dag eller to. Du kan også opleve lidt blødning eller udflåd fra skeden sammen med den.\n\nFor de fleste er ægløsningssmerter kortvarige og ikke noget at bekymre sig om. Hvis smerten er mild, kan et varmt bad eller smertestillende medicin fra apoteket være nok; en farmaceut kan fortælle dig, hvad der passer til dig.",
+      "deep": "Fordi ægløsningssmerter følger cyklussen, kan det hjælpe at notere den dag, de kommer: så kan du se et mønster fra måned til måned, og det gør det lettere for en læge at forstå, hvad du beskriver.\n\nAndre ting kan give smerter i samme område. Det gælder blandt andet endometriose, ovariecyster, visse seksuelt overførte infektioner som klamydia, arvæv (sammenvoksninger) efter en operation som et kejsersnit og en graviditet uden for livmoderen. Derfor er smerter, der ikke passer til mønsteret ovenfor, værd at tale om, også selv om du har haft ægløsningssmerter før.\n\nHvis ægløsningssmerterne generer dig meget, kan en læge tale med dig om prævention, der stopper ægløsningen, f.eks. p-pillen eller et implantat, eller sætte undersøgelser i gang, hvis der er mistanke om en anden årsag.",
+      "when_to_see_doctor": "- Smerten bliver ikke bedre af smertestillende medicin.\n- Dine mavesmerter hænger ikke sammen med midten af din cyklus, eller du er ikke sikker på, hvad der forårsager dem.\n- Du gerne vil tale om, hvordan du kan undgå, at smerten kommer igen hver måned.",
+      "red_flags": "- Ring til **{{emergency}}**, hvis dine mavesmerter er **pludselige og kraftige**, eller hvis du har mavesmerter og føler dig **ved at besvime eller meget svimmel**.\n- Hvis du har kraftige mavesmerter, og smertestillende medicin ikke har hjulpet, skal du søge akut lægehjælp samme dag.\n- Hvis du kan være gravid og har mavesmerter, skal du søge akut lægehjælp, **også selv om en graviditetstest er negativ, eller du ikke har taget en**. Det kan være tegn på en graviditet uden for livmoderen.\n- Hvis mavesmerterne bliver ved med at vende tilbage og ikke følger din cyklus, skal du søge lægehjælp."
+    },
+    "ovulation-tests": {
+      "title": "Ægløsningstests (LH-tests)",
+      "aliases": [
+        "ægløsningstest",
+        "LH-test",
+        "ægløsningskit",
+        "forudsig ægløsning",
+        "OPK",
+        "LH-stigning",
+        "luteiniserende hormon test",
+        "ægløsningsstrimler",
+        "fertilitetsmonitor"
+      ],
+      "glance": "En ægløsningstest leder efter den stigning i LH, der kommer lige før et æg frigives. Den kan give et fingerpeg om dine frugtbare dage, men det er kun et skøn.",
+      "overview": "En ægløsningstest, også kaldet en LH-test, er en urintest, du kan købe uden recept. Den leder efter en stigning i luteiniserende hormon (LH) i din urin. Din krop udskiller en stor mængde LH lige før ægløsningen, og det er den stigning, der får ægget til at blive frigivet.\n\nEfter en positiv test frigives der som regel et æg inden for en til to dage. Nogle, der prøver at blive gravide, bruger det til at få en idé om deres mest frugtbare dage. Nogle sæt sælges som fertilitetsmonitorer, og de virker på samme måde ved at registrere LH-stigningen.\n\nTesten viser ikke, at et æg er blevet frigivet, og den fortæller dig ikke, om du kan blive gravid. Den peger kun på de dage, hvor ægløsning er sandsynlig. Vejledningen på pakken forklarer, hvordan du bruger netop dit sæt, og den er forskellig fra mærke til mærke.\n\nBrug ikke en ægløsningstest til at undgå graviditet. Sædceller kan leve i op til 7 dage inde i kroppen, så sex før en positiv test kan føre til graviditet.",
+      "deep": "Ægløsningen sker på forskellige tidspunkter hos forskellige mennesker, og tiden før ægløsningen kan variere fra måned til måned, selv hos den samme person. I en regelmæssig cyklus sker ægløsningen som regel omkring 10 til 16 dage før næste menstruation. Det frugtbare vindue er forskelligt fra person til person, og ethvert værktøj, der beregner det, også et testsæt, giver et skøn og ikke en garanti.\n\nÆgløsningstests er en af flere måder at følge dine frugtbare dage på. Andre er at registrere din temperatur hver morgen, hvilket først viser ægløsningen bagefter, og at holde øje med dit livmoderhalsslim, som bliver klart og glat, ligesom rå æggehvide, på de frugtbare dage.\n\nVisse tilstande påvirker ægløsningen. Ved polycystisk ovariesyndrom (PCOS) frigiver æggestokkene måske ikke et æg hver måned, og menstruationen kan være uregelmæssig eller komme med lange mellemrum. Hvis din cyklus er uregelmæssig, kan det være sværere at vide, hvornår du skal teste, og så er det en god idé at tale med en læge om det i stedet for kun at stole på et testsæt.",
+      "when_to_see_doctor": "- Din menstruation er uregelmæssig eller udebliver ofte, og du gerne vil forstå hvorfor.\n- Du har prøvet at blive gravid i et år uden held, eller i seks måneder, hvis du er 35 eller ældre. En læge kan undersøge ægløsningen og andre mulige årsager.\n- Du er over 40 og prøver at blive gravid. ACOG anbefaler at tale med en læge tidligt.",
+      "red_flags": "- Hvis du kan være gravid, også uden en positiv test, og har ensidige mavesmerter eller blødning, skal du søge akut lægehjælp. Det kan være tegn på en graviditet uden for livmoderen.\n- Hvis smerten er pludselig og kraftig, eller du føler dig ved at besvime, skal du ringe til **{{emergency}}**."
+    },
+    "irregular-periods": {
+      "title": "Uregelmæssig menstruation",
+      "aliases": [
+        "uregelmæssig menstruation",
+        "uregelmæssig cyklus",
+        "uforudsigelig menstruation",
+        "menstruationen kommer hulter til bulter",
+        "kort cyklus",
+        "lang cyklus",
+        "menstruation for tit",
+        "menstruation for sjældent",
+        "cykluslængden ændrer sig"
+      ],
+      "glance": "Cyklusser varierer, og mange har indimellem en uregelmæssig cyklus. Det er godt at kende de almindelige årsager og vide, hvornår man skal tale med en læge.",
+      "overview": "En typisk cyklus er på omkring 28 dage, talt fra første dag i en menstruation til dagen før den næste begynder. Men cyklusser varierer meget, og en cyklus, der er lidt kortere eller længere end 28 dage, er almindelig. Længden kan også ændre sig fra måned til måned.\n\nNHS beskriver menstruationen som uregelmæssig, når der går mindre end 21 dage eller mere end 35 dage imellem. Andre sundhedstjenester bruger et lidt andet interval: Office on Women’s Health siger, at menstruationen stadig er regelmæssig, hvis den som regel kommer med 24 til 38 dages mellemrum. Tal med en læge, hvis dine cyklusser ofte ligger uden for disse intervaller, eller hvis dit sædvanlige mønster ændrer sig.\n\nHvis din menstruation er forsinket, og du har haft sex, skal du tage en graviditetstest.\n\nUregelmæssig menstruation er mere sandsynlig i de første år efter, at menstruationen er begyndt, og når overgangsalderen nærmer sig. Hvis du skriver den første dag i hver menstruation ned i en app eller dagbog, er det lettere at se et mønster.",
+      "deep": "Mange ting kan gøre menstruationen uregelmæssig. Ifølge NHS er almindelige årsager blandt andet:\n- puberteten og starten på overgangsalderen (som regel mellem 45 og 55 år);\n- graviditet;\n- hormonel prævention, f.eks. p-pillen med kun gestagen, p-sprøjten eller en hormonspiral;\n- et stort vægttab eller en stor vægtstigning;\n- stress og angst;\n- for meget motion.\n\nVisse helbredstilstande kan også give uregelmæssig menstruation, herunder polycystisk ovariesyndrom (PCOS, nu også kaldet PMOS) og problemer med skjoldbruskkirtlen. Uregelmæssig menstruation kan også gøre det sværere at blive gravid, fordi ægløsningen måske ikke sker regelmæssigt.\n\nBehandling er ikke altid nødvendig. Når den er, afhænger den af årsagen. For eksempel kan kombinationspillen hjælpe ved PMOS, og problemer med skjoldbruskkirtlen behandles med medicin. En læge kan hjælpe med at finde årsagen.",
+      "when_to_see_doctor": "- Din menstruation er uregelmæssig, og du gerne vil finde ud af hvorfor.\n- Din menstruation varer mere end 7 dage.\n- Du har haft tre udeblevne menstruationer i træk.\n- Din cyklus stadig er uregelmæssig tre år efter din første menstruation.\n- Du bløder mellem menstruationerne.\n- Din uregelmæssige menstruation følges af vægtøgning, træthed, hårvækst i ansigtet eller tør eller fedtet hud.\n- Din uregelmæssige menstruation følges af problemer med at blive gravid.",
+      "red_flags": "- Søg **akut** lægehjælp, hvis du **bløder igennem et bind eller mere hver time i flere timer i træk**, eller du føler dig **ved at besvime, svimmel eller får åndenød**. Hvis det er alvorligt, skal du ringe til **{{emergency}}**.\n- Hvis du kan være gravid og har **kraftige ensidige mavesmerter, smerter yderst i skulderen eller kraftig blødning**, skal du søge akut hjælp på akutmodtagelsen eller ringe til **{{emergency}}**."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "At stoppe med hormonel prævention",
+      "aliases": [
+        "stoppe med p-piller",
+        "stoppe p-pillen",
+        "efter p-piller",
+        "stoppe med prævention",
+        "ophøre med prævention",
+        "fertilitet efter p-piller",
+        "post-pill",
+        "stoppe med p-sprøjten",
+        "stoppe med minipiller"
+      ],
+      "glance": "Du kan blive gravid kort efter, at du er stoppet med hormonel prævention: som regel inden for omkring en måned efter p-pillen og op til et år efter p-sprøjten.",
+      "overview": "Du kan stoppe med p-pillen, når du vil. Et implantat eller en hormonspiral skal fjernes af en sundhedsperson med den rette uddannelse: prøv ikke at fjerne det selv. Når du stopper, forsvinder hormonerne ud af kroppen, og din egen cyklus begynder igen. Hvor hurtigt det går, afhænger af metoden.\n\nNHS oplyser, at efter man er stoppet med kombinationspillen, vender fertiliteten som regel tilbage til det tidligere niveau efter omkring en måned. Efter p-pillen med kun gestagen (minipillen) tager det som regel omkring en måned, før muligheden for at blive gravid vender tilbage. Efter p-sprøjten kan det tage op til et år.\n\nHvis du ikke vil være gravid, har du altså brug for en anden form for prævention fra den dag, du stopper med p-pillen, eller fra den dag, du skulle have haft din næste sprøjte. Vent ikke på, at menstruationen kommer tilbage. Hvis du gerne vil være gravid, kan du måske begynde at prøve tidligere, end du tror.",
+      "deep": "Hormonelle metoder kan ændre din menstruation, mens du bruger dem. NHS nævner p-pillen med kun gestagen, p-sprøjten og en hormonspiral blandt årsagerne til uregelmæssig menstruation, så dit mønster kan ændre sig igen, når du stopper. Nogle metoder bruges også til at lindre kraftige eller smertefulde menstruationer, akne eller endometriose, og det er værd at huske, hvis du overvejer at stoppe.\n\nHormonel prævention beskytter ikke mod seksuelt overførte infektioner. Det gør et kondom, så det er en god idé at bruge et, hver gang du har sex.\n\nHvis du stopper, og din menstruation ikke vender tilbage eller bliver uregelmæssig, kan du læse mere i artiklerne om udeblevne og uregelmæssige menstruationer.",
+      "when_to_see_doctor": "- Du vil gerne stoppe og tale om, hvad du kan bruge i stedet.\n- Du har tre udeblevne menstruationer i træk, eller din menstruation bliver ved med at være uregelmæssig. Tag en graviditetstest, hvis du har haft sex.\n- Du brugte metoden mod kraftige eller smertefulde menstruationer, akne eller endometriose og vil tale om, hvad du kan gøre i stedet.\n- Du prøver at blive gravid, og det ikke er lykkedes efter et år (eller seks måneder, hvis du er 35 eller ældre).",
+      "red_flags": "- Hvis du kan være gravid og har **kraftige ensidige mavesmerter, smerter yderst i skulderen eller kraftig blødning**, skal du søge akut hjælp på akutmodtagelsen eller ringe til **{{emergency}}**. Det kan være tegn på en graviditet uden for livmoderen."
     }
   },
   "categories": {

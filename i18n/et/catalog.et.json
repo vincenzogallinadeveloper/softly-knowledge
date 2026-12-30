@@ -2417,6 +2417,80 @@
       "deep": "Emaka limaskesta mõjutab östrogeen. Kõik, mis viib aja jooksul kõrgema östrogeenitasemeni, võib riski suurendada, sealhulgas ülekaal, lapse mittesünnitamine, hiline menopaus, polütsüstiliste munasarjade sündroom ja mõned hormoonravi liigid. Teised tegurid on diabeet, emaka-, munasarja- või soolevähk suguvõsas, pärilik seisund nimega Lynchi sündroom ning mõned varasemad ravid, näiteks vaagna kiiritusravi või tamoksifeen. Emaka eemaldamise operatsioon ehk hüsterektoomia kaotab riski.\n\nSümptomite uurimiseks võib arst korraldada vaagna ultraheliuuringu ja võtta väikese proovi emaka limaskestast mikroskoobis vaatamiseks. Neid tehakse tavaliselt ambulatoorselt. Emakavähi rutiinset sõeluuringut inimestele, kellel sümptomeid ei ole, ei tehta ja emakakaela sõeluuring seda ei kontrolli.",
       "when_to_see_doctor": "Pöördu arsti või perearsti poole, kui:\n\n- sul on mis tahes veritsus või määrimine pärast menopausi\n- sul on veritsus menstruatsioonide vahel või su menstruatsioon muutub sinu jaoks tavapärasest rohkemaks, eriti kui oled üle 40-aastane või sul on riskitegureid\n- su tupeeritis muutub ja muutus püsib\n- sul on püsiv vaagnavalu või uus valu seksi ajal\n\nKui sa kasutad hormoonravi ja sul on ootamatu veritsus, maini ka seda.",
       "red_flags": "- **Veritsust pärast menopausi, olgu see kui tahes kerge või lühiajaline, tuleb kontrollida niipea, kui aja saad.** Ära oota, kas see tuleb tagasi.\n- Otsi kiiret abi, kui veritsus on tugev ja immutab hügieenisidemeid kiiresti või kui veritsusega kaasneb pearinglus või minestamine."
+    },
+    "ovulation-pain": {
+      "title": "Ovulatsioonivalu",
+      "aliases": [
+        "ovulatsioonivalu",
+        "mittelschmerz",
+        "tsükli keskel valu",
+        "valu tsükli keskel",
+        "ühepoolne alakõhuvalu",
+        "ovulatsioonikrambid",
+        "valu ovulatsiooni ajal"
+      ],
+      "glance": "Mõni inimene tunneb ovulatsiooni paiku lühiajalist valu ühel pool alakõhtu. See on sage ja möödub tavaliselt päeva või paariga.",
+      "overview": "Ovulatsioonivalu on tuim valu või terav äkiline torge alakõhus umbes sel ajal, kui munasarjast vabaneb munarakk. See on sage ja seda võib esineda igaühel, kellel toimub ovulatsioon. Tavaliselt tekib see umbes 14 päeva enne järgmist menstruatsiooni, nii et täpne päev sõltub sinu tsükli pikkusest.\n\nValu on tavaliselt tunda korraga ühel pool ja see võib tsüklist tsüklisse poolt vahetada, olenevalt sellest, kummast munasarjast munarakk vabaneb. See võib kesta mõnest minutist päeva või paarini. Koos sellega võid märgata ka vähest veritsust või eritist tupest.\n\nEnamikul inimestest on ovulatsioonivalu lühiajaline ega anna põhjust muretsemiseks. Kui valu on kerge, võib piisata soojast vannist või apteegist saadavast valuvaigistist; apteeker oskab öelda, mis sulle sobib.",
+      "deep": "Kuna ovulatsioonivalu käib tsükliga kaasas, võib selle ilmnemise päeva kirja panemine aidata märgata kuust kuusse korduvat mustrit ning aitab arstil sinu kirjeldust mõista.\n\nSamas piirkonnas võivad valu põhjustada ka muud asjad. Nende hulka kuuluvad endometrioos, munasarjatsüstid, mõned sugulisel teel levivad nakkused, näiteks klamüüdia, pärast operatsiooni, näiteks keisrilõiget, tekkinud armkude (liited) ja emakaväline rasedus. Seetõttu tasub rääkida valust, mis ei sobi ülaltoodud kirjeldusega, isegi kui sul on varem ovulatsioonivalu olnud.\n\nKui ovulatsioonivalu häirib sind väga, võib arst arutada sinuga ovulatsiooni peatavat rasestumisvastast vahendit, näiteks tablette või implantaati, või suunata sind uuringutele, kui kahtlustab muud põhjust.",
+      "when_to_see_doctor": "- Valu ei leevene valuvaigistiga.\n- Sinu kõhuvalu ei ole seotud tsükli keskpaigaga või sa pole kindel, mis seda põhjustab.\n- Sa soovid rääkida võimalustest, kuidas vältida valu kordumist igal kuul.",
+      "red_flags": "- Helista numbrile **{{emergency}}**, kui sinu kõhuvalu on **äkiline ja tugev** või kui sul on kõhuvalu ja sa tunned **minestustunnet või tugevat peapööritust**.\n- Kui sul on tugev kõhuvalu ja valuvaigisti pole aidanud, pöördu veel samal päeval kiiresti arsti poole.\n- Kui sa võid olla rase ja sul on kõhuvalu, pöördu kiiresti arsti poole, **isegi kui rasedustest on negatiivne või sa pole testi teinud**. See võib olla emakavälise raseduse tunnus.\n- Kui kõhuvalu kordub ega järgi sinu tsüklit, pöördu arsti poole."
+    },
+    "ovulation-tests": {
+      "title": "Ovulatsioonitestid (LH-testid)",
+      "aliases": [
+        "ovulatsioonitest",
+        "LH-test",
+        "ovulatsioonitesti komplekt",
+        "ovulatsiooni ennustaja",
+        "OPK",
+        "LH tõus",
+        "luteiniseeriva hormooni test",
+        "ovulatsiooni testribad",
+        "viljakusmonitor"
+      ],
+      "glance": "Ovulatsioonitest tuvastab LH tõusu, mis tekib vahetult enne munaraku vabanemist. See võib anda vihje sinu viljakate päevade kohta, kuid on vaid hinnang.",
+      "overview": "Ovulatsioonitest ehk LH-test on uriinitest, mida saab osta ilma retseptita. See otsib uriinist luteiniseeriva hormooni (LH) taseme tõusu. Vahetult enne ovulatsiooni vabastab keha LH sööstu ja just see sööst käivitab munaraku vabanemise.\n\nPärast positiivset testi vabaneb munarakk tavaliselt ühe kuni kahe päeva jooksul. Rasestuda soovivad inimesed kasutavad seda mõnikord, et saada aimu oma kõige viljakamatest päevadest. Mõnda komplekti müüakse viljakusmonitorina ja need töötavad samamoodi, tuvastades LH tõusu.\n\nTest ei näita, et munarakk on vabanenud, ega ütle, kas sa saad rasestuda. See osutab vaid päevadele, mil ovulatsioon on tõenäoline. Pakendil olev juhend selgitab, kuidas sinu komplekti kasutada, ja juhised on eri tootjatel erinevad.\n\nÄra kasuta ovulatsioonitesti raseduse vältimiseks. Seemnerakud võivad kehas elada kuni 7 päeva, seega võib enne positiivset testi toimunud vahekord lõppeda rasedusega.",
+      "deep": "Ovulatsioon toimub eri inimestel eri ajal ja ovulatsioonile eelnev aeg võib isegi samal inimesel kuust kuusse erineda. Regulaarse tsükli puhul toimub ovulatsioon tavaliselt umbes 10–16 päeva enne järgmist menstruatsiooni. Viljakusperiood on inimestel erinev ja iga seda arvutav vahend, sealhulgas testikomplekt, annab hinnangu, mitte garantii.\n\nOvulatsioonitestid on üks mitmest viisist viljakaid päevi jälgida. Teised on igahommikune kehatemperatuuri märkimine, mis näitab ovulatsiooni alles tagantjärele, ja emakakaela lima jälgimine, mis muutub viljakatel päevadel läbipaistvaks ja libedaks nagu toores munavalge.\n\nMõned seisundid mõjutavad ovulatsiooni. Polütsüstiliste munasarjade sündroomi (PCOS) korral ei pruugi munasarjad vabastada munarakku igal kuul ning menstruatsioon võib olla ebaregulaarne või harv. Kui sinu tsükkel on ebaregulaarne, võib olla raskem teada, millal testida, ja tasub pigem arstiga rääkida kui toetuda üksnes testikomplektile.",
+      "when_to_see_doctor": "- Sinu menstruatsioon on ebaregulaarne või jääb sageli ära ja sa soovid mõista, miks.\n- Oled aasta aega edutult püüdnud rasestuda või kuus kuud, kui oled 35-aastane või vanem. Arst saab uurida ovulatsiooni ja muid võimalikke põhjuseid.\n- Oled üle 40-aastane ja püüad rasestuda. ACOG soovitab arstiga rääkida juba varakult.",
+      "red_flags": "- Kui sa võid olla rase, isegi ilma positiivse testita, ja sul on ühepoolne kõhuvalu või veritsus, pöördu kiiresti arsti poole. See võib olla emakavälise raseduse tunnus.\n- Kui valu on äkiline ja tugev või sul on minestustunne, helista numbrile **{{emergency}}**."
+    },
+    "irregular-periods": {
+      "title": "Ebaregulaarne menstruatsioon",
+      "aliases": [
+        "ebaregulaarne menstruatsioon",
+        "ebaregulaarne tsükkel",
+        "ettearvamatu menstruatsioon",
+        "päevad käivad korrapäratult",
+        "lühike tsükkel",
+        "pikk tsükkel",
+        "menstruatsioon liiga tihti",
+        "menstruatsioon liiga harva",
+        "tsükli pikkus muutub"
+      ],
+      "glance": "Tsüklid on erinevad ja paljudel on tsükkel aeg-ajalt ebaregulaarne. Tasub teada sagedasi põhjuseid ja seda, millal arstiga rääkida.",
+      "overview": "Tüüpiline tsükkel on umbes 28 päeva, arvestatuna ühe menstruatsiooni esimesest päevast kuni järgmise alguse eelse päevani. Kuid tsüklid erinevad palju ja 28 päevast veidi lühem või pikem tsükkel on tavaline. Pikkus võib muutuda ka kuust kuusse.\n\nNHS nimetab menstruatsiooni ebaregulaarseks, kui vahe on lühem kui 21 päeva või pikem kui 35 päeva. Teised terviseteenistused kasutavad veidi teistsugust vahemikku: Office on Women's Health peab menstruatsiooni veel regulaarseks, kui see tuleb tavaliselt iga 24–38 päeva järel. Räägi arstiga, kui sinu tsüklid on sageli neist vahemikest väljas või kui sinu tavapärane muster muutub.\n\nKui menstruatsioon hilineb ja oled olnud vahekorras, tee rasedustest.\n\nEbaregulaarne menstruatsioon on tõenäolisem esimestel aastatel pärast menstruatsiooni algust ja siis, kui menopaus läheneb. Kui märgid iga menstruatsiooni esimese päeva rakendusse või päevikusse, on mustrit lihtsam märgata.",
+      "deep": "Menstruatsiooni võivad ebaregulaarseks muuta paljud asjad. NHS-i järgi on sagedased põhjused:\n- puberteet ja menopausi algus (tavaliselt 45. ja 55. eluaasta vahel);\n- rasedus;\n- hormonaalne rasestumisvastane vahend, näiteks ainult progestogeeni sisaldav pill, süst või hormoonspiraal;\n- suur kehakaalu langus või tõus;\n- stress ja ärevus;\n- liigne treenimine.\n\nEbaregulaarset menstruatsiooni võivad põhjustada ka mõned terviseseisundid, sealhulgas polütsüstiliste munasarjade sündroom (PCOS, nüüd nimetatakse ka PMOS) ja kilpnäärme probleemid. Ebaregulaarne menstruatsioon võib muuta ka rasestumise raskemaks, sest ovulatsioon ei pruugi toimuda regulaarselt.\n\nRavi ei ole alati vaja. Kui on, sõltub see põhjusest. Näiteks võib PMOS-i korral aidata kombineeritud pill ja kilpnäärme probleeme ravitakse ravimitega. Arst aitab põhjuse välja selgitada.",
+      "when_to_see_doctor": "- Sinu menstruatsioon on ebaregulaarne ja sa soovid teada, miks.\n- Sinu menstruatsioon kestab kauem kui 7 päeva.\n- Sul on järjest kolm menstruatsiooni vahele jäänud.\n- Sinu tsüklid on ebaregulaarsed ka kolm aastat pärast esimest menstruatsiooni.\n- Sul on veritsust menstruatsioonide vahel.\n- Ebaregulaarse menstruatsiooniga kaasneb kaalutõus, väsimus, karvakasv näol või kuiv või rasune nahk.\n- Ebaregulaarse menstruatsiooniga kaasnevad raskused rasestumisel.",
+      "red_flags": "- Otsi **kiiresti** arstiabi, kui sul **imbub mitu tundi järjest iga tunniga läbi üks või mitu hügieenisidet** või tunned **minestustunnet, peapööritust või õhupuudust**. Kui seisund on raske, helista numbrile **{{emergency}}**.\n- Kui sa võid olla rase ja sul on **tugev ühepoolne kõhuvalu, valu õla tipus või tugev veritsus**, otsi kiiresti abi erakorralise meditsiini osakonnast või helista numbrile **{{emergency}}**."
+    },
+    "stopping-hormonal-contraception": {
+      "title": "Hormonaalsete rasestumisvastaste vahendite lõpetamine",
+      "aliases": [
+        "tablettide lõpetamine",
+        "pillide lõpetamine",
+        "pärast pille",
+        "beebipillide lõpetamine",
+        "rasestumisvastaste lõpetamine",
+        "viljakus pärast pille",
+        "pillijärgne aeg",
+        "süsti lõpetamine",
+        "minipillide lõpetamine"
+      ],
+      "glance": "Pärast hormonaalse rasestumisvastase vahendi lõpetamist võid kiiresti rasestuda: pillide puhul tavaliselt umbes kuu jooksul, süsti puhul võib kuluda kuni aasta.",
+      "overview": "Pillide võtmise võid lõpetada igal ajal. Implantaadi või hormoonspiraali peab eemaldama väljaõppinud spetsialist: ära püüa seda ise eemaldada. Kui lõpetad, lahkuvad hormoonid kehast ja sinu enda tsükkel algab uuesti. Kui kiiresti see juhtub, sõltub meetodist.\n\nNHS-i sõnul taastub pärast kombineeritud pilli lõpetamist viljakus tavaliselt umbes kuu ajaga varasemale tasemele. Pärast ainult progestogeeni sisaldavat pilli (minipilli) kulub rasestumise võimaluse taastumiseks tavaliselt umbes kuu. Pärast rasestumisvastast süsti võib selleks kuluda kuni aasta.\n\nSeega, kui sa ei soovi rasestuda, vajad teist rasestumisvastast vahendit alates päevast, mil pillid lõpetad, või alates päevast, mil pidanuksid saama järgmise süsti. Ära oota menstruatsiooni taastumist. Kui soovid rasestuda, võid saada hakata proovima varem, kui arvad.",
+      "deep": "Hormonaalsed meetodid võivad kasutamise ajal menstruatsiooni muuta. NHS loetleb ainult progestogeeni sisaldava pilli, süsti ja hormoonspiraali ebaregulaarse menstruatsiooni põhjuste hulgas, seega võib sinu muster lõpetamisel taas muutuda. Mõnda meetodit kasutatakse ka rohke või valuliku menstruatsiooni, akne või endometrioosi leevendamiseks, mida tasub lõpetamist kaaludes meeles pidada.\n\nHormonaalsed rasestumisvastased vahendid ei kaitse sugulisel teel levivate nakkuste eest. Kondoom kaitseb, seega tasub seda kasutada iga vahekorra ajal.\n\nKui lõpetad ja menstruatsioon ei taastu või muutub ebaregulaarseks, leiad lisateavet artiklitest ärajäänud ja ebaregulaarse menstruatsiooni kohta.",
+      "when_to_see_doctor": "- Soovid lõpetada ja arutada, mida selle asemel kasutada.\n- Sul jääb järjest kolm menstruatsiooni vahele või menstruatsioon püsib ebaregulaarne. Kui oled olnud vahekorras, tee rasedustest.\n- Kasutasid meetodit rohke või valuliku menstruatsiooni, akne või endometrioosi tõttu ja soovid arutada, mida selle asemel teha.\n- Püüad rasestuda ja see pole aasta jooksul õnnestunud (või kuue kuu jooksul, kui oled 35-aastane või vanem).",
+      "red_flags": "- Kui sa võid olla rase ja sul on **tugev ühepoolne kõhuvalu, valu õla tipus või tugev veritsus**, otsi kiiresti abi erakorralise meditsiini osakonnast või helista numbrile **{{emergency}}**. Need võivad olla emakavälise raseduse tunnused."
     }
   },
   "categories": {
