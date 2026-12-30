@@ -56,13 +56,12 @@ review:
 A menstrual cup is a small, soft cup you put inside your vagina to collect period blood, then empty and use again.
 
 ## Overview
-A menstrual cup is a small, flexible cup, usually made of soft silicone or rubber and about 5cm (2
+A menstrual cup is a small, flexible cup, usually made of medical-grade silicone and about 5 cm (2
 inches) long. You put it inside your vagina during your period. Instead of soaking up blood like a
 pad or tampon, it catches it, and you take it out to empty it.
 
-Most cups are made to be washed and used again, period after period, which is why some people find
-them cheaper and kinder to the environment. A few are single-use and thrown away. A cup can also
-hold more blood than a tampon.
+Cups are made to be washed and used again, period after period, which is why some people find
+them cheaper and kinder to the environment. A cup can also collect more blood than a tampon.
 
 Like any period product, a cup is a personal choice. Some people use one on its own, some pair it
 with period pants or a pad, and some switch between products on different days of their period.
@@ -72,8 +71,8 @@ Each cup comes with its own instructions, which explain how to put it in, how to
 to clean it. Following them closely is the simplest way to use a cup safely. Wash your hands before
 and after, and wash the cup before each time you put it in.
 
-How often to empty it depends on your flow and on the cup. Empty it as its instructions say, and at
-least every 12 hours. Empty it more often on heavier days. If you wear a cup overnight, empty it when you wake up. When your period has ended,
+How often to empty it depends on your flow and on the cup. Empty it as its instructions say. NHS inform advises
+emptying or changing a cup around every 4 to 6 hours, depending on your period. If you wear a cup overnight, empty it when you wake up. When your period has ended,
 stop using it until the next one.
 
 A cup that is left in too long, or not kept clean, raises the small chance of a rare but serious

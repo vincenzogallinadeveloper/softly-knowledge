@@ -43,8 +43,7 @@ Toxic shock syndrome (TSS) is a rare illness that happens when certain bacteria 
 release harmful substances called toxins. It is very uncommon, but it can be life-threatening, so
 it needs to be recognised and treated quickly.
 
-TSS is often linked with periods, and it can happen when using tampons or menstrual cups. But most
-cases today are not caused by tampons. It can also follow a contraceptive diaphragm or cap, giving
+TSS is often linked with periods, and it can happen when using tampons or menstrual cups. It can also follow a contraceptive diaphragm or cap, giving
 birth (vaginally or by caesarean), or a cut, wound, boil or burn that has become infected. If you've
 had TSS before, your chance of having it again is higher.
 
